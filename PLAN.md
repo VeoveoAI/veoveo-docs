@@ -2354,6 +2354,10 @@ verified the same 24 files after main advanced again.
 [Hosted release and evidence](records/2026-11-22-go2-inspection-release.md)
 · [Qualification section N](QUALIFICATION_CHECKLIST.md#n-first-bioma-inspection-mission)
 
+The owner's OpenCode agent ran the mission once, read its private report and
+returned the signed-in viewer and frozen revisions. It corrected a per-leg
+versus cumulative step label during readback. [Model acceptance](records/2026-11-22-go2-model-acceptance.md)
+
 Inventory UI, query projections, persistent project runners, resumable physics
 and general experiment orchestration remain deferred.
 
