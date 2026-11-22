@@ -2320,6 +2320,43 @@ Agents do the editing, so people need to see what they did. The server that was 
 
 **Deployed and qualified** ([record](records/2026-11-06-repo-viewer.md)).
 
+<a id="21-simulation-integration-proposal"></a>
+
+## 21. First Bioma inspection mission
+
+The implementation goal is one Go2 that physically visits A, visits B and returns
+to dock in the Bioma inspection project. The proposals that led to this scope are the
+[simulation integration plan](records/2026-11-21-simulation-integration-plan.md),
+[Axionomy investigation](records/2026-11-21-axionomy-simulation-investigation.md),
+[robot_lab first mission](records/2026-11-21-robot-lab-first-mission.md),
+[inventory and evaluation plan](records/2026-11-21-simulation-inventory-and-evaluation-plan.md)
+and [repository topology](records/2026-11-21-simulation-repository-topology.md).
+
+The owner's hosted Task ran the linked robot and warehouse with the team's USD
+overlay, using controller checkpoint 6498 on an RTX 4090. Rhai chose A, B and
+dock. The private Isaac Lab worker measured 4,780 physics steps and Axionomy
+committed six transitions. An authorized replay after the project head moved
+selected the same 24 input files and independently reached all three stations.
+The second person's request was refused because they lacked access to the
+linked library. [Controller and native link](records/2026-11-22-go2-controller-and-lore.md)
+· [Composed project](records/2026-11-22-go2-project-and-adapter.md)
+· [Physical tolerances](records/2026-11-22-go2-physical-mission.md)
+· [Factory admission](records/2026-11-22-go2-factory-admission.md)
+· [Hosted execution](records/2026-11-22-go2-hosted-first-mission.md)
+· [Pinned replay](records/2026-11-22-go2-pinned-replay.md)
+
+The deployed release retained a failed A-leg report at 200 steps and an active
+cancellation after 1,249 steps on B. The owner's current cancellation request
+published the stopped run's report, snapshot and worker log. Repeating the
+request left one of each. The original Task's delegated authority ended as
+soon as cancellation was requested. The successful release replay independently
+verified the same 24 files after main advanced again.
+[Hosted release and evidence](records/2026-11-22-go2-inspection-release.md)
+· [Qualification section N](QUALIFICATION_CHECKLIST.md#n-first-bioma-inspection-mission)
+
+Inventory UI, query projections, persistent project runners, resumable physics
+and general experiment orchestration remain deferred.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
