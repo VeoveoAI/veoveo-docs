@@ -2400,7 +2400,8 @@ The expanded library, native fixed link, team project, two scenario families and
 both users’ source reads are measured in the [source delivery record](records/2026-11-23-robot-wars-source.md).
 
 The first library expansion contains A1, Lite3 and Go2W, with G1 staged as a model
-candidate. Simulation uses Lore, Tasks, Axionomy and Artifact directly. Dedicated
+candidate. Five chassis now have [source-linked model previews](records/2026-11-23-robot-library-pictures.md).
+The A1 checkpoint missed stand and forward criteria in a [held-out motion trial](records/2026-11-23-a1-held-out-motion.md). Simulation uses Lore, Tasks, Axionomy and Artifact directly. Dedicated
 query projections, persistent project runners, resumable physics and an arena
 editor remain outside this delivery.
 

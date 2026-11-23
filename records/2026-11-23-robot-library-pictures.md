@@ -1,0 +1,14 @@
+# Robot library pictures
+
+The library contains reference images for five chassis. Go2 uses a model render derived from the selected URDF and meshes. A1, Go2W and Lite3 use the illustrations shipped with the revision of robot_lab that supplied each model. G1 uses Unitree’s illustration for the 29-DOF model. Each reference image describes a chassis. A particular run’s video and measurements come from its own invocation. [Go2 source and preview](2026-11-23-inspection-review-inputs.md)
+
+GPT-6 Astra checked each downloaded PNG against the byte length and Git blob hash of the pinned upstream tree, inspected its visible contents, uploaded the original PNG through Artifact and verified its SHA-256 on a fresh download. The shared library now identifies each preview and its origin in the corresponding model’s `SOURCE.json`. The owner pushed the changes at revision `821b3936841ebb632ec7deb9c288c8ef3efac568b16516d22501813e9cb52370` and verified all model-file digests in a fresh native checkout.
+
+| Chassis | Artifact and original | Bytes | SHA-256 |
+| --- | --- | ---: | --- |
+| Unitree A1 | [Preview](https://veoveo.bioma.ai/view/artifact/01a20a2e-aa7e-7f02-bfdc-94bd95dd464b/unitree_a1-reference.png) · [Upstream image](https://github.com/fan-ziqi/robot_lab/blob/26acb225aad129e222da7a34ba11f39e29b73e39/docs/imgs/unitree_a1.png) | 469,948 | `76f03a8f70bf2e89c582564aeedaaff3c873adf29331c712130c87143d61c48a` |
+| Unitree Go2W | [Preview](https://veoveo.bioma.ai/view/artifact/01a20a2e-b4d7-78e1-8fda-b06876b8f17d/unitree_go2w-reference.png) · [Upstream image](https://github.com/fan-ziqi/robot_lab/blob/26acb225aad129e222da7a34ba11f39e29b73e39/docs/imgs/unitree_go2w.png) | 524,676 | `42e09ac86c779f91aefb02d9dd0baa4395abcb671f049f184b1e93da60d82de0` |
+| Deep Robotics Lite3 | [Preview](https://veoveo.bioma.ai/view/artifact/01a20a2e-bff5-7c70-bb27-0572d110eebd/deeprobotics_lite3-reference.png) · [Upstream image](https://github.com/fan-ziqi/robot_lab/blob/26acb225aad129e222da7a34ba11f39e29b73e39/docs/imgs/deeprobotics_lite3.png) | 474,703 | `f5e6474c730c58e6c75d8284dc5e0f393d3acd374b67dea93f8b8e4cd70f18fe` |
+| Unitree G1, 29 DOF | [Preview](https://veoveo.bioma.ai/view/artifact/01a20a2e-cb12-7e90-8842-052257b0aab6/unitree_g1-reference.png) · [Upstream image](https://github.com/unitreerobotics/unitree_ros/blob/157ff950351e5f535e03c5d85a16b7d594b3dbcc/robots/g1_description/images/g1_29dof.png) | 942,323 | `9d7d6c0755b6eadf2386d476cc64137f217f16ea2f7c8e0e06daf0d8e00e60ea` |
+
+The owner granted the existing library reader Alex read access to the five model image Artifacts and the Go2 orbitable model. Alex's own Computer received WebP thumbnails of 4,786 bytes for Go2, 12,914 for A1, 13,042 for Go2W, 13,240 for Lite3 and 10,660 for G1 in 1.23–1.91 seconds per query. The Go2 download through Thumb returned identical bytes for the owner and Alex. These grants apply to these model visuals only.
