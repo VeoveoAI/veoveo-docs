@@ -2401,6 +2401,8 @@ The deployed [Go2 run reviewer](records/2026-11-23-simulation-visual-review.md) 
 The expanded library, native fixed link, team project, two scenario families and
 both users’ source reads are measured in the [source delivery record](records/2026-11-23-robot-wars-source.md).
 
+Alex now owns a [source variation](records/2026-11-23-robot-wars-project-variation.md) with an explicit link to the Bioma mission. Both reviewers read the two strategies. A native Axionomy test shows the first different Blue decision from a shared point using synthetic observations.
+
 The first library expansion contains A1, Lite3 and Go2W, with G1 staged as a model
 candidate. Five chassis now have [source-linked model previews](records/2026-11-23-robot-library-pictures.md).
 The A1 checkpoint missed stand and forward criteria in a [held-out motion trial](records/2026-11-23-a1-held-out-motion.md). Simulation uses Lore, Tasks, Axionomy and Artifact directly. Dedicated
