@@ -2412,7 +2412,7 @@ The A1 checkpoint missed stand and forward criteria in a [held-out motion trial]
 query projections, persistent project runners, resumable physics and an arena
 editor remain outside this delivery.
 
-Rozgo published a [short training scenario and four Open Court locomotion inputs](records/2026-11-23-shared-locomotion-inputs.md). Alex independently read the exact revisions, linked stages, robot models and rules. The rotated starts exercise body-frame translation under the existing mission’s criteria.
+Rozgo published a [short training scenario and four Open Court locomotion inputs](records/2026-11-23-shared-locomotion-inputs.md). Alex independently read the exact revisions, linked stages, robot models and rules. The rotated starts exercise body-frame translation under the existing mission’s criteria. The [Simulation App now compares two retained runs](records/2026-11-24-comparing-recorded-runs.md). Both Go2 cameras and their separate histories were aligned at the measured Station B arrival in the owner’s Chrome.
 
 ## Later
 
