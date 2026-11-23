@@ -272,6 +272,27 @@ Every browser row is Chrome's Default profile, signed in as `rozgo@bioma.ai`, th
 | N4 | Failure and cancellation | Exhaust a leg's physics-step budget. Separately cancel an active Task while Go2 is moving. | The failed leg and cancellation remain inspectable, no later leg runs, and the worker releases the GPU. | [200-step timeout and cancellation during B both retained reports and native snapshots. The owned worker exited. Repeated cancellation left one of each output.](records/2026-11-22-go2-inspection-release.md) |
 | N5 | Replay | Advance a mutable input head after the successful run. Start a second Task from the report's frozen inputs. | The second Task records identical input identities, independently observed arrivals and its own evidence. | [Pinned replay passed after the project head advanced. Both native stores recovered six transitions and 4,780 steps.](records/2026-11-22-go2-pinned-replay.md) |
 
+### Open operator checks for the inspection mission
+
+| # | What a person must be able to do | Evidence required | Status |
+|---|---|---|---|
+| N6 | From Hub home, open Simulation, identify the Bioma project, robot, scene, Rhai mission and controller, and start the mission. | A signed-in Chrome session discovers the App and launches a real Task with the displayed inputs. A caller missing the library grant receives the existing admission refusal. | Partial. [Owner Chrome](records/2026-11-23-simulation-app-first-release.md) opened Simulation from Hub home. Submit, monitor and cancel through the App remain open. |
+| N7 | Monitor a Task started in the App, cancel it while moving, and reopen the retained results of successful, failed and cancelled runs. | The App shows the actual Task status and any retained report. The native Axionomy tree and exchange receipts open at each run's recorded point. The owner can start a fresh run from a retained report's frozen inputs, subject to current grants. | Partial. [The hosted App](records/2026-11-23-simulation-app-first-release.md) displayed success, failure and cancellation. Native per-run history and an App-launched pinned run remain open. |
+| N8 | Play the GPU recording belonging to the selected hosted run. | The worker renders and encodes on NVIDIA hardware. The same invocation's report identifies the playable Artifact. A run that retained partial footage or none identifies what is available. | Open. The existing RTX 4090 recording used a separate component harness. |
+
+[Operator delivery audit](records/2026-11-23-simulation-delivery-audit.md)
+
+### Robot Wars simulations and review
+
+| # | What a person must be able to do | Evidence required | Current status |
+|---|---|---|---|
+| N9 | Select a shared robot and an arena with a team-owned overlay. | Show the selected URDF, composed stage, pinned native link and each caller’s source access. Both project stages render in the native viewer. | Models, courts and authorized linked checkouts verified. Shared USD stage previews work. The deployed USD inspector omits the linked base layer on both team stages. [Source](records/2026-11-23-robot-wars-source.md) · [USD probe](records/2026-11-23-simulation-app-first-release.md) |
+| N10 | Train a controller through Veoveo and use its checkpoint in another simulation. | A named project training simulation starts as an owned Task with actual native task/model/backend/seed, reports work, cancels, and retains a downloadable checkpoint with an exact identity. | A1 trained on the reference GPU host. Its imported checkpoint has verified bytes. A hosted training Task is open. [Training origin](records/2026-11-23-a1-training-origin.md) |
+| N11 | Open an ordinary locomotion run related to a robot or match. | Signed travel and yaw, stand/stop dwell, outcome, controller and native history are inspectable for the actual selected participant. Failures and cancellations remain readable under normal report grants. | Go2's original component measurements exist. Each new runnable binding needs a hosted measured run. G1 is staged as a model candidate. |
+| N12 | Run a two-player match in both arenas and compare four paired trials. | Two independently controlled articulations share each world. Round, virtual tag and score events bind each physics interval to the correct trial and native history. Four seeds replay as the specified pairs. | Native tag rules and two-player choices passed semantic tests; hosted physical match and batch open. |
+| N13 | Play the selected trial or synchronized batch recordings from its own invocation. | Live NVIDIA-rendered frames, GPU encoding, a readable Artifact, stable tile IDs, and the physics-step to media-time mapping. Early termination, cancellation and partial media are accurately represented. | Historical standalone Go2 recording exists. Hosted same-invocation and batch video open. |
+| N14 | Follow a shared simulation into its ontology, source variation and runs. | Alex reads the shared original, owns a source variation, and runs it under Alex's own grants. The reviewer can trace its real source link and compare observed events and both native histories. Unreadable sources, Tasks and evidence stay protected. | Both people's source checkout verified. Fork, positive cross-owner report sharing and compare open. |
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in

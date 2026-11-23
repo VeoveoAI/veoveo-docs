@@ -2363,8 +2363,46 @@ The robot, environment and measured stops can be opened directly in Veoveo.
 · [Live camera recording on the RTX 4090](records/2026-11-23-go2-live-camera.md)
 · [Explore the original Axionomy history](records/2026-11-23-go2-axionomy-history.md)
 
-Inventory UI, query projections, persistent project runners, resumable physics
-and general experiment orchestration remain deferred.
+**Delivery status.** The mission is qualified through MCP. Simulation is now
+available from Hub home. Owner Chrome opened a success, a timeout and a
+cancellation in the same viewer. Hosted UI execution and cancellation, native
+history, reviewable relationships and recording from the same invocation have
+their own open acceptance checks.
+[First hosted App release](records/2026-11-23-simulation-app-first-release.md) ·
+[Delivery audit and acceptance criteria](records/2026-11-23-simulation-delivery-audit.md)
+
+### Robot Wars and the Simulation review App
+
+The next delivery uses the existing simulation server and private worker. A Bioma
+team project pins the shared robot library and two USD arenas, selects its own
+mission ontology and overlay, and runs virtual tag matches. The first batch
+compares four paired trials on the GPU. The original inspection mission remains
+available in the same App.
+
+Simulation opens from Hub home and MCP results. A reviewer can follow a project
+revision to its ontology and forks, or a run to its video, trial, Axionomy
+exchanges and observed outcomes. Playback uses the recording from that invocation.
+Running again submits a new Task against frozen readable inputs. Comparison keeps
+the source ancestry, independent physics seeds and native history branches explicit.
+
+The locomotion test is an ordinary project simulation. Its ontology defines what
+a pass means and its runs use the same Tasks, reports, playback and Axionomy
+histories as a match. A match can link each participant to the particular run
+that demonstrated its locomotion. The App follows those links under the viewer's
+current grants and shows other readable simulations and runs using the same pinned
+robot or controller. It also shows failed and cancelled attempts. A fork or a
+Run again records its own source relationship. Sharing a robot alone does not
+establish ancestry. A training simulation submitted through the same Task path
+can produce a checkpoint Artifact for a later run. The first A1 training job
+was started from the GPU host; it is an external development input.
+
+The expanded library, native fixed link, team project, two scenario families and
+both users’ source reads are measured in the [source delivery record](records/2026-11-23-robot-wars-source.md).
+
+The first library expansion contains A1, Lite3 and Go2W, with G1 staged as a model
+candidate. Simulation uses Lore, Tasks, Axionomy and Artifact directly. Dedicated
+query projections, persistent project runners, resumable physics and an arena
+editor remain outside this delivery.
 
 ## Later
 
