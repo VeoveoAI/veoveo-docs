@@ -2359,6 +2359,7 @@ returned the signed-in viewer and frozen revisions. It corrected a per-leg
 versus cumulative step label during readback. [Model acceptance](records/2026-11-22-go2-model-acceptance.md)
 The robot, environment and measured stops can be opened directly in Veoveo.
 [Pictures, interactive USD and original URDF](records/2026-11-23-go2-visual-evidence.md)
+· [Illustrated mission guide and inventory](records/2026-11-23-go2-mission-guide.md)
 
 Inventory UI, query projections, persistent project runners, resumable physics
 and general experiment orchestration remain deferred.
