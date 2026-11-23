@@ -2398,6 +2398,7 @@ was started from the GPU host; it is an external development input.
 
 The deployed [Go2 run reviewer](records/2026-11-23-simulation-visual-review.md) shows the selected robot, its measured stops, elapsed simulation time and native Axionomy exchanges.
 The [GPU worker recording](records/2026-11-23-worker-gpu-recording.md) ties those physical milestones to actual camera frames in a component run. The historical reports retain their original evidence.
+The first [hosted Go2 recording](records/2026-11-23-hosted-go2-recording.md) is now available from its own Task and report. The owner played it in Chrome and verified the dock frame against the simulation clock.
 
 The expanded library, native fixed link, team project, two scenario families and
 both users’ source reads are measured in the [source delivery record](records/2026-11-23-robot-wars-source.md).
