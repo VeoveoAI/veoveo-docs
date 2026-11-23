@@ -2361,6 +2361,7 @@ The robot, environment and measured stops can be opened directly in Veoveo.
 [Pictures, interactive USD and original URDF](records/2026-11-23-go2-visual-evidence.md)
 · [Illustrated mission guide and inventory](records/2026-11-23-go2-mission-guide.md)
 · [Live camera recording on the RTX 4090](records/2026-11-23-go2-live-camera.md)
+· [Explore the original Axionomy history](records/2026-11-23-go2-axionomy-history.md)
 
 Inventory UI, query projections, persistent project runners, resumable physics
 and general experiment orchestration remain deferred.
