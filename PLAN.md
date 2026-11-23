@@ -2398,7 +2398,7 @@ was started from the GPU host; it is an external development input.
 
 The deployed [Go2 run reviewer](records/2026-11-23-simulation-visual-review.md) shows the selected robot, its measured stops, elapsed simulation time and native Axionomy exchanges.
 The [GPU worker recording](records/2026-11-23-worker-gpu-recording.md) ties those physical milestones to actual camera frames in a component run. The historical reports retain their original evidence.
-The first [hosted Go2 recording](records/2026-11-23-hosted-go2-recording.md) is now available from its own Task and report. The owner played it in Chrome and verified the dock frame against the simulation clock.
+The first [hosted Go2 recording](records/2026-11-23-hosted-go2-recording.md) is now available from its own Task and report. The owner played it in Chrome and verified the dock frame against the simulation clock. The [synchronized recording review](records/2026-11-23-synchronized-recording-review.md) now opens from that report. Selecting a native observation seeks the camera, and an event link reopens the selected frame.
 A subsequent [cancellation after arrival](records/2026-11-23-go2-cancel-after-arrival.md) retained all three arrivals and the native history but lost its video during publication. The landing page displayed the completed route. Showing missing media beside the outcome and qualifying a playable, physically interrupted run remain open.
 
 The expanded library, native fixed link, team project, two scenario families and
