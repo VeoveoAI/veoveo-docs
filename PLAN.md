@@ -2446,6 +2446,8 @@ Both teams now have [independently passing and mutually readable walking evidenc
 
 The full A1 learner is running through Rozgo’s Computer on serving revision `5536372e3a792d7914ea466eccc0ee0f1ed3f55479b5cd78ea79eb6c0fac21ae`. At 05:16:54 UTC, the native service recorded training dispatch for invocation `01a20bfb-2255-7c31-9f4b-e14d72fdad97` with the [pinned 4,096-environment, 5,000-update scenario](https://veoveo.bioma.ai/view/lore/fe56854e227c8a2d4c0f3c98d24cda59/@2adf2b47e100329130b0587993432aa727ce7ab5205d16cbcbd1925338593f97/scenarios/train-a1.json). The [earlier pilot](records/2026-11-24-a1-native-width-pilot.md) establishes feasibility. Completion, checkpoint readback and held-out performance require this invocation’s actual evidence.
 
+Alex published a [private team layer](records/2026-11-24-private-team-layer-in-alex-court.md) on a new project branch. Both users can inspect the scenario, and only Alex can read the extra contributor. The physics input reader currently includes only the named library mount. It must freeze and authorize the selected stage’s contributing mounts for execution as well as review.
+
 Two run relationships still need visible links. A participant’s recorded locomotion prerequisite should open its ordinary report. A new run started from a retained report should record its explicit, caller-readable parent. A shared model, source revision or seed alone cannot establish that relationship.
 
 
