@@ -302,6 +302,8 @@ Under N9 and N12, both Computers opened the [A1 and Go2 project definition](reco
 
 Under N9 and N12, the [hosted Lite3 and Go2 simulation](records/2026-11-24-lite3-and-go2-four-recorded-trials.md) produced four complete recorded trials. Both Computers verified the ten review artifacts and the four scores. The RTX 4090 [decoded all eight original movies](records/2026-11-24-gpu-decoding-eight-hosted-court-recordings.md) from the earlier sideline and mixed A1 batches. Signed-in grid interaction remains open.
 
+Under N9 and N12, both Computers qualified [model-to-run discovery](records/2026-11-24-selected-robot-history-on-factory.md) on the released service, including the shared mixed match, a private walking evaluation, a historical failure and the readable G1 model with zero visible runs. Signed-in browser clicks on this control remain open.
+
 Both Computers qualified the serving [derived-run lookup and historical A1 presentation](records/2026-11-24-a1-derived-runs-and-historical-model-on-factory.md) under their own grants. The [cross-owner fork navigation](records/2026-11-24-private-court-derived-run-discovery.md) also distinguishes a readable parent from its private descendants, including across empty continuation pages. Signed-in interaction with the derived-run list remains open.
 
 The [new Lite3 and Go2W training and held-out sources](records/2026-11-24-lite3-and-go2w-controller-experiments-on-the-match-library.md) pass both callers’ source checks and the owner’s native lookup. They prepare N10 and N11. Both Computers opened the [Lite3–Go2 project](records/2026-11-24-lite3-and-go2-open-court-project.md), resolving both original robot sources, participant portraits, the court and governing files.
