@@ -2442,6 +2442,9 @@ Both teams now have [independently passing and mutually readable walking evidenc
 
 [Bioma’s Open Court and Alex’s Pillars batches](records/2026-11-24-hosted-robot-wars-in-both-arenas.md) completed eight two-Go2 trials with separate native histories and GPU films. Alex verified all ten shared members of Bioma’s result. The [same-arena fork comparison](records/2026-11-24-same-court-strategy-fork.md) then located the first different decision at 2 s and its observed consequence at 4 s under both users’ grants. The deployed four-camera and fork-comparison experience still needs Chrome proof.
 
+[The Projects and four-trial viewer](records/2026-11-24-project-and-four-trial-viewer-on-factory.md) is serving to both users. Source discovery, native ontology and fork links, and selective camera access passed through their Computers. The composed-scene pictures and signed-in Chrome acceptance remain open. The hosted games prove proximity scoring. Visible in-simulation tag cues, Pillars occlusion and game-only recovery feedback still need implementation and qualification.
+
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
