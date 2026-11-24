@@ -2467,6 +2467,8 @@ The [trained Go2W’s held-out trial](records/2026-11-24-go2w-native-controller-
 
 Both Computers now receive the [released Simulation viewer and the same saved court for both robots](records/2026-11-24-saved-courts-and-history-on-the-new-viewer.md). All 12 saved-run reads matched the native USD pictures. Alex’s private court remained private. Four-camera playback and native sibling navigation still need signed-in Chrome verification.
 
+Bioma’s [4,096-environment Lite3 and Go2W branches](records/2026-11-24-native-width-sources-for-lite3-and-go2w.md) are readable in Simulation. Both keep the previous seed, learner budget and held-out criteria. Their trained outcomes remain open.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
