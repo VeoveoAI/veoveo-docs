@@ -302,7 +302,7 @@ Under N9 and N12, both Computers opened the [A1 and Go2 project definition](reco
 
 Both Computers qualified the serving [derived-run lookup and historical A1 presentation](records/2026-11-24-a1-derived-runs-and-historical-model-on-factory.md) under their own grants. Signed-in interaction with the derived-run list remains open.
 
-The [new Lite3 and Go2W training and held-out sources](records/2026-11-24-lite3-and-go2w-controller-experiments-on-the-match-library.md) pass both callers’ source checks and the owner’s native lookup. They prepare N10 and N11.
+The [new Lite3 and Go2W training and held-out sources](records/2026-11-24-lite3-and-go2w-controller-experiments-on-the-match-library.md) pass both callers’ source checks and the owner’s native lookup. They prepare N10 and N11. Both Computers opened the [Lite3–Go2 project](records/2026-11-24-lite3-and-go2-open-court-project.md), resolving both original robot sources, participant portraits, the court and governing files.
 
 Under N10 the [A1 standing-command training run](records/2026-11-24-a1-standing-command-checkpoint.md) completed 5,000 updates at native width. The owner verified the new weights and terminal Axionomy event. The separate locomotion report determines the motion outcome under N11.
 
