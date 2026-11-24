@@ -2498,6 +2498,8 @@ Both accounts [opened the definition governing the saved Open Court match](recor
 
 Bioma’s [sideline variation](records/2026-11-24-open-court-sideline-project.md) is published with source and USD verified under both grants. It supplies the independent trial-ending case for the GPU run.
 
+[Repo Files now serves pinned robot galleries](records/2026-11-24-pinned-robot-gallery-serving-in-repo.md) under both users’ grants. Simulation’s library button still needs the corresponding Files destination.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.

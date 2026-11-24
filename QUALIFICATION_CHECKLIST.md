@@ -290,6 +290,8 @@ The [deployed source-entry check](records/2026-11-24-pinned-project-entry-from-m
 
 The [Simulation-to-Repo library check](records/2026-11-24-simulation-library-link-opens-empty-activity.md) found that the library link opens an empty Activity view. The Files gallery under the same revision returned both arenas and all five robot packages to both callers. Both accounts read the [five whole-robot covers and corrected mixed project](records/2026-11-24-five-whole-robot-portraits-in-the-pinned-library.md).
 
+The [Repo Files release](records/2026-11-24-pinned-robot-gallery-serving-in-repo.md) returned the five whole-robot covers for the same pinned source under both accounts. The Simulation button and signed-in Chrome navigation remain open.
+
 The [MCP history-result check](records/2026-11-24-mcp-history-result-loses-the-selected-trial.md) exposed trial loss at the App boundary. The [serving release](records/2026-11-24-serving-trial-history-entry-and-shared-film-default.md) now preserves the selected native trial and point under both grants. Choosing a caller-readable camera on a plain report-list click and signed-in browser verification remain open.
 
 The [Open Court source check](records/2026-11-24-open-court-run-to-pinned-definition.md) verified the saved project, arena and governing files under both grants. The direct link from the run page still needs deployment and browser qualification.
