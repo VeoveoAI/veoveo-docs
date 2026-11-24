@@ -296,7 +296,7 @@ The [MCP history-result check](records/2026-11-24-mcp-history-result-loses-the-s
 
 The [Open Court source check](records/2026-11-24-open-court-run-to-pinned-definition.md) verified the saved project, arena and governing files under both grants. The direct link from the run page still needs deployment and browser qualification.
 
-The [team-owned sideline source](records/2026-11-24-open-court-sideline-project.md) is inspectable under both callers. Four-trial execution with different terminal camera and history boundaries remains open.
+The [team-owned sideline source](records/2026-11-24-open-court-sideline-project.md) is inspectable under both callers. In one [four-world GPU component run](records/2026-11-24-four-independent-camera-endings.md), three trials ended early at distinct steps while the fourth finished all 24 seconds. The four final camera frames matched their own physical endpoints. Hosted execution and interactive review of these unequal endings remain open.
 
 Under N9 and N12, both Computers opened the [A1 and Go2 project definition](records/2026-11-24-a1-and-go2-open-court-project.md). Each received the two robot identities, portraits and 3D links, the composed Open Court and its nine governing files. A hosted match with this pairing and signed-in visual review are outstanding.
 

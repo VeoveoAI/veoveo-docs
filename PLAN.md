@@ -2400,6 +2400,8 @@ Veoveo cancelled a 4,096-environment A1 training Task after 205 completed iterat
 
 #### Implementation scope and history
 
+The [independent trial endings on the 4090](records/2026-11-24-four-independent-camera-endings.md) now have four measured camera and simulation endpoints in one component invocation. At 22 seconds the candidate viewer holds three final images while the fourth continues. A hosted Task and signed-in four-player playback remain open.
+
 The next delivery uses the existing simulation server and private worker. A Bioma
 team project pins the shared robot library and two USD arenas, selects its own
 mission ontology and overlay, and runs virtual tag matches. The first batch
