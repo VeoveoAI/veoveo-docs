@@ -1,0 +1,18 @@
+# A1's standing test in Open Court
+
+The imported A1 controller missed the standing criterion in Bioma's hosted Open Court simulation. The five-second observation contains 28 qualifying slow, upright steps (0.14 s). The project required 200 consecutive steps (1.00 s). Neither a fall nor an arena exit was reported. Axionomy closed the trial at `observe/stand/fail`; no forward, turn or stop request followed. [Watch the observation](https://sim.apps.veoveo.bioma.ai/review/01a20b01-c804-7f82-9bf6-a6c2d7c695a0?point=run-6ed1e0b92c55598f0000000000000001%3A2)
+
+GPT-6 Astra used Rozgo's Computer, checked its identity and the serving revision with `console__computer` (671 ms) and `console__status` (672 ms), and submitted `sim__run`. The hosted call took 151.426 s and returned a failed Task. Its retained report recorded a finished physical observation, semantic failure and zero incomplete outputs. Its Task and invocation were `01a20b00-0514-7661-91ca-c0a8f0970182`. The server revision was `9474a8ca6a8781e9676d49ed5bb08c5179637a572005da38a344508cf57ff59a` and the worker manifest was `c5ad3511d3f00922335b257351a12fc2ea11fbe12861a037d2c4672b93fe743d`.
+
+The pinned Bioma project was `fe56854e227c8a2d4c0f3c98d24cda59` at `784c5d2c44332fad75ba6c18edc0e14fc4a09aa4564f4c03876a47441217b344`, selecting `scenarios/locomotion-a1.json`, seed 27183 and a 90° starting heading. The 5,000-update candidate checkpoint was `01a20a1b-ac03-71d1-9246-c3c27d2af951`, SHA-256 `44a85da536f01b607c46432beac0c5b6344676826a9ed674a01a05bc250405ee`. Training for this checkpoint took place directly on the reference GPU machine. This Veoveo Task ran inference and evaluation. [Training origin](2026-11-23-a1-training-origin.md)
+
+During the 1,000 elapsed physics steps, the robot moved −0.103 m along its starting heading and rotated −2.193 rad. The camera recorded from the initial pose through step 1,000. The report identifies Newton ViewerGL headless EGL at 1280 × 720 and 20 fps, CUDA RGB-to-NV12 conversion, and NVIDIA NVENC. It reports 101 frames and zero raw-pixel host transfers. CPU work wrote compressed packets and muxed the MP4. Camera and encoding API calls took 0.647 s combined.
+
+| Member | Artifact | Bytes | SHA-256 |
+| --- | --- | ---: | --- |
+| Report | `01a20b01-c804-7f82-9bf6-a6c2d7c695a0` | 91,921 | `8adb84dc7ac9088a45bf0cb6d492110712dc01d8fcd93d5152ee0ea9de429121` |
+| Axionomy history | `01a20b01-b247-7913-8015-eddc8d91ed27` | 110,592 | `bd587108358370659189649112b5060f578afe026989f01053c7d455be3e0aca` |
+| Camera MP4 | `01a20b01-baf1-7413-a03b-e1d89df60926` | 1,068,266 | `04596c97b78edd9b02b660de653fb7bbeccc3c78b4944d4d14f5012ab213c0e4` |
+| Frame-time map | `01a20b01-c449-7c90-8872-89136050101d` | 54,877 | `d3535c7981ffdb29a9a16c2cbdb42765690d435a16a105296662e5a088f416ed` |
+
+The owner obtained the report and media through Artifact's authorized downloads. The report grant took 418 ms, the video grant took 444 ms and the map grant took 443 ms. Native `sim__inspect_history` returned the snapshot identity and head point in 1.791 s. On a fresh navigation to the exact Hub URL in the signed-in Bioma Chrome profile, the gallery opened on a completed Go2 run. Selecting **Locomotion A1** showed the A1 source-model picture, composed USD link, standing failure and recording. **Review recording** opened the player. Selecting **Accepted observation stand · fail** showed the native step 2 and captured physics step 1,000 at video time 5.000 s. The media scrubber reached 5.05 s, including the final 20 fps frame. This run establishes the behavior of one candidate on one seed. [Simulation gallery](https://veoveo.bioma.ai/apps/sim/runs)
