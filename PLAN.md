@@ -2432,6 +2432,8 @@ The [paired-worker regression and both owners’ launch inputs](records/2026-11-
 
 Both Computers have read the deployed four-trial reviewer. Bioma’s [first walking run on the paired release](records/2026-11-24-paired-release-and-go2-walk.md) passed all four commands. Match preflight found the pinned Go2 package lacks its provenance manifest. Both team projects need verified library pins before the scored demonstration. The imported Go2W controller now has verified Artifact bytes and awaits its own walking result.
 
+Both teams have since [repinned the library and preserved their authored files](records/2026-11-24-paired-project-provenance-and-match-admission.md). Bioma’s new Go2 walk proved the package and all four commands. The first hosted match request exposed a producer defect in the walking report's terminal physics flag before Task creation.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
