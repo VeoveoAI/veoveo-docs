@@ -1,0 +1,12 @@
+# G1 is browsable in the shared library, with no matching run visible to either reviewer
+
+From the signed-in Simulation Projects view, GPT-6 Astra opened the Go2W training definition, chose **Browse pinned robot and scene library**, and followed **robots → unitree → g1_description**. The Repo App retained library revision `9c149aa15e4c393d49f6b8bbc6ea70c62eea0b7ec2cc6a77f731c674fed2566b` throughout. It displayed the URDF folder and a 920 KiB portrait. G1 is a source candidate. Nothing in the source listing establishes that a controller has run it. [Open the pinned G1 package](https://veoveo.bioma.ai/apps/repo/activity?view=files&repository=11f87ec3020fba766819ac5e44e1f8e8&branch=%409c149aa15e4c393d49f6b8bbc6ea70c62eea0b7ec2cc6a77f731c674fed2566b&revision=9c149aa15e4c393d49f6b8bbc6ea70c62eea0b7ec2cc6a77f731c674fed2566b&path=robots%2Funitree%2Fg1_description) · [Earlier original portrait and model checks](2026-11-24-g1-library-asset-and-portrait.md)
+
+GPT-6.1 Sol traced the model filter from the app's selected robot into `sim__list_runs`. GPT-6 Astra ran the native query from each owner's Computer, after checking its identity, using the library repository, revision, URDF path and SHA-256. Each Computer followed the returned cursors to exhaustion. A second lookup used the Lite3 URDF at the same revision as a positive control.
+
+| Caller | G1 result | Lite3 result |
+|---|---|---|
+| Rozgo | 0 readable matches in 3 pages, 7.820 s total | 5 in 3 pages, 8.446 s. Training, walking, the shared trial, an infrastructure failure and a cancellation were visible. |
+| Alex | 0 readable matches in 1 page, 2.478 s | 1 in 1 page, 3.794 s. The shared trial was visible. |
+
+G1's 51,096-byte model is `robots/unitree/g1_description/urdf/g1_29dof_rev_1_0.urdf`, SHA-256 `90df2f2aed41b078ad581a6fcbf1871baacc112154676dc6bf5885bceeb97da0`. The Lite3 control used `robots/deeprobotics/lite3_description/urdf/lite3.urdf`, SHA-256 `178428b97e7d0820e93c200b333f39f0b3b60a81f97d99cd06559d8957c58865`. Both reviewers found shared report `01a20e45-3d1c-7683-aa77-d5ec7ae85e8e`. The G1 results describe the selected revision and each caller's readable reports at observation time. The generic Files gallery opens the source. In the current Simulation App, the model-history button belongs to a robot selected in a definition or report. For a library-only asset, the exact-model query is available through MCP. [Shared report](https://veoveo.bioma.ai/apps/sim/runs?report=01a20e45-3d1c-7683-aa77-d5ec7ae85e8e)

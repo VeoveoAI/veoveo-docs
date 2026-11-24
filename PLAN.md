@@ -2453,7 +2453,7 @@ retained its three arrivals, camera, frame-time map and native history. The [int
 Alex now owns a [source variation](records/2026-11-23-robot-wars-project-variation.md) with an explicit link to the Bioma mission. Both reviewers read the two strategies. A native Axionomy test shows the first different Blue decision from a shared point using synthetic observations.
 
 The first library expansion contains A1, Lite3 and Go2W, with G1 staged as a model
-candidate. Five chassis now have [source-linked model previews](records/2026-11-23-robot-library-pictures.md).
+candidate. Five chassis now have [source-linked model previews](records/2026-11-23-robot-library-pictures.md). [G1 opens in the pinned library and has no matching run visible to either reviewer at that revision](records/2026-11-24-g1-project-library-and-readable-runs.md).
 The A1 checkpoint missed stand and forward criteria in a [held-out motion trial](records/2026-11-23-a1-held-out-motion.md). Simulation uses Lore, Tasks, Axionomy and Artifact directly. Dedicated
 query projections, persistent project runners, resumable physics and an arena
 editor remain outside this delivery.
