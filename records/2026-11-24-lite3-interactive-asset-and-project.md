@@ -1,0 +1,15 @@
+# Lite3’s interactive model is available from the pinned Open Court project
+
+The new project revision opens both participants’ models. Red links to Deep Robotics Lite3’s USDZ and Blue links to Unitree Go2’s existing model. Both people received the same two robot identities, the Open Court stage and nine governing files for each participant through the deployed Simulation tool. [Open the pinned project](https://veoveo.bioma.ai/apps/sim/runs?view=projects&repository=fe56854e227c8a2d4c0f3c98d24cda59&revision=37f90e72668745912057346da79f433450256e0284035a6ccc19525cbbca2ac3&scenario=scenarios%2Ftag-lite3-go2.json) · [Open Lite3’s 3D model](https://veoveo.bioma.ai/view/artifact/01a20e61-16d6-7362-b395-5265d64b9bc1/lite3-source-model.usdz)
+
+## Geometry and source
+
+The 2,800,592-byte model Artifact has SHA-256 `583bd0e03bee684250f030411274f09dbfd474a4f09475438cf1191d73b26ce1`. Rozgo and Alex downloaded and hashed the completed upload under their own grants. On macOS, Apple’s USD validator and its ARKit check each returned success. The logs also contained duplicate shader-behavior registration diagnostics. A Metal render showed the trunk and legs. The converter’s additional physics checks flagged missing inertia information for the four feet. The USDZ is for geometric inspection. Isaac Lab continues to use the pinned URDF and the controller’s measured walking result. [Lite3 training and evaluation](2026-11-24-lite3-native-width-training-and-walking.md)
+
+GPT-6 Luna published the model reference from Rozgo’s Computer. Lore library `11f87ec3020fba766819ac5e44e1f8e8` now has branch `lite3-static-preview-583bd0e0` at `e3c2e64427d5367e205fcc57bf7c70f4162cb7a461e42a944883c71e2200e2fa`. Its Lite3 SOURCE.json digest is `56bb5263a9a6be950c15a608ec76c40a32d60702321ac777f889edff9f4d77d9`. The corresponding project branch `lite3-go2-static-preview-583bd0e0` has revision `37f90e72668745912057346da79f433450256e0284035a6ccc19525cbbca2ac3`, a direct child of the [filmed match’s project revision](2026-11-24-lite3-and-go2-open-court-project.md). It pins the new library. All 50 project-owned files matched the parent’s bytes.
+
+The first publisher attempted to create a branch outside its verified checkout. Lore rejected it before publication. A second check misinterpreted the native link target after the library was published. Reading the actual link and verifying both branch tips allowed the project publication to finish using the same library revision.
+
+## Independent project reads
+
+GPT-6 Astra used each person’s Computer, verified its principal and Computer ID, then called `sim__inspect_scenario` with the new project revision and `scenarios/tag-lite3-go2.json`. The calls took 18.583 s for Rozgo and 18.996 s for Alex. Both returned the retained Lite3 model URL, the Go2 viewer URL, a 13,240-byte Lite3 portrait and a 4,786-byte Go2 portrait. Both matched the unchanged scenario digest `fab0dd17cdbad3a8a83914f9ef979e846899ef088549040e0ea890de8dd49a5f` and composed root digest `e0795d5e5e12ddd197d49f53ce633d066275d3c100367be9142cc631af4948d1`. The earlier recorded match remains independently reviewable at its original inputs.
