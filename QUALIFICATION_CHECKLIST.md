@@ -284,7 +284,7 @@ Every browser row is Chrome's Default profile, signed in as `rozgo@bioma.ai`, th
 
 ### Robot Wars simulations and review
 
-Both Computers verified the [Go2W wheel-speed training branch](records/2026-11-24-go2w-wheel-speed-training-project-in-lore.md), its two-path delta, its source recipe and the exact physical inputs. The same four-world hold measurements will evaluate the resulting controller after training and ordinary held-out walking.
+Both Computers verified the model files and settings on the [earlier Go2W experiment branch](records/2026-11-24-go2w-wheel-speed-training-project-in-lore.md). It contains a JSON draft. Qualification of Rhai authoring is open. Discover the pinned Rhai definition from the project, inspect its evaluated settings and run a short owned Task from that same revision. Verify that the report retains the exact source path and digest and that Run again selects them. Then train the full controller and evaluate it against the existing walking and four-world hold measurements.
 
 The [Go2W controller-setting comparison](records/2026-11-24-go2w-standing-with-the-controller-authors-settings.md) measures the same actor under two configurations. Both solo cameras were retained through Artifact. The paired-world hold requirement remains open.
 
