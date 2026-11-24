@@ -2461,6 +2461,8 @@ The [Pillars sibling-history check](records/2026-11-24-native-sibling-history-an
 
 The [hosted Go2W learner](records/2026-11-24-go2w-full-hosted-checkpoint.md) completed 5,000 updates across 512 native environments. Its new 4,720,581-byte checkpoint has a verified digest and a native training history. The separate walking qualification and a mixed match remain open.
 
+Alex’s [private-court variation and pinned repeat](records/2026-11-24-private-court-variation-and-pinned-repeat.md) both completed under the team layer’s actual grants. The new reports retain explicit parentage, matching outcomes for all four seeds, and separate recordings. Timed sample comparisons found up to 0.110 m of path variation with the same inputs. Rozgo was refused both private reports.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.

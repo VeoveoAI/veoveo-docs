@@ -311,6 +311,8 @@ The [Pillars sibling-history check](records/2026-11-24-native-sibling-history-an
 
 The [full native Go2W training](records/2026-11-24-go2w-full-hosted-checkpoint.md) returned a verified checkpoint and a separate Axionomy balance of 5,000 iterations. Go2W’s imported-controller result and this newly trained controller require separate qualification evidence.
 
+The [private-court variation and repeat](records/2026-11-24-private-court-variation-and-pinned-repeat.md) close the positive linked-stage execution, explicit Artifact parentage and fresh pinned execution checks. Both sets of GPU evidence and each caller’s report grants were verified. The Chrome interaction remains open.
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in
