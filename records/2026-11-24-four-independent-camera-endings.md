@@ -20,3 +20,9 @@ The retained component directory on `rozgo-sim-pc` is `~/k3s-builds/robot-wars-2
 ## What the viewer selects at 22 seconds
 
 Luna exercised the candidate viewer’s actual comparison functions against the four frame maps and mission report from this one invocation. At 22 simulated seconds, trials 0, 1 and 2 selected their own last frames at MP4 times 20.25, 14.40 and 12.55 seconds. Trial 3 selected its live frame at 22 seconds and was still selectable at 24. Seeking back to six seconds selected the six-second frame in all four films. The SHA-256 of the tested comparison code was `f68b7207d0b0d5acf6a65173c4f0671ebca402ea210416343411c28de51df9c0`. This exercised the playback calculations in Node. The deployed Chrome players still need the corresponding interaction check.
+
+## Cancellation during an active interval
+
+Luna repeated the component with the same verified normal-job inputs in a fresh directory and sent cancellation 38.0 wall seconds after the first advance. The worker became ready at 66.84 s. The bridge sent the cancel on sequence 2 at 105.13 s, received the measured boundary and camera acknowledgement by 105.37 s, and requested shutdown at 105.38 s. The worker and native bridge exited successfully. A previous launcher attempt failed during input staging before a worker started.
+
+All four trials ended at step 631, or 3.155 simulated seconds, each at native history step 12. Each camera retained 65 frames through step 631 and reported zero CPU pixel processing. Astra checked the four capture receipts and the native report for invocation `27d7ab2b-9534-46cb-8aa7-d4d6330eca86`. The Axionomy snapshot SHA-256 is `398f67ccf26ce200534cd5c5be11e72b1596c019a87b59053daf29fe310d7a6c`. The original component evidence is under `go2-open-court-cancel-38s-prod-validator-2/` beside the normal run. The cancel arrived while all four worlds were active.
