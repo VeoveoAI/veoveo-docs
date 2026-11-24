@@ -290,7 +290,7 @@ The [deployed source-entry check](records/2026-11-24-pinned-project-entry-from-m
 
 The [Simulation-to-Repo library check](records/2026-11-24-simulation-library-link-opens-empty-activity.md) found that the library link opens an empty Activity view. The Files gallery under the same revision returned both arenas and all five robot packages to both callers. Both accounts read the [five whole-robot covers and corrected mixed project](records/2026-11-24-five-whole-robot-portraits-in-the-pinned-library.md).
 
-The [MCP history-result check](records/2026-11-24-mcp-history-result-loses-the-selected-trial.md) found that both callers received the requested point, then the App's result handler cleared their trial selection. Opening an MCP result on its specific trial and native point remains open.
+The [MCP history-result check](records/2026-11-24-mcp-history-result-loses-the-selected-trial.md) exposed trial loss at the App boundary. The [serving release](records/2026-11-24-serving-trial-history-entry-and-shared-film-default.md) now preserves the selected native trial and point under both grants. Choosing a caller-readable camera on a plain report-list click and signed-in browser verification remain open.
 
 | # | What a person must be able to do | Evidence required | Current status |
 |---|---|---|---|
