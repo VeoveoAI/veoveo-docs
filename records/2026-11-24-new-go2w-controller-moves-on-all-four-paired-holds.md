@@ -1,0 +1,16 @@
+# Go2W advances on command but rolls beyond the paired hold limit
+
+In four Open Court worlds, Bioma's newly trained Go2W traveled 0.757–0.765 m in the commanded direction on all four forward checks. On all four three-second zero commands it traveled 0.156–0.165 m horizontally. The existing paired criterion requires less than 0.120 m. Go2 passed its eight checks. This is the same Go2W checkpoint that passed the [ordinary, filmed four-action simulation](2026-11-24-go2w-trained-controller-passes-the-open-court-walk.md). Its paired result was 4/8. It remains ineligible as a qualified paired-match controller.
+
+| Chassis and command | Trials in first phase | Distance (m) | Trials after commands exchanged | Distance (m) |
+| --- | --- | --- | --- | --- |
+| Go2 hold | 0001 / 0003 | 0.004857 / 0.004844 | 0000 / 0003 | 0.005990 / 0.002970 |
+| Go2 forward | 0000 / 0002 | 0.266797 / 0.299658 | 0001 / 0002 | 0.300418 / 0.261541 |
+| Go2W hold | 0000 / 0003 | 0.156124 / 0.156144 | 0001 / 0003 | 0.164866 / 0.163993 |
+| Go2W forward | 0001 / 0002 | 0.757371 / 0.757339 | 0000 / 0002 | 0.765010 / 0.765146 |
+
+GPT-6 Luna verified the 4,720,581-byte checkpoint from the owner's Artifact, checked 97 project files and ran the installed worker on the reference GPU. GPT-6 Astra checked the four installed module hashes against Git `ded1a1c1322ea5b6492b90bdcfc79f8f46451074` after an initial comparison against its older ancestor returned different hashes. The exact sealed image was `sha256:0c21495bd75ad66732f1a0c9a58fcfab10865b5cef59abec82bb0c7b64087531`. Go2 was Red with 12 actions, 45 observations and controller `82962630f834b1dde33f0fd3e16827ec0469538aad939dfa36420bd5838f58c0`. Go2W was Blue with 16 actions, 57 observations and controller `8faa3012d689bd43da714c9775cc3aa7e4e44c77a439fec90c5d65e3a199d22e`. Each simulated world had both articulations. The second phase exchanged the commands. The chassis-to-color assignments stayed fixed.
+
+All five physics intervals completed. Each original camera retained 301 frames through step 3,000 at 5 ms per physics step. The four 1280 × 720, 20 fps recordings had 3,227,340, 3,068,272, 3,087,886 and 3,185,351 bytes. The four manifests identify headless Newton ViewerGL, CUDA input to NVIDIA NVENC and zero raw-pixel transfers to the host. The 116,620-byte original report had SHA-256 `4c4fdaaea860215fec89a4ad8721fe063774d6fa00cbb96181b64d2ce3047ac4`. Astra independently verified its 16 measurements, camera claims and checkpoint identities. This was a component qualification on the GPU. Its evidence lives on the reference host in `~/k3s-builds/robot-wars-20261124/go2w-new-controller-component/20261124T183141Z/job/results/`. The ordinary walking Task and artifacts remain inspectable in the app.
+
+GPT-6.1 Sol compared the pinned Robot Lab `26acb225` and Isaac Lab `e3f7d9ff` bindings. Training and evaluation both use 12 leg-position actions followed by four wheel-velocity actions with a 5 rad/s scale. The standing posture penalty applies to legs; the wheel-at-rest penalty has zero weight in the native flat baseline. Neither configuration inspection nor this position-only test identifies the cause of drift. A controlled zero-command measurement of actor wheel targets, measured wheel speeds and base motion is the next discriminating check.
