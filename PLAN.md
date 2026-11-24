@@ -2453,6 +2453,8 @@ Alex published a [private team layer](records/2026-11-24-private-team-layer-in-a
 The [related-run and composed-stage release](records/2026-11-24-related-runs-and-private-stage-on-factory.md) is serving. Both Computers resolved the qualifying walking reports and pinned library links. Alex alone received the private court picture. Attempts to run with an unreadable stage contributor or explicit parent were refused before a Task handle was returned. Publishing a new run with a readable parent, granting the private-layer owner a successful physical run, and signed-in Chrome review remain open.
 
 
+Repeated [saved-run arena reads](records/2026-11-24-saved-court-preview-readback.md) under both accounts returned both expected pictures in 11 of 12 requests. One Pillars response had the correct picture for Blue and no picture for Red on the same court. A caller-bound Lore file read received HTTP 503 during that request. Consistent stage presentation remains open.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
