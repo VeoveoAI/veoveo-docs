@@ -2430,6 +2430,8 @@ Two [Go2W training requests](records/2026-11-24-go2w-source-admission.md) ended 
 
 The [paired-worker regression and both owners’ launch inputs](records/2026-11-24-four-court-runtime-and-launch-inputs.md) cover eight separately commanded Go2s, four NVIDIA recordings and the two published project revisions. Both owners’ earlier passing runs used a different worker. Each needs a fresh ordinary locomotion result on the paired image before launching a scored match. The [regular worker ran both published arenas](records/2026-11-24-native-worker-both-seeded-arenas.md) with matching measured starts, 16 passing participant movement checks and eight GPU recordings. Hosted game scoring and App review remain open.
 
+Both Computers have read the deployed four-trial reviewer. Bioma’s [first walking run on the paired release](records/2026-11-24-paired-release-and-go2-walk.md) passed all four commands. Match preflight found the pinned Go2 package lacks its provenance manifest. Both team projects need verified library pins before the scored demonstration. The imported Go2W controller now has verified Artifact bytes and awaits its own walking result.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.

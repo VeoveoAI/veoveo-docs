@@ -295,6 +295,8 @@ Every browser row is Chrome's Default profile, signed in as `rozgo@bioma.ai`, th
 
 The [Go2W admission check](records/2026-11-24-go2w-source-admission.md) adds evidence for N10. Both launches stopped before Task creation. The pinned training inputs are readable through the owner's Computer. A real hosted Go2W training run remains open.
 
+The [paired release and Go2 walk](records/2026-11-24-paired-release-and-go2-walk.md) establish deployment in both Computers and a passing Bioma walking run on the matching image. They also identify a missing source manifest in the pinned model and an independently byte-verified external Go2W controller. Scored hosted trials, four-trial browser playback and Go2W walking qualification remain open.
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in
