@@ -2414,7 +2414,7 @@ editor remain outside this delivery.
 
 Rozgo published a [short training scenario and four Open Court locomotion inputs](records/2026-11-23-shared-locomotion-inputs.md). Alex independently read the exact revisions, linked stages, robot models and rules. The rotated starts exercise body-frame translation under the existing mission’s criteria. The [Simulation App now compares two retained runs](records/2026-11-24-comparing-recorded-runs.md). Both Go2 cameras and their separate histories were aligned at the measured Station B arrival in the owner’s Chrome.
 
-Alex's [hosted Open Court run](records/2026-11-24-fork-locomotion.md) passed stand, forward, turn and stop. Rozgo read the shared robot, scene, recording and history. The first browser playback of that run exposed a renderer error. The [first hosted A1 learner](records/2026-11-24-a1-first-hosted-task.md) retained a failure report before a confirmed update or checkpoint.
+Alex's [hosted Open Court run](records/2026-11-24-fork-locomotion.md) passed stand, forward, turn and stop. Rozgo read the shared robot, scene, recording and history. Alex [compared both owners’ camera frames and histories](records/2026-11-24-open-court-comparison.md) at the 8 s forward observation. The individual run page exposed a renderer error. The [first hosted A1 learner](records/2026-11-24-a1-first-hosted-task.md) retained a failure report before a confirmed update or checkpoint.
 
 ## Later
 
