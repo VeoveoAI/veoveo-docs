@@ -284,6 +284,8 @@ Every browser row is Chrome's Default profile, signed in as `rozgo@bioma.ai`, th
 
 ### Robot Wars simulations and review
 
+Both Computers verified the [Go2W wheel-speed training branch](records/2026-11-24-go2w-wheel-speed-training-project-in-lore.md), its two-path delta, its source recipe and the exact physical inputs. The same four-world hold measurements will evaluate the resulting controller after training and ordinary held-out walking.
+
 The [Go2W controller-setting comparison](records/2026-11-24-go2w-standing-with-the-controller-authors-settings.md) measures the same actor under two configurations. Both solo cameras were retained through Artifact. The paired-world hold requirement remains open.
 
 The [deployed source-entry check](records/2026-11-24-pinned-project-entry-from-mcp-and-hub.md) round-tripped a shared mixed project and a team fork under both callers. One initial mixed definition omitted a participant. Browser qualification remains open.
