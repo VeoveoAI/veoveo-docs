@@ -2427,6 +2427,8 @@ The [live review of the selected robot, scene and rules](records/2026-11-24-sele
 
 In the [independent Open Court trial](records/2026-11-24-lite3-open-court-forward.md), Lite3 passed standing and advanced 0.04744 m of the required 0.60 m. The [A1 width pilot](records/2026-11-24-a1-native-width-pilot.md) completed 100 updates with 4,096 environments on the reference GPU. Both are ordinary simulations with retained evidence.
 
+The [paired-worker regression and both owners’ launch inputs](records/2026-11-24-four-court-runtime-and-launch-inputs.md) cover eight separately commanded Go2s, four NVIDIA recordings and the two published project revisions. Both owners’ earlier passing runs used a different worker. Each needs a fresh ordinary locomotion result on the paired image before launching a scored match.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
