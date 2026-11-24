@@ -2463,6 +2463,8 @@ The [hosted Go2W learner](records/2026-11-24-go2w-full-hosted-checkpoint.md) com
 
 Alex’s [private-court variation and pinned repeat](records/2026-11-24-private-court-variation-and-pinned-repeat.md) both completed under the team layer’s actual grants. The new reports retain explicit parentage, matching outcomes for all four seeds, and separate recordings. Timed sample comparisons found up to 0.110 m of path variation with the same inputs. Rozgo was refused both private reports.
 
+The [trained Go2W’s held-out trial](records/2026-11-24-go2w-native-controller-open-court.md) failed the stand check after 0.6155 m of horizontal movement in five seconds. A separate source comparison identified a front-thigh reference and leg stiffness mismatch between the imported actor's own configuration and the simulator’s registered defaults. Its effect requires a measured locomotion comparison.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.

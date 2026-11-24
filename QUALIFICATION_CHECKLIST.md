@@ -313,6 +313,8 @@ The [full native Go2W training](records/2026-11-24-go2w-full-hosted-checkpoint.m
 
 The [private-court variation and repeat](records/2026-11-24-private-court-variation-and-pinned-repeat.md) close the positive linked-stage execution, explicit Artifact parentage and fresh pinned execution checks. Both sets of GPU evidence and each caller’s report grants were verified. The Chrome interaction remains open.
 
+The [native Go2W checkpoint’s independent result](records/2026-11-24-go2w-native-controller-open-court.md) retains the correct training parent, five-second video and a failed standing exchange. That candidate remains ineligible for the mixed match.
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in
