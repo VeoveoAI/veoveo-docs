@@ -305,7 +305,7 @@ The [corrected motion writer and hosted repeat](records/2026-11-24-go2-terminal-
 
 The [first admitted match and two-account prerequisite checks](records/2026-11-24-first-hosted-paired-task-and-team-evidence.md) establish the failed hosted Task's retained report, the source repair, and access from each Computer to the other team’s walking evidence after four named read grants.
 
-[Repeated saved-run checks](records/2026-11-24-saved-court-preview-readback.md) found a missing Pillars picture on one of 24 participant selections, with a correct picture for the other robot on that same stage and request. The deployed consistency and Chrome gates remain open.
+[Repeated saved-run checks](records/2026-11-24-saved-court-preview-readback.md) found a missing Pillars picture on one of 24 participant selections, with a correct picture for the other robot on that same stage and request. The [deployed consistency check](records/2026-11-24-saved-courts-and-history-on-the-new-viewer.md) returned both correct pictures on all 12 requests. Chrome verification remains open.
 
 The [Pillars sibling-history check](records/2026-11-24-native-sibling-history-and-camera-access.md) proves inspection of two physical trials' distinct native branches under both grants. The full-page navigation from one branch to the other still needs qualification. The [new A1 training input](records/2026-11-24-a1-standing-command-experiment-source.md) carries an isolated change to the standing-command distribution.
 

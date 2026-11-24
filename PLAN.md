@@ -2465,6 +2465,8 @@ Alex’s [private-court variation and pinned repeat](records/2026-11-24-private-
 
 The [trained Go2W’s held-out trial](records/2026-11-24-go2w-native-controller-open-court.md) failed the stand check after 0.6155 m of horizontal movement in five seconds. A separate source comparison identified a front-thigh reference and leg stiffness mismatch between the imported actor's own configuration and the simulator’s registered defaults. Its effect requires a measured locomotion comparison.
 
+Both Computers now receive the [released Simulation viewer and the same saved court for both robots](records/2026-11-24-saved-courts-and-history-on-the-new-viewer.md). All 12 saved-run reads matched the native USD pictures. Alex’s private court remained private. Four-camera playback and native sibling navigation still need signed-in Chrome verification.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
