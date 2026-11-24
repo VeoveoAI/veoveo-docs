@@ -315,6 +315,8 @@ The [private-court variation and repeat](records/2026-11-24-private-court-variat
 
 The [native Go2W checkpoint’s independent result](records/2026-11-24-go2w-native-controller-open-court.md) retains the correct training parent, five-second video and a failed standing exchange. That candidate remains ineligible for the mixed match.
 
+The [four-world native recording component](records/2026-11-24-native-game-observations-on-gpu-recordings.md) matched all 48 acknowledged frames to native branch ancestry and all 96 observed exchanges. GPU decoding distinguished actual final-round score cues from the neighboring trial’s miss. Hosted same-image qualification and Chrome playback remain open.
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in

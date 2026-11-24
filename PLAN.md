@@ -2469,6 +2469,8 @@ Both Computers now receive the [released Simulation viewer and the same saved co
 
 Bioma’s [4,096-environment Lite3 and Go2W branches](records/2026-11-24-native-width-sources-for-lite3-and-go2w.md) are readable in Simulation. Both keep the previous seed, learner budget and held-out criteria. Their trained outcomes remain open.
 
+The [four-world native recording component](records/2026-11-24-native-game-observations-on-gpu-recordings.md) matched all 48 acknowledged frames to native branch ancestry and all 96 observed exchanges. GPU decoding distinguished actual final-round score cues from the neighboring trial’s miss. Hosted same-image qualification and Chrome playback remain open.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.

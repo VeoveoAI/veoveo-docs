@@ -1,0 +1,24 @@
+# Accepted game observations appear on their own camera frames
+
+Four paired Go2 trials completed 12 rounds in Open Court on the reference RTX 4090. The renderer acknowledged 48 recorded observation points. Each point was on the correct trial’s native Axionomy branch and its camera frame had the matching physics step. When three trials scored on the last round, their final frames showed both score indicators. The fourth trial missed and its frame showed neither indicator.
+
+GPT-6.1 Sol prepared an isolated component driver joining the production GameBatch, Bioma’s nine source files, and the candidate worker. GPT-6 Luna ran it with the pinned Go2 controller `82962630f834b1dde33f0fd3e16827ec0469538aad939dfa36420bd5838f58c0` in eight articulation slots, four independent worlds and seeds 17, 27183, 31415 and 16180. The Linux Rust bridge SHA-256 was `f90e19df7f5adfc713dbfc09a7b4866d84e75e4aed0dae648a31a78f04721894`. The production worker code ran from a frozen source overlay in the confined scratch component. It used the component’s real initial poses for its eligibility inputs. The native Axionomy ontology digest was `97930fdbe2325f90c6384da810f65f25802bd856e6ea16dd2b2533c6c4c42291`. [Bioma’s pinned ontology](https://veoveo.bioma.ai/view/lore/fe56854e227c8a2d4c0f3c98d24cda59/@151d44f5f1e70b9a6f55d417d32a1949691bddbf12dc6c59d6d49126ff283e06/missions/tag/ontologies/tag.rhai)
+
+The wire order was initialize, measured movement, native Rhai exchange, present committed point, camera acknowledgement, then the next interval. Each 400-step interval lasted 2.0 simulated seconds. The last acknowledgement named step 4,800 and frame 480. The component completed in 145.114 wall seconds with invocation `97ea3a10-0ad1-424f-bc4e-cea9f910f2e9`. The first scratch attempts stopped before physics on access to the project or the worker’s scratch directory. A fresh copy with the same source bytes and correct directory access ran to completion. Its post-run diagnostics subsequently failed to hash the large debug bridge under a 256 MiB limit. The original report, store, wire trace, frame maps and recordings survived that diagnostic failure. The verification below used those original files.
+
+## Camera measurements
+
+Each trial recorded 481 H.264 frames at 1,280 × 720. The last frame was at 24.00 s and the container duration was 24.05 s. NVENC received CUDA buffers. The encoder reported zero raw pixel transfers to the host. The CPU wrote and muxed compressed packets. PyNvVideoCodec 2.2.4 decoded all 1,924 frames on CUDA with NVDEC for verification. The color counts below are GPU reductions on the decoded final frame. At frame 479 all four trials had zero such pixels. No clip was re-encoded for this check.
+
+| Seed | Score | Bytes in original MP4 | MP4 SHA-256 | Final red and blue indicator pixels |
+| ---: | --- | ---: | --- | ---: |
+| 17 | 2–2 | 3,982,017 | `8fe8eb52704fc615fa96c00777e198a415abe1c62a81b7b18450f44461717380` | 162 · 168 |
+| 27183 | 0–0 | 4,011,746 | `7ceef0275dc142d3f6fdde745c4039b670dae74ad1fdb4687a7c8a36d4bbc99b` | 0 · 0 |
+| 31415 | 2–2 | 3,939,650 | `6eee91a810c9103a21a680e73ba53cad52d0bb1dc790e440640ad43345ad337f` | 174 · 160 |
+| 16180 | 2–2 | 3,921,751 | `fc9ffa14eb76073d4fa15dc72bf257d2d7eaf034c97a1583dccfe9b423bce37e` | 143 · 169 |
+
+## Native branch and exchange checks
+
+GPT-6 Astra read the 184,133-byte bridge report, SHA-256 `d0c70e06289199c4fc10767a8fe7df0cd501140ddb0218556bdbaba4dc3cb8a5`, and independently hashed the 1,118,208-byte native store, `adcdd90bde64283d7adba4147ddd110c1f0c7af17ba420f8c25f8f81c037f858`. Native Axionomy 0.3.0 opened a copy of the store as package `tag` 0.2.0 with the four trial refs and `tag/start`. For each of the 48 camera acknowledgements, Studio’s ancestor endpoint resolved the accepted point from that trial’s terminal ref. Studio’s document at the point ended with the two actual red and blue observation exchanges. All 96 matched the rates in the camera request. A separate Rhai balance query under the native CLI recovered the running scores and preceding played-round count at all 48 points. Each terminal branch contained 73 exchanges. The read-only audit took 0.822 s. The final round’s observers were at native step 71, before the round and finish exchanges at the terminal tip.
+
+The component files are on the GPU host under `~/k3s-builds/robot-wars-20261123/accepted-game-cue-component/normal-parentfix/`. This establishes a rendered acknowledgement of an accepted game observation. Deployment on a single qualified worker image, a hosted Task with fresh walking evidence, Artifact retention and signed-in playback of this version remain outstanding. The existing [hosted Open Court recording](https://sim.apps.veoveo.bioma.ai/review/01a20be0-498b-74d1-96b0-dbac9afe2bcc?view=trials) predates this component change.
