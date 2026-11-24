@@ -2436,6 +2436,8 @@ Both teams have since [repinned the library and preserved their authored files](
 
 [Go2W passed Open Court locomotion](records/2026-11-24-go2w-open-court-locomotion.md) with the imported external inference controller. Its own Task retained the run, all four Axionomy observations and 301 NVENC frames. Go2 and Go2W have passed ordinary simulated locomotion. A1 and Lite3 still need passing controllers. The paired worker needs per-chassis bindings before a mixed game.
 
+Both Computers now discover the [Go2 and Go2W Open Court scenario](records/2026-11-24-go2-and-go2w-in-open-court.md), its distinct robot portraits and models, the arena and its governing files. The mixed worker still needs hardware and hosted match qualification.
+
 The [corrected Go2 walk](records/2026-11-24-go2-terminal-boundary-and-repeated-film.md) now reports a known final physics step. Repeating the same input on the repaired service reproduced all four measured positions and the original MP4 digest.
 
 Both teams now have [independently passing and mutually readable walking evidence](records/2026-11-24-first-hosted-paired-task-and-team-evidence.md). The first hosted paired Task reached worker input verification, retained a pre-launch failure report and identified an incorrect controller-path check. Factory is serving the correction.

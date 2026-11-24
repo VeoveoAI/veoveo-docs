@@ -299,7 +299,7 @@ The [paired release and Go2 walk](records/2026-11-24-paired-release-and-go2-walk
 
 The [two repinned team projects and new Go2 walk](records/2026-11-24-paired-project-provenance-and-match-admission.md) close the package-provenance gap. A real hosted match submission exposed an incompatible terminal physics flag in the walking evidence. No batch report exists for that request.
 
-The [hosted Go2W walk](records/2026-11-24-go2w-open-court-locomotion.md) demonstrates a second chassis meeting the locomotion criteria, with a traceable external controller, native history and four pose-matched camera events. Go2W training through Veoveo and its first mixed-chassis match remain separate open items.
+The [hosted Go2W walk](records/2026-11-24-go2w-open-court-locomotion.md) demonstrates a second chassis meeting the locomotion criteria, with a traceable external controller, native history and four pose-matched camera events. Both callers can now discover the [authored mixed Open Court scenario](records/2026-11-24-go2-and-go2w-in-open-court.md). Go2W training through Veoveo and its first mixed-chassis match remain separate open items.
 
 The [corrected motion writer and hosted repeat](records/2026-11-24-go2-terminal-boundary-and-repeated-film.md) establish Bioma’s known terminal physics boundary, with four identical measured end poses and byte-identical independent films across the two invocations.
 
