@@ -300,6 +300,8 @@ The [team-owned sideline source](records/2026-11-24-open-court-sideline-project.
 
 Under N9 and N12, both Computers opened the [A1 and Go2 project definition](records/2026-11-24-a1-and-go2-open-court-project.md). Each received the two robot identities, portraits and 3D links, the composed Open Court and its nine governing files. The [hosted A1–Go2 match](records/2026-11-24-first-hosted-a1-and-go2-match.md) finished four filmed trials, with 96 pose checks and all ten review members independently verified under both grants. Signed-in visual review remains open.
 
+The [new Lite3 and Go2W training and held-out sources](records/2026-11-24-lite3-and-go2w-controller-experiments-on-the-match-library.md) pass both callers’ source checks and the owner’s native lookup. They prepare N10 and N11.
+
 Under N10 the [A1 standing-command training run](records/2026-11-24-a1-standing-command-checkpoint.md) completed 5,000 updates at native width. The owner verified the new weights and terminal Axionomy event. The separate locomotion report determines the motion outcome under N11.
 
 Under N11, the [new A1 controller’s two Open Court evaluations](records/2026-11-24-a1-standing-controller-in-open-court.md) passed all four checks. Eight native observation points agree with eight recorded camera poses. Both users verified the [textured A1 source model](records/2026-11-24-a1-source-model-in-the-project.md) through the pinned project. This qualifies the tested ordinary A1 locomotion conditions on the recorded image. The later [A1 and Go2 walking on the mixed project](records/2026-11-24-a1-and-go2-walking-on-the-mixed-worker.md) supplies both exact-model walking prerequisites on the paired worker.
