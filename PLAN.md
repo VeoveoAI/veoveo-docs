@@ -2418,6 +2418,8 @@ Alex's [hosted Open Court run](records/2026-11-24-fork-locomotion.md) passed sta
 
 The [live review of the selected robot, scene and rules](records/2026-11-24-selected-simulation-source-review.md) verified the filmed warehouse route and the A1 standing failure from Recent runs in Chrome. Both Computers read the original and fork’s governing package. The landing page still selected an unfilmed learner ahead of a newer recorded evaluation.
 
+[Four simultaneous courts](records/2026-11-24-four-go2-courts-and-cameras.md) ran eight Go2s on one GPU and produced four original NVENC recordings. The browser review found neighboring courts in several pictures. Per-trial camera isolation and hosting the scored batch remain open.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
