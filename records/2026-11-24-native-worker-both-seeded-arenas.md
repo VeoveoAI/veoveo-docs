@@ -4,6 +4,8 @@ Bioma’s pinned Open Court and Alex’s pinned Pillars each ran four worlds wit
 
 GPT-6 Astra prepared the native message driver. GPT-6 Luna ran each project under the verified image for Git `263fcc8a2ebf00da6a0426f2309e0c0b9e73919f`. Its local image configuration SHA-256 was `0005c8af28a530cce22ddb789fd2808ee7c44791860566609d503449fcf17e31`. The Bioma and Alex inputs came from their respective Computers. [Caller verification, project revisions and checkpoint digest](2026-11-24-four-court-runtime-and-launch-inputs.md)
 
+After the two runs passed, Luna published the image to the reference registry. Registry GET returned a 5,154-byte manifest. The SHA-256 of those bytes, the response digest header and the subsequent HEAD all agreed on `28b9a38ae1ee854bfc2d9ab05269633c6cf82bf4b50228d125448b07ff7af70c`. Its configuration digest and source label matched the image exercised above. The scored Simulation candidate now pins this registry manifest in its Dockerfile. Hosted deployment and game execution require their own evidence.
+
 | Project and arena | Worker invocation | Launch through exit and media checks | Advance along start heading | Drift along start heading while holding |
 |---|---|---:|---:|---:|
 | Bioma, Open Court | `f73be251-41ea-4aa9-90ff-42f392453e9f` | 119.247 s | 0.2652–0.3045 m | 0.0045–0.0047 m |
