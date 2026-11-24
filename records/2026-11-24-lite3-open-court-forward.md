@@ -20,3 +20,5 @@ The report records 161 same-invocation 1,280 × 720 frames at 20 fps, through ph
 | semanticSnapshot.bin | `01a20b6e-a4ae-7123-8194-ee569948a59d` | 139,264 | `943c66d8a97046bd18849e14934cb530db37920b818f8945cf034de25a496688` |
 | video.bin | `01a20b6e-aba9-7491-9217-886c5fc8eb76` | 1,962,009 | `274c97ffdce8f00fe806fd92861e3d8da4addfb64da1f733d3558662455bb8c2` |
 | workerLog.bin | `01a20b6e-a898-7852-b43d-4bde3f8d2afc` | 13,335 | `03c3c481b45450f397fe3d83fa95c37c9ee1f6ace2ac109141f81cbd4ab5ed46` |
+
+A separate read from Rozgo’s Computer checked the report and frame-map hashes, then examined the 61 recorded base poses from step 1,000 through 1,600. During the forward command the robot ended 4.744 cm ahead and 0.132 cm to its right, relative to its actual heading when the command began. At its furthest sampled position it was 5.823 cm from its starting point. The horizontal distance accumulated between successive samples was 30.369 cm over three seconds. These measures explain how a moving base can make little forward progress. The robot's yaw changed by −1.888° during that interval. This identifies the observed behavior. Its training cause remains undetermined.
