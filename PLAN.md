@@ -2393,7 +2393,7 @@ The next end-to-end checks are a hosted mixed-chassis match with passing control
 
 Go2W’s imported actor traveled 12.32 cm while standing and 13.16 cm while stopping during matched three-second windows with the author’s stated reference pose and gains. Both exceed the 12 cm paired hold reference. The two original solo recordings are in Rozgo’s Artifact gallery. [Review the comparison](records/2026-11-24-go2w-standing-with-the-controller-authors-settings.md)
 
-Veoveo cancelled a 4,096-environment A1 training Task after 205 completed iterations. Rozgo’s Computer verified iteration 204 in the saved weights and count 205 in the Axionomy event. [Open the retained training result](records/2026-11-24-cancelled-a1-learner-retains-205-iterations.md)
+Veoveo cancelled a 4,096-environment A1 training Task after 205 completed iterations. Rozgo’s Computer verified iteration 204 in the saved weights and count 205 in the Axionomy event. [Open the retained training result](records/2026-11-24-cancelled-a1-learner-retains-205-iterations.md) The [sealed A1 sampler and hosted launch](records/2026-11-24-a1-standing-sampler-on-the-sealed-worker.md) establish two component updates and dispatch of the 5,000-update experiment.
 
 #### Implementation scope and history
 
