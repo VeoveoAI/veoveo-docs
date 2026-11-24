@@ -2365,9 +2365,10 @@ The robot, environment and measured stops can be opened directly in Veoveo.
 
 **Delivery status.** The mission is qualified through MCP. Simulation is now
 available from Hub home. Owner Chrome opened a success, a timeout and a
-cancellation in the same viewer. Hosted UI execution and cancellation, native
-history, reviewable relationships and recording from the same invocation have
-their own open acceptance checks.
+cancellation in the same viewer. The owner has since [submitted, monitored and
+cancelled a pinned run in Chrome](records/2026-11-24-warehouse-run-and-cancel.md).
+That cancellation retained its native history. Its physical stop time and partial
+recording remain unverified.
 [First hosted App release](records/2026-11-23-simulation-app-first-release.md) ·
 [Delivery audit and acceptance criteria](records/2026-11-23-simulation-delivery-audit.md)
 
@@ -2418,7 +2419,7 @@ Alex's [hosted Open Court run](records/2026-11-24-fork-locomotion.md) passed sta
 
 The [live review of the selected robot, scene and rules](records/2026-11-24-selected-simulation-source-review.md) verified the filmed warehouse route and the A1 standing failure from Recent runs in Chrome. Both Computers read the original and fork’s governing package. The [subsequent deployed landing fix](records/2026-11-24-recorded-run-landing.md) opened directly on the newest readable recording, including the A1 failure, and its native event led to the terminal captured frame.
 
-[Four simultaneous courts](records/2026-11-24-four-go2-courts-and-cameras.md) ran eight Go2s on one GPU and produced four original NVENC recordings. The browser review found neighboring courts in several pictures. The [isolated cameras](records/2026-11-24-four-isolated-go2-cameras.md) passed all 804 frame records and a four-film Chrome check. Hosting the scored batch and its synchronized review remain open.
+[Four simultaneous courts](records/2026-11-24-four-go2-courts-and-cameras.md) ran eight Go2s on one GPU and produced four original NVENC recordings. The browser review found neighboring courts in several pictures. The [isolated cameras](records/2026-11-24-four-isolated-go2-cameras.md) passed all 804 frame records and a four-film Chrome check. Hosting the scored batch and its synchronized review remain open. Both project owners have [published matching four-trial starts](records/2026-11-24-paired-trial-source-pins.md) in both arenas. The [native gallery check](records/2026-11-24-both-team-arena-previews.md) found both Bioma roots but neither displayed composed geometry.
 
 ## Later
 
