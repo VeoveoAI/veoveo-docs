@@ -304,6 +304,8 @@ Both Computers qualified the serving [derived-run lookup and historical A1 prese
 
 The [new Lite3 and Go2W training and held-out sources](records/2026-11-24-lite3-and-go2w-controller-experiments-on-the-match-library.md) pass both callers’ source checks and the owner’s native lookup. They prepare N10 and N11. Both Computers opened the [Lite3–Go2 project](records/2026-11-24-lite3-and-go2-open-court-project.md), resolving both original robot sources, participant portraits, the court and governing files.
 
+Under N10 and N11, [Lite3’s native-width training and independent walking run](records/2026-11-24-lite3-native-width-training-and-walking.md) completed with 5,000 updates and four accepted physical outcomes. Its earlier controller’s forward failure remains inspectable alongside the new recording.
+
 Under N10 the [A1 standing-command training run](records/2026-11-24-a1-standing-command-checkpoint.md) completed 5,000 updates at native width. The owner verified the new weights and terminal Axionomy event. The separate locomotion report determines the motion outcome under N11.
 
 Under N11, the [new A1 controller’s two Open Court evaluations](records/2026-11-24-a1-standing-controller-in-open-court.md) passed all four checks. Eight native observation points agree with eight recorded camera poses. Both users verified the [textured A1 source model](records/2026-11-24-a1-source-model-in-the-project.md) through the pinned project. This qualifies the tested ordinary A1 locomotion conditions on the recorded image. The later [A1 and Go2 walking on the mixed project](records/2026-11-24-a1-and-go2-walking-on-the-mixed-worker.md) supplies both exact-model walking prerequisites on the paired worker.
