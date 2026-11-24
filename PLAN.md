@@ -2496,6 +2496,8 @@ The [four-world native recording component](records/2026-11-24-native-game-obser
 
 Both accounts [opened the definition governing the saved Open Court match](records/2026-11-24-open-court-run-to-pinned-definition.md). The full-page reviewer needs a direct link back to that source revision.
 
+Bioma’s [sideline variation](records/2026-11-24-open-court-sideline-project.md) is published with source and USD verified under both grants. It supplies the independent trial-ending case for the GPU run.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
