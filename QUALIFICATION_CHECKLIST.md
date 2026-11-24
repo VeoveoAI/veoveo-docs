@@ -298,7 +298,7 @@ The [Open Court source check](records/2026-11-24-open-court-run-to-pinned-defini
 
 The [team-owned sideline source](records/2026-11-24-open-court-sideline-project.md) is inspectable under both callers. In one [four-world GPU component run](records/2026-11-24-four-independent-camera-endings.md), three trials ended early at distinct steps while the fourth finished all 24 seconds. The four final camera frames matched their own physical endpoints. Hosted execution and interactive review of these unequal endings remain open.
 
-Under N9 and N12, both Computers opened the [A1 and Go2 project definition](records/2026-11-24-a1-and-go2-open-court-project.md). Each received the two robot identities, portraits and 3D links, the composed Open Court and its nine governing files. A hosted match with this pairing and signed-in visual review are outstanding.
+Under N9 and N12, both Computers opened the [A1 and Go2 project definition](records/2026-11-24-a1-and-go2-open-court-project.md). Each received the two robot identities, portraits and 3D links, the composed Open Court and its nine governing files. The [hosted A1–Go2 match](records/2026-11-24-first-hosted-a1-and-go2-match.md) finished four filmed trials, with 96 pose checks and all ten review members independently verified under both grants. Signed-in visual review remains open.
 
 Under N10 the [A1 standing-command training run](records/2026-11-24-a1-standing-command-checkpoint.md) completed 5,000 updates at native width. The owner verified the new weights and terminal Axionomy event. The separate locomotion report determines the motion outcome under N11.
 
