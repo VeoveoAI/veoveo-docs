@@ -1,0 +1,12 @@
+# Both reviewers played the original and Alex’s fork side by side
+
+On seed 17, the comparison opens the two decisions that explain why the runs diverged. In Bioma’s original, Blue’s tag missed. In Alex’s fork, Blue advanced. Both observations were recorded at step 800, four simulated seconds into their respective runs. The original finished 0–0 and the fork finished 2–2. Both people could play both recordings and return to an earlier shared observation. [Open the comparison at four seconds](https://sim.apps.veoveo.bioma.ai/review/01a20be0-498b-74d1-96b0-dbac9afe2bcc?trial=trial-0000&compare=01a20be9-2a92-7590-8732-422b4a66a496&compareTrial=trial-0000&point=run-0e84e9b7ed86dc6e0000000000000020%3A11&comparePoint=run-c433ceaf41d201830000000000000020%3A11)
+
+GPT-6 Astra opened a new Google Chrome window for each person. In each window **Your Computer → Open your Computer** returned the expected Computer ID. The saved comparison link opened trial 0000 on both sides. Each native step selector showed exchange 11, respectively `rate/observe/blue/tag/missed` and `rate/observe/blue/advance/moved`. Each camera caption identified the boundary, captured physics step and media time. The source comparison showed a common seed, identical selected URDF digest and runtime image, different project inputs and different governing mission source. [Native report, source and eight-camera identities](2026-11-24-same-court-strategy-fork.md)
+
+| Signed-in Computer | Immediately after **Play available recordings** | After **Pause both** | Selecting the shared Blue advance observation |
+| --- | --- | --- | --- |
+| Rozgo · `01a16a8c-8de3-7153-afd6-cb2611105c4f` | 4.0020 and 4.0021 s, both playing | 13.528 s in each player | Both seek controls returned 2.000 s. Both captions identified step 400 and 2.000 media seconds. |
+| Alex · `01a176b7-e6cb-7872-9ba6-3d3fc5e5942a` | 4.0007 s in each player, both playing | 18.011 s in each player | Both seek controls returned 2.000 s. Both captions identified step 400 and 2.000 media seconds. |
+
+In Alex’s first accessibility snapshot one scrubber still read zero while both event captions already reported four seconds. Both native controls showed playback past four seconds immediately after **Play available recordings**. Measurements above use Chromium’s numeric scrubber values. They establish both accounts’ playback and event seeking at the sampled times. No compositor frame timestamps or continuous drift measurements were collected for this pair. Neither comparison started a simulation.
