@@ -2426,6 +2426,8 @@ The [live review of the selected robot, scene and rules](records/2026-11-24-sele
 
 In the [independent Open Court trial](records/2026-11-24-lite3-open-court-forward.md), Lite3 passed standing and advanced 0.04744 m of the required 0.60 m. The [A1 width pilot](records/2026-11-24-a1-native-width-pilot.md) completed 100 updates with 4,096 environments on the reference GPU. Both are ordinary simulations with retained evidence.
 
+Two [Go2W training requests](records/2026-11-24-go2w-source-admission.md) ended in a caller-bound Lore file read before Task creation. The selected training inputs occupy 22 files and 29,928,067 bytes. The current reader also requests unrelated library and project files. Training admission is being scoped to the selected model and mission while preserving authorization and digest checks.
+
 The [paired-worker regression and both owners’ launch inputs](records/2026-11-24-four-court-runtime-and-launch-inputs.md) cover eight separately commanded Go2s, four NVIDIA recordings and the two published project revisions. Both owners’ earlier passing runs used a different worker. Each needs a fresh ordinary locomotion result on the paired image before launching a scored match. The [regular worker ran both published arenas](records/2026-11-24-native-worker-both-seeded-arenas.md) with matching measured starts, 16 passing participant movement checks and eight GPU recordings. Hosted game scoring and App review remain open.
 
 ## Later
