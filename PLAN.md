@@ -2500,6 +2500,8 @@ Bioma’s [sideline variation](records/2026-11-24-open-court-sideline-project.md
 
 Bioma’s [A1 standing-command learner](records/2026-11-24-a1-standing-command-checkpoint.md) finished 5,000 updates in 2,486.899 learner seconds. Its ordinary training run and retained checkpoint supply the parent and controller for the next Open Court trial.
 
+The new [A1 controller passed stand, forward, turn and stop](records/2026-11-24-a1-standing-controller-in-open-court.md) on the project’s zero-heading trial and on the earlier failure’s exact quarter-turn scenario, seed 27183. Both reports retain their own recording, semantic history and training-parent link. Each user can now inspect [the actual textured A1 model in the project](records/2026-11-24-a1-source-model-in-the-project.md). Historical report presentation and independent multi-robot runs remain open.
+
 [Repo Files now serves pinned robot galleries](records/2026-11-24-pinned-robot-gallery-serving-in-repo.md) under both users’ grants. Simulation’s library button still needs the corresponding Files destination.
 
 ## Later
