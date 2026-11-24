@@ -1,0 +1,16 @@
+# A1 completed 5,000 training updates across 4,096 environments
+
+Bioma's ordinary Veoveo training simulation completed 5,000 native RSL-RL updates on the RTX 4090 and published its checkpoint. The learner recorded 2,445.809 seconds, about 40 minutes 46 seconds. The original tool call recorded 2,536.846 seconds, about 42 minutes 17 seconds. The retained result records `observe/completed`, normal worker exit, no infrastructure error and no missing members. [Open the native training result](https://sim.apps.veoveo.bioma.ai/review/01a20c21-c2fe-73a0-9dc9-a75b73e6eae2) · [Pinned scenario](https://veoveo.bioma.ai/view/lore/fe56854e227c8a2d4c0f3c98d24cda59/@2adf2b47e100329130b0587993432aa727ce7ab5205d16cbcbd1925338593f97/scenarios/train-a1.json)
+
+GPT-6 Luna submitted the scenario through Rozgo's Computer, after checking the Computer and the serving Factory revision. The service dispatched invocation `01a20bfb-2255-7c31-9f4b-e14d72fdad97` at 05:16:54.800 UTC. The local SSH observer disconnected. The original native invocation finished and the reference-host log captured the successful CLI terminal result. There was one submission. GPT-6 Astra independently used the same owner's `console__computer`, `sim__inspect_run` and `artifact__create_download` to verify the result, exact bytes and measured digests.
+
+At seed 17 the native task was `RobotLab-Isaac-Velocity-Flat-Unitree-A1-v0`. It used its registered flat training environment, Newton MuJoCo Warp on CUDA, a 5 ms physics period and policy decimation four. The origin tensor shape was [4,096, 3]. The report recorded 24 transitions per environment per update and a final native iteration index of 4,999. These measurements give 491,520,000 environment transitions and approximately 200,964 transitions per learner second. The serving Sim revision was `5536372e3a792d7914ea466eccc0ee0f1ed3f55479b5cd78ea79eb6c0fac21ae`, and the sealed runtime image digest was `28b9a38ae1ee854bfc2d9ab05269633c6cf82bf4b50228d125448b07ff7af70c`.
+
+| Member | Artifact | Bytes | SHA-256 measured on download |
+|---|---|---:|---|
+| Report | `01a20c21-c2fe-73a0-9dc9-a75b73e6eae2` | 33,298 | `3d8409d2a9ebf9e748c06181b717029370cd22ac3b999dc30060d4a49a0abf04` |
+| Checkpoint | `01a20c21-bbc2-76e3-9266-4bc82ccbe9a3` | 4,566,597 | `68b9ce30e4325a609ad16fe720f657a0f260a94ddbd18bbeb855276e60dc6c57` |
+| Axionomy snapshot | `01a20c21-b566-77a2-a125-2610af406c53` | 143,360 | `d5f23c4b4ab51c3a2dd8ed62aeec1c2e33d21e7f9893bfadd3a5570630cd5638` |
+| Worker log | `01a20c21-b927-7ef3-9911-ef156093a83f` | 18,866 | `1ced699ca2b9d885033090cd22409cd123c7fdd465fa0fcc163205cb53fe2c7e` |
+
+The checkpoint SHA also agreed with the native training observation. The report, checkpoint and snapshot had expected digests available in the native report or inspection result. The log's digest was measured directly. Walking qualification uses these weights in a separate simulation with a held-out seed, the authored Open Court, and the existing stand, forward, turn and stop requirements. Training completion alone establishes none of the four motion outcomes. [Independent test scenario](https://veoveo.bioma.ai/view/lore/fe56854e227c8a2d4c0f3c98d24cda59/@784c5d2c44332fad75ba6c18edc0e14fc4a09aa4564f4c03876a47441217b344/scenarios/locomotion-a1.json)
