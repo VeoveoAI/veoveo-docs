@@ -2382,6 +2382,8 @@ The next delivery is a four-trial match started from a pinned Rhai project with 
 
 #### What you can review on the reference installation
 
+[Both reviewers verified the staged Rhai project picker and per-trial recording access in Chrome](records/2026-11-25-rhai-match-project-and-per-trial-recording-access.md). On the candidate branch, Alex found Bioma’s A1–Go2 definition and Rozgo could switch from a withheld Pillars recording to the independently shared recording in the same report.
+
 | Open in Simulation | What the recorded run shows |
 |---|---|
 | [Four Open Court trials](https://sim.apps.veoveo.bioma.ai/review/01a20eda-ecd1-7a40-9a64-e95e5c0e8094?view=trials&trial=trial-0002&point=run-c4429c245aa2868900000000000000d6%3A65) | Two Go2s per court. Three trials finished 2–2 and one finished 0–0. At 22 seconds [compare the scoring and scoreless trials](https://sim.apps.veoveo.bioma.ai/review/01a20eda-ecd1-7a40-9a64-e95e5c0e8094?trial=trial-0002&compare=01a20eda-ecd1-7a40-9a64-e95e5c0e8094&compareTrial=trial-0001&point=run-c4429c245aa2868900000000000000d6%3A65&comparePoint=run-c4429c245aa2868900000000000000d5%3A65) or [inspect Blue’s first scoring exchange](https://sim.apps.veoveo.bioma.ai/review/01a20eda-ecd1-7a40-9a64-e95e5c0e8094?trial=trial-0002&point=run-c4429c245aa2868900000000000000d6%3A65). |
