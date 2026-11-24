@@ -2387,6 +2387,8 @@ Veoveo Tasks have trained A1, Lite3 and Go2W checkpoints in Isaac Lab. Each chec
 
 The next end-to-end checks are a hosted mixed-chassis match with passing controllers, an early finish in one world while its siblings continue, and a hosted recording of the newly verified score cues. The source entry from a native MCP result and four-camera playback with event seeking also need verification in the signed-in viewer. [Serving viewer and grants](records/2026-11-24-saved-courts-and-history-on-the-new-viewer.md) · [GPU cue and history check](records/2026-11-24-native-game-observations-on-gpu-recordings.md) · [Physical cancellation and final camera frames](records/2026-11-24-cancellation-retains-the-four-final-camera-frames.md)
 
+Go2W’s imported actor traveled 12.32 cm while standing and 13.16 cm while stopping during matched three-second windows with the author’s stated reference pose and gains. Both exceed the 12 cm paired hold reference. The two original solo recordings are in Rozgo’s Artifact gallery. [Review the comparison](records/2026-11-24-go2w-standing-with-the-controller-authors-settings.md)
+
 #### Implementation scope and history
 
 The next delivery uses the existing simulation server and private worker. A Bioma
