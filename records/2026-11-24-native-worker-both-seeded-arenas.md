@@ -34,3 +34,5 @@ Astra independently checked both protocol transcripts, the six measured end step
 |---|---|---|
 | Bioma | `ad05f16c75db9315df1711defec184b6ab883195f0fd78fda8eb431c6326e1e6` | `92534a0f25ca0f7783b25a916f8d7da3cf5c149aa018d1ecd16fdefbe313a1bd` |
 | Alex | `a1fe4411837fc13d8c2a875e297820ea42d3ebcc4c65ce4d878803f396fb7bf4` | `bda9684caeaab265d735e35f248f3223ab342dc9b584c2813cea5d44a2d131fc` |
+
+GPT-6 Luna also decoded every film on the RTX 4090 through H.264 CUVID/NVDEC. All eight yielded 201 CUDA frames at 1280 × 720, H.264 High, 20 fps, in 628–656 ms per file. Each MP4 lasts 10.05 s because the final sampled frame occupies one 0.05 s media interval. The simulated terminal time is 10.00 s. The decoder log SHA-256 is `2f7678fd98c67d5898f51b9c07c0a8f2d86205518277c99427d82497f22bcaf0`.
