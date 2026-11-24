@@ -2384,6 +2384,8 @@ Routine mission review checks the robots, their decisions, scores and original r
 
 #### What you can review on the reference installation
 
+The [reference defaults](records/2026-11-25-reference-default-projects-and-review.md) now open the Rhai Robot Wars and Warehouse definitions directly from **Simulation → Projects**. The original and the strategy fork also open at their first different observation through the default service.
+
 [Both reviewers verified the staged Rhai project picker and per-trial recording access in Chrome](records/2026-11-25-rhai-match-project-and-per-trial-recording-access.md). On the candidate branch, Alex found Bioma’s A1–Go2 definition and Rozgo could switch from a withheld Pillars recording to the independently shared recording in the same report.
 
 | Open in Simulation | What the recorded run shows |
