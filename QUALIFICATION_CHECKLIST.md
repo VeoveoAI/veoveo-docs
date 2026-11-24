@@ -325,7 +325,7 @@ The [native Go2W checkpoint’s independent result](records/2026-11-24-go2w-nati
 
 The [four-world native recording component](records/2026-11-24-native-game-observations-on-gpu-recordings.md) matched all 48 acknowledged frames to native branch ancestry and all 96 observed exchanges. GPU decoding distinguished actual final-round score cues from the neighboring trial’s miss. Hosted same-image qualification and Chrome playback remain open.
 
-A [cancelled four-world component](records/2026-11-24-cancellation-retains-the-four-final-camera-frames.md) retained all four terminal GPU frames and native cancellation refs at one measured tick. A hosted cancellation after sustained match activity remains open.
+A [cancelled four-world component](records/2026-11-24-cancellation-retains-the-four-final-camera-frames.md) retained all four terminal GPU frames and native cancellation refs at one measured tick. A hosted cancellation after sustained match activity remains open. On the [sealed worker](records/2026-11-24-sealed-worker-recordings-and-native-decisions.md), all 1,932 frames decoded on the GPU and all 52 acknowledged game observations agreed with the native histories.
 
 ## G. Model-driven acceptance (last)
 
