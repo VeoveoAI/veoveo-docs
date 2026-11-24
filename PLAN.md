@@ -2405,6 +2405,10 @@ A subsequent [cancellation after arrival](records/2026-11-23-go2-cancel-after-ar
 The expanded library, native fixed link, team project, two scenario families and
 both users’ source reads are measured in the [source delivery record](records/2026-11-23-robot-wars-source.md).
 
+The [completed Warehouse reference on the cancellation release](records/2026-11-24-warehouse-on-bounded-cancel-release.md)
+retained its three arrivals, camera, frame-time map and native history. Playable
+partial evidence still requires an interrupted invocation on that release.
+
 Alex now owns a [source variation](records/2026-11-23-robot-wars-project-variation.md) with an explicit link to the Bioma mission. Both reviewers read the two strategies. A native Axionomy test shows the first different Blue decision from a shared point using synthetic observations.
 
 The first library expansion contains A1, Lite3 and Go2W, with G1 staged as a model
