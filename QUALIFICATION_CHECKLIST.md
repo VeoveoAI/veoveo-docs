@@ -314,6 +314,8 @@ Under N10 the [A1 standing-command training run](records/2026-11-24-a1-standing-
 
 Under N11, the [new A1 controller’s two Open Court evaluations](records/2026-11-24-a1-standing-controller-in-open-court.md) passed all four checks. Eight native observation points agree with eight recorded camera poses. Both users verified the [textured A1 source model](records/2026-11-24-a1-source-model-in-the-project.md) through the pinned project. This qualifies the tested ordinary A1 locomotion conditions on the recorded image. The later [A1 and Go2 walking on the mixed project](records/2026-11-24-a1-and-go2-walking-on-the-mixed-worker.md) supplies both exact-model walking prerequisites on the paired worker.
 
+Alex [verified the ten shared Open Court files and played two original cameras](records/2026-11-24-alex-reads-the-stock-court-and-compares-two-recordings.md) at 22 s with their respective scoring and missed exchanges. Independent reads still refused the private Go2W training report, walking report, checkpoint and film.
+
 Under N12 and N13, the [four original match films decoded entirely on the GPU](records/2026-11-24-original-score-cues-and-the-native-match-account.md). A signed-in comparison showed two different outcomes at the same measured frame, and the match account recorded the associated six changes. [The direct comparison worked after reloads. Its standalone entry controls and partial-result wording need repair](records/2026-11-24-comparing-a-scored-round-with-its-scoreless-sibling.md).
 
 | # | What a person must be able to do | Evidence required | Current status |
