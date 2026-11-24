@@ -2425,6 +2425,8 @@ The [live review of the selected robot, scene and rules](records/2026-11-24-sele
 
 [Four simultaneous courts](records/2026-11-24-four-go2-courts-and-cameras.md) ran eight Go2s on one GPU and produced four original NVENC recordings. The browser review found neighboring courts in several pictures. The [isolated cameras](records/2026-11-24-four-isolated-go2-cameras.md) passed all 804 frame records and a four-film Chrome check. Hosting the scored batch and its synchronized review remain open. Both project owners have [published matching four-trial starts](records/2026-11-24-paired-trial-source-pins.md) in both arenas. The [native gallery check](records/2026-11-24-both-team-arena-previews.md) found both Bioma roots but neither displayed composed geometry.
 
+In the [independent Open Court trial](records/2026-11-24-lite3-open-court-forward.md), Lite3 passed standing and advanced 0.04744 m of the required 0.60 m. The [A1 width pilot](records/2026-11-24-a1-native-width-pilot.md) completed 100 updates with 4,096 environments on the reference GPU. Both are ordinary simulations with retained evidence.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
