@@ -1,0 +1,16 @@
+# Go2W completed native training through Veoveo
+
+Bioma’s Go2W learner completed 5,000 optimizer updates across 512 environments on the reference RTX 4090. The registered Isaac Lab Flat task used Newton MuJoCo Warp on CUDA with 57 observations and 16 controller outputs. Veoveo retained the checkpoint, native history, worker log and report with no missing members. This is a newly trained controller, distinct from the imported actor that drifted in the mixed trial. Its held-out Open Court result must be measured separately. [Open the training run](https://sim.apps.veoveo.bioma.ai/review/01a20ca9-3652-7301-b877-1b9f2dfd9e86) · [Imported actor’s measured drift](2026-11-24-go2w-mixed-gpu-and-zero-command-drift.md)
+
+GPT-6 Luna launched the pinned scenario once from Rozgo’s Computer with `sim__run`. GPT-6 Astra recovered the caller-authorized native dispatch at 07:46:59.798 UTC, checked the live learner after an SSH observer disconnected, and read the original host log at completion. The Task and worker invocation were `01a20c84-8bff-7202-b601-b0b3087afd0c`. The complete tool and readback sequence took 2,419.144 s. The learner measured 2,317.845 s. At 24 policy transitions per environment per update it produced 61,440,000 transitions, about 26,507 per learner second. Physics advanced in 5 ms steps with policy decimation four. The native iteration index ended at 4,999 and the independent Axionomy state recorded 5,000 iterations.
+
+| Retained member | Artifact | Bytes | Verified SHA-256 |
+|---|---|---:|---|
+| Report | `01a20ca9-3652-7301-b877-1b9f2dfd9e86` | 36,457 | `a806cc969096e8174c325ed768fa91596b69bfd8a972d2c2b30f22374ee96905` |
+| Checkpoint | `01a20ca9-2de6-7bd1-a07f-af172aaa4dc9` | 4,720,581 | `3c0989c21d60f1aba00fd0b1c6f26fa33715ef135d83654799e5b22212d0892b` |
+| Native snapshot | `01a20ca9-2764-7ff3-af00-3a78b0f5e5ba` | 143,360 | `571496c2cdf5e6424c41d04143a84b83811e343f0606f014c50d1b6d555265ab` |
+| Worker log | `01a20ca9-2b21-7180-ab04-3b0fcf8a14e2` | 19,669 | `ae923d14a8e0ebe6c412fbd665831b8ecf92ff82dc46b4337d2bb5938784218c` |
+
+The project revision was `5f820816c5875ac6038a7f90dc864f68f5ae95055612bdc8eaa73a46044bd8b2`, seed 17, native task `RobotLab-Isaac-Velocity-Flat-Unitree-Go2W-v0`, URDF SHA-256 `f14b0b534ac101b30f6ea6f193bf7bff8dfd471d8ba4e112c1d6d2eb2ef07d72`. Simulation served revision `714db3897396c8454d7b17964fb15e7cc1504a4b55398420f2748a2dc7749957` and runtime image digest `28b9a38ae1ee854bfc2d9ab05269633c6cf82bf4b50228d125448b07ff7af70c`. The worker exited normally after stdin closed. [Pinned training scenario](https://veoveo.bioma.ai/view/lore/fe56854e227c8a2d4c0f3c98d24cda59/@5f820816c5875ac6038a7f90dc864f68f5ae95055612bdc8eaa73a46044bd8b2/scenarios/train-go2w.json)
+
+GPT-6 Astra then called `sim__inspect_run` (776 ms) and `sim__inspect_history` (1,160 ms) through Rozgo’s Computer. The first verifier expected a JSON number in the economic total. Checking that total as the exact native quantity string and the measured optimizer count as an integer recovered the same result. The snapshot at `run-d7ee4638c927e59a0000000000000001:2` contains `training/rate/request/train` and `training/rate/observe/completed`, with balances of 1 completed and 5,000 iterations.

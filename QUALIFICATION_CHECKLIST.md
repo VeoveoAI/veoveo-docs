@@ -307,6 +307,10 @@ The [first admitted match and two-account prerequisite checks](records/2026-11-2
 
 [Repeated saved-run checks](records/2026-11-24-saved-court-preview-readback.md) found a missing Pillars picture on one of 24 participant selections, with a correct picture for the other robot on that same stage and request. The deployed consistency and Chrome gates remain open.
 
+The [Pillars sibling-history check](records/2026-11-24-native-sibling-history-and-camera-access.md) proves inspection of two physical trials' distinct native branches under both grants. The full-page navigation from one branch to the other still needs qualification. The [new A1 training input](records/2026-11-24-a1-standing-command-experiment-source.md) carries an isolated change to the standing-command distribution.
+
+The [full native Go2W training](records/2026-11-24-go2w-full-hosted-checkpoint.md) returned a verified checkpoint and a separate Axionomy balance of 5,000 iterations. Go2W’s imported-controller result and this newly trained controller require separate qualification evidence.
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in

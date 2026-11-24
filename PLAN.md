@@ -2455,6 +2455,12 @@ The [related-run and composed-stage release](records/2026-11-24-related-runs-and
 
 Repeated [saved-run arena reads](records/2026-11-24-saved-court-preview-readback.md) under both accounts returned both expected pictures in 11 of 12 requests. One Pillars response had the correct picture for Blue and no picture for Red on the same court. A caller-bound Lore file read received HTTP 503 during that request. Consistent stage presentation remains open.
 
+Bioma’s [A1 standing-command experiment](records/2026-11-24-a1-standing-command-experiment-source.md) has a pinned training revision. Both accounts independently confirmed one field changed in the 135-file checkout. The worker integration, training and independent locomotion run remain ahead.
+
+The [Pillars sibling-history check](records/2026-11-24-native-sibling-history-and-camera-access.md) verified the native branch documents and each person’s distinct camera permissions. The full-page tree currently keeps the previous trial in the URL when selecting a sibling ref. Its playback handler requires the requested point to belong to that previous trial. Routing and signed-in Chrome acceptance remain open.
+
+The [hosted Go2W learner](records/2026-11-24-go2w-full-hosted-checkpoint.md) completed 5,000 updates across 512 native environments. Its new 4,720,581-byte checkpoint has a verified digest and a native training history. The separate walking qualification and a mixed match remain open.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
