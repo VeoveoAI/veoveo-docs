@@ -288,7 +288,7 @@ The [Go2W controller-setting comparison](records/2026-11-24-go2w-standing-with-t
 
 The [deployed source-entry check](records/2026-11-24-pinned-project-entry-from-mcp-and-hub.md) round-tripped a shared mixed project and a team fork under both callers. One initial mixed definition omitted a participant. Browser qualification remains open.
 
-The [Simulation-to-Repo library check](records/2026-11-24-simulation-library-link-opens-empty-activity.md) found that the library link opens an empty Activity view. The Files gallery under the same revision returned both arenas and all five robot packages to both callers.
+The [Simulation-to-Repo library check](records/2026-11-24-simulation-library-link-opens-empty-activity.md) found that the library link opens an empty Activity view. The Files gallery under the same revision returned both arenas and all five robot packages to both callers. Both accounts read the [five whole-robot covers and corrected mixed project](records/2026-11-24-five-whole-robot-portraits-in-the-pinned-library.md).
 
 The [MCP history-result check](records/2026-11-24-mcp-history-result-loses-the-selected-trial.md) found that both callers received the requested point, then the App's result handler cleared their trial selection. Opening an MCP result on its specific trial and native point remains open.
 
