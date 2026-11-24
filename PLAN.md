@@ -2387,6 +2387,8 @@ Veoveo Tasks have trained A1, Lite3 and Go2W checkpoints in Isaac Lab. Each chec
 
 Both Computers opened pinned Robot Wars scenario definitions through the released Simulation resource. One mixed-project read returned only one participant. A fresh read returned both. The browser check and cause of the partial response remain open. [Deployed source entry](records/2026-11-24-pinned-project-entry-from-mcp-and-hub.md)
 
+The shared library contains both courts and all five robot packages. Its Simulation link currently opens an empty Activity view. The native Files gallery reads the same pinned source for both owners. [Library entry check](records/2026-11-24-simulation-library-link-opens-empty-activity.md)
+
 The next end-to-end checks are a hosted mixed-chassis match with passing controllers, an early finish in one world while its siblings continue, and a hosted recording of the newly verified score cues. The source entry from a native MCP result and four-camera playback with event seeking also need verification in the signed-in viewer. [Serving viewer and grants](records/2026-11-24-saved-courts-and-history-on-the-new-viewer.md) · [GPU cue and history check](records/2026-11-24-native-game-observations-on-gpu-recordings.md) · [Physical cancellation and final camera frames](records/2026-11-24-cancellation-retains-the-four-final-camera-frames.md)
 
 Go2W’s imported actor traveled 12.32 cm while standing and 13.16 cm while stopping during matched three-second windows with the author’s stated reference pose and gains. Both exceed the 12 cm paired hold reference. The two original solo recordings are in Rozgo’s Artifact gallery. [Review the comparison](records/2026-11-24-go2w-standing-with-the-controller-authors-settings.md)
