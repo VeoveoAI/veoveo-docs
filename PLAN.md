@@ -2436,7 +2436,7 @@ Both teams have since [repinned the library and preserved their authored files](
 
 [Go2W passed Open Court locomotion](records/2026-11-24-go2w-open-court-locomotion.md) with the imported external inference controller. Its own Task retained the run, all four Axionomy observations and 301 NVENC frames. Go2 and Go2W have passed ordinary simulated locomotion. A1 and Lite3 still need passing controllers. The paired worker needs per-chassis bindings before a mixed game.
 
-Both Computers now discover the [Go2 and Go2W Open Court scenario](records/2026-11-24-go2-and-go2w-in-open-court.md), its distinct robot portraits and models, the arena and its governing files. The mixed worker still needs hardware and hosted match qualification.
+Both Computers now discover the [Go2 and Go2W Open Court scenario](records/2026-11-24-go2-and-go2w-in-open-court.md), its distinct robot portraits and models, the arena and its governing files. The [mixed GPU component](records/2026-11-24-go2w-mixed-gpu-and-zero-command-drift.md) ran four Go2–Go2W pairs and retained four recordings. Go2W traveled about 0.287 m on zero command, above the fixed component limit. The same actor traveled about 0.288 m during three seconds alone. The [Go2W interactive model](records/2026-11-24-go2w-interactive-source-model.md) is published from its real converter output. Successful physical participation remains open.
 
 The [corrected Go2 walk](records/2026-11-24-go2-terminal-boundary-and-repeated-film.md) now reports a known final physics step. Repeating the same input on the repaired service reproduced all four measured positions and the original MP4 digest.
 
@@ -2450,7 +2450,7 @@ The [full hosted A1 learner](records/2026-11-24-a1-full-width-hosted-checkpoint.
 
 Alex published a [private team layer](records/2026-11-24-private-team-layer-in-alex-court.md) on a new project branch. Both users can inspect the scenario, and only Alex can read the extra contributor. The physics input reader currently includes only the named library mount. It must freeze and authorize the selected stage’s contributing mounts for execution as well as review.
 
-Two run relationships still need visible links. A participant’s recorded locomotion prerequisite should open its ordinary report. A new run started from a retained report should record its explicit, caller-readable parent. A shared model, source revision or seed alone cannot establish that relationship.
+The [related-run and composed-stage release](records/2026-11-24-related-runs-and-private-stage-on-factory.md) is serving. Both Computers resolved the qualifying walking reports and pinned library links. Alex alone received the private court picture. Attempts to run with an unreadable stage contributor or explicit parent were refused before a Task handle was returned. Publishing a new run with a readable parent, granting the private-layer owner a successful physical run, and signed-in Chrome review remain open.
 
 
 ## Later
