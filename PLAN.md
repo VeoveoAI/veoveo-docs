@@ -2440,6 +2440,8 @@ The [corrected Go2 walk](records/2026-11-24-go2-terminal-boundary-and-repeated-f
 
 Both teams now have [independently passing and mutually readable walking evidence](records/2026-11-24-first-hosted-paired-task-and-team-evidence.md). The first hosted paired Task reached worker input verification, retained a pre-launch failure report and identified an incorrect controller-path check. Factory is serving the correction.
 
+[Bioma’s Open Court and Alex’s Pillars batches](records/2026-11-24-hosted-robot-wars-in-both-arenas.md) completed eight two-Go2 trials with separate native histories and GPU films. Alex verified all ten shared members of Bioma’s result. Same-arena fork comparison and the deployed four-camera viewing experience still need separate proof.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
