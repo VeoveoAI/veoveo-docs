@@ -2438,6 +2438,8 @@ Both teams have since [repinned the library and preserved their authored files](
 
 The [corrected Go2 walk](records/2026-11-24-go2-terminal-boundary-and-repeated-film.md) now reports a known final physics step. Repeating the same input on the repaired service reproduced all four measured positions and the original MP4 digest.
 
+Both teams now have [independently passing and mutually readable walking evidence](records/2026-11-24-first-hosted-paired-task-and-team-evidence.md). The first hosted paired Task reached worker input verification, retained a pre-launch failure report and identified an incorrect controller-path check. Factory is serving the correction.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.

@@ -303,6 +303,8 @@ The [hosted Go2W walk](records/2026-11-24-go2w-open-court-locomotion.md) demonst
 
 The [corrected motion writer and hosted repeat](records/2026-11-24-go2-terminal-boundary-and-repeated-film.md) establish Bioma’s known terminal physics boundary, with four identical measured end poses and byte-identical independent films across the two invocations.
 
+The [first admitted match and two-account prerequisite checks](records/2026-11-24-first-hosted-paired-task-and-team-evidence.md) establish the failed hosted Task's retained report, the source repair, and access from each Computer to the other team’s walking evidence after four named read grants.
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in
