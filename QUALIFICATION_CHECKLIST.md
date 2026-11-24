@@ -302,7 +302,7 @@ Under N9 and N12, both Computers opened the [A1 and Go2 project definition](reco
 
 Under N10 the [A1 standing-command training run](records/2026-11-24-a1-standing-command-checkpoint.md) completed 5,000 updates at native width. The owner verified the new weights and terminal Axionomy event. The separate locomotion report determines the motion outcome under N11.
 
-Under N11, the [new A1 controller’s two Open Court evaluations](records/2026-11-24-a1-standing-controller-in-open-court.md) passed all four checks. Eight native observation points agree with eight recorded camera poses. Both users verified the [textured A1 source model](records/2026-11-24-a1-source-model-in-the-project.md) through the pinned project. This qualifies the tested ordinary A1 locomotion conditions on the recorded image. A1 in the multi-robot worker still needs its own evidence.
+Under N11, the [new A1 controller’s two Open Court evaluations](records/2026-11-24-a1-standing-controller-in-open-court.md) passed all four checks. Eight native observation points agree with eight recorded camera poses. Both users verified the [textured A1 source model](records/2026-11-24-a1-source-model-in-the-project.md) through the pinned project. This qualifies the tested ordinary A1 locomotion conditions on the recorded image. The later [A1 and Go2 walking on the mixed project](records/2026-11-24-a1-and-go2-walking-on-the-mixed-worker.md) supplies both exact-model walking prerequisites on the paired worker.
 
 | # | What a person must be able to do | Evidence required | Current status |
 |---|---|---|---|
