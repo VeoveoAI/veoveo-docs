@@ -2434,6 +2434,8 @@ Both Computers have read the deployed four-trial reviewer. Bioma’s [first walk
 
 Both teams have since [repinned the library and preserved their authored files](records/2026-11-24-paired-project-provenance-and-match-admission.md). Bioma’s new Go2 walk proved the package and all four commands. The first hosted match request exposed a producer defect in the walking report's terminal physics flag before Task creation.
 
+[Go2W passed Open Court locomotion](records/2026-11-24-go2w-open-court-locomotion.md) with the imported external inference controller. Its own Task retained the run, all four Axionomy observations and 301 NVENC frames. Go2 and Go2W have passed ordinary simulated locomotion. A1 and Lite3 still need passing controllers. The paired worker needs per-chassis bindings before a mixed game.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
