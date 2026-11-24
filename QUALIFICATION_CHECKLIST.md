@@ -301,6 +301,8 @@ The [two repinned team projects and new Go2 walk](records/2026-11-24-paired-proj
 
 The [hosted Go2W walk](records/2026-11-24-go2w-open-court-locomotion.md) demonstrates a second chassis meeting the locomotion criteria, with a traceable external controller, native history and four pose-matched camera events. Go2W training through Veoveo and its first mixed-chassis match remain separate open items.
 
+The [corrected motion writer and hosted repeat](records/2026-11-24-go2-terminal-boundary-and-repeated-film.md) establish Bioma’s known terminal physics boundary, with four identical measured end poses and byte-identical independent films across the two invocations.
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in

@@ -1,0 +1,19 @@
+# Go2 repeated the same Open Court walk on the corrected service
+
+Bioma ran the same Go2 project, controller and GPU worker on two serving Simulation revisions. Both runs completed all four commands in 15 simulated seconds. The four measured end positions matched exactly, and the two independently retained MP4s had the same SHA-256. The second report records that the last measured physics step is known. [Compare the two recordings](https://sim.apps.veoveo.bioma.ai/review/01a20bbf-3aed-7a00-84e8-ae85462d4f53?compare=01a20bd1-048d-7410-9ca7-4b4c39876750) · [Open the corrected run](https://sim.apps.veoveo.bioma.ai/review/01a20bd1-048d-7410-9ca7-4b4c39876750)
+
+The first report always marked the terminal boundary as unknown. A later match had consequently refused the walking evidence before starting a Task. GPT-6.1 Sol corrected the report producer and preserved the admission predicate. Completed or failed motion needs a ready worker, at least one accepted observation and no outstanding command to report a known boundary. Cancellation and interruption preserve uncertainty. The all-features native motion suite passed six tests, including the completed four-command history and the unchanged match predicate. A separate offline replay of the first report demonstrated the refusal, isolated the flag, and left the historical Artifact intact. [Original admission refusal](2026-11-24-paired-project-provenance-and-match-admission.md)
+
+GPT-6 Luna published Git `f0877b389224a5b30374a6b6271cb147327e3ae8` from Rozgo's Computer. The 42,694-byte release archive had SHA-256 `ad76ef193819b936d65aa6d510fc89ea87220d965f0c4f463d700669cd2ec0a8`. A fresh native readback matched six changed paths. Factory reported applied and serving revision `58710001843b95aa241af8f2861a1767a62e816ef77f8f3107801100ea9ab919`, sandbox phase `ready`, and no deployment failure. The status object's aggregate `ready` boolean was false. The hosted calls below exercised that revision.
+
+| Measured identity | Earlier run | Corrected run |
+| --- | --- | --- |
+| Task and worker invocation | `01a20bbd-5263-7021-b013-780641d6d931` | `01a20bcf-4181-7910-81a3-91d5f2ac589d` |
+| Report Artifact | `01a20bbf-3aed-7a00-84e8-ae85462d4f53` | `01a20bd1-048d-7410-9ca7-4b4c39876750` |
+| Reported terminal physics boundary known | False | True |
+| Accepted physics steps | 3,000 | 3,000 |
+| Camera MP4 SHA-256 | `da2cef053c36a7c422f5a6cd728d10753d1df34b6d763c565d0e37bd2e4576a8` | `da2cef053c36a7c422f5a6cd728d10753d1df34b6d763c565d0e37bd2e4576a8` |
+
+Luna checked the caller, Repo revision, selected scenario, controller and serving revision, then issued one `sim__run` (145.992 wall seconds). The selected project was Bioma `151d44f5f1e70b9a6f55d417d32a1949691bddbf12dc6c59d6d49126ff283e06`, using the same `scenarios/locomotion.json`, Go2 controller `82962630f834b1dde33f0fd3e16827ec0469538aad939dfa36420bd5838f58c0` and runtime image digest `28b9a38ae1ee854bfc2d9ab05269633c6cf82bf4b50228d125448b07ff7af70c`. Report, history and assets inspection took 956, 1,441 and 3,156 ms. Native history ended at `run-a07ded6355f884cc0000000000000007:8`. Downloaded sizes were 4,151,487 bytes for the MP4, 164,330 for the frame map, 143,360 for the snapshot and 16,219 for the worker log. The worker exited normally. The corrected report's SHA-256 was `be1552430e1cb46de5162d3fce4675ec7071ee4b3fa37960beed31d2059a3ce2`.
+
+GPT-6 Astra inspected both reports independently through the owner’s Computer in 987 and 992 ms. The frozen input objects, controller and worker image matched. Stand, forward, turn and stop accepted 1,000, 600, 400 and 1,000 steps on a 5 ms clock. The Euclidean difference in end position was 0 m for each observation. This check measured repeatability for these two executions and the recording from each invocation. It did not exercise the Chrome player or score a match.
