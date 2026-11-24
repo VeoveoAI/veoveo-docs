@@ -2374,6 +2374,21 @@ recording remain unverified.
 
 ### Robot Wars and the Simulation review App
 
+#### What you can review on the reference installation
+
+| Open in Simulation | What the recorded run shows |
+|---|---|
+| [Four Open Court trials](https://sim.apps.veoveo.bioma.ai/review/01a20be0-498b-74d1-96b0-dbac9afe2bcc?view=trials&trial=trial-0002&point=run-0e84e9b7ed86dc6e00000000000000d6%3A64) | Two independently controlled Go2s per court. Red’s first score in the selected trial is at 22 simulated seconds. Each trial has its own camera and Axionomy branch. |
+| [Bioma’s strategy and Alex’s fork](https://sim.apps.veoveo.bioma.ai/review/01a20be0-498b-74d1-96b0-dbac9afe2bcc?trial=trial-0000&compare=01a20be9-2a92-7590-8732-422b4a66a496&compareTrial=trial-0000&point=run-0e84e9b7ed86dc6e0000000000000020%3A11&comparePoint=run-c433ceaf41d201830000000000000020%3A11) | Seed 17 in the same arena. Blue chose to tag in Bioma’s run and to advance in Alex’s. At four seconds the positions differed by 0.906 m. Both owners can review the comparison. |
+| [Pillars](https://sim.apps.veoveo.bioma.ai/review/01a20be4-ec5a-7702-86b7-70457da423e0?trial=trial-0002) | A second USD arena. Both owners can watch this trial. Individual camera grants also apply when selecting a sibling history. |
+| [Warehouse inspection](https://sim.apps.veoveo.bioma.ai/review/01a20b2f-1907-7bf2-bdfe-f6838354ebfd) | Go2 reached A, reached B, and returned to dock in 23.9 simulated seconds. This filmed single-run path has been exercised in signed-in Chrome. |
+
+Veoveo Tasks have trained A1, Lite3 and Go2W checkpoints in Isaac Lab. Each checkpoint has a separate, filmed locomotion run. A1 passed stand, forward and turn, then sustained its final stop for 0.385 of the required 1.0 seconds. Lite3 moved forward 0.047 m against a 0.60 m requirement. Go2W’s native checkpoint drifted 0.615 m during its standing trial. An imported Go2W controller passed the solo mission and still showed excessive travel in a separate paired-world hold test. G1 has a pinned model and portrait. Go2 is the chassis with completed hosted matches. [A1 stop](records/2026-11-24-a1-stop-camera-and-native-history.md) · [Lite3 forward](records/2026-11-24-lite3-open-court-forward.md) · [Go2W native trial](records/2026-11-24-go2w-native-controller-open-court.md) · [Go2W imported controller](records/2026-11-24-go2w-mixed-gpu-and-zero-command-drift.md) · [G1 source](records/2026-11-24-g1-library-asset-and-portrait.md)
+
+The next end-to-end checks are a hosted mixed-chassis match with passing controllers, an early finish in one world while its siblings continue, and a hosted recording of the newly verified score cues. The source entry from a native MCP result and four-camera playback with event seeking also need verification in the signed-in viewer. [Serving viewer and grants](records/2026-11-24-saved-courts-and-history-on-the-new-viewer.md) · [GPU cue and history check](records/2026-11-24-native-game-observations-on-gpu-recordings.md) · [Physical cancellation and final camera frames](records/2026-11-24-cancellation-retains-the-four-final-camera-frames.md)
+
+#### Implementation scope and history
+
 The next delivery uses the existing simulation server and private worker. A Bioma
 team project pins the shared robot library and two USD arenas, selects its own
 mission ontology and overlay, and runs virtual tag matches. The first batch
