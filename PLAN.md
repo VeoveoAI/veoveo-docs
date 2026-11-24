@@ -2406,8 +2406,7 @@ The expanded library, native fixed link, team project, two scenario families and
 both users’ source reads are measured in the [source delivery record](records/2026-11-23-robot-wars-source.md).
 
 The [completed Warehouse reference on the cancellation release](records/2026-11-24-warehouse-on-bounded-cancel-release.md)
-retained its three arrivals, camera, frame-time map and native history. Playable
-partial evidence still requires an interrupted invocation on that release.
+retained its three arrivals, camera, frame-time map and native history. The [interrupted Warehouse trial](records/2026-11-24-cancelled-warehouse-terminal-frame.md) retained its one measured 5 ms step, matching terminal video frame and native history. Browser playback and a stop after sustained walking still need confirmation.
 
 Alex now owns a [source variation](records/2026-11-23-robot-wars-project-variation.md) with an explicit link to the Bioma mission. Both reviewers read the two strategies. A native Axionomy test shows the first different Blue decision from a shared point using synthetic observations.
 
