@@ -2494,6 +2494,8 @@ Bioma’s [4,096-environment Lite3 and Go2W branches](records/2026-11-24-native-
 
 The [four-world native recording component](records/2026-11-24-native-game-observations-on-gpu-recordings.md) matched all 48 acknowledged frames to native branch ancestry and all 96 observed exchanges. GPU decoding distinguished actual final-round score cues from the neighboring trial’s miss. Hosted same-image qualification and Chrome playback remain open.
 
+Both accounts [opened the definition governing the saved Open Court match](records/2026-11-24-open-court-run-to-pinned-definition.md). The full-page reviewer needs a direct link back to that source revision.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
