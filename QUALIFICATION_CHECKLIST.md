@@ -316,7 +316,7 @@ Under N11, the [new A1 controller’s two Open Court evaluations](records/2026-1
 
 Alex [verified the ten shared Open Court files and played two original cameras](records/2026-11-24-alex-reads-the-stock-court-and-compares-two-recordings.md) at 22 s with their respective scoring and missed exchanges. Independent reads still refused the private Go2W training report, walking report, checkpoint and film.
 
-Under N12 and N13, the [four original match films decoded entirely on the GPU](records/2026-11-24-original-score-cues-and-the-native-match-account.md). A signed-in comparison showed two different outcomes at the same measured frame, and the match account recorded the associated six changes. [Both repaired standalone entry controls opened in Chrome from the original trial. Partial comparisons identify withheld frame mappings](records/2026-11-24-serving-comparison-controls-and-failed-result.md).
+Under N12 and N13, the [four original match films decoded entirely on the GPU](records/2026-11-24-original-score-cues-and-the-native-match-account.md). A signed-in comparison showed two different outcomes at the same measured frame, and the match account recorded the associated six changes. [Both repaired standalone entry controls opened in Chrome from the original trial. Partial comparisons identify withheld frame mappings](records/2026-11-24-serving-comparison-controls-and-failed-result.md). [The authorized camera reached 22 seconds at the selected shared event](records/2026-11-24-partial-pillar-comparison-seeks-the-readable-camera.md).
 
 | # | What a person must be able to do | Evidence required | Current status |
 |---|---|---|---|
