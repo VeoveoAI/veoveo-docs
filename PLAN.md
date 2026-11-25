@@ -2374,11 +2374,21 @@ recording remain unverified.
 
 ### Robot Wars and the Simulation review App
 
-#### Current delivery priority
+#### Current goal — data-driven simulation contracts
+
+An authorized team must be able to run its compatible robot and controller on the same worker image used for Bioma's Go2 inspection. A deployed match with a compiled-in model establishes that model's behavior only. Pause game development and new training while correcting this boundary.
+
+1. Pin the deployed server, runtime image, project and controller revisions, and an original recorded run. Identify the matching source that an integrating team can build.
+2. Remove the model digest roster and duplicate participant name gate from the private worker. Resolve installed capabilities through their native registrations. Select the robot and controller through caller-authorized, frozen inputs. Retain exact model hashes as run evidence and validate actual joint, action, observation and timing compatibility before the first physics step.
+3. Run the Go2 regression and a second team's differently named, compatible robot and existing controller through normal Tasks on a single image digest. Verify a missing joint produces a named failure before stepping. Exercise cancellation, a pinned repeat, native history and the original NVIDIA-encoded video in the review App.
+4. Use the shared viewer to open participants, scenes and authored mission events from a retained run. Keep the project responsible for game rules and event names. Verify a second mission's event opens the correct history point and camera time.
+5. Remove superseded runtime and viewer special cases. Inventory candidate images, worktrees and scratch outputs. Retire only confirmed redundant material after verification. Preserve unique source, uncommitted changes and original evidence.
+
+#### Deferred King of the Hill work
 
 Deliver **King of the Hill, four robots per team in one physics world**. Both teams compete for a visible fixed hill for 45 simulated seconds. A team alone on the hill earns control time. A contested or empty hill awards neither team time. The highest accumulated control time wins, and equal totals produce a draw. Derive occupancy from the simulated chassis positions. The spectator recording needs an establishing shot, a close view of a contested play, identifiable team colors, a score and a clock. Keep the team decisions and measured scoring intervals inspectable.
 
-Field two suspended four-wheel Ackermann cars and two differential-drive robots with passive casters on each team. Reuse Bioma’s RC model and steering controller from `sixlegs` (Git `cb0d84eac5d53d2fad6f8851dbaf163d39838e16`). The two drivetrains give spectators distinct silhouettes and turning behavior. Count participants in one shared world separately from the number of parallel trials. Defer further locomotion training and cooldown-only comparisons. A recording of the mixed game with its measured score is the next delivery.
+The pending prototype fields two suspended four-wheel Ackermann cars and two differential-drive robots with passive casters on each team. It reuses Bioma’s RC model and steering controller from `sixlegs` (Git `cb0d84eac5d53d2fad6f8851dbaf163d39838e16`). Keep its uncommitted source isolated from the platform cleanup.
 
 A1 and Lite3 have each completed hosted training, an independent walking evaluation, and a recorded four-trial match. This satisfies the two-robot training demonstration. Use existing checkpoints for Robot Wars. For a new chassis, import a compatible pretrained locomotion policy with its source and digest and check it in an ordinary walking simulation before putting it in a match. [A1 evidence](records/2026-11-24-first-hosted-a1-and-go2-match.md) · [Lite3 evidence](records/2026-11-24-lite3-and-go2-four-recorded-trials.md)
 
