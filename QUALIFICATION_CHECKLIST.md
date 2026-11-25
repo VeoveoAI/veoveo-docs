@@ -286,6 +286,8 @@ For the discovery portion of N6, both signed-in users received exactly three tag
 
 ### Robot Wars simulations and review
 
+Under N13, the signed-in Pillars timeline opened at step 67 of 73. Next and End reached steps 68 and 73. The trial 0003 hover card stayed within the viewport at widths of 390 and 1728 CSS pixels. [Browser and native qualification](records/2026-11-25-simulation-timeline-review.md)
+
 Under N12 and N13, the [published Pillars mission](records/2026-11-25-four-go2-matches-on-default-pillars.md) completed four two-player trials. The owner sought all four original movies to tick 4,400 and played them to each trial’s measured endpoint.
 
 Under N9 and N13, Rozgo opened the [published default Robot Wars and Warehouse projects](records/2026-11-25-reference-default-projects-and-review.md) from Hub home and inspected their pinned definitions. The shared original and fork opened at their distinct Blue observations with both original cameras at four seconds.

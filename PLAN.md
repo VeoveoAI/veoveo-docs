@@ -2398,6 +2398,10 @@ The deployed Simulation entry opens Projects. Owners mark membership with the Lo
 
 One grant on the owner's account referred to a nonexistent repository. The corrected native filter omits that entry while continuing to surface real storage failures. Both accounts fetched the deployed UI. The Chrome handshake timed out before a tab opened. Alex's final OpenCode session could discover its own methods, but its registered tools did not include the Simulation service.
 
+#### Simulation timeline review
+
+The Simulation viewer uses the upstream Timeline tree as its primary navigator for a recorded run. In the Pillars batch the overview draws four selectable lines from 248 retained segments. The saved link opens at step 67 of 73 and supports forward navigation to the trial endpoint. Signed-in Chrome displayed the trial and step inside the hover card at desktop and phone widths. [Release, source and qualification](records/2026-11-25-simulation-timeline-review.md)
+
 #### Deferred King of the Hill work
 
 Deliver **King of the Hill, four robots per team in one physics world**. Both teams compete for a visible fixed hill for 45 simulated seconds. A team alone on the hill earns control time. A contested or empty hill awards neither team time. The highest accumulated control time wins, and equal totals produce a draw. Derive occupancy from the simulated chassis positions. The spectator recording needs an establishing shot, a close view of a contested play, identifiable team colors, a score and a clock. Keep the team decisions and measured scoring intervals inspectable.
