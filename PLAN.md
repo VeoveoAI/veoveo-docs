@@ -2384,6 +2384,8 @@ An authorized team must be able to run its compatible robot and controller on th
 4. Use the shared viewer to open participants, scenes and authored mission events from a retained run. Keep the project responsible for game rules and event names. Verify a second mission's event opens the correct history point and camera time.
 5. Remove superseded runtime and viewer special cases. Inventory candidate images, worktrees and scratch outputs. Retire only confirmed redundant material after verification. Preserve unique source, uncommitted changes and original evidence.
 
+The [baseline source and controller record](records/2026-11-25-simulation-baseline-source-and-go2-controller.md) identifies the live Sim revision, the two Git commits now available to integrators, the original Warehouse recording and the Go2 producer parameters recovered alongside its checkpoint.
+
 #### Deferred King of the Hill work
 
 Deliver **King of the Hill, four robots per team in one physics world**. Both teams compete for a visible fixed hill for 45 simulated seconds. A team alone on the hill earns control time. A contested or empty hill awards neither team time. The highest accumulated control time wins, and equal totals produce a draw. Derive occupancy from the simulated chassis positions. The spectator recording needs an establishing shot, a close view of a contested play, identifiable team colors, a score and a clock. Keep the team decisions and measured scoring intervals inspectable.
