@@ -284,6 +284,8 @@ Every browser row is Chrome's Default profile, signed in as `rozgo@bioma.ai`, th
 
 ### Robot Wars simulations and review
 
+Under N12 and N13, the [published Pillars mission](records/2026-11-25-four-go2-matches-on-default-pillars.md) completed four two-player trials. The owner sought all four original movies to tick 4,400 and played them to each trial’s measured endpoint.
+
 Under N9 and N13, Rozgo opened the [published default Robot Wars and Warehouse projects](records/2026-11-25-reference-default-projects-and-review.md) from Hub home and inspected their pinned definitions. The shared original and fork opened at their distinct Blue observations with both original cameras at four seconds.
 
 Under N9 and N13, [both reviewers verified the staged Rhai project picker and per-trial recording access in Chrome](records/2026-11-25-rhai-match-project-and-per-trial-recording-access.md). Alex reached the pinned A1–Go2 definition. Rozgo retained the history on a withheld recording and played a permitted sibling trial.

@@ -1,0 +1,16 @@
+# Three Go2 pairs drew 2–2 on Pillars and one drew 0–0
+
+The owner launched the default Bioma Pillars project with the same qualified Go2 checkpoint in both seats. Each pair played twelve rounds. At 22 simulated seconds the original cameras showed score rings in trials 0000, 0002 and 0003. The upper-right court, trial 0001, had no rings at that boundary and finished scoreless. [Watch all four original recordings](https://sim.apps.veoveo.bioma.ai/review/01a21000-123e-70a2-b3dc-fc5a825d9b79?trial=trial-0000&view=trials) · [Inspect the game definition](https://veoveo.bioma.ai/apps/sim/runs?view=projects&repository=fe56854e227c8a2d4c0f3c98d24cda59&revision=eaea6ed0fa6c26cfcb566bbf77dc331f7eeb06661e54a675c08ae7483cdd61c3&scenario=scenarios%2Ftag-pillars.rhai)
+
+| Seed | Trial | Final Red–Blue score | Original recording Artifact |
+| ---: | --- | ---: | --- |
+| 17 | 0000 | 2–2 | `01a20fff-b114-7050-a860-104c13106bc0` |
+| 27183 | 0001 | 0–0 | `01a20fff-cba7-7553-98db-eae4814eeebd` |
+| 31415 | 0002 | 2–2 | `01a20fff-e37a-7873-9fda-5a806d92bc1f` |
+| 16180 | 0003 | 2–2 | `01a20fff-fb79-7b41-b9a3-bfbbf257b578` |
+
+GPT-6 Luna ran `sim__inspect_scenario` and checked the existing walking report, controller and default serving revision in Rozgo’s Computer. A private asynchronous starter stopped in its connection preflight, before dispatch. The installed Hub SDK CLI submitted the sole `sim__run` for wire request SHA-256 `afb28dbfb7de22ca765bd61d1d9fe17f4fd6879506e71f5c965542889345f0d1`. Its dispatch reservation was written at 23:55:09 UTC on November 24. Console identified invocation `01a20ffc-b106-7741-9c45-12703a99cb9f`, twelve paired intervals, and cleanup at 23:59:01 UTC. These times delimit submission and cleanup; they include time outside physics.
+
+The project selected `scenarios/tag-pillars.rhai` on `fe56854e227c8a2d4c0f3c98d24cda59@eaea6ed0fa6c26cfcb566bbf77dc331f7eeb06661e54a675c08ae7483cdd61c3`. Sim main served `2d42fc52e951779172e666c68ba69b3f5cb23840a2b5c61ddc241ecafe6d0617`. Both seats used checkpoint `01a2007c-8e98-7e70-8987-54a2e077efa4`, SHA-256 `82962630f834b1dde33f0fd3e16827ec0469538aad939dfa36420bd5838f58c0`, and walking report `01a20dce-f79e-70d0-b21a-16f7ce1fc07c`. The resulting report is `01a21000-123e-70a2-b3dc-fc5a825d9b79`, SHA-256 `f9686d2d9bc87a5d853f20e287eed44295e519a4125e3d204627b19e2bf77081`. The four histories are retained in snapshot `01a20fff-a5ca-7d62-a996-1988577214ea`. [Walking inputs and promotion of the reference default](2026-11-25-reference-default-projects-and-review.md)
+
+GPT-6 Astra opened the report in the owner’s signed-in Chrome. Selecting the eighth Red tag choice in the shared event selector aligned all four players at measured tick 4,400 and media time 22.000 s. All four original 1280 × 720 frames were ready, with seeking complete. Clicking **Play available recordings** produced initial clock samples of 22.2118, 22.2118, 22.2114 and 22.2114 s with every player playing. All four paused at the measured 24.000 s mission boundary. The MP4 duration was 24.05 s on each player, with no reported playback errors. The selected event is the next choice at that boundary. The score rings in its recorded frame reflect the preceding observations. This batch is the baseline for a project rule variation.
