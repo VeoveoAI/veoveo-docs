@@ -2386,6 +2386,8 @@ An authorized team must be able to run its compatible robot and controller on th
 
 The [baseline source and controller record](records/2026-11-25-simulation-baseline-source-and-go2-controller.md) identifies the live Sim revision, the two Git commits now available to integrators, the original Warehouse recording and the Go2 producer parameters recovered alongside its checkpoint.
 
+The owner’s Computer compared the served baseline to Git and matched all 89 service files, including executable modes. The pinned baseline image matched all 16 tracked worker package files. On the replacement worker, the first hosted Warehouse regression reached A, B and dock at the original steps 1,296, 2,804 and 4,780. The shared viewer and project callback changes passed their full component gates. Two-team Tasks and signed-in review are in progress. [Warehouse regression and component gates](records/2026-11-25-simulation-contract-gates-and-warehouse-regression.md)
+
 #### Deferred King of the Hill work
 
 Deliver **King of the Hill, four robots per team in one physics world**. Both teams compete for a visible fixed hill for 45 simulated seconds. A team alone on the hill earns control time. A contested or empty hill awards neither team time. The highest accumulated control time wins, and equal totals produce a draw. Derive occupancy from the simulated chassis positions. The spectator recording needs an establishing shot, a close view of a contested play, identifiable team colors, a score and a clock. Keep the team decisions and measured scoring intervals inspectable.
