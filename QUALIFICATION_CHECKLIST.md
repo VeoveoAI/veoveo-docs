@@ -282,6 +282,8 @@ Every browser row is Chrome's Default profile, signed in as `rozgo@bioma.ai`, th
 
 [Operator delivery audit](records/2026-11-23-simulation-delivery-audit.md)
 
+For the discovery portion of N6, both signed-in users received exactly three tagged projects and the deployed app resource. The three native default branches contain 27 Rhai scenarios. Alex opened the converted proximity definition and the earlier four-trial report through the service. The post-rollout Chrome connection timed out before opening a tab. [Discovery qualification](records/2026-11-25-simulation-project-metadata-discovery.md)
+
 ### Robot Wars simulations and review
 
 Under N12 and N13, the [published Pillars mission](records/2026-11-25-four-go2-matches-on-default-pillars.md) completed four two-player trials. The owner sought all four original movies to tick 4,400 and played them to each trial’s measured endpoint.

@@ -2392,6 +2392,12 @@ The final Warehouse repeat matched all six replay arguments and the three arriva
 
 Three redundant clean worktrees were retired after their local and remote refs and exact source trees were verified. The post-removal inventory preserved every other checkout and all unique evidence. [Retirement and image inventory](records/2026-11-25-simulation-checkout-and-image-retirement.md)
 
+#### Simulation project discovery and authored scenarios
+
+The deployed Simulation entry opens Projects. Owners mark membership with the Lore repository text key `veoveo.sim.project` set to `true`. Both callers' deployed discovery calls return precisely three projects. Their native default branches contain 17 Robot Wars scenarios, one Warehouse inspection and nine scenarios in Alex's fork. Alex's nine JSON entry points were converted to equivalent Rhai on the default branch and on a new branch derived from the archived proximity variation. The original source revisions and branch-specific strategies remain available. [Deployed discovery and conversion record](records/2026-11-25-simulation-project-metadata-discovery.md)
+
+One grant on the owner's account referred to a nonexistent repository. The corrected native filter omits that entry while continuing to surface real storage failures. Both accounts fetched the deployed UI. The Chrome handshake timed out before a tab opened. Alex's final OpenCode session could discover its own methods, but its registered tools did not include the Simulation service.
+
 #### Deferred King of the Hill work
 
 Deliver **King of the Hill, four robots per team in one physics world**. Both teams compete for a visible fixed hill for 45 simulated seconds. A team alone on the hill earns control time. A contested or empty hill awards neither team time. The highest accumulated control time wins, and equal totals produce a draw. Derive occupancy from the simulated chassis positions. The spectator recording needs an establishing shot, a close view of a contested play, identifiable team colors, a score and a clock. Keep the team decisions and measured scoring intervals inspectable.
