@@ -368,6 +368,8 @@ The [four-world native recording component](records/2026-11-24-native-game-obser
 
 A [cancelled four-world component](records/2026-11-24-cancellation-retains-the-four-final-camera-frames.md) retained all four terminal GPU frames and native cancellation refs at one measured tick. The [hosted cancellation after sustained match activity](records/2026-11-24-cancelling-four-hosted-courts-in-motion.md) retained four partial histories, 32 verified participant endpoints and 548 GPU-decoded frames. Rozgo played all four through their last physical observation. The [first owner Task failed during an input read before any physical interval](records/2026-11-24-first-active-cancellation-attempt-failed-before-physics.md). On the [sealed worker](records/2026-11-24-sealed-worker-recordings-and-native-decisions.md), all 1,932 frames decoded on the GPU and all 52 acknowledged game observations agreed with the native histories.
 
+The [MicroDuck obstacle-course evaluation](records/2026-11-26-microduck-pretrained-obstacle-course.md) verified both published policies in the native simulator. Both runs reached the goal. The close-camera run matched each of its 750 frames to a measured sensor and steering sample. Hosted Rhai launch, Artifact review and Timeline navigation for this robot remain open.
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in

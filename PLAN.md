@@ -2402,6 +2402,10 @@ One grant on the owner's account referred to a nonexistent repository. The corre
 
 The Simulation viewer uses the upstream Timeline tree as its primary navigator for a recorded run. In the Pillars batch the overview draws four selectable lines from 248 retained segments. The saved link opens at step 67 of 73 and supports forward navigation to the trial endpoint. Signed-in Chrome displayed the trial and step inside the hover card at desktop and phone widths. [Release, source and qualification](records/2026-11-25-simulation-timeline-review.md)
 
+#### MicroDuck pretrained obstacle course
+
+Two native seed-17 runs on the reference RTX 4090 reached a fixed goal at 14.64 s and 14.68 s using NVIDIA’s published navigation and walking policies. The second recording includes a close tracking camera and 750 synchronized sensor samples. Next, let a Rhai project select an installed USD task and both controllers through the ordinary Simulation Task, Artifact and Timeline flow. [Native evidence and integration scope](records/2026-11-26-microduck-pretrained-obstacle-course.md)
+
 #### Deferred King of the Hill work
 
 Deliver **King of the Hill, four robots per team in one physics world**. Both teams compete for a visible fixed hill for 45 simulated seconds. A team alone on the hill earns control time. A contested or empty hill awards neither team time. The highest accumulated control time wins, and equal totals produce a draw. Derive occupancy from the simulated chassis positions. The spectator recording needs an establishing shot, a close view of a contested play, identifiable team colors, a score and a clock. Keep the team decisions and measured scoring intervals inspectable.
