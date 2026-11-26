@@ -2404,7 +2404,7 @@ The Simulation viewer uses the upstream Timeline tree as its primary navigator f
 
 #### MicroDuck pretrained obstacle course
 
-Two native seed-17 runs on the reference RTX 4090 reached a fixed goal at 14.64 s and 14.68 s using NVIDIA’s published navigation and walking policies. The second recording includes a close tracking camera and 750 synchronized sensor samples. Next, let a Rhai project select an installed USD task and both controllers through the ordinary Simulation Task, Artifact and Timeline flow. [Native evidence and integration scope](records/2026-11-26-microduck-pretrained-obstacle-course.md)
+The two seed-17 movies are upstream reference executions in a separate environment on the RTX 4090. The acceptance target is a Rhai project executing on the already deployed Simulation stack, with its own Task, recording and Timeline. The owner-selected and default worker images both returned `NameNotFound` for the published walking and obstacle-avoidance tasks. Project Rhai can select installed tasks. Hosted MicroDuck physics remains unverified. [Current platform check](records/2026-11-26-microduck-current-platform-admission.md) · [Upstream reference](records/2026-11-26-microduck-pretrained-obstacle-course.md)
 
 #### Deferred King of the Hill work
 
