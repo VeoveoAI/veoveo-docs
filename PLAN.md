@@ -2571,6 +2571,44 @@ The new [A1 controller passed stand, forward, turn and stop](records/2026-11-24-
 
 [Repo Files now serves pinned robot galleries](records/2026-11-24-pinned-robot-gallery-serving-in-repo.md) under both users’ grants. Simulation’s library button still needs the corresponding Files destination.
 
+## 22. Earth: scenes of entities and cameras, over WebSockets
+
+Approved 2026-11-29, and being built in the order below. Earth draws entities a driver feeds it and lets each person choose a
+camera, without knowing what the entities are. The design is in Earth's
+[Scenes, Entities On The Globe, Cameras and Drivers](https://github.com/VeoveoAI/veoveo-mcp-earth/blob/main/crates/veoveo-mcp-earth/DESIGN.md#scenes)
+and the Hub's [server app origins](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#server-app-origins).
+
+Decided by the owner:
+
+- **Earth only renders.** A driver knows what its entities are and where they go. Earth draws a model at a pose and
+  places cameras, and names no kind of entity and no camera target in its code.
+- **`open_view` stays a view.** Scenes and cameras do not go into it. Entities come and go while a page is open.
+- **Features are data and scripts.** Cameras are Rhai scripts, as Axionomy's packages are. Mounts come from the model's own
+  glTF cameras. A driver's `props` pass through to scripts unread. Earth's code holds the mechanisms: draw, place, pick and
+  the script interface.
+- **Models live in Lore,** read as the person, as the USD server reads scenes.
+- **WebSockets, not a weaker transport.** The Hub's app origins refused upgrades only because their first version did not
+  carry them. The Hub forwards them, and admits a program's bearer beside a browser's session.
+- **No frame-tree or geodesy crate.** `transforms`, `sguaba` and `geo3d` were weighed. Bevy's hierarchy and the geodesy Earth
+  has cover what it needs.
+
+Order:
+
+1. **Hub:** app origins forward WebSockets with the Computer programs' rules (`Origin`, re-admission every five seconds, a
+   limit of 32 per server), re-admit any streamed answer the same way, and admit a profile's bearer. Deployed and checked
+   before Earth depends on it.
+2. **Earth's server:** the scene channel `/scenes/{name}` and the Lore model route `/lore/{repository}/{branch}/{path}`.
+3. **The globe:**
+   - entities drawn from poses, with a light only models take;
+   - Rhai cameras `follow`, `orbit`, `mount` and `tower`, with the camera menu;
+   - the camera in the address bar.
+4. **The reference driver,** `earth-drive`, flying a Rhai script with the owner's RQ-180, reduced to one aircraft with its
+   front on +Z, in a Lore repository of the owner's.
+5. **Deployed check** in the owner's Chrome, and a record.
+
+Later: tools for agents to list and feed scenes; scene-defined overlays; a separate permission to feed a scene, when the
+people who watch one and the programs that feed it need to differ; playing a model's animations; shadows.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
