@@ -75,3 +75,26 @@ measurement and the owner's report.
 - **The driver's own timer.** macOS may coalesce the timer of a process in the background. Not measured.
 - **Flicker.** The owner's report of flicker was not reproduced by measurement. The nose mount inside the aircraft's
   body, now gone, is one likely cause.
+
+## Then: a swarm, tinted red and blue
+
+The owner asked for more vehicles, flying as a swarm, in two groups tinted red and blue. Earth still knows nothing of
+teams: an entity gets an optional `tint`, and the driver decides what it means.
+
+| Where | Revision | What |
+|---|---|---|
+| VeoveoAI/veoveo-mcp-earth | `ac774a6` | **Message:** `entity` takes an optional `tint`, `#rrggbb`, refused unless it is one, read back in lowercase. **Globe:** each mesh of a tinted entity's model takes its own copy of its material, with the base colour multiplied by the tint in linear light (instances of one file share their materials). A new tint makes a new instance. The marker's dot and the label's edge take the tint, and a selected entity keeps its tint with a ring. **Flight:** `flights/swarm.rhai` flies two swarms of eight, red clockwise at 600 m and blue counter-clockwise at 700 m, 2.3 km apart, so the circles cross. Each aircraft keeps a wedge slot (80 m back and 90 m out per row) and wanders around it, turning, pitching and banking with its wandering. `DESIGN.md` says each of these |
+
+| Gate or probe | Result |
+|---|---|
+| `docker build --target check .` | Mac: 75 tests passed, 28 s. Box: 75 passed, 29 s |
+| New tests | The swarm: 16 aircraft, 8 per tint, every pose valid, and no two within 60 m (one and a half times the 40 m span) over five minutes sampled twice a second. A tint reads back in lowercase; four malformed tints are refused |
+| Deploy | Lore revision `4420d6d0…` at 05:32:36; build `9b2091d5a6d559ab` served at 05:34:26 |
+| Driver | `swarm.rhai` on scene `swarm-1`, 16 entities at 30 poses a second each |
+| Owner's Chrome | 16 markers with the two tints; one model download per page load for all 16 instances; no console warnings. Follow cameras on Red 1 and Blue 3 show the red and blue models. An overview from 7.5 km shows both swarms |
+| Motion, 16 aircraft, camera still, 15 s on Red 1 | 1,803 frames. One still run of 41.3 ms; all others last one frame. Speed over 100 ms windows: 1st percentile 7.2 px/s, median 9.0, 99th 10.1 |
+
+The first overview drifted from the asked 7,500 m range to 2,300 m. A repeat logged what the page received: 31 trusted
+input events, 4 key presses and 27 pointer moves. That was the owner's own input reaching a window the check had brought to
+the front, which also took a few keystrokes meant for something else. The checks no longer bring their windows to the front.
+At 7.5 km a swarm's labels overlap one another.
