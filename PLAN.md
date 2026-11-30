@@ -2609,6 +2609,149 @@ Order:
 Later: tools for agents to list and feed scenes; scene-defined overlays; a separate permission to feed a scene, when the
 people who watch one and the programs that feed it need to differ; playing a model's animations; shadows.
 
+## 23. Documents: the text inside files, searched in passages that cite their source
+
+Proposed 2026-11-30; not approved. An early adopter asked his agent to read PDFs and recordings and find things in them
+later ([record](records/2026-11-28-media-inline-outputs-and-policy-dns-refresh.md)). Media now stores OCR and
+transcription text, but nothing makes a file's text searchable: Artifact indexes a PDF or a text file by its name and
+metadata only, and by design parses no file. The investigation behind this section, Rig included, is in
+[its record](records/2026-11-30-documents-plan-and-billed-grant.md).
+
+Retrieval-augmented generation splits in two here. Retrieval belongs to a server: Documents owns what it extracts from a
+file and searches it under the knowledge contract (section 17). Generation stays with the agent that already holds the
+person's tools, OpenCode or n8n's Assistant: it searches, reads passages and pages, and answers citing them. No server
+calls a chat model to answer.
+
+Decisions proposed:
+
+1. **One server owns document text.** `veoveo-mcp-document`, slug `document`, a factory server from the Rust template,
+   like Thumb, USD and Repo. Its records are documents, one per source artifact a person ingested, with each page's text
+   and the passages cut from it; its one collection is `document.passages`. It keeps no copy of the file, indexes no
+   other server's records and keeps no shared index, so section 17's decisions stand. It moves to the SDK revision its
+   providers pin (`109da84`; the template pins `18a6e8c5`).
+2. **A document is read by the person who ingested it, while they can still read the source.** The read rule is the
+   ingester's tenant and principal. Search asks `PgKnowledge` for 20 hits, reads each distinct source through Artifact
+   as the caller, eight at a time as Thumb does, drops the hits whose source is no longer readable, and keeps the
+   caller's limit. Revoking, labelling or deleting the source hides its passages at once, and nothing is copied into
+   sharing of Documents' own. A page comes back shorter than the limit only when a source was lost. If the per-source
+   reads are measured too slow, Artifact adds a batch readability tool on `visible_sources.sql`'s predicate.
+3. **Documents extracts the text that is free, and runs the models that read the rest.**
+   - Documents extracts what needs no model, in a confined process on Thumb's pattern (its `confine` subcommand: Landlock
+     with no network, rlimits, one job folder; Thumb's image already holds `poppler-utils`, LibreOffice and `ffmpeg`):
+     text, Markdown and JSON as they are; a PDF page by page with `pdftotext`; an office file through LibreOffice to
+     PDF and then as a PDF, so its pages survive.
+   - A page without a text layer is listed in `ingest`'s result as needing OCR, with its picture stored as an artifact
+     derived from the source, carrying the source's labels and kept 7 days, for the agent to read.
+   - OCR and transcription run from Documents' own Task, as the person: through `media__run`, whose Task acts for the
+     person as a child Task (section 24) and stores its outputs as theirs, under a Documents tool of its own that
+     carries the `billed` risk, so the role gate and the agent's approval see the charge; or on models Documents runs
+     itself, as Embedding does, where that serves better. Documents ingests their outputs as renditions of the
+     source's pages, or of the whole recording; an agent may also run Media itself and ingest the outputs.
+4. **Passages never cross a page, and eight fit one Embedding call.**
+   - The monorepo's `structure-v1` chunker (95 lines: Markdown headings and top-level JSON fields as sections, character
+     and UTF-8 byte caps, overlap that never crosses a section) is ported into Documents, with page boundaries as
+     sections and without its 256 KiB and 256-chunk caps. It moves into the SDK when a second source needs it (Later's
+     chunking item).
+   - Passages start at 1,600 characters with 200 of overlap, until decision 7's evaluation chooses. Each embedded item,
+     the document's name and heading path before the passage, is at most 7 KiB of UTF-8, so eight fit Embedding's 64 KiB
+     of text per request, far below its 16,384 tokens per batch. Embedding's `tokenCount` is kept for each passage.
+   - A document holds at most 2,000 pages and 8 MiB of text in this version.
+5. **Records and their addresses.**
+   - `document://documents{?cursor}`, the caller's documents; `document://documents/{document_id}`, one with its source
+     `artifact://artifacts/{artifact_id}`, its state, its pages and which need OCR;
+     `document://documents/{document_id}/pages/{page}`, a page's text;
+     `document://documents/{document_id}/passages/{passage_id}`, a passage with its page, its neighbours and its citation.
+   - A citation is the source's address with a fragment: `#page=3` ([RFC 8118](https://www.rfc-editor.org/rfc/rfc8118))
+     for a paged file, `#t=12.5,30` ([Media Fragments](https://www.w3.org/TR/media-frags/)) for a recording once its
+     transcript carries times.
+6. **Tools.**
+   - `ingest`, a Task: an artifact, and optionally renditions, `{artifact, page}` or `{artifact}` for a recording. There
+     is one document per person and source, and ingesting again replaces the pages it names. The Task reads, extracts,
+     writes pages and passages in one transaction and embeds them as the person with `PgKnowledge::index`, since a call
+     starts at most one Task. Its result counts pages, passages, pages needing OCR and passages not embedded.
+   - `delete`, a document; `search_knowledge`, the contract's.
+   - Declared uses: Artifact's read and upload permissions and Embedding's; never Media's.
+7. **Retrieval is measured before it is tuned.** A fixed corpus with judged questions: synthetic documents with known
+   facts on known pages, one text-layer PDF of about 100 pages, one scanned PDF, one slide deck and one recording. Recall
+   at 10 and mean reciprocal rank for words alone, vectors alone and both fused; passages of 800, 1,600 and 3,200
+   characters; with and without the name and heading before each passage. The settings chosen and their numbers go in
+   a record.
+8. **The skill, `read-documents`.** Ingest; when pages need OCR, say what it costs (USD 0.01 a page, measured once with
+   `wavespeed-ai/paddle-ocr`) and ask; sign each page's picture right before its run; ingest the outputs as renditions;
+   search `document__search_knowledge`, and `artifact__search_knowledge` for pictures and media; read the passage and
+   its page before answering; cite the passage's citation.
+
+Work, each design change in its owner's `DESIGN.md` first, in the same branch as the code:
+- [ ] Documents' `DESIGN.md` from these decisions; the repository from the template, on SDK `109da84`.
+- [ ] Text that is free: text, Markdown, PDF text layers and office files; the chunker; the read rule and the source
+      check; `ingest`, `delete`, the resources and `search_knowledge`; component tests against PostgreSQL with pgvector
+      and a fake Embedder, all synthetic.
+- [ ] The factory: push and serve, and confirm the instance's database holds `_extensions` with pgvector.
+- [ ] Deployed probes: a text PDF ingested, and a phrase on its page 7 found as a passage citing `#page=7`; a second
+      person's document of a shared source hidden once the share is revoked; a deleted source's passages hidden; the
+      times of ingest and search.
+- [ ] The evaluation (decision 7) and its record; the settings fixed from it.
+- [ ] Text that costs: pictures of pages without text; renditions; the skill's OCR and transcription steps; probes with
+      a two-page scan (about USD 0.02) and a 6-second recording.
+- [ ] Qualification with OpenCode (`deepinfra/XiaomiMiMo/MiMo-V2.6-Pro`), last: "which invoice is due on December
+      15th, and where does it say so?", answered from an ingested PDF with its page.
+
+Outside this section: a derived artifact may carry fewer labels than its sources today, since `create_upload` checks only
+that the caller can read them. That fix is Artifact's own, and Documents does not depend on it.
+
+Open, for the owner:
+- Reading: the ingester alone (decision 2), or everyone who can read the source, whose searches filter documents they
+  did not ingest through Artifact and can come back short.
+- Recordings: `openai-whisper-turbo` returns no times, so a transcript passage cites the whole recording until a model
+  that returns segments is measured, or Documents cuts a recording into windows for the agent to transcribe.
+
+## 24. Child Tasks act for the person, and n8n reaches the platform
+
+Approved and done 2026-11-30 ([record](records/2026-11-30-child-task-delegation-and-n8n-bridge.md)). A server could already call another server's Task tool through the Hub and wait for it, but the
+child Task it started could not call a third server as the person: the Hub kept no caller for it and the SDK refused
+its token. So when a server's Task, or an n8n run, started `media__run`, the provider billed and the upload of its
+outputs to Artifact was refused. n8n's runners could call only `time__resolve_time`, wait at most 120 seconds and read
+no resource.
+
+Decided by the owner:
+
+- **A child Task acts for the person** whose call started its parent's chain: narrowed at each exchange to the child
+  server's declared uses and the person's current roles, so a billed tool still needs their role; refused once their
+  session is revoked or their groups change; at most eight servers in a chain. Its chain keeps the servers before it,
+  and its own Task constrains it: it keeps acting after the Task that called it ends, until it ends itself, at most
+  seven days. The design is in Hub's
+  [calls between servers](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#calls-between-servers)
+  and the SDK's [registration protocol](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/registration/DESIGN.md#calls-between-servers).
+- **Cancelling a Task through the Hub cancels its children,** which the Hub links to the Task their creating call came
+  from.
+- **n8n reaches every server a workflow should:** a runner calls and reads, as the run's caller, the tools and resources
+  of Artifact, Embedding, Media, Repo, Simulation, Thumb, Time and USD, under uses that carry no destructive, sensitive
+  or administering risk; a call waits as long as the workflow asks. The design is n8n's
+  [Calls Into Veoveo](https://github.com/VeoveoAI/veoveo-mcp-n8n/blob/main/crates/veoveo-mcp-n8n/DESIGN.md#calls-into-veoveo).
+- The first live child chain is an n8n workflow that runs OCR through Media.
+
+Work, each design change in its owner's `DESIGN.md` first:
+
+- [x] SDK (`2ae51d8`): a token may carry its own Task beside a context that names none; a context's Task belongs to one of its
+      actors; the test mesh links and cascades children; `read_resource_from` reads a provider's resource by address.
+- [x] Servers that receive a child's calls take that SDK: Embedding, then Artifact, Media, USD and Thumb, whose pins
+      depend on one another.
+- [x] Hub (`c98d7e8`): a child's route keeps its caller with the creating call's servers and names its parent (migration 0039); the
+      caller check admits a chain that begins with the route's servers; `tasks/cancel` and the administrative cancel
+      cascade; core `d8b0e6f` and the SDK pin.
+- [x] n8n (`8af1bce`): the bridge admits by server, waits as asked, reads resources; the Veoveo Tool node's operation, wait and
+      address; core `d8b0e6f`, the SDK and `url` 2.5.9.
+- [x] Deploy Artifact, Embedding and Media, then Hub, then n8n's runners and the Computer image; live probes, among them
+      the n8n OCR chain and a cascaded cancel; a record.
+
+Every component moved to core `d8b0e6f`, the SDK `2ae51d8` and `url` 2.5.9 with it, and the
+branches the factory served USD and Repo from were merged. Simulation's main carries the stack, but the factory still
+serves its 2026-11-25 branch: deploying its main is its owner's decision.
+
+Not in this section: requiring every server of a stored chain to still be registered; indexing a write another server
+made in a Task of its own; refusing a Task call up front when its child would exceed eight servers, which the Hub
+cannot tell from a tool's listing today (the child's exchange is refused instead).
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
