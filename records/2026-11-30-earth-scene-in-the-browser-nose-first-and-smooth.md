@@ -98,3 +98,42 @@ The first overview drifted from the asked 7,500 m range to 2,300 m. A repeat log
 input events, 4 key presses and 27 pointer moves. That was the owner's own input reaching a window the check had brought to
 the front, which also took a few keystrokes meant for something else. The checks no longer bring their windows to the front.
 At 7.5 km a swarm's labels overlap one another.
+
+## Then: labels that do not pile up, off by default
+
+| Where | Revision | What |
+|---|---|---|
+| VeoveoAI/veoveo-mcp-earth | `03f22ee` | Labels never cover one another. Each frame they are placed in order: the selected entity, then labels already shown, then the nearest. A label left out returns only once it is 4 px clear |
+| VeoveoAI/veoveo-mcp-earth | `5b8834c` | Labels are off by default. The selected entity's label shows, and so does the label of the entity under the pointer (the same 24 px pick a click makes). The labels button or `L` shows every label that fits, and the address carries `labels=1`. A label's box is its drawn size, which the page measures once per text |
+| VeoveoAI/veoveo-mcp-earth | `3d185b0` | A labelled marker draws above markers showing only a dot, and the selected one above all |
+| VeoveoAI/veoveo-mcp-earth | `555abb5` | The swarm test holds each aircraft within 1.9 km of its side's centre (measured: at most 1,814 m) |
+
+| Probe, owner's Chrome, `swarm-1` | Result |
+|---|---|
+| `03f22ee`, sizes estimated from character counts | 19 overlapping label pairs in 150 samples. The drawn labels were 21.4 px tall against an estimated 20, so the estimate was replaced by measurement |
+| `5b8834c` | Default: 16 on screen, no labels. Hover over Red 3: only Red 3 labelled, and nothing once the pointer leaves. Button: pressed, `labels=1` in the address, 3.6 labels on average and 0 overlapping pairs in 50 samples. `L`: off, and `labels=1` removed |
+| Deploy | `5b8834c` served build `4ec78c3818d477b9` from 06:04:54. `3d185b0` changed only the page, whose build digest covers the compiled globe, so the digest stayed the same; the served page was checked for the new rule |
+| Interruption | Another session restarted the Hub during the first check. The driver got 404 and joined again on its own; the check window, left open by the failed check, was found by the session attached to it and closed |
+
+## A video of Earth
+
+The owner asked for a short video of Earth's features: the vehicles, switching cameras and sensors, and how the server
+works. Output: `~/Movies/earth-mcp/earth-mcp-overview.mp4`, 70.4 s, 1920×1080, H.264, 2,112 frames, silent.
+
+- **Footage:** two takes of the deployed globe in a window of the owner's Chrome, through DevTools' screencast, with
+  real mouse and key events logged with their times and places. An overview take of 20.4 s and a camera take of 79.1 s
+  were each encoded at their real timing into a 30 fps recording. All cuts, ripples at the logged clicks, and captions
+  are in the fframes crate, which reads the recordings at run time.
+- **The edit:** title; a diagram of how a pose travels (driver, Hub, Earth's server, globe, with models from Lore); the
+  swarms with a push-in, a hover and labels on; picking Red 1; then follow, mount nose, sensor, tail, orbit and tower;
+  and `cameras/mount.rhai`. Captions are worded from `DESIGN.md`.
+- **fframes:** `cargo-fframes` 1.4.0's project did not compile, because `fframes-media` 1.4.1, a patch release, changed
+  a type that `fframes` 1.4.0 uses. 1.4.0 also cannot play a range out of the middle of a file. The project therefore
+  pins `fframes` 1.4.2-rc.11, whose `Clip` does.
+- **A recording pitfall:** the first camera take emulated a device pixel ratio of 1.2 on the owner's 2× display. The
+  globe drew at the real ratio while its overlay used the emulated one, so every marker sat at 1.67× its aircraft's
+  place. The owner saw it in the recording window. Normal tabs are unaffected: the earlier tail-mount check matched
+  within 1 px. Re-recorded at the display's own ratio of 2, with screencast scaling to 1920×1080, the markers sit on
+  their aircraft.
+- **Pops:** `inspect --pops` reports only the footage's own one-frame changes, which are the menu highlight, Earth's
+  instant camera switches, and tiles sharpening. One pop of the edit's own, a marker appearing abruptly, was fixed.
