@@ -118,15 +118,17 @@ At 7.5 km a swarm's labels overlap one another.
 ## A video of Earth
 
 The owner asked for a short video of Earth's features: the vehicles, switching cameras and sensors, and how the server
-works. Output: `~/Movies/earth-mcp/earth-mcp-overview.mp4`, 70.4 s, 1920×1080, H.264, 2,112 frames, silent.
+works. Output: `~/Movies/earth-mcp/earth-mcp-overview.mp4`, 64.5 s, 1920×1080, H.264, 1,935 frames, silent.
 
 - **Footage:** two takes of the deployed globe in a window of the owner's Chrome, through DevTools' screencast, with
   real mouse and key events logged with their times and places. An overview take of 20.4 s and a camera take of 79.1 s
   were each encoded at their real timing into a 30 fps recording. All cuts, ripples at the logged clicks, and captions
   are in the fframes crate, which reads the recordings at run time.
-- **The edit:** title; a diagram of how a pose travels (driver, Hub, Earth's server, globe, with models from Lore); the
-  swarms with a push-in, a hover and labels on; picking Red 1; then follow, mount nose, sensor, tail, orbit and tower;
-  and `cameras/mount.rhai`. Captions are worded from `DESIGN.md`.
+- **The edit:** title ("EARTH MCP"; the platform's name stays out, since it is white-labelled); a diagram of how a pose
+  travels, with one bracket naming the WebSocket, `/scenes/{name}`, from the driver through the Hub and Earth's server to
+  the globe, which runs on the viewer's browser GPU (WebGPU), with models from Lore; the swarms, "Drawn by your browser's
+  GPU"; picking Red 1; then follow, mount nose, sensor, tail, orbit and tower; and `cameras/mount.rhai`. The owner
+  dropped a labels section as too obvious. Captions are worded from `DESIGN.md`.
 - **fframes:** `cargo-fframes` 1.4.0's project did not compile, because `fframes-media` 1.4.1, a patch release, changed
   a type that `fframes` 1.4.0 uses. 1.4.0 also cannot play a range out of the middle of a file. The project therefore
   pins `fframes` 1.4.2-rc.11, whose `Clip` does.
