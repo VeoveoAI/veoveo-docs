@@ -1,0 +1,77 @@
+# Earth's scene in the browser: the aircraft flies nose first and moves smoothly
+
+2026-11-30 (UTC), 04:35 to 05:05. Coordinator: Claude Code (Opus 5.5), no other agents. It follows
+[the scenes' first record](2026-11-29-hub-app-origin-websockets-and-earth-scenes.md), whose browser and driver checks
+had not run.
+
+## What ran
+
+- **Driver:** `earth-drive` on the Mac flew `flights/circle.rhai` into scene `drive-1` through
+  `wss://earth.apps.veoveo.bioma.ai`, using the owner's SDK CLI sign-in, which they renewed (valid until 2026-12-07).
+  - It joined at 04:35:50 and stayed connected through Cloudflare and the Hub's 5-second re-admissions.
+  - When the Earth deploy below restarted the server, it got 502 and retried every 2 s. It joined again on its own once
+    the new version served.
+- **Browser:** the owner's Chrome, through the DevTools relay. The first relay, started on 11-29, had exited at
+  23:17:05 with a WebSocket error while waiting for approval. A new one connected at 04:35:44.
+- This proves four of the first record's open items:
+  - the driver's bearer path;
+  - Cloudflare's tunnel carrying the WebSocket upgrade;
+  - the globe's own WebSocket on the session;
+  - the model read through `/lore/…`: 200, `model/gltf-binary`, 3,708,048 bytes on the wire, in 8.7 s.
+
+## What the owner saw, and the causes
+
+The owner, watching the globe, reported that the aircraft seemed to fly backwards, flickered, and was jumpy from every
+camera. Their report and the first screenshots agree:
+- **Nose mount:** filled with the aircraft's own underside.
+- **Tail mount:** looked 26.7° down instead of 10°, with the aircraft 308 px above and 320 px right of centre.
+
+| Cause | Evidence |
+|---|---|
+| The prepared model's nose was on glTF −Z. The Blender script turned it a quarter turn the wrong way: the top render it relied on has Blender −Y up and −X to the right, and was read as an ordinary map view | A Blender check measuring the mesh: the published file's +Z end was 40.02 m wide (the wingtips) and its −Z end 4.61 m (the nose) |
+| Poses reached the page late and in bursts, and the page showed each entity only 100 ms behind its newest pose. When nothing newer had arrived, the aircraft held still, then jumped | 20 s in the owner's Chrome: 515 of 600 poses arrived. Arrival gaps had a 95th percentile of 111 ms and a maximum of 152 ms. Lateness behind the fastest pose had a 95th percentile of 81 ms and a maximum of 178 ms. 34 gaps were missing two poses and 5 were missing three or more. The page drew at 120 fps (median 8.3 ms per frame) |
+| The server spaced the poses it kept by arrival time (1/60 s) and kept the first of a burst, so poses that arrived together were dropped, the newest among them | `scenes.rs` |
+| Cameras read each entity's pose from the previous frame, while models were drawn at this frame's | The system order in `globe.rs` |
+| The page timed poses on Bevy's virtual clock, which drops time when a frame takes longer than 250 ms | `scene.rs` |
+
+Turning off Nagle's algorithm in the driver changed nothing measurable: 515 poses again, with 31 gaps of two missing
+poses and 7 of three or more. The bursts form after the driver. Where exactly was not measured; see below.
+
+## Changes
+
+| Where | Revision | What |
+|---|---|---|
+| Lore `earth-content` (`4006d413…`) | `3df86285…`, from `40014709…` | `models/rq-180.glb` with its nose on +Z (3,704,704 bytes). The mounts are unchanged, now at the real nose, belly and tail. `tools/prepare-rq-180.py` turns the model +90°. A new `tools/check-front.py` measures which end is the nose. All 5 files (3,712,736 bytes) verified by size and SHA-256 in a fresh clone |
+| VeoveoAI/veoveo-mcp-earth | `7345913` | **Server:** keeps up to a second's allowance of poses, refilling at 60 a second, so a burst is kept whole. **Globe:** times poses on the page's real clock; shows each entity behind its newest pose by the most a pose was lately late plus the time since the pose before (at least 100 ms; held for 10 s after a pose raises it, then halving every 10 s); moves toward a new delay at a tenth of real time; resolves poses before the camera's script runs. **Driver:** sends without Nagle's algorithm. `DESIGN.md` says each of these |
+
+## Component evidence
+
+| Gate | Result |
+|---|---|
+| `docker build --target check .`, Mac | 73 tests passed, 22 s (incremental in the build's cache mounts) |
+| `docker build --target check .`, box | 73 tests passed, 27 s |
+| New tests | Timing: a steady stream is shown 100 ms behind; a stream with every sixth pose 90 ms late and two in fifteen lost, as measured, waits for no pose after 3 s and never steps back; the delay returns to 100 ms once the stream steadies. Server: three poses at once are all kept, a hundred at once keep sixty, and the allowance refills |
+
+## Deployed
+
+- **Publish:** `7345913` was published as Lore revision `05188191…` at 04:54:13.
+- **Serving:** the app origin answered 502 at 04:55:31 and served build `bfe1f8253592ed28` at 04:56:11.
+
+| Probe, owner's Chrome, scene `drive-1` | Result |
+|---|---|
+| Stream, 20 s | 540 of 600 poses arrived. Lateness: 95th percentile 76 ms, maximum 178 ms. 13 gaps were missing one pose and 24 were missing two. The loss is now upstream of the browser, not at the server's limit |
+| Motion, camera still, 15 s, the marker's position on every frame | 1,801 frames. The longest still run was 25.4 ms; every still run is about one frame (16.7 ms), so the globe draws at about 60 Hz. Speed over 100 ms windows: 1st percentile 8.1 px/s, median 9.1, 99th 10.1. No hold, no jump |
+| Cameras | **Nose mount:** pitch 0.0°, ahead, with nothing of the aircraft in view. **Sensor:** pitch −28.3°. **Tail:** pitch −9.5°, the model's 10° in an 18.4° bank, with the marker at the centre horizontally and 70 px below centre, where the mount's geometry predicts 69 px. Follow, Tower and Orbit keep the aircraft centred. No console warnings |
+
+The motion probe ran only on the new build, so there is no "before" figure from it. The before evidence is the stream
+measurement and the owner's report.
+
+## Not proved, and next
+
+- **Where the bursts form.** Lateness and loss are unchanged by the driver's TCP setting. Two senders on the path
+  leave Nagle's algorithm on, because axum 0.8.9's `serve` sets `TCP_NODELAY` only when asked: the SDK's hosting
+  server, through which Earth sends, and the Hub's Apps listener. Turning it on in both is the next measurement. Not
+  done here; it changes two more repositories and the Hub's deploy.
+- **The driver's own timer.** macOS may coalesce the timer of a process in the background. Not measured.
+- **Flicker.** The owner's report of flicker was not reproduced by measurement. The nose mount inside the aircraft's
+  body, now gone, is one likely cause.

@@ -79,6 +79,8 @@ The globe's release WASM grew from 59,565,018 to 62,466,626 bytes (+4.9%), 10,68
 
 ## Not proved
 
+The browser, driver, Cloudflare and Lore-read checks ran on 11-30: [the follow-up record](2026-11-30-earth-scene-in-the-browser-nose-first-and-smooth.md).
+
 - The browser check in the owner's Chrome: the DevTools relay waits on the owner's approval of a new connection.
 - The driver's bearer path through Cloudflare and the Hub: the owner's SDK CLI sign-in on the Mac expired on 2026-11-02,
   and `earth-drive` stopped before connecting with that cause.
