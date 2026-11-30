@@ -2744,9 +2744,9 @@ Work, each design change in its owner's `DESIGN.md` first:
 - [x] Deploy Artifact, Embedding and Media, then Hub, then n8n's runners and the Computer image; live probes, among them
       the n8n OCR chain and a cascaded cancel; a record.
 
-Every component moved to core `d8b0e6f`, the SDK `2ae51d8` and `url` 2.5.9 with it, and the
-branches the factory served USD and Repo from were merged. Simulation's main carries the stack, but the factory still
-serves its 2026-11-25 branch: deploying its main is its owner's decision.
+Every component moved to core `d8b0e6f`, the SDK `2ae51d8` and `url` 2.5.9 with it and runs that way, Simulation's
+main included ([record](records/2026-12-01-simulation-main-on-the-new-stack.md)); the branches the factory served USD
+and Repo from were merged, and every repository keeps only main.
 
 Not in this section: requiring every server of a stored chain to still be registered; indexing a write another server
 made in a Task of its own; refusing a Task call up front when its child would exceed eight servers, which the Hub
