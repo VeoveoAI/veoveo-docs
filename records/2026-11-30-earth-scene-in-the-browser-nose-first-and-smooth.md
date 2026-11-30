@@ -139,3 +139,27 @@ works. Output: `~/Movies/earth-mcp/earth-mcp-overview.mp4`, 64.5 s, 1920×1080, 
   their aircraft.
 - **Pops:** `inspect --pops` reports only the footage's own one-frame changes, which are the menu highlight, Earth's
   instant camera switches, and tiles sharpening. One pop of the edit's own, a marker appearing abruptly, was fixed.
+
+## Then: the final cut, and Earth's `main` on the factory
+
+- **The final cut** replaces the 64.5 s cut above: `~/Movies/earth-mcp/earth-mcp-overview.mp4`, 78.0 s, 1920×1080,
+  2,341 frames. It is re-cut from takes recorded later in the day, adds a shot from below and behind a red aircraft
+  with the blue swarm crossing above it against the sky, and ends on two Rhai scripts, the swarm flight's `pose` and
+  the mount camera's `frame`, under "Flights and cameras are Rhai scripts". The flights were not changed for the
+  footage: `flights/swarm.rhai` in `555abb5` is the one in `ac774a6`'s swarm.
+
+| Gate or probe | Result |
+|---|---|
+| `docker build --target check .` at `555abb5` | Mac: 83 tests passed, 145 s. Box: 83 passed, 22 s |
+| Publish | `555abb5` (a test and `DESIGN.md` only since `3d185b0`) pushed to Lore `veoveo-mcp-earth` as `cea324a3…` from the owner's Computer; read back, 85 files byte for byte |
+| Deploy | The factory applied `cea324a3…` and served it 69 s later, phase `ready`, no restarts |
+| Origin | A navigation with no session: 303 to the Hub's `/app-origins/earth` |
+
+**Running from `main`, read at 20:16 UTC:** Earth serves Lore `cea324a3…`, which is GitHub `main` `555abb5`. The Hub
+runs `49d53d6` (image `67e7b9d8…`, the installation lock's), which is on Hub `main` and includes `db0dca8`'s app-origin
+WebSockets. Lore runs `344647cd` (image `4a4a99b0…`), Lore `main`'s head. Hub `main` is one commit past what runs,
+`c98d7e8`, another session's work that it has not deployed yet.
+
+**Not running:** the swarm driver. The SDK command line's sign-in has no refresh token left: its renewal at 16:23:31 UTC
+was sent and its answer lost, and the Hub turns a refresh token over on every renewal. It needs a new `login`. The
+driver also exits when a renewal fails instead of retrying; neither is changed here.
