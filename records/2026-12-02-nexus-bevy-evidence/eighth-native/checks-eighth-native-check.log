@@ -1,0 +1,63 @@
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> website/docs-examples/rust3d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+15 ~ cpu = ["nexus3d/cpu"]
+16 + [lints]
+17 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+15 ~ cpu = ["nexus3d/cpu"]
+16 + [lints]
+   |
+warning: `nexus-guide-3d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> crates/examples3d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+57 ~ #path = "bench_joints3.rs"
+58 + [lints]
+59 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+57 ~ #path = "bench_joints3.rs"
+58 + [lints]
+   |
+warning: `nexus_examples_3d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> crates/examples2d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+35 ~ path = "all_examples2.rs"
+36 + [lints]
+37 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+35 ~ path = "all_examples2.rs"
+36 + [lints]
+   |
+warning: `nexus_examples_2d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> website/docs-examples/rust2d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+15 ~ cpu = ["nexus2d/cpu"]
+16 + [lints]
+17 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+15 ~ cpu = ["nexus2d/cpu"]
+16 + [lints]
+   |
+warning: `nexus-guide-2d` (manifest) generated 1 warning
+    Checking nexus_rbd3d v0.7.0 (/Users/rozgo/VeoveoAI/nexus/crates/nexus_rbd3d)
+    Checking bevy_nexus3d v0.7.0 (/Users/rozgo/VeoveoAI/nexus/crates/bevy_nexus3d)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.13s

@@ -1,0 +1,61 @@
+All verification tasks are complete. Here is the engineering verdict.
+
+---
+
+# Final acceptance review — Bevy 0.20.1 Nexus adapter (optional cuboid/shared-WebGPU slice)
+
+**Verdict: PASS WITH LIMITATIONS** — zero blocking findings.
+
+## Reviewer identity and tool trace
+
+- **Configured model:** `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` (OpenCode session; no other model used, per brief).
+- **Tools invoked:** `shell` (~30 read-only calls: `git status/log/rev-parse`, `shasum -a 256`, `xxd`/PNG IHDR parsing, Python JSON re-analysis, `grep`/`sed`/`cat` source reading), `read` (qualification report). One `bash` call failed (`tool.unavailable`, no such tool); retried with `shell`. **No writes, no builds, no Chrome/DevTools, no messages, no credential access.** I did not drive the browser or rerun physics; all runtime evidence is recorded builder probes whose raw data I re-analyzed.
+
+## Facts I verified with tools (measured)
+
+**1. Dependency / device ownership.** `crates/bevy_nexus3d/Cargo.toml` pins `bevy = { version = "=0.20.1" }`; Cargo.lock resolves exactly `bevy 0.20.1`. Only the root workspace manifest (member list) and `bevy_nexus3d` mention Bevy; `nexus_rbd3d`/shaders manifests are Bevy-free, and `bevy_nexus3d` is excluded from `default-members`. README/VEOLVEO documents the six required `[patch.crates-io]` entries for external consumers. Device/queue sharing is a **real handle comparison** at `src/lib.rs:178–185` (`backend.device() == raw_device`, fail-hard otherwise); the `same_*_handle: true` literals at `probe.rs:149` are inside `#[cfg(test)]` only. Native reports show Apple M3 Max/Metal, browser root: `BrowserWebGpu`, both with `same_device_handle/queue = true` in the recorded outputs.
+
+**2. Source semantics.** `control.rs:11` `MAX_IN_FLIGHT_TICKS = 4` bounds the backlog (`Clock::fixed_update` caps `queued`); `reset()` bumps generation and retires the authored Arc; `Shared::request`/`update_authored`/`fail_generation` are all generation-guarded (`control.rs:202–226`); `capture_scene` runs in `Last` (`lib.rs:60`) and captures even an unchanged scene on reset. Stale entity-replacement safety is explicit at `graphics.rs:560–564` ("a pending sample of a removed entity must never become a sample of a replacement"), with `world.rs:402 replacement_despawn_cannot_delete_the_fresh_entity`. All five tests are named in the passing logs (4 lib + 1 finalization), including `reset_waits_for_a_current_authored_snapshot` which proves stale-publication rejection and deferred PostUpdate replacement capture. `health.wgsl:18–28` retains the **first** invalid tick (overflow code 1 / coloring code 2) before it can be overwritten; `graphics.rs:607–612` errors on audit-tick mismatch, non-finite poses, or composition error > 1e-4.
+
+**3. Source identity (latest snapshot + Git identity).** Branch `bevy-0.20.1`, HEAD `c207797810cc4f9602244a8bd50bd96181a9192e`, tree `a7d1c110…`, clean working tree — match the report. I re-hashed **all 29 file identities** in the ninth snapshot: every one matches the current checkout byte-for-byte; snapshot SHA-256 `948e66d5…` matches its meta and `final-source-commit-verification.json`. Push record: remote `refs/heads/bevy-0.20.1` = same commit.
+
+**4. Hash/manifest evidence** (all re-computed, all matching):
+
+| Artifact | SHA-256 (verified) | Cross-check |
+|---|---|---|
+| Source snapshot | `948e66d5…cfb78b` | meta + report ✓ |
+| Native jointed report JSON | `7db969a8…5b210` | manifest ✓ |
+| Native jointed raw log | `6982f9b0…be2af6` | manifest ✓ |
+| Browser full-UI report JSON | `c440bf8c…99e766` | manifest ✓ |
+| Browser jointed PNG | `5c09084f…7588e6` | manifest + report ✓ |
+| Browser reserved PNG | `f27b4440…8b95e` | manifest + report ✓ |
+
+PNGs: all five verified `89504e470d0a1a0a` signatures; IHDR dims 2240×1400 (native) / 3456×1994 (browser); byte counts match manifests exactly (451,900 / 456,407 / 341,711 / 364,193 / 337,292).
+
+**5. Native 600-tick runs (recorded probes, exit 0, raw logs re-analyzed).** Both scenarios: `submitted = observed = drawn = 600`, phase complete, `error: null`, one `NEXUS_BEVY_REPORT` line per log, **0 ERROR lines, 0 panics**; only the known Tonemapping deband warning and a benign winit Destroyed-event warning. I recomputed from raw observations (not the harness analysis): jointed = **46 unique arm ticks, max gap 15, 45/45 increments positive, max 1.071965 rad**, total rotation **19.72703 rad**, mean **1.97270 rad/s vs commanded 2.8** (sustained response, not tracking); anchor drift ≤ **0.000132 m**; body-1 drop **0.730276 m** to y=0.319724; max render composition error **3.375e-7 m** incl. the nonidentity visual transform (body 66 render offset [0.11,0.08,0.16]); peak pairs 64 vs capacity 2212 = C(67,2)+1 sentinel; payload sums 28+96n reproduce `mapped_readback_bytes` exactly (16,116 / 4,136). Reserved: three paused tick-1 snapshots preserve survivors 2 & 7 bit-exactly, replacement observed at [1.75, 4, 1.25], +2/−2 bodies, 2 slot remaps, 2 allocations, 8 instances. GPU clocks: jointed draw endpoints **reversed** (`"end timestamp precedes start"` → correctly `null`, not zero cost); browser jointed conversion endpoints **equal** (`"below exposed timer resolution"`); both handling rules verified against `timing`/report fields.
+
+**6. Browser run (recorded CDP probe in owner Chrome, 22:23:04.477–22:23:34.247, exit 0).** Startup to paused gen 0 in 2.330 s; both scenes 600/600/600 complete; motor 42 ticks, gap ≤ 19, increments positive ≤ 1.3247 rad, total 19.72703 rad (identical to native); body-1 inspection adds 124 bytes and confirms the 0.730276 m fall. Console events confirm: `BrowserWebGpu` adapter `name: ""` (redacted), the deband/Tonemapping warning, and "Some GPU preprocessing are limited on this device" — exactly as reported. **Real input verified in the script** (`browser-ninth-full-ui.mjs:52–53,182`): `Input.dispatchMouseEvent` at DOM box-model coordinates for Play/Pause/Step/Reset/Add/Remove/Replace; `Input.dispatchKeyEvent` for KeyD rejection (canvas focus + real key, `via: keyboard-d`, 67 instances, tick 0 unchanged before mutation; Reset → gen 3 paused, 67 instances) and Tab + trusted `input`/`change` typeahead switching the select to `reserved-slots` (gen 5). Pause holds tick 63 for 1.5 s; Step 63→64 exactly; stale guard: gen-1 observation queued → Reset → gen 2 with zero old-generation samples. Reserved edits at paused tick 1: +2/−2, 2 remaps, 2 allocations; body 100 identity `12884901662 → 12884901661` with fresh pose [1.75, 4, 1.25]; survivors 2 & 7 = one distinct (entity, pose) across all four stages. **API-assisted (labeled separately):** `window.nexusReference.command('observe:*')` selected-pose requests (32, 124–316 bytes each — bounded 28+96n staging per `graphics.rs:479–500`, never a full pose array) and status polling. No uncaught exception or GPU validation error in the recorded run.
+
+**7. Historical regression applicability.** The seven shader/test files carry identical SHA-256 in the seventh snapshot, the ninth snapshot, and my independent hash of the current checkout — so the seventh-snapshot SPIR-V/WGSL, lane-ownership and 26.62 s direct-Metal tree-dynamics results remain applicable. Browser sweep: **142/148 modules pass**; the 6 failures are all `cannot call built-in 'subgroup*' without extension 'subgroups'`. Source confirms those modules are instantiated only in `MetalSimdSolver::from_dir` under `#[cfg(feature = "metal")] && GpuBackend::Metal` (`multibody_solver.rs:50–73`), else `Self(None)` with call sites no-op — outside the shared-WebGPU path.
+
+**Malformed historical harness evidence** was treated per brief: eighth raw logs (valid report line, exit 0) plus the explicitly labeled `report_recovered_from_raw_log` analyses; the ninth analyzer defect (divide-by-zero) is separated from the product; final accepted artifacts are only `ninth-native` / `ninth-browser` / `ninth-checks`, which match the tested snapshot.
+
+## Source-derived conclusions (not runtime-proved)
+
+- The pipelined-renderer reset/publication race fix (generation-tagged `Last` capture + atomic Arc retire) is **proved deterministically only**; no multithreaded native GPU run exercised it.
+- The adapter's non-dispatch of the six SIMD kernels is a source/gating conclusion, supported (not proved) by the WebGPU runs' clean logs.
+- External-consumer patch documentation is textual; no external workspace was built here.
+
+## Missing instrumentation / qualified boundaries (the "limitations")
+
+1. Browser **physical device identity** is not independently established (Chrome redacts adapter name).
+2. The **stale-entity discarded-reply path was not forced in the final snapshot** (the prior eighth run recorded one; final browser run proves replacement identity/fresh state directly; the discard path rests on the deterministic test + code).
+3. Motor speed is **1.97 rad/s actual vs 2.8 commanded** — sustained motor response is proved; exact velocity tracking is not, and is not claimed.
+4. Multithreaded/pipelined **native** rendering and a deliberately forced late GPU callback are unexercised.
+5. GPU draw duration for the native jointed run is genuinely unavailable (reversed endpoints); timestamps are instrumented run measurements, **not throughput benchmarks**; per the brief, browser and physics results are recorded builder probes, not this session's execution.
+
+## Excluded work (per brief, not reviewed)
+
+MPM, imported robots, hosted Veoveo services, standard PBR/shadows, scalable culling, general Rapier runtime semantics, older Bevy compatibility, throughput benchmarking.
+
+No blocking findings; no artifact/source inconsistency, hash mismatch, error-level log line, or contract violation was found. With the boundaries above explicitly retained, the cuboid/shared-WebGPU adapter slice is acceptable.

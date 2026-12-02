@@ -1,0 +1,168 @@
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> website/docs-examples/rust3d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+15 ~ cpu = ["nexus3d/cpu"]
+16 + [lints]
+17 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+15 ~ cpu = ["nexus3d/cpu"]
+16 + [lints]
+   |
+warning: `nexus-guide-3d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> crates/examples3d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+57 ~ #path = "bench_joints3.rs"
+58 + [lints]
+59 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+57 ~ #path = "bench_joints3.rs"
+58 + [lints]
+   |
+warning: `nexus_examples_3d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> crates/examples2d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+35 ~ path = "all_examples2.rs"
+36 + [lints]
+37 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+35 ~ path = "all_examples2.rs"
+36 + [lints]
+   |
+warning: `nexus_examples_2d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> website/docs-examples/rust2d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+15 ~ cpu = ["nexus2d/cpu"]
+16 + [lints]
+17 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+15 ~ cpu = ["nexus2d/cpu"]
+16 + [lints]
+   |
+warning: `nexus-guide-2d` (manifest) generated 1 warning
+   Compiling proc-macro2 v1.0.107
+   Compiling libc v0.2.191
+   Compiling indexmap v2.14.2
+   Compiling objc2-core-foundation v0.3.2
+   Compiling wgpu-hal v30.0.2
+   Compiling crossbeam-utils v0.8.23
+   Compiling wgpu-core v30.0.2
+   Compiling wgpu v30.0.2
+   Compiling futures-core v0.3.34
+   Compiling either v1.19.0
+   Compiling regex-automata v0.4.19
+   Compiling getrandom v0.3.4
+   Compiling futures-io v0.3.34
+   Compiling hashbrown v0.16.1
+   Compiling ena v0.14.4
+   Compiling downcast-rs v2.0.2
+   Compiling rstar v0.13.1
+   Compiling futures-channel v0.3.34
+   Compiling concurrent-queue v2.5.0
+   Compiling async-channel v2.5.0
+   Compiling petgraph v0.8.3
+   Compiling spade v2.15.1
+   Compiling parking_lot_core v0.9.12
+   Compiling getrandom v0.2.17
+   Compiling rand_core v0.6.4
+   Compiling objc2-foundation v0.3.2
+   Compiling objc2-core-graphics v0.3.2
+   Compiling parking_lot v0.12.5
+   Compiling rand_core v0.9.5
+   Compiling quote v1.0.47
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+   Compiling syn v1.0.109
+   Compiling include_dir_macros v0.7.4
+   Compiling regex v1.13.2
+   Compiling include_dir v0.7.4
+   Compiling objc2-metal v0.3.2
+   Compiling zerocopy-derive v0.8.66
+   Compiling nalgebra-macros v0.3.0
+   Compiling profiling-procmacros v1.0.18
+   Compiling serial_test_derive v3.5.0
+   Compiling unroll v0.1.5
+   Compiling profiling v1.0.18
+   Compiling darling_core v0.24.1
+   Compiling bytemuck_derive v1.12.1
+   Compiling thiserror-impl v2.0.21
+   Compiling spirv-std-macros v0.10.0
+   Compiling num-derive v0.5.1
+   Compiling futures-macro v0.3.34
+   Compiling pin-project-internal v1.2.0
+   Compiling zerocopy v0.8.66
+   Compiling futures-util v0.3.34
+   Compiling objc2-quartz-core v0.3.2
+   Compiling pin-project v1.2.0
+   Compiling bytemuck v1.25.2
+   Compiling thiserror v2.0.21
+   Compiling raw-window-metal v1.1.0
+   Compiling darling_macro v0.24.1
+   Compiling darling v0.24.1
+   Compiling glam v0.33.12
+   Compiling wide v1.7.1
+   Compiling naga-types v30.0.2
+   Compiling wgpu-types v30.0.2
+   Compiling khal-derive v0.4.0 (https://github.com/dimforge/khal?tag=v0.4.0#57ad7b6b)
+   Compiling futures-executor v0.3.34
+   Compiling serial_test v3.5.0
+   Compiling futures-test v0.3.34
+   Compiling futures v0.3.34
+   Compiling half v2.7.1
+   Compiling ppv-lite86 v0.2.21
+   Compiling rand_chacha v0.3.1
+   Compiling rand_chacha v0.9.0
+   Compiling rand v0.9.5
+   Compiling naga v30.0.2
+   Compiling rand v0.8.8
+   Compiling spirv-std v0.10.0
+   Compiling bvh v0.7.2
+   Compiling simba v0.10.2
+   Compiling nalgebra v0.35.0
+   Compiling wgpu-naga-bridge v30.0.2
+   Compiling wgpu-core-deps-apple v30.0.2
+   Compiling glamx v0.3.1
+   Compiling khal-std v0.4.0 (https://github.com/dimforge/khal?tag=v0.4.0#57ad7b6b)
+   Compiling parry3d v0.31.1
+   Compiling vortx-shaders v0.5.0 (https://github.com/dimforge/vortx?tag=v0.5.0#e7b9add2)
+   Compiling nexus_rbd_shaders3d v0.7.0 (/Users/rozgo/VeoveoAI/nexus/crates/nexus_rbd_shaders3d)
+   Compiling rapier3d v0.36.1
+   Compiling khal v0.4.0 (https://github.com/dimforge/khal?tag=v0.4.0#57ad7b6b)
+   Compiling vortx v0.5.0 (https://github.com/dimforge/vortx?tag=v0.5.0#e7b9add2)
+   Compiling nexus_rbd3d v0.7.0 (/Users/rozgo/VeoveoAI/nexus/crates/nexus_rbd3d)
+warning: unused dependency `nexus_rbd_shaders3d`
+  --> crates/nexus_rbd3d/Cargo.toml:60:1
+   |
+60 | nexus_rbd_shaders3d = { workspace = true, features = ["default"] }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `nexus_rbd_shaders3d`
+warning: `nexus_rbd3d` (manifest) generated 1 warning
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 28.79s
+     Running unittests ../../src_rbd/lib.rs (target/debug/build/nexus_rbd3d/c7c65a91516d93c4/out/nexus_rbd3d-c7c65a91516d93c4)
+
+running 2 tests
+test pipeline::test_color_buckets::color_bucket_shaders_translate_for_web ... ok
+test pipeline::test_web_preparation::packed_multibody_dynamics_shaders_translate_for_web ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 30 filtered out; finished in 0.05s
+

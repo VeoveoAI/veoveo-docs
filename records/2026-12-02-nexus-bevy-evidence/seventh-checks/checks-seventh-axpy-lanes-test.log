@@ -1,0 +1,95 @@
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> website/docs-examples/rust3d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+15 ~ cpu = ["nexus3d/cpu"]
+16 + [lints]
+17 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+15 ~ cpu = ["nexus3d/cpu"]
+16 + [lints]
+   |
+warning: `nexus-guide-3d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> crates/examples3d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+57 ~ #path = "bench_joints3.rs"
+58 + [lints]
+59 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+57 ~ #path = "bench_joints3.rs"
+58 + [lints]
+   |
+warning: `nexus_examples_3d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> crates/examples2d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+35 ~ path = "all_examples2.rs"
+36 + [lints]
+37 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+35 ~ path = "all_examples2.rs"
+36 + [lints]
+   |
+warning: `nexus_examples_2d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> website/docs-examples/rust2d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+15 ~ cpu = ["nexus2d/cpu"]
+16 + [lints]
+17 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+15 ~ cpu = ["nexus2d/cpu"]
+16 + [lints]
+   |
+warning: `nexus-guide-2d` (manifest) generated 1 warning
+   Compiling bitflags v2.13.2
+   Compiling num-complex v0.4.6
+   Compiling approx v0.5.1
+   Compiling num-integer v0.1.47
+   Compiling bytemuck v1.25.2
+   Compiling glam v0.33.12
+   Compiling wide v1.7.1
+   Compiling naga v30.0.2
+   Compiling regex-automata v0.4.19
+   Compiling async-channel v2.5.0
+   Compiling num-rational v0.4.2
+   Compiling simba v0.10.2
+   Compiling regex v1.13.2
+   Compiling spirv-std v0.10.0
+   Compiling glamx v0.3.1
+   Compiling khal-std v0.4.0 (https://github.com/dimforge/khal?tag=v0.4.0#57ad7b6b)
+   Compiling vortx-shaders v0.5.0 (https://github.com/dimforge/vortx?tag=v0.5.0#e7b9add2)
+   Compiling nexus_rbd_shaders3d v0.7.0 (/Users/rozgo/VeoveoAI/nexus/crates/nexus_rbd_shaders3d)
+   Compiling wgpu-naga-bridge v30.0.2
+   Compiling wgpu-hal v30.0.2
+   Compiling nalgebra v0.35.0
+   Compiling wgpu-core-deps-apple v30.0.2
+   Compiling wgpu-core v30.0.2
+   Compiling parry3d v0.31.1
+   Compiling rapier3d v0.36.1
+   Compiling wgpu v30.0.2
+   Compiling khal v0.4.0 (https://github.com/dimforge/khal?tag=v0.4.0#57ad7b6b)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 13.88s
+     Running unittests ../../src_rbd_shaders/lib.rs (target/debug/build/nexus_rbd_shaders3d/291c9817879e4fd6/out/nexus_rbd_shaders3d-291c9817879e4fd6)
+
+running 1 test
+test utils::linalg::tests::axpy_mat_par_updates_each_lanes_columns_once ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 51 filtered out; finished in 0.00s
+

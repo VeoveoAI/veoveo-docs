@@ -370,6 +370,24 @@ A [cancelled four-world component](records/2026-11-24-cancellation-retains-the-f
 
 The [MicroDuck upstream reference](records/2026-11-26-microduck-pretrained-obstacle-course.md) verified both policies in NVIDIA’s evaluation environment. The [deployed worker capability check](records/2026-11-26-microduck-current-platform-admission.md) resolved a known installed task and returned `NameNotFound` for both MicroDuck tasks. Hosted Rhai launch, physics, Artifact review and Timeline navigation for this robot remain open.
 
+## O. Nexus/Bevy adapter
+
+Scope: optional `bevy_nexus3d` in the Nexus fork, pinned to **Bevy =0.20.1** with
+no older-version compatibility. Native and browser tests use Nexus's WebGpu RBD
+backend. The first browser serving target is local; no hosted Veoveo runtime is
+implied. Source investigation is [recorded](records/2026-12-02-nexus-fork-and-dimforge-bevy-precedents.md);
+it does not qualify a binary.
+
+| # | Check | Expect | Status |
+|---|---|---|---|
+| O1 | Resolve locked dependencies; compile native and WASM adapter/example. | Exact Bevy 0.20.1, shared wgpu version, shader toolchain and artifacts identified. | pass on ninth source: locked native/WASM checks and release builds, fmt and scoped strict Clippy. [Evidence](records/2026-12-02-nexus-bevy-qualification.md) |
+| O2 | Deterministic request/lifecycle tests. | Fixed tick budget, pause/single-step/reset, stale generation rejection, explicit unsupported operations and safe mapping/removal behavior. | pass: four adapter tests including reset publication, finite-probe deadline regression, lane-ownership/translation tests and affected-kernel GPU comparison. [Evidence](records/2026-12-02-nexus-bevy-qualification.md) |
+| O3 | Native GPU fixture: ground, 64 boxes, motorized hinge; 600 ticks at 1/60 s. | Actual shared device/queue, motion, contacts, motor response and tick-tagged observations; errors and overflow visible. | pass: both scenarios exit 0 at observed/drawn600 with decoded GPU captures; dense hinge samples establish >3 positive rotations. [Evidence](records/2026-12-02-nexus-bevy-qualification.md) |
+| O4 | Same source fixture in the owner's Chrome through the persistent relay. | Shader validation and actual GPU physics/rendering work; Play/Pause/Step/Reset use real UI input; selected observations correspond to known ticks. | pass: final ninth Chrome run completes both scenes at600, real controls and trusted scene selection; task tab closed. [Evidence](records/2026-12-02-nexus-bevy-qualification.md) |
+| O5 | Rendering/readback and lifecycle probes. | Physics precedes GPU pose conversion and draw; ordinary rendering avoids full-pose readback; supported insertion refreshes bindings and preserves current state; unsupported removal fails explicitly; reset invalidates stale work. | pass: native surviving poses and counters; browser exact replacement identity/fresh pose, unsupported-edit rejection and reset recovery. Late-reply timing boundaries documented. |
+| O6 | Instrumentation and finite reports. | Record source/build identities and bytes, CPU encode/submit, available GPU timestamps, cold compilation, readback bytes/latency and clear unavailable measurements. | pass: final source/artifact identities and native/browser timings recorded; reversed and below-resolution clocks explicitly distinguished. |
+| O7 | Final model-driven acceptance after O1–O6. | Explicit `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro`, recorded tool outcomes reviewed; no model substitution. | pass with limitations: exact model verified in export, 660.500 s, 70 audited tool calls, no blocking findings. [Trace](records/2026-12-02-nexus-bevy-qualification.md#final-model-acceptance) |
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in

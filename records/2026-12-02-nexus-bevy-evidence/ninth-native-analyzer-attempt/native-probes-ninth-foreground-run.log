@@ -1,0 +1,13 @@
+START 2026-12-02T22:16:11Z
+script_sha256=8d386d56992e131a38cd549514ac41c988af7d54c1e28757b133c767967ddd1c
+Traceback (most recent call last):
+  File "/tmp/nexus-bevy-qualification-2026-12-02/native-probes-ninth.py", line 128, in <module>
+    r=run_case(scenario);results.append(r)
+  File "/tmp/nexus-bevy-qualification-2026-12-02/native-probes-ninth.py", line 122, in run_case
+    if report and 'parse_error' not in report:result['analysis']=analyze(report)
+                                                                 ~~~~~~~^^^^^^^^
+  File "/tmp/nexus-bevy-qualification-2026-12-02/native-probes-ninth.py", line 52, in analyze
+    motor.append({'tick':o.get('tick'),'raw_z_angle_rad':raw,'unwrapped_z_angle_rad':unwrapped,'delta_rad':delta,'interval_speed_rad_s':None if delta is None else delta/((o['tick']-last_tick)/60),'arm_translation':body['translation'],'world_anchor':anchor,'anchor_drift_m':math.dist(anchor,[3.05,2.30,0.0]),'render_position_error_m':body.get('render_position_error_m'),'render_rotation_error':body.get('render_rotation_error'),'collision_pairs':o.get('collision_pairs'),'first_invalid_tick':o.get('first_invalid_tick')})
+                                                                                                                                                                   ~~~~~^^~~~~~~~~~~~~~~~~~~~~~~~~~
+ZeroDivisionError: division by zero
+END 2026-12-02T22:16:25Z exit=1

@@ -1,0 +1,111 @@
+{
+  "bytes": 17383,
+  "sha256": "7835560884be5c0055d2330b4cda44511025f11153952eb5f4a67993c8c4fb9c",
+  "nexus": "0.7.0",
+  "bevy": "0.20.1",
+  "phase": "complete",
+  "error": null,
+  "ticks": {
+    "submitted": 600,
+    "observed": 600,
+    "draw": 600
+  },
+  "shared_device": true,
+  "gpu": {
+    "adapter": "Apple M3 Max",
+    "wgpu_backend": "Metal",
+    "device_type": "IntegratedGpu",
+    "max_buffer_size": 4294967295,
+    "max_storage_binding_size": 4294967292,
+    "max_workgroup_storage_size": 32768,
+    "storage_buffers_per_shader_stage": 29,
+    "timestamp_query_supported": true,
+    "timestamp_query_unavailable_reason": null,
+    "same_device_handle": true,
+    "same_queue_handle": true
+  },
+  "observed_ticks": [
+    0,
+    1,
+    60,
+    120,
+    180,
+    240,
+    300,
+    360,
+    420,
+    480,
+    540,
+    600
+  ],
+  "tick0_bytes": 316,
+  "body1_y": {
+    "initial": 1.05,
+    "final": 0.3197242,
+    "down_m": 0.7302758
+  },
+  "body66_hinge": {
+    "q0": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "q300": [
+      -0.003453763,
+      0.027143816,
+      0.023631604,
+      0.9993462
+    ],
+    "q600": [
+      -0.003453991,
+      0.027143843,
+      0.023631487,
+      0.9993462
+    ],
+    "angle_rad": 0.07232544530551838,
+    "y0": 2.3,
+    "y300": 2.2362168,
+    "y600": 2.2362165
+  },
+  "tick600": {
+    "collision_pairs": 65,
+    "first_invalid_tick": null,
+    "render_errors": [
+      [
+        1,
+        0.0,
+        0.0
+      ],
+      [
+        64,
+        0.0,
+        0.0
+      ],
+      [
+        66,
+        5.333284e-07,
+        1.4901161e-08
+      ]
+    ]
+  },
+  "metrics": {
+    "pipeline_init_cpu_ms": 26824.472042,
+    "scene_init_cpu_ms": 1.602833,
+    "physics_encode_submit_cpu_ms": 1868.337934,
+    "audit_encode_submit_cpu_ms": 17.47565799999999,
+    "conversion_encode_submit_cpu_ms": 15.326199000000015,
+    "draw_encode_cpu_ms": 57.887707999999805,
+    "mapped_readback_bytes": 3792,
+    "gpu_physics_ms": 5.491456999999999,
+    "gpu_physics_tick": 600,
+    "gpu_conversion_ms": 0.008917,
+    "gpu_conversion_tick": 600,
+    "gpu_draw_ms": 0.0,
+    "gpu_draw_tick": 600,
+    "gpu_timestamp_readback_bytes": 6512,
+    "adapter_instances_allocations": 1,
+    "draw_calls": 1183
+  },
+  "bevy_log_warning": true
+}

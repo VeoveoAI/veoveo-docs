@@ -1,0 +1,17 @@
+Perform a final, read-only engineering acceptance review of the Bevy 0.20.1 Nexus adapter. This is a qualification review after the coordinator has confirmed deterministic checks, native GPU integration, and owner-Chrome integration gates passed. Do not modify source, start builds, open Chrome, or use any other model. Use actual local tool calls to verify evidence and source; a prose-only endorsement is insufficient. Do not send messages or access credentials.
+
+Repository: /Users/rozgo/VeoveoAI/nexus, branch bevy-0.20.1.
+Owning contract: crates/bevy_nexus3d/DESIGN.md.
+Qualification report: /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-qualification.md.
+Durable evidence directory: /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-evidence/.
+The report identifies final accepted artifacts and superseded failed attempts. Check the latest source snapshot and Git identity before treating a result as current. Independent historical shader regressions remain applicable only if those source bytes are unchanged. Earlier malformed harness summaries must be interpreted using their preserved raw logs and explicitly recovered analyses.
+
+Verify with tools:
+1. Exact Bevy =0.20.1 and dependency/device ownership boundaries. Nexus solver remains independent of Bevy; external consumers require documented Cargo patches.
+2. Tick scheduling, bounded request backlog, generation-safe reset and scene publication, stale observation and entity replacement handling. Read relevant controller/driver/source/tests instead of only trusting report text.
+3. Actual native and browser 600-tick reports, exit outcomes, same device/queue evidence, observed/drawn ticks, contact motion and densely sampled motor rotation. Distinguish submitted commands from observed data and presented-frame PNGs. Note actual average motor speed vs commanded speed without claiming exact tracking.
+4. Play/Pause/Step/Reset controls and reserved topology insertion/removal/replacement, state-preserving remaps, explicit unsupported jointed edits and reset recovery. Verify browser real mouse/keyboard events in the recorded script; label any API-assisted observations separately.
+5. GPU conversion/render composition and bounded selected-pose transfer evidence, overflow/coloring health, unavailable/reversed/below-resolution clock handling. No full-frame capture should be confused with physical pose readback.
+6. Independently hash at least the final source snapshot, one accepted native report/raw log, final browser report, and both final browser screenshots against the durable manifests; verify PNG signatures/dimensions/byte lengths. Inspect errors/warnings and explain the qualified boundaries.
+
+Return an engineering verdict: PASS, PASS WITH LIMITATIONS, or FAIL for this specific optional cuboid/shared-WebGPU adapter slice. List any concrete blocking findings with file/line or JSON evidence. Separate facts you verified with tools, source-derived conclusions, missing instrumentation, and excluded work. Report your exact configured model identifier, tools actually invoked and their outcomes. Do not claim you personally drove the browser or reran physics; those are recorded builder probes unless your trace shows otherwise. Do not broaden the goal to MPM, imported robots, hosted services, standard PBR, older Bevy compatibility, or throughput benchmarking.

@@ -1,0 +1,2464 @@
+START 2026-12-02T22:04:43Z
+script_sha256=ab75f19875ad0f43378c8ddbdf09ee3234997405714ee43b0af786811b643798
+{
+  "started": "2026-12-02T22:04:43.475Z",
+  "finished": "2026-12-02T22:05:00.894Z",
+  "exit_code": 1,
+  "error": "Error: jointed reset did not restore authored state\n    at file:///private/tmp/nexus-bevy-qualification-2026-12-02/browser-eighth-full-ui.mjs:171:75\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)",
+  "jointed600": {
+    "elapsed_ms": 10048,
+    "submitted": 600,
+    "phase": "complete",
+    "motor_samples": 44,
+    "body1_gravity": {
+      "tick0_y": 1.05,
+      "tick600_y": 0.3197242,
+      "drop_m": 0.7302758,
+      "final_observation": {
+        "id": 1,
+        "accepted": true,
+        "stage": "jointed-box-1-final",
+        "prevBytes": 5648,
+        "status": {
+          "phase": "complete",
+          "scenario": "jointed-stack",
+          "generation": 0,
+          "submitted_tick": 600,
+          "observed_tick": 600,
+          "last_draw_tick": 600,
+          "active_instances": 67,
+          "active_hinges": 1,
+          "added_bodies": 0,
+          "removed_bodies": 0,
+          "moved_body_slots": 0,
+          "error": null,
+          "notice": "",
+          "shared_device": true,
+          "gpu": {
+            "adapter": "",
+            "wgpu_backend": "BrowserWebGpu",
+            "device_type": "Other",
+            "max_buffer_size": 4294967292,
+            "max_storage_binding_size": 4294967292,
+            "max_workgroup_storage_size": 32768,
+            "storage_buffers_per_shader_stage": 10,
+            "timestamp_query_supported": true,
+            "timestamp_query_unavailable_reason": null,
+            "same_device_handle": true,
+            "same_queue_handle": true
+          },
+          "metrics": {
+            "pipeline_init_cpu_ms": 129.70000000000002,
+            "scene_init_cpu_ms": 4.800001,
+            "physics_encode_submit_cpu_ms": 1508.1000160000024,
+            "audit_encode_submit_cpu_ms": 7.799985999999996,
+            "conversion_encode_submit_cpu_ms": 3.8999960000000002,
+            "draw_encode_cpu_ms": 8.900005999999996,
+            "mapped_readback_bytes": 5772,
+            "gpu_physics_ms": 6.094847999999998,
+            "gpu_physics_tick": 600,
+            "gpu_conversion_ms": null,
+            "gpu_conversion_tick": 600,
+            "gpu_conversion_clock": {
+              "begin": "6105790249959424",
+              "end": "6105790249959424",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "gpu_draw_ms": 0.065536,
+            "gpu_draw_tick": 600,
+            "gpu_draw_clock": {
+              "begin": "6105790250221568",
+              "end": "6105790250287104",
+              "period_ns": 1,
+              "unavailable_reason": null
+            },
+            "gpu_timestamp_readback_bytes": 6512,
+            "adapter_instances_allocations": 1,
+            "draw_calls": 653
+          },
+          "observations": [
+            {
+              "generation": 0,
+              "tick": 0,
+              "bodies": [
+                {
+                  "id": 1,
+                  "entity_instance": "4294967152",
+                  "translation": [
+                    -3.4,
+                    1.05,
+                    -1.6
+                  ],
+                  "rotation_xyzw": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "render_translation": [
+                    -3.4,
+                    1.05,
+                    -1.6
+                  ],
+                  "render_rotation_xyzw": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "render_position_error_m": 0,
+                  "render_rotation_error": 0
+                },
+                {
+                  "id": 64,
+                  "entity_instance": "4294967089",
+                  "translation": [
+                    -0.97,
+                    3.1499999,
+                    0.83000004
+                  ],
+                  "rotation_xyzw": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "render_translation": [
+                    -0.97,
+                    3.1499999,
+                    0.83000004
+                  ],
+                  "render_rotation_xyzw": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "render_position_error_m": 0,
+                  "render_rotation_error": 0
+                },
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.85,
+                    2.3,
+                    0
+                  ],
+                  "rotation_xyzw": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "render_translation": [
+                    3.9599998,
+                    2.3799999,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    0,
+                    0.1097783,
+                    0,
+                    0.9939561
+                  ],
+                  "render_position_error_m": 0,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 0,
+              "peak_collision_pairs": 0,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 316,
+              "latency_ms": 1471.600001
+            },
+            {
+              "generation": 0,
+              "tick": 19,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.8442845,
+                    2.3954778,
+                    3.5997158e-12
+                  ],
+                  "rotation_xyzw": [
+                    -4.5321916e-11,
+                    -4.3880377e-12,
+                    0.059780367,
+                    0.99821156
+                  ],
+                  "render_translation": [
+                    3.9439504,
+                    2.488034,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.006562587,
+                    0.10958197,
+                    0.05941906,
+                    0.99217844
+                  ],
+                  "render_position_error_m": 3.3717478e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 0,
+              "peak_collision_pairs": 0,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 13.899999999999999
+            },
+            {
+              "generation": 0,
+              "tick": 37,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.805708,
+                    2.562512,
+                    6.426294e-10
+                  ],
+                  "rotation_xyzw": [
+                    2.3328717e-9,
+                    -1.8225515e-11,
+                    0.16638842,
+                    0.98606026
+                  ],
+                  "render_translation": [
+                    3.883366,
+                    2.6741774,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.018265836,
+                    0.10824802,
+                    0.16538279,
+                    0.9801006
+                  ],
+                  "render_position_error_m": 1.4901161e-8,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 35.5
+            },
+            {
+              "generation": 0,
+              "tick": 52,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.7316484,
+                    2.7187662,
+                    2.752718e-9
+                  ],
+                  "rotation_xyzw": [
+                    6.1795706e-9,
+                    -3.308143e-11,
+                    0.27197984,
+                    0.9623029
+                  ],
+                  "render_translation": [
+                    3.783498,
+                    2.8445106,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.029857479,
+                    0.10563998,
+                    0.270336,
+                    0.9564868
+                  ],
+                  "render_position_error_m": 0,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 30.900000000000002
+            },
+            {
+              "generation": 0,
+              "tick": 60,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.6704414,
+                    2.805039,
+                    2.4524816e-9
+                  ],
+                  "rotation_xyzw": [
+                    4.7122817e-9,
+                    2.8737228e-11,
+                    0.33500406,
+                    0.9422167
+                  ],
+                  "render_translation": [
+                    3.7052476,
+                    2.9365246,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.03677617,
+                    0.10343495,
+                    0.33297932,
+                    0.936522
+                  ],
+                  "render_position_error_m": 2.3841858e-7,
+                  "render_rotation_error": 3.7252903e-9
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 19
+            },
+            {
+              "generation": 0,
+              "tick": 70,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.5646248,
+                    2.9125178,
+                    -1.3277475e-9
+                  ],
+                  "rotation_xyzw": [
+                    -2.19966e-9,
+                    -7.1835086e-11,
+                    0.4223313,
+                    0.9064415
+                  ],
+                  "render_translation": [
+                    3.5741336,
+                    3.0481997,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.046362814,
+                    0.09950761,
+                    0.41977876,
+                    0.90096307
+                  ],
+                  "render_position_error_m": 2.3888379e-7,
+                  "render_rotation_error": 3.7252903e-9
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 30.4
+            },
+            {
+              "generation": 0,
+              "tick": 89,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.2311912,
+                    3.079234,
+                    -6.775459e-9
+                  ],
+                  "rotation_xyzw": [
+                    -6.7206183e-9,
+                    7.299193e-12,
+                    0.6218992,
+                    0.78309727
+                  ],
+                  "render_translation": [
+                    3.178183,
+                    3.2044942,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.06827104,
+                    0.085967086,
+                    0.61814046,
+                    0.7783643
+                  ],
+                  "render_position_error_m": 1.4901161e-8,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 18.9
+            },
+            {
+              "generation": 0,
+              "tick": 108,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    2.671431,
+                    3.0048225,
+                    -4.276682e-8
+                  ],
+                  "rotation_xyzw": [
+                    -3.1610014e-8,
+                    -5.68174e-10,
+                    0.8582477,
+                    0.5132357
+                  ],
+                  "render_translation": [
+                    2.5489042,
+                    3.0638745,
+                    0.15999995
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.094217,
+                    0.05634214,
+                    0.85306054,
+                    0.51013374
+                  ],
+                  "render_position_error_m": 1.4901161e-8,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 19.3
+            },
+            {
+              "generation": 0,
+              "tick": 120,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    2.3210614,
+                    2.6298475,
+                    9.903274e-9
+                  ],
+                  "rotation_xyzw": [
+                    6.3058474e-9,
+                    -1.5604348e-10,
+                    0.9775138,
+                    0.21087162
+                  ],
+                  "render_translation": [
+                    2.1878633,
+                    2.602311,
+                    0.16000001
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.107309796,
+                    0.023149127,
+                    0.9716058,
+                    0.20959713
+                  ],
+                  "render_position_error_m": 0,
+                  "render_rotation_error": 1.8626451e-9
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 31.2
+            },
+            {
+              "generation": 0,
+              "tick": 126,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    2.2504084,
+                    2.3289254,
+                    -2.6636217e-8
+                  ],
+                  "rotation_xyzw": [
+                    -1.6665384e-8,
+                    -3.9664255e-10,
+                    0.99983656,
+                    0.018078068
+                  ],
+                  "render_translation": [
+                    2.1375883,
+                    2.2529542,
+                    0.15999997
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.109760374,
+                    0.0019845793,
+                    0.99379367,
+                    0.017968806
+                  ],
+                  "render_position_error_m": 1.4901161e-8,
+                  "render_rotation_error": 2.3283064e-10
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 30.4
+            },
+            {
+              "generation": 0,
+              "tick": 145,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    2.8451586,
+                    1.5265499,
+                    1.5586098e-8
+                  ],
+                  "rotation_xyzw": [
+                    1.2943141e-8,
+                    -9.697355e-10,
+                    0.79246885,
+                    -0.60991234
+                  ],
+                  "render_translation": [
+                    2.894331,
+                    1.3997347,
+                    0.16000001
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.08699587,
+                    -0.06695514,
+                    0.78767926,
+                    -0.6062261
+                  ],
+                  "render_position_error_m": 1.4901161e-8,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 18.4
+            },
+            {
+              "generation": 0,
+              "tick": 164,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.6184049,
+                    1.7369859,
+                    -4.4290314e-9
+                  ],
+                  "rotation_xyzw": [
+                    -6.80614e-9,
+                    -1.5560153e-10,
+                    0.38048115,
+                    -0.92478865
+                  ],
+                  "render_translation": [
+                    3.7528546,
+                    1.7164131,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.04176858,
+                    -0.10152172,
+                    0.37818155,
+                    -0.9191993
+                  ],
+                  "render_position_error_m": 2.3888379e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 31.099999999999998
+            },
+            {
+              "generation": 0,
+              "tick": 180,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.8209198,
+                    2.0862098,
+                    -9.2817976e-10
+                  ],
+                  "rotation_xyzw": [
+                    -1.211852e-9,
+                    -4.2237328e-10,
+                    0.134848,
+                    -0.9908663
+                  ],
+                  "render_translation": [
+                    3.9482977,
+                    2.1339047,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.014803385,
+                    -0.108775616,
+                    0.134033,
+                    -0.9848776
+                  ],
+                  "render_position_error_m": 2.3841858e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 27.3
+            },
+            {
+              "generation": 0,
+              "tick": 183,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.8339083,
+                    2.1402898,
+                    -1.6702841e-9
+                  ],
+                  "rotation_xyzw": [
+                    -5.904387e-9,
+                    -4.495213e-10,
+                    0.100323334,
+                    -0.9949549
+                  ],
+                  "render_translation": [
+                    3.9576647,
+                    2.1967196,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.011013331,
+                    -0.10922445,
+                    0.09971699,
+                    -0.9889415
+                  ],
+                  "render_position_error_m": 1.4901161e-8,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 19.7
+            },
+            {
+              "generation": 0,
+              "tick": 197,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.8484032,
+                    2.3506265,
+                    -7.5778944e-10
+                  ],
+                  "rotation_xyzw": [
+                    8.4954827e-10,
+                    -4.490873e-10,
+                    -0.031657156,
+                    -0.9994988
+                  ],
+                  "render_translation": [
+                    3.95312,
+                    2.437427,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    0.0034752695,
+                    -0.10972328,
+                    -0.03146582,
+                    -0.9934579
+                  ],
+                  "render_position_error_m": 3.3717478e-7,
+                  "render_rotation_error": 2.3283064e-10
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 18.5
+            },
+            {
+              "generation": 0,
+              "tick": 212,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.8157105,
+                    2.5317237,
+                    -2.2108921e-9
+                  ],
+                  "rotation_xyzw": [
+                    6.741939e-9,
+                    -4.1317927e-10,
+                    -0.1464039,
+                    -0.98922485
+                  ],
+                  "render_translation": [
+                    3.8978229,
+                    2.640156,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    0.016071977,
+                    -0.10859542,
+                    -0.14551905,
+                    -0.9832461
+                  ],
+                  "render_position_error_m": 1.4901161e-8,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 30.599999
+            },
+            {
+              "generation": 0,
+              "tick": 230,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.7236388,
+                    2.7315338,
+                    -1.4143527e-10
+                  ],
+                  "rotation_xyzw": [
+                    -1.2217547e-9,
+                    -4.2256926e-10,
+                    -0.2810325,
+                    -0.9596982
+                  ],
+                  "render_translation": [
+                    3.7731102,
+                    2.8582325,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    0.03085127,
+                    -0.10535404,
+                    -0.27933398,
+                    -0.9538979
+                  ],
+                  "render_position_error_m": 2.3888379e-7,
+                  "render_rotation_error": 7.450581e-9
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 29.9
+            },
+            {
+              "generation": 0,
+              "tick": 240,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.6390357,
+                    2.8413415,
+                    5.7545235e-9
+                  ],
+                  "rotation_xyzw": [
+                    -1.1030994e-8,
+                    -4.3472453e-10,
+                    -0.3631208,
+                    -0.9317421
+                  ],
+                  "render_translation": [
+                    3.6658936,
+                    2.9746778,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    0.039862774,
+                    -0.102285065,
+                    -0.36092612,
+                    -0.9261107
+                  ],
+                  "render_position_error_m": 2.3888379e-7,
+                  "render_rotation_error": 8.3300025e-9
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 17.4
+            },
+            {
+              "generation": 0,
+              "tick": 249,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.533175,
+                    2.9376206,
+                    3.5034071e-9
+                  ],
+                  "rotation_xyzw": [
+                    -6.213112e-9,
+                    -5.891093e-10,
+                    -0.4449943,
+                    -0.8955334
+                  ],
+                  "render_translation": [
+                    3.5358493,
+                    3.0736089,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    0.04885071,
+                    -0.098310135,
+                    -0.4423048,
+                    -0.89012086
+                  ],
+                  "render_position_error_m": 2.3841858e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 27.5
+            },
+            {
+              "generation": 0,
+              "tick": 268,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.172185,
+                    3.0906394,
+                    -1.05564215e-8
+                  ],
+                  "rotation_xyzw": [
+                    9.669523e-9,
+                    -5.124169e-10,
+                    -0.6508739,
+                    -0.75918585
+                  ],
+                  "render_translation": [
+                    3.1099231,
+                    3.211567,
+                    0.15999998
+                  ],
+                  "render_rotation_xyzw": [
+                    0.07145184,
+                    -0.083342135,
+                    -0.64694005,
+                    -0.7545974
+                  ],
+                  "render_position_error_m": 2.3888379e-7,
+                  "render_rotation_error": 7.450581e-9
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 31.7
+            },
+            {
+              "generation": 0,
+              "tick": 287,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    2.590683,
+                    2.9550786,
+                    1.4915605e-8
+                  ],
+                  "rotation_xyzw": [
+                    -1.0352649e-8,
+                    3.381033e-10,
+                    -0.8871589,
+                    -0.4614641
+                  ],
+                  "render_translation": [
+                    2.462029,
+                    2.9992166,
+                    0.16000001
+                  ],
+                  "render_rotation_xyzw": [
+                    0.097390786,
+                    -0.050658744,
+                    -0.88179696,
+                    -0.45867506
+                  ],
+                  "render_position_error_m": 2.3841858e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 18.899999
+            },
+            {
+              "generation": 0,
+              "tick": 300,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    2.2669744,
+                    2.4644413,
+                    -1.2738526e-9
+                  ],
+                  "rotation_xyzw": [
+                    9.154141e-10,
+                    1.1590289e-9,
+                    -0.9946487,
+                    -0.103314586
+                  ],
+                  "render_translation": [
+                    2.1428807,
+                    2.4087567,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    0.109190844,
+                    -0.0113416985,
+                    -0.98863715,
+                    -0.10269016
+                  ],
+                  "render_position_error_m": 2.3888379e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 26.100001000000002
+            },
+            {
+              "generation": 0,
+              "tick": 302,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    2.252099,
+                    2.3594553,
+                    -2.5559387e-8
+                  ],
+                  "rotation_xyzw": [
+                    1.6041783e-8,
+                    1.3866922e-9,
+                    -0.9993086,
+                    -0.037179448
+                  ],
+                  "render_translation": [
+                    2.1364586,
+                    2.2878501,
+                    0.15999997
+                  ],
+                  "render_rotation_xyzw": [
+                    0.109702416,
+                    -0.004081495,
+                    -0.99326885,
+                    -0.03695474
+                  ],
+                  "render_position_error_m": 2.3888379e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 33.9
+            },
+            {
+              "generation": 0,
+              "tick": 320,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    2.7634091,
+                    1.5529668,
+                    3.300233e-8
+                  ],
+                  "rotation_xyzw": [
+                    -2.4762052e-8,
+                    -3.2303457e-10,
+                    -0.82407016,
+                    0.56648767
+                  ],
+                  "render_translation": [
+                    2.7987008,
+                    1.4216106,
+                    0.16000003
+                  ],
+                  "render_rotation_xyzw": [
+                    0.090464994,
+                    0.06218805,
+                    -0.81908953,
+                    0.56306386
+                  ],
+                  "render_position_error_m": 2.3841858e-7,
+                  "render_rotation_error": 7.450581e-9
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 13.799999999999999
+            },
+            {
+              "generation": 0,
+              "tick": 339,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.579749,
+                    1.700465,
+                    4.0023056e-9
+                  ],
+                  "rotation_xyzw": [
+                    -6.4758674e-9,
+                    1.6674237e-10,
+                    -0.4110066,
+                    0.91163236
+                  ],
+                  "render_translation": [
+                    3.7125351,
+                    1.6710057,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    0.0451196,
+                    0.10007745,
+                    -0.40852252,
+                    0.9061225
+                  ],
+                  "render_position_error_m": 1.1920929e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 19.699999
+            },
+            {
+              "generation": 0,
+              "tick": 358,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.827741,
+                    2.1125407,
+                    -6.726389e-11
+                  ],
+                  "rotation_xyzw": [
+                    3.0090508e-10,
+                    5.964367e-12,
+                    -0.117984,
+                    0.9930155
+                  ],
+                  "render_translation": [
+                    3.953424,
+                    2.1645381,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    0.012952083,
+                    0.10901155,
+                    -0.11727091,
+                    0.9870138
+                  ],
+                  "render_position_error_m": 2.3888379e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 30.600001000000002
+            },
+            {
+              "generation": 0,
+              "tick": 360,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.8354015,
+                    2.1478043,
+                    6.056932e-10
+                  ],
+                  "rotation_xyzw": [
+                    -3.60881e-9,
+                    -2.2137618e-11,
+                    -0.09555818,
+                    0.99542385
+                  ],
+                  "render_translation": [
+                    3.958612,
+                    2.2054164,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    0.010490211,
+                    0.10927594,
+                    -0.094980635,
+                    0.9894076
+                  ],
+                  "render_position_error_m": 2.3841858e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 26.800001
+            },
+            {
+              "generation": 0,
+              "tick": 377,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.8443832,
+                    2.394685,
+                    3.775053e-11
+                  ],
+                  "rotation_xyzw": [
+                    -6.122601e-10,
+                    -6.1201794e-11,
+                    0.05928194,
+                    0.9982413
+                  ],
+                  "render_translation": [
+                    3.9441416,
+                    2.4871418,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.006507871,
+                    0.10958523,
+                    0.058923647,
+                    0.992208
+                  ],
+                  "render_position_error_m": 1.4901161e-8,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 30.599999999999998
+            },
+            {
+              "generation": 0,
+              "tick": 396,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.7853882,
+                    2.6149814,
+                    1.6625056e-9
+                  ],
+                  "rotation_xyzw": [
+                    5.174348e-9,
+                    -1.6011541e-11,
+                    0.20096181,
+                    0.9795991
+                  ],
+                  "render_translation": [
+                    3.8550053,
+                    2.7318294,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.022061242,
+                    0.10753872,
+                    0.19974722,
+                    0.9736785
+                  ],
+                  "render_position_error_m": 2.3888379e-7,
+                  "render_rotation_error": 1.8626451e-9
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 18.700000000000003
+            },
+            {
+              "generation": 0,
+              "tick": 415,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.6543179,
+                    2.8242261,
+                    1.0067016e-9
+                  ],
+                  "rotation_xyzw": [
+                    1.5342545e-9,
+                    -1.11413816e-10,
+                    0.34972164,
+                    0.9368537
+                  ],
+                  "render_translation": [
+                    3.6849885,
+                    2.9567375,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.038391847,
+                    0.102846205,
+                    0.34760794,
+                    0.93119144
+                  ],
+                  "render_position_error_m": 3.375039e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 18.4
+            },
+            {
+              "generation": 0,
+              "tick": 420,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.6024628,
+                    2.878619,
+                    4.848345e-9
+                  ],
+                  "rotation_xyzw": [
+                    7.4770785e-9,
+                    -1.02976655e-10,
+                    0.39333808,
+                    0.9193939
+                  ],
+                  "render_translation": [
+                    3.620564,
+                    3.0134237,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.043179978,
+                    0.1009295,
+                    0.39096078,
+                    0.91383713
+                  ],
+                  "render_position_error_m": 2.3841858e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 18.100001000000002
+            },
+            {
+              "generation": 0,
+              "tick": 430,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.4677439,
+                    2.982284,
+                    -2.4338422e-9
+                  ],
+                  "rotation_xyzw": [
+                    -3.2237613e-9,
+                    -4.6789694e-11,
+                    0.4887889,
+                    0.87240213
+                  ],
+                  "render_translation": [
+                    3.4569552,
+                    3.11787,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.05365842,
+                    0.09577082,
+                    0.48583472,
+                    0.8671294
+                  ],
+                  "render_position_error_m": 3.3717478e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 29.699999000000002
+            },
+            {
+              "generation": 0,
+              "tick": 449,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.0538182,
+                    3.1000218,
+                    3.117454e-8
+                  ],
+                  "rotation_xyzw": [
+                    2.8173254e-8,
+                    5.014238e-10,
+                    0.7054174,
+                    0.7087921
+                  ],
+                  "render_translation": [
+                    2.9743443,
+                    3.2104023,
+                    0.16000003
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.077439494,
+                    0.07780999,
+                    0.70115393,
+                    0.7045082
+                  ],
+                  "render_position_error_m": 2.3888379e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 18
+            },
+            {
+              "generation": 0,
+              "tick": 463,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    2.6093287,
+                    2.9677622,
+                    3.2806245e-8
+                  ],
+                  "rotation_xyzw": [
+                    2.3580553e-8,
+                    2.65309e-10,
+                    0.8805673,
+                    0.47392115
+                  ],
+                  "render_translation": [
+                    2.4819698,
+                    3.0155087,
+                    0.16000003
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.096667156,
+                    0.052026257,
+                    0.8752452,
+                    0.47105682
+                  ],
+                  "render_position_error_m": 0,
+                  "render_rotation_error": 7.450581e-9
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 19.7
+            },
+            {
+              "generation": 0,
+              "tick": 480,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    2.2500951,
+                    2.2815742,
+                    -1.789785e-8
+                  ],
+                  "rotation_xyzw": [
+                    -1.1182092e-8,
+                    -1.8690992e-10,
+                    0.99993366,
+                    -0.011515723
+                  ],
+                  "render_translation": [
+                    2.1419668,
+                    2.199062,
+                    0.15999998
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.10977103,
+                    -0.0012641767,
+                    0.99389017,
+                    -0.011446123
+                  ],
+                  "render_position_error_m": 1.4901161e-8,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 27.599999999999998
+            },
+            {
+              "generation": 0,
+              "tick": 482,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    2.260314,
+                    2.1711898,
+                    9.330961e-9
+                  ],
+                  "rotation_xyzw": [
+                    5.860527e-9,
+                    -1.3088368e-10,
+                    0.99673367,
+                    -0.080758505
+                  ],
+                  "render_translation": [
+                    2.1646278,
+                    2.0745244,
+                    0.16000001
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.10941972,
+                    -0.0088655315,
+                    0.9907095,
+                    -0.08027041
+                  ],
+                  "render_position_error_m": 2.3841858e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 32.599999999999994
+            },
+            {
+              "generation": 0,
+              "tick": 501,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    2.9951437,
+                    1.5017775,
+                    1.6046567e-8
+                  ],
+                  "rotation_xyzw": [
+                    1.2413099e-8,
+                    1.1747209e-9,
+                    0.7309447,
+                    -0.6824367
+                  ],
+                  "render_translation": [
+                    3.0674138,
+                    1.3865515,
+                    0.16000001
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.08024185,
+                    -0.07491674,
+                    0.7265269,
+                    -0.6783121
+                  ],
+                  "render_position_error_m": 0,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 30.799999000000003
+            },
+            {
+              "generation": 0,
+              "tick": 516,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.590916,
+                    1.7105217,
+                    3.3847476e-9
+                  ],
+                  "rotation_xyzw": [
+                    2.9876153e-9,
+                    9.1900815e-10,
+                    0.40242663,
+                    -0.91545224
+                  ],
+                  "render_translation": [
+                    3.724232,
+                    1.6835617,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.044177707,
+                    -0.10049679,
+                    0.3999944,
+                    -0.9099193
+                  ],
+                  "render_position_error_m": 0,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 18.9
+            },
+            {
+              "generation": 0,
+              "tick": 535,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.8295786,
+                    2.1203382,
+                    1.1618955e-9
+                  ],
+                  "rotation_xyzw": [
+                    -3.447132e-9,
+                    1.1347492e-9,
+                    0.11301063,
+                    -0.99359375
+                  ],
+                  "render_translation": [
+                    3.9547346,
+                    2.1735916,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.012406118,
+                    -0.10907503,
+                    0.112327605,
+                    -0.9875886
+                  ],
+                  "render_position_error_m": 2.3841858e-7,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 18.2
+            },
+            {
+              "generation": 0,
+              "tick": 540,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.8443093,
+                    2.2046657,
+                    1.9557367e-9
+                  ],
+                  "rotation_xyzw": [
+                    1.9314275e-9,
+                    1.1071655e-9,
+                    0.059689615,
+                    -0.998217
+                  ],
+                  "render_translation": [
+                    3.9630587,
+                    2.2709873,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.0065526227,
+                    -0.109582566,
+                    0.059328858,
+                    -0.99218386
+                  ],
+                  "render_position_error_m": 0,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 18.800001
+            },
+            {
+              "generation": 0,
+              "tick": 554,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.843717,
+                    2.4001136,
+                    1.6370838e-9
+                  ],
+                  "rotation_xyzw": [
+                    1.5487386e-9,
+                    1.1177373e-9,
+                    -0.06269384,
+                    -0.9980328
+                  ],
+                  "render_translation": [
+                    3.942841,
+                    2.4932501,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    0.006882425,
+                    -0.109562345,
+                    -0.062314928,
+                    -0.99200076
+                  ],
+                  "render_position_error_m": 0,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 31.6
+            },
+            {
+              "generation": 0,
+              "tick": 569,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.8011472,
+                    2.5752938,
+                    2.7065763e-9
+                  ],
+                  "rotation_xyzw": [
+                    -3.3135295e-9,
+                    1.1360666e-9,
+                    -0.17474613,
+                    -0.9846135
+                  ],
+                  "render_translation": [
+                    3.8769,
+                    2.6882603,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    0.01918333,
+                    -0.10808919,
+                    -0.17368998,
+                    -0.97866255
+                  ],
+                  "render_position_error_m": 2.3888379e-7,
+                  "render_rotation_error": 1.8626451e-9
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 20.7
+            },
+            {
+              "generation": 0,
+              "tick": 588,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.6861532,
+                    2.7850988,
+                    2.3158457e-9
+                  ],
+                  "rotation_xyzw": [
+                    -1.2474597e-9,
+                    1.1361779e-9,
+                    -0.3200123,
+                    -0.9474134
+                  ],
+                  "render_translation": [
+                    3.7251139,
+                    2.9154139,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    0.035130404,
+                    -0.104005426,
+                    -0.3180782,
+                    -0.9416873
+                  ],
+                  "render_position_error_m": 3.3717478e-7,
+                  "render_rotation_error": 8.3300025e-9
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 18.8
+            },
+            {
+              "generation": 0,
+              "tick": 600,
+              "bodies": [
+                {
+                  "id": 66,
+                  "entity_instance": "4294967087",
+                  "translation": [
+                    3.5612848,
+                    2.9153087,
+                    -5.1161217e-9
+                  ],
+                  "rotation_xyzw": [
+                    9.524818e-9,
+                    9.462551e-10,
+                    -0.4247955,
+                    -0.9052893
+                  ],
+                  "render_translation": [
+                    3.5700552,
+                    3.0510402,
+                    0.16
+                  ],
+                  "render_rotation_xyzw": [
+                    0.046633337,
+                    -0.09938112,
+                    -0.42222807,
+                    -0.8998178
+                  ],
+                  "render_position_error_m": 3.3717478e-7,
+                  "render_rotation_error": 3.7252903e-9
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 19
+            },
+            {
+              "generation": 0,
+              "tick": 600,
+              "bodies": [
+                {
+                  "id": 1,
+                  "entity_instance": "4294967152",
+                  "translation": [
+                    -3.4017937,
+                    0.3197242,
+                    -1.6001818
+                  ],
+                  "rotation_xyzw": [
+                    -0.0000025152694,
+                    0.0024382463,
+                    0.000001373682,
+                    0.999997
+                  ],
+                  "render_translation": [
+                    -3.4017937,
+                    0.3197242,
+                    -1.6001818
+                  ],
+                  "render_rotation_xyzw": [
+                    -0.0000025152694,
+                    0.0024382463,
+                    0.000001373682,
+                    0.999997
+                  ],
+                  "render_position_error_m": 0,
+                  "render_rotation_error": 0
+                }
+              ],
+              "missing_body_ids": [],
+              "discarded_body_ids": [],
+              "collision_pairs": 64,
+              "peak_collision_pairs": 64,
+              "pair_capacity": 2212,
+              "first_invalid_tick": null,
+              "invalid_reason": null,
+              "bytes": 124,
+              "latency_ms": 22.300000999999998
+            }
+          ]
+        },
+        "timed_out": false
+      }
+    }
+  },
+  "pause": {
+    "click": {
+      "selector": "button[data-command=\"pause\"]",
+      "x": 283.5,
+      "y": 815.22265625
+    },
+    "tick_before_wait": 63,
+    "observed_before_wait": 63,
+    "status_after_1500ms": {
+      "phase": "paused",
+      "scenario": "jointed-stack",
+      "generation": 1,
+      "submitted_tick": 63,
+      "observed_tick": 63,
+      "last_draw_tick": 63,
+      "active_instances": 67,
+      "active_hinges": 1,
+      "added_bodies": 0,
+      "removed_bodies": 0,
+      "moved_body_slots": 0,
+      "error": null,
+      "notice": "",
+      "shared_device": true,
+      "gpu": {
+        "adapter": "",
+        "wgpu_backend": "BrowserWebGpu",
+        "device_type": "Other",
+        "max_buffer_size": 4294967292,
+        "max_storage_binding_size": 4294967292,
+        "max_workgroup_storage_size": 32768,
+        "storage_buffers_per_shader_stage": 10,
+        "timestamp_query_supported": true,
+        "timestamp_query_unavailable_reason": null,
+        "same_device_handle": true,
+        "same_queue_handle": true
+      },
+      "metrics": {
+        "pipeline_init_cpu_ms": 129.70000000000002,
+        "scene_init_cpu_ms": 0.899999,
+        "physics_encode_submit_cpu_ms": 162.29999899999996,
+        "audit_encode_submit_cpu_ms": 0.5,
+        "conversion_encode_submit_cpu_ms": 0.4,
+        "draw_encode_cpu_ms": 4.100004000000001,
+        "mapped_readback_bytes": 948,
+        "gpu_physics_ms": 10.092543999999998,
+        "gpu_physics_tick": 60,
+        "gpu_conversion_ms": null,
+        "gpu_conversion_tick": 60,
+        "gpu_conversion_clock": {
+          "begin": "6105791684345856",
+          "end": "6105791684345856",
+          "period_ns": 1,
+          "unavailable_reason": "below exposed timer resolution"
+        },
+        "gpu_draw_ms": 0.131072,
+        "gpu_draw_tick": 60,
+        "gpu_draw_clock": {
+          "begin": "6105791684804608",
+          "end": "6105791684935680",
+          "period_ns": 1,
+          "unavailable_reason": null
+        },
+        "gpu_timestamp_readback_bytes": 1184,
+        "adapter_instances_allocations": 1,
+        "draw_calls": 166
+      },
+      "observations": [
+        {
+          "generation": 1,
+          "tick": 0,
+          "bodies": [
+            {
+              "id": 1,
+              "entity_instance": "4294967083",
+              "translation": [
+                -3.4,
+                1.05,
+                -1.6
+              ],
+              "rotation_xyzw": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "render_translation": [
+                -3.4,
+                1.05,
+                -1.6
+              ],
+              "render_rotation_xyzw": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "render_position_error_m": 0,
+              "render_rotation_error": 0
+            },
+            {
+              "id": 64,
+              "entity_instance": "4294967020",
+              "translation": [
+                -0.97,
+                3.1499999,
+                0.83000004
+              ],
+              "rotation_xyzw": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "render_translation": [
+                -0.97,
+                3.1499999,
+                0.83000004
+              ],
+              "render_rotation_xyzw": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "render_position_error_m": 0,
+              "render_rotation_error": 0
+            },
+            {
+              "id": 66,
+              "entity_instance": "4294967018",
+              "translation": [
+                3.85,
+                2.3,
+                0
+              ],
+              "rotation_xyzw": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "render_translation": [
+                3.9599998,
+                2.3799999,
+                0.16
+              ],
+              "render_rotation_xyzw": [
+                0,
+                0.1097783,
+                0,
+                0.9939561
+              ],
+              "render_position_error_m": 0,
+              "render_rotation_error": 0
+            }
+          ],
+          "missing_body_ids": [],
+          "discarded_body_ids": [],
+          "collision_pairs": 0,
+          "peak_collision_pairs": 0,
+          "pair_capacity": 2212,
+          "first_invalid_tick": null,
+          "invalid_reason": null,
+          "bytes": 316,
+          "latency_ms": 5.6
+        },
+        {
+          "generation": 1,
+          "tick": 60,
+          "bodies": [
+            {
+              "id": 1,
+              "entity_instance": "4294967083",
+              "translation": [
+                -3.4017835,
+                0.31973675,
+                -1.6001823
+              ],
+              "rotation_xyzw": [
+                -0.0000026538162,
+                0.0024375976,
+                -0.00006060442,
+                0.999997
+              ],
+              "render_translation": [
+                -3.4017835,
+                0.31973675,
+                -1.6001823
+              ],
+              "render_rotation_xyzw": [
+                -0.0000026538162,
+                0.0024375976,
+                -0.00006060442,
+                0.999997
+              ],
+              "render_position_error_m": 0,
+              "render_rotation_error": 0
+            },
+            {
+              "id": 64,
+              "entity_instance": "4294967020",
+              "translation": [
+                -0.97391427,
+                2.236548,
+                0.82337576
+              ],
+              "rotation_xyzw": [
+                -0.000084728796,
+                -0.002576929,
+                0.00002284645,
+                0.99999666
+              ],
+              "render_translation": [
+                -0.97391427,
+                2.236548,
+                0.82337576
+              ],
+              "render_rotation_xyzw": [
+                -0.000084728796,
+                -0.002576929,
+                0.00002284645,
+                0.99999666
+              ],
+              "render_position_error_m": 0,
+              "render_rotation_error": 0
+            },
+            {
+              "id": 66,
+              "entity_instance": "4294967018",
+              "translation": [
+                3.6704414,
+                2.805039,
+                2.4524816e-9
+              ],
+              "rotation_xyzw": [
+                4.7122817e-9,
+                2.8737228e-11,
+                0.33500406,
+                0.9422167
+              ],
+              "render_translation": [
+                3.7052476,
+                2.9365246,
+                0.16
+              ],
+              "render_rotation_xyzw": [
+                -0.03677617,
+                0.10343495,
+                0.33297932,
+                0.936522
+              ],
+              "render_position_error_m": 2.3841858e-7,
+              "render_rotation_error": 3.7252903e-9
+            }
+          ],
+          "missing_body_ids": [],
+          "discarded_body_ids": [],
+          "collision_pairs": 64,
+          "peak_collision_pairs": 64,
+          "pair_capacity": 2212,
+          "first_invalid_tick": null,
+          "invalid_reason": null,
+          "bytes": 316,
+          "latency_ms": 19
+        },
+        {
+          "generation": 1,
+          "tick": 63,
+          "bodies": [
+            {
+              "id": 1,
+              "entity_instance": "4294967083",
+              "translation": [
+                -3.401774,
+                0.3197337,
+                -1.6001794
+              ],
+              "rotation_xyzw": [
+                0.0000014447485,
+                0.002437309,
+                -0.000032290656,
+                0.999997
+              ],
+              "render_translation": [
+                -3.401774,
+                0.3197337,
+                -1.6001794
+              ],
+              "render_rotation_xyzw": [
+                0.0000014447485,
+                0.002437309,
+                -0.000032290656,
+                0.999997
+              ],
+              "render_position_error_m": 0,
+              "render_rotation_error": 0
+            },
+            {
+              "id": 64,
+              "entity_instance": "4294967020",
+              "translation": [
+                -0.9736976,
+                2.2365267,
+                0.82347745
+              ],
+              "rotation_xyzw": [
+                -0.000060489885,
+                -0.0025772322,
+                -0.000045912526,
+                0.99999666
+              ],
+              "render_translation": [
+                -0.9736976,
+                2.2365267,
+                0.82347745
+              ],
+              "render_rotation_xyzw": [
+                -0.000060489885,
+                -0.0025772322,
+                -0.000045912526,
+                0.99999666
+              ],
+              "render_position_error_m": 0,
+              "render_rotation_error": 0
+            },
+            {
+              "id": 66,
+              "entity_instance": "4294967018",
+              "translation": [
+                3.642516,
+                2.83753,
+                -1.0469071e-9
+              ],
+              "rotation_xyzw": [
+                -1.8038187e-9,
+                -8.2383475e-12,
+                0.36011314,
+                0.93290865
+              ],
+              "render_translation": [
+                3.6702335,
+                2.9706903,
+                0.16
+              ],
+              "render_rotation_xyzw": [
+                -0.03953261,
+                0.102413125,
+                0.35793665,
+                0.92727023
+              ],
+              "render_position_error_m": 2.3841858e-7,
+              "render_rotation_error": 0
+            }
+          ],
+          "missing_body_ids": [],
+          "discarded_body_ids": [],
+          "collision_pairs": 64,
+          "peak_collision_pairs": 64,
+          "pair_capacity": 2212,
+          "first_invalid_tick": null,
+          "invalid_reason": null,
+          "bytes": 316,
+          "latency_ms": 6.5
+        }
+      ]
+    },
+    "unchanged_tick": true,
+    "unchanged_observed": true
+  },
+  "step": 1,
+  "stale": {
+    "new_generation": 2,
+    "old_generation_observations": 0
+  },
+  "jointed_rejection": {
+    "via": "keyboard-d",
+    "error": "the jointed scene rejects live insertion and removal; restore the scene and reset",
+    "physical_tick_unchanged": true
+  },
+  "recovery": {
+    "generation": 2,
+    "phase": "error",
+    "instances": 67
+  },
+  "reserved": {}
+}
+END 2026-12-02T22:05:02Z exit=1

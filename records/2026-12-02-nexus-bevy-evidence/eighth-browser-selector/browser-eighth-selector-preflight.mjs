@@ -1,0 +1,43 @@
+import { connect } from '/Users/rozgo/VeoveoAI/tools/devtools-relay/client.mjs';
+import { writeFileSync } from 'node:fs';
+const root='/tmp/nexus-bevy-qualification-2026-12-02',url='http://127.0.0.1:8789/';
+const c=await connect();let targetId=null,sessionId=null;const result={url,source:'immutable eighth staged site',started:new Date().toISOString(),path:[]};
+const bounded=(p,ms)=>new Promise((resolve,reject)=>{const timer=setTimeout(()=>reject(new Error(`timeout ${ms}ms`)),ms);p.then(v=>{clearTimeout(timer);resolve(v)},e=>{clearTimeout(timer);reject(e)});});
+try {
+ const t=await bounded(c.send('Target.createTarget',{url,newWindow:true}),15000);targetId=t.targetId;result.targetId=targetId;
+ const a=await bounded(c.send('Target.attachToTarget',{targetId,flatten:true}),15000);sessionId=a.sessionId;
+ const send=(m,p={},ms=15000)=>bounded(c.send(m,p,sessionId),ms);
+ await send('Page.enable');await send('Runtime.enable');
+ const ev=async expression=>{const r=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true},10000);if(r.exceptionDetails)throw new Error(JSON.stringify(r.exceptionDetails));return r.result?.value;};
+ const read=()=>ev(`(()=>({readyState:document.readyState,domPhase:document.querySelector('#phase')?.textContent,domNotice:document.querySelector('#notice')?.textContent,selectedIndex:document.querySelector('#scenario')?.selectedIndex,scenarioValue:document.querySelector('#scenario')?.value,options:[...document.querySelector('#scenario')?.options||[]].map(x=>({value:x.value,text:x.text})),disabled:document.querySelector('#scenario')?.disabled,activeElementId:document.activeElement?.id||'',status:window.nexusReference?.status?.()??null,events:window.__scenarioEvents||[]}))()`);
+ const wait=async pred=>{const start=Date.now(),trace=[];let s=null;while(Date.now()-start<120000){try{s=await read()}catch(e){const m=String(e);trace.push({ms:Date.now()-start,transient_status_error:m.includes('__wbindgen_free'),error:m.slice(0,300)});if(!m.includes('__wbindgen_free'))throw e;s=null;}if(s){trace.push({ms:Date.now()-start,domPhase:s.domPhase,scenario:s.status?.scenario,phase:s.status?.phase,generation:s.status?.generation});if(pred(s))return {s,elapsed_ms:Date.now()-start,trace};if(s.domPhase==='Error'||s.status?.phase==='error')throw new Error('page entered error: '+JSON.stringify({dom:s.domNotice,status:s.status?.error}));}await new Promise(r=>setTimeout(r,150));}throw new Error('bounded wait timeout '+JSON.stringify(trace.at(-1)));};
+ const ready=await wait(s=>s.status?.phase==='paused'&&s.status?.scenario==='jointed-stack');result.startup={elapsed_ms:ready.elapsed_ms,state:{domPhase:ready.s.domPhase,scenario:ready.s.status.scenario,phase:ready.s.status.phase,generation:ready.s.status.generation,selectedIndex:ready.s.selectedIndex,scenarioValue:ready.s.scenarioValue,disabled:ready.s.disabled,activeElementId:ready.s.activeElementId},trace:ready.trace};
+ await ev(`window.__scenarioEvents=[];const el=document.querySelector('#scenario');for(const type of ['input','change'])el.addEventListener(type,e=>window.__scenarioEvents.push({type,value:e.target.value,isTrusted:e.isTrusted,selectedIndex:e.target.selectedIndex,at:performance.now()}));true`);
+ const box=await send('DOM.getDocument');const n=await send('DOM.querySelector',{nodeId:box.root.nodeId,selector:'button[data-command="reset"]'});const bm=await send('DOM.getBoxModel',{nodeId:n.nodeId});const p=bm.model.content;const x=(p[0]+p[2]+p[4]+p[6])/4,y=(p[1]+p[3]+p[5]+p[7])/4;
+ for(const [type,extra] of [['mouseMoved',{}],['mousePressed',{button:'left',clickCount:1}],['mouseReleased',{button:'left',clickCount:1}]])await send('Input.dispatchMouseEvent',{type,x,y,...extra});
+ result.path.push({action:'real mouse click reset',selector:'button[data-command="reset"]',x,y});
+ const reset=await wait(s=>s.status?.phase==='paused'&&s.status?.scenario==='jointed-stack'&&s.status?.generation>ready.s.status.generation&&s.status?.submitted_tick===0);result.reset={elapsed_ms:reset.elapsed_ms,generation:reset.s.status.generation,scenario:reset.s.status.scenario,phase:reset.s.status.phase};
+ const key=async(k,code,vk,text)=>{await send('Input.dispatchKeyEvent',{type:'keyDown',key:k,code,windowsVirtualKeyCode:vk,nativeVirtualKeyCode:vk,text,unmodifiedText:text});await send('Input.dispatchKeyEvent',{type:'keyUp',key:k,code,windowsVirtualKeyCode:vk,nativeVirtualKeyCode:vk});};
+ await key('Tab','Tab',9);let tabState=await read();result.tabFocus={activeElementId:tabState.activeElementId,selectedIndex:tabState.selectedIndex,value:tabState.scenarioValue,events:tabState.events};result.path.push({action:'Tab from Reset',focused:tabState.activeElementId});
+ if(tabState.activeElementId==='scenario'){
+  await key('r','KeyR',82,'r');await new Promise(r=>setTimeout(r,500));const typeAhead=await read();result.typeAhead={activeElementId:typeAhead.activeElementId,selectedIndex:typeAhead.selectedIndex,value:typeAhead.scenarioValue,statusScenario:typeAhead.status?.scenario,events:typeAhead.events};result.path.push({action:'type Reserved prefix in focused collapsed select',statusScenario:typeAhead.status?.scenario,value:typeAhead.scenarioValue});
+  if(typeAhead.scenarioValue!=='reserved-slots'){
+   await key('ArrowDown','ArrowDown',40);await key('Tab','Tab',9);await new Promise(r=>setTimeout(r,500));const arrow=await read();result.arrowDown={activeElementId:arrow.activeElementId,selectedIndex:arrow.selectedIndex,value:arrow.scenarioValue,statusScenario:arrow.status?.scenario,events:arrow.events};result.path.push({action:'ArrowDown then Tab on collapsed focused select',statusScenario:arrow.status?.scenario,value:arrow.scenarioValue});
+  }
+ }
+ let final=await wait(s=>s.status?.phase==='paused'&&s.status?.scenario==='reserved-slots');result.selectedViaNativeControl={elapsed_ms:final.elapsed_ms,scenario:final.s.status.scenario,phase:final.s.status.phase,generation:final.s.status.generation,selectedIndex:final.s.selectedIndex,events:final.s.events,path:result.path};
+}catch(e){result.error=String(e?.stack||e);result.exit_code=1;}
+if(!result.error&&result.selectedViaNativeControl){result.exit_code=0;}else if(!result.error){
+ // The native select path did not change the scenario; use the reference application's documented keyboard control.
+ try{
+  const box=await send('DOM.getDocument');const n=await send('DOM.querySelector',{nodeId:box.root.nodeId,selector:'#nexus-canvas'});const bm=await send('DOM.getBoxModel',{nodeId:n.nodeId});const p=bm.model.content;const x=(p[0]+p[2]+p[4]+p[6])/4,y=(p[1]+p[3]+p[5]+p[7])/4;
+  for(const [type,extra] of [['mouseMoved',{}],['mousePressed',{button:'left',clickCount:1}],['mouseReleased',{button:'left',clickCount:1}]])await send('Input.dispatchMouseEvent',{type,x,y,...extra});
+  await send('Input.dispatchKeyEvent',{type:'keyDown',key:'2',code:'Digit2',windowsVirtualKeyCode:50,nativeVirtualKeyCode:50,text:'2',unmodifiedText:'2'});await send('Input.dispatchKeyEvent',{type:'keyUp',key:'2',code:'Digit2',windowsVirtualKeyCode:50,nativeVirtualKeyCode:50});
+  result.path.push({action:'click canvas then Digit2 app shortcut',x,y});
+  const selected=await wait(s=>s.status?.scenario==='reserved-slots'&&s.status?.phase==='paused');result.shortcutSelection={elapsed_ms:selected.elapsed_ms,scenario:selected.s.status.scenario,phase:selected.s.status.phase,generation:selected.s.status.generation,events:selected.s.events,selectedIndex:selected.s.selectedIndex};result.exit_code=0;
+ }catch(e){result.shortcutError=String(e?.stack||e);result.exit_code=1;}
+}
+result.finished=new Date().toISOString();
+try{const e=await send('Target.detachFromTarget',{sessionId},1500);result.detached=true;}catch(e){result.detachError=String(e)}
+if(targetId){try{await bounded(c.send('Target.closeTarget',{targetId}),1500)}catch(e){result.closeError=String(e)}await new Promise(r=>setTimeout(r,500));try{const t=await bounded(c.send('Target.getTargets'),1500);result.task_target_remains=t.targetInfos.some(x=>x.targetId===targetId)}catch(e){result.targetCheckError=String(e)}}
+writeFileSync(`${root}/browser-eighth-selector-preflight.json`,JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({started:result.started,finished:result.finished,exit_code:result.exit_code,error:result.error||result.shortcutError||null,startup:result.startup,tabFocus:result.tabFocus,typeAhead:result.typeAhead,arrowDown:result.arrowDown,selectedViaNativeControl:result.selectedViaNativeControl,shortcutSelection:result.shortcutSelection,path:result.path,task_target_remains:result.task_target_remains},null,2));c.close();setTimeout(()=>process.exit(result.exit_code),25);

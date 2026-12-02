@@ -2752,6 +2752,35 @@ Not in this section: requiring every server of a stored chain to still be regist
 made in a Task of its own; refusing a Task call up front when its child would exceed eight servers, which the Hub
 cannot tell from a tool's listing today (the child's exchange is refused instead).
 
+## 25. Nexus GPU physics in Bevy 0.20.1
+
+Goal completed 2026-12-02. Added the optional `bevy_nexus3d` adapter to the
+[Nexus fork](https://github.com/VeoveoAI/nexus), using **exactly Bevy 0.20.1** and
+no older-version compatibility. The [adapter design](https://github.com/VeoveoAI/nexus/blob/bevy-0.20.1/crates/bevy_nexus3d/DESIGN.md)
+owns GPU sharing, fixed ticks, pose ownership, topology and observations. Its
+initial implementation is on branch `bevy-0.20.1`; it is not yet a hosted service
+or a replacement for the existing robotics runtime.
+
+- [x] Fork Nexus and inspect Dimforge's prior integrations. [Source investigation](records/2026-12-02-nexus-fork-and-dimforge-bevy-precedents.md)
+- [x] Write the adapter design and fork boundary before code on the implementation branch.
+- [x] Implement a shared-device RBD adapter, GPU instance rendering, bounded fixed-tick controls and selective asynchronous observations.
+- [x] Resolve the exact dependency graph and pass deterministic component tests and native GPU integration.
+- [x] Serve the same example locally and qualify it in the owner's Chrome: ground, 64 boxes, motorized hinge, 600 ticks at 1/60 second.
+- [x] Verify pause/step/reset, supported insertion, explicit unsupported-operation behavior, generation/mapping lifecycle and observation correctness.
+- [x] Record source/artifact identities, bytes and separate timing evidence; run the configured model-driven acceptance only after earlier gates pass.
+
+Native and WASM release builds, component tests, shader regressions and strict
+reference checks pass. Both native fixtures complete 600 ticks with decoded GPU
+captures. Dense samples establish sustained hinge rotation and preserved live
+body state across topology edits. Both final Chrome scenes complete tick 600, with real playback/lifecycle controls,
+replacement identity and reset recovery verified. Source is pushed at `c207797`;
+exact MiMo-V2.6-Pro acceptance passed with documented limitations and no blockers.
+[Qualification evidence](records/2026-12-02-nexus-bevy-qualification.md).
+
+Qualification is section O of the [checklist](QUALIFICATION_CHECKLIST.md#o-nexusbevy-adapter).
+MPM, imported robots, Axionomy integration, standard-material PBR/shadows and
+large-scene culling follow the first interoperability gate.
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.

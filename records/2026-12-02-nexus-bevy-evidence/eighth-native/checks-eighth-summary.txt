@@ -1,0 +1,55 @@
+source_snapshot=/tmp/nexus-bevy-qualification-2026-12-02/source-snapshot-eighth-freeze.txt
+START finalization-test 2026-12-02T21:43:39Z
+END finalization-test 2026-12-02T21:43:45Z exit=0
+LOG finalization-test /tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-finalization-test.log
+START bevy-lib-tests 2026-12-02T21:43:45Z
+END bevy-lib-tests 2026-12-02T21:43:47Z exit=0
+LOG bevy-lib-tests /tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-bevy-lib-tests.log
+START native-check 2026-12-02T21:43:47Z
+END native-check 2026-12-02T21:43:48Z exit=0
+LOG native-check /tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-native-check.log
+START wasm-check 2026-12-02T21:43:48Z
+END wasm-check 2026-12-02T21:43:50Z exit=0
+LOG wasm-check /tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-wasm-check.log
+START fmt-check 2026-12-02T21:43:50Z
+END fmt-check 2026-12-02T21:43:50Z exit=0
+LOG fmt-check /tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-fmt-check.log
+START clippy 2026-12-02T21:43:50Z
+END clippy 2026-12-02T21:43:59Z exit=0
+LOG clippy /tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-clippy.log
+
+LOCK
+10b4735798b90bea012766721bb0429b5593637649d49c29108f24254975cd7b  /Users/rozgo/VeoveoAI/nexus/Cargo.lock
+
+FINAL SOURCE
+c94e14bd1a8a20408a1fb159364b57a5347c0198
+## bevy-0.20.1
+ M .github/workflows/ci.yaml
+ M .gitignore
+ M Cargo.toml
+ M README.md
+ M src_rbd/pipeline/rbd_state.rs
+ M src_rbd/pipeline/test_color_buckets.rs
+ M src_rbd/pipeline/test_multibody_dynamics.rs
+ M src_rbd/pipeline/test_web_preparation.rs
+ M src_rbd_shaders/dynamics/multibody/compute_dynamics_pre.rs
+ M src_rbd_shaders/dynamics/multibody/crba.rs
+ M src_rbd_shaders/dynamics/multibody/gravity_and_lu.rs
+ M src_rbd_shaders/utils/linalg.rs
+?? Cargo.lock
+?? VEOVEO_FORK.md
+?? crates/bevy_nexus3d/
+
+LOG IDENTITIES
+/tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-bevy-lib-tests.log 2421 bytes
+606022207166612874b2b6d5d69f36b563fe6912f6db0c93d857d4086d5d93d7  /tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-bevy-lib-tests.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-clippy.log 2123 bytes
+27a16d25c86521d1dd6e6aa72abb7df930f2370399b779aa3e1745dace26f922  /tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-clippy.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-finalization-test.log 2354 bytes
+7a9b19f74241a0943487108aa7dc78a54d7535b4f31b3a4d16317b86cbe8fda4  /tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-finalization-test.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-fmt-check.log 0 bytes
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-fmt-check.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-native-check.log 2026 bytes
+c5310cded9f9331762eb958e381938d201a7a2641ba83b09605a0141a7628ec4  /tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-native-check.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-wasm-check.log 2026 bytes
+4789cd82b66ac7d1f42cceafb928f388805ab2eb049158820abbd8011be1ab4b  /tmp/nexus-bevy-qualification-2026-12-02/checks-eighth-wasm-check.log

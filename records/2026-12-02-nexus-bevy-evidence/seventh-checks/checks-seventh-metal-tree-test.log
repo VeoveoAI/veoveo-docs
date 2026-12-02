@@ -1,0 +1,95 @@
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> website/docs-examples/rust3d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+15 ~ cpu = ["nexus3d/cpu"]
+16 + [lints]
+17 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+15 ~ cpu = ["nexus3d/cpu"]
+16 + [lints]
+   |
+warning: `nexus-guide-3d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> crates/examples3d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+57 ~ #path = "bench_joints3.rs"
+58 + [lints]
+59 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+57 ~ #path = "bench_joints3.rs"
+58 + [lints]
+   |
+warning: `nexus_examples_3d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> crates/examples2d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+35 ~ path = "all_examples2.rs"
+36 + [lints]
+37 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+35 ~ path = "all_examples2.rs"
+36 + [lints]
+   |
+warning: `nexus_examples_2d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> website/docs-examples/rust2d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+15 ~ cpu = ["nexus2d/cpu"]
+16 + [lints]
+17 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+15 ~ cpu = ["nexus2d/cpu"]
+16 + [lints]
+   |
+warning: `nexus-guide-2d` (manifest) generated 1 warning
+ Downloading crates ...
+  Downloaded metal v0.33.0
+   Compiling core-foundation v0.10.1
+   Compiling foreign-types-macros v0.2.4
+   Compiling malloc_buf v0.0.6
+   Compiling block v0.1.6
+   Compiling khal v0.4.0 (https://github.com/dimforge/khal?tag=v0.4.0#57ad7b6b)
+   Compiling objc v0.2.7
+   Compiling core-graphics-types v0.2.0
+   Compiling foreign-types v0.5.0
+   Compiling vortx-shaders v0.5.0 (https://github.com/dimforge/vortx?tag=v0.5.0#e7b9add2)
+   Compiling metal v0.33.0
+   Compiling nexus_rbd_shaders3d v0.7.0 (/Users/rozgo/VeoveoAI/nexus/crates/nexus_rbd_shaders3d)
+   Compiling vortx v0.5.0 (https://github.com/dimforge/vortx?tag=v0.5.0#e7b9add2)
+   Compiling nexus_rbd3d v0.7.0 (/Users/rozgo/VeoveoAI/nexus/crates/nexus_rbd3d)
+warning: unused dependency `nexus_rbd_shaders3d`
+  --> crates/nexus_rbd3d/Cargo.toml:60:1
+   |
+60 | nexus_rbd_shaders3d = { workspace = true, features = ["default"] }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `nexus_rbd_shaders3d`
+warning: `nexus_rbd3d` (manifest) generated 1 warning
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 14.23s
+warning: the following packages contain code that will be rejected by a future version of Rust: block v0.1.6
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+     Running unittests ../../src_rbd/lib.rs (target/debug/build/nexus_rbd3d/0f0b561388222009/out/nexus_rbd3d-0f0b561388222009)
+
+running 1 test
+20 tree configurations × 5 environments passed
+test pipeline::test_multibody_dynamics::test_tree_dynamics_equivalence ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 33 filtered out; finished in 26.62s
+

@@ -1,0 +1,47 @@
+snapshot=/tmp/nexus-bevy-qualification-2026-12-02/source-snapshot-sixth-freeze.txt
+START generate-lockfile 2026-12-02T21:11:14Z
+END generate-lockfile 2026-12-02T21:11:21Z exit=0
+LOG generate-lockfile /tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-generate-lockfile.log
+START native-check 2026-12-02T21:11:21Z
+END native-check 2026-12-02T21:11:30Z exit=0
+LOG native-check /tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-native-check.log
+START wasm-check 2026-12-02T21:11:30Z
+END wasm-check 2026-12-02T21:11:31Z exit=0
+LOG wasm-check /tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-wasm-check.log
+START lib-tests 2026-12-02T21:11:31Z
+END lib-tests 2026-12-02T21:11:49Z exit=0
+LOG lib-tests /tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-lib-tests.log
+START fmt-check 2026-12-02T21:11:49Z
+END fmt-check 2026-12-02T21:11:49Z exit=1
+LOG fmt-check /tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-fmt-check.log
+START clippy 2026-12-02T21:11:49Z
+END clippy 2026-12-02T21:12:40Z exit=0
+LOG clippy /tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-clippy.log
+
+LOCK
+10b4735798b90bea012766721bb0429b5593637649d49c29108f24254975cd7b  /Users/rozgo/VeoveoAI/nexus/Cargo.lock
+
+FINAL SOURCE
+c94e14bd1a8a20408a1fb159364b57a5347c0198
+## bevy-0.20.1
+ M .github/workflows/ci.yaml
+ M .gitignore
+ M Cargo.toml
+ M src_rbd/pipeline/rbd_state.rs
+?? Cargo.lock
+?? VEOVEO_FORK.md
+?? crates/bevy_nexus3d/
+
+LOG IDENTITIES
+/tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-clippy.log 2124 bytes
+17892693a8c89b1951b2052df3062c8bd89df5bec55c76059e03c8bf9b6d5b47  /tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-clippy.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-fmt-check.log 1083 bytes
+6dca28c930c1de5e4b44ed9215b3082ed34151f0bfe9b0d291b49350e4f81bc5  /tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-fmt-check.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-generate-lockfile.log 1166 bytes
+af2c267bbfc3681e46036b4983b9e656a24eecb1ab4d09c7d13ff70186496c4b  /tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-generate-lockfile.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-lib-tests.log 3022 bytes
+09d03bad5f0accac1f7f19648689df558d9444d8997f180effb93575b30eee35  /tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-lib-tests.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-native-check.log 2545 bytes
+968f7e2c1a3684e2ad5373f025776be971064c4c96d2dc9f1af901f7f6d785e8  /tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-native-check.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-wasm-check.log 1945 bytes
+e8c0a4b67ac9d9b2501da3284d17f9df02d568f332632be73415e7b2247fe46b  /tmp/nexus-bevy-qualification-2026-12-02/checks-sixth-wasm-check.log

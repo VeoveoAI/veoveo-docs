@@ -1,0 +1,64 @@
+source_snapshot=/tmp/nexus-bevy-qualification-2026-12-02/source-snapshot-seventh-prechecks.txt
+START native-check 2026-12-02T21:21:49Z
+END native-check 2026-12-02T21:22:34Z exit=0
+LOG native-check /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-native-check.log
+START wasm-check 2026-12-02T21:22:34Z
+END wasm-check 2026-12-02T21:23:19Z exit=0
+LOG wasm-check /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-wasm-check.log
+START bevy-lib-tests 2026-12-02T21:23:19Z
+END bevy-lib-tests 2026-12-02T21:24:06Z exit=0
+LOG bevy-lib-tests /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-bevy-lib-tests.log
+START shader-export-test 2026-12-02T21:24:06Z
+END shader-export-test 2026-12-02T21:24:36Z exit=0
+LOG shader-export-test /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-shader-export-test.log
+START axpy-lanes-test 2026-12-02T21:24:36Z
+END axpy-lanes-test 2026-12-02T21:24:50Z exit=0
+LOG axpy-lanes-test /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-axpy-lanes-test.log
+START metal-tree-test 2026-12-02T21:24:50Z
+END metal-tree-test 2026-12-02T21:25:31Z exit=0
+LOG metal-tree-test /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-metal-tree-test.log
+START fmt-check 2026-12-02T21:25:31Z
+END fmt-check 2026-12-02T21:25:32Z exit=0
+LOG fmt-check /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-fmt-check.log
+START clippy 2026-12-02T21:25:32Z
+END clippy 2026-12-02T21:25:38Z exit=0
+LOG clippy /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-clippy.log
+
+LOCK
+10b4735798b90bea012766721bb0429b5593637649d49c29108f24254975cd7b  /Users/rozgo/VeoveoAI/nexus/Cargo.lock
+
+FINAL SOURCE
+c94e14bd1a8a20408a1fb159364b57a5347c0198
+## bevy-0.20.1
+ M .github/workflows/ci.yaml
+ M .gitignore
+ M Cargo.toml
+ M src_rbd/pipeline/rbd_state.rs
+ M src_rbd/pipeline/test_color_buckets.rs
+ M src_rbd/pipeline/test_multibody_dynamics.rs
+ M src_rbd/pipeline/test_web_preparation.rs
+ M src_rbd_shaders/dynamics/multibody/compute_dynamics_pre.rs
+ M src_rbd_shaders/dynamics/multibody/crba.rs
+ M src_rbd_shaders/dynamics/multibody/gravity_and_lu.rs
+ M src_rbd_shaders/utils/linalg.rs
+?? Cargo.lock
+?? VEOVEO_FORK.md
+?? crates/bevy_nexus3d/
+
+LOG IDENTITIES
+/tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-axpy-lanes-test.log 3258 bytes
+cfe40c967fa1d49049cb75e651fbc5788a2dd075efb1e2423fa39f2ecb458982  /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-axpy-lanes-test.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-bevy-lib-tests.log 2600 bytes
+1bf4214b1e09dd00c5fa8a6bb1d0e5f99bf0ce47833be2d8a8b0f097a911fd76  /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-bevy-lib-tests.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-clippy.log 2123 bytes
+76853676eef1e5251cdd4d54df28adef0d19a993feca5abf1f7b21f67e483bc9  /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-clippy.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-fmt-check.log 0 bytes
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-fmt-check.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-metal-tree-test.log 3646 bytes
+97b96dd26ff04e6a086d89c00e559a3866ab8afc289faf79d7f5905c9e1db84b  /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-metal-tree-test.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-native-check.log 2124 bytes
+fceeb6b2ab58da29eda6499244901610abe9e5135115f4ae1d54bd95db892855  /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-native-check.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-shader-export-test.log 5965 bytes
+8e83430fe83ea16082578a59c97373b44f7718b7260e09453ea17599d8f372c7  /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-shader-export-test.log
+/tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-wasm-check.log 2124 bytes
+d7daf04c66c0575bb28e9b76e9d8a52c3a1eb78bab58e85b609c2799f9bcddce  /tmp/nexus-bevy-qualification-2026-12-02/checks-seventh-wasm-check.log

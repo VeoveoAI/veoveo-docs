@@ -1,0 +1,29 @@
+Diff in /Users/rozgo/VeoveoAI/nexus/src_rbd_shaders/dynamics/multibody/gravity_and_lu.rs:1025:
+ 
+ gravity_and_lu_packed_entry!(
+     /// We have `max_ndofs ≤ 8` => 8 multibodies per workgroup.
+[31m-    gpu_mb_gravity_and_lu_t8, 8u32, 512, 8
+(B[m[32m+    gpu_mb_gravity_and_lu_t8,
+(B[m[32m+    8u32,
+(B[m[32m+    512,
+(B[m[32m+    8
+(B[m );
+ gravity_and_lu_packed_entry!(
+     /// We have `max_ndofs ≤ 16` => 4 multibodies per workgroup.
+Diff in /Users/rozgo/VeoveoAI/nexus/src_rbd_shaders/dynamics/multibody/gravity_and_lu.rs:1032:
+[31m-    gpu_mb_gravity_and_lu_t16, 16u32, 1024, 4
+(B[m[32m+    gpu_mb_gravity_and_lu_t16,
+(B[m[32m+    16u32,
+(B[m[32m+    1024,
+(B[m[32m+    4
+(B[m );
+ gravity_and_lu_packed_entry!(
+     /// We have `max_ndofs ≤ 32` => 2 multibodies per workgroup.
+Diff in /Users/rozgo/VeoveoAI/nexus/src_rbd_shaders/dynamics/multibody/gravity_and_lu.rs:1036:
+[31m-    gpu_mb_gravity_and_lu_t32, 32u32, 2048, 2
+(B[m[32m+    gpu_mb_gravity_and_lu_t32,
+(B[m[32m+    32u32,
+(B[m[32m+    2048,
+(B[m[32m+    2
+(B[m );
+ 
