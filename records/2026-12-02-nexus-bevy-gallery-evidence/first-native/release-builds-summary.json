@@ -1,0 +1,71 @@
+{
+  "source_head": "75a862940ed1c850d99a4e1a27eacc21b7790d62",
+  "source_tree": "3184090a5dbba4c69b19d6f0062008eadc750cd4",
+  "lock_sha256": "ccf4ac86833441b38ce83994871d388f8271e626eb566460560e35f7efae7a69",
+  "builds": [
+    {
+      "name": "native_release",
+      "command": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--example",
+        "dynamic-insertion",
+        "--example",
+        "box-pile"
+      ],
+      "start_utc": "2026-12-02T23:57:37.558045+00:00",
+      "elapsed_seconds": 479.99678170867264,
+      "exit_code": 0,
+      "log_bytes": 13646,
+      "log_sha256": "6b36e0a66054cd8df115e847e3bc9ae53016ab521b56eaae2dc5712202e71951"
+    },
+    {
+      "name": "wasm_release",
+      "command": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--example",
+        "dynamic-insertion",
+        "--example",
+        "box-pile",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "start_utc": "2026-12-03T00:05:37.542506+00:00",
+      "elapsed_seconds": 334.39844187442213,
+      "exit_code": 0,
+      "log_bytes": 10954,
+      "log_sha256": "092f8d20bee7cd677e92296f61084228c76ba495f6a5c7faa5a40bdc9ac7caca"
+    }
+  ],
+  "artifacts": {
+    "/tmp/nexus-bevy-baselines-2026-12-02/consumer-target/release/examples/dynamic-insertion": {
+      "bytes": 82250768,
+      "sha256": "493dcf0646a34c736baad46346b967b7389a673caab5671cb7d2313de184eed9"
+    },
+    "/tmp/nexus-bevy-baselines-2026-12-02/consumer-target/release/examples/box-pile": {
+      "bytes": 82144464,
+      "sha256": "e9c57491ea8a9dcc18d391a0bf9012c3a2c189597c94eb0d6ce20d9af6684e43"
+    },
+    "/tmp/nexus-bevy-baselines-2026-12-02/consumer-target/wasm32-unknown-unknown/release/examples/dynamic-insertion.wasm": {
+      "bytes": 69284736,
+      "sha256": "c9c225eabb388526fa713cb0ee08d419a488c038e2d71bcd09ee9ae25446b86f"
+    },
+    "/tmp/nexus-bevy-baselines-2026-12-02/consumer-target/wasm32-unknown-unknown/release/examples/box-pile.wasm": {
+      "bytes": 69228250,
+      "sha256": "73ce9e4988e4efc4c68e08e0865e9ab09fdae54a93ee29f838a53c7fc9de9755"
+    }
+  }
+}
