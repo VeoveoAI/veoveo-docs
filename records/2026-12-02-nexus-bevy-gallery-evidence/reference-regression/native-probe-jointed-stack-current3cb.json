@@ -1,0 +1,6477 @@
+{
+  "scenario": "jointed-stack",
+  "started_utc": "2026-12-03T01:53:30.173575Z",
+  "finished_utc": "2026-12-03T01:53:44.407037Z",
+  "elapsed_seconds": 14.233461583033204,
+  "exit_code": 0,
+  "timed_out": false,
+  "pid": 89771,
+  "command": [
+    "/Users/rozgo/VeoveoAI/nexus/target/release/nexus-bevy-reference",
+    "--probe",
+    "jointed-stack",
+    "--screenshot",
+    "/tmp/nexus-bevy-qualification-2026-12-02/native-jointed-stack-current3cb.png"
+  ],
+  "visibility_intervention": [],
+  "window_activation_attempted": false,
+  "source_head": "cdef487942226729808147d6d5988cbddb0e0ca0",
+  "source_snapshot": "/tmp/nexus-bevy-qualification-2026-12-02/source-snapshot-ninth-freeze.txt",
+  "lock_sha256": "b0814037445516d302dfeb8080254d6008faaaf1b91933cb30a6fa2816ee8a55",
+  "binary_sha256": "f4ab7e98527fe7eba70e8b55a6cc944789b81cc91d2c401b5e52da97a1508480",
+  "log_path": "/tmp/nexus-bevy-qualification-2026-12-02/native-probe-jointed-stack-current3cb.log",
+  "log_bytes": 80092,
+  "log_sha256": "ec2fe687840009cef77ea4aee1215ad2cc8539becb2fc9a8796ed34f70020d20",
+  "progress_path": "/tmp/nexus-bevy-qualification-2026-12-02/native-probe-jointed-stack-current3cb.progress.jsonl",
+  "progress_records": 49,
+  "progress_bytes": 11069,
+  "progress_sha256": "d732f762a8d5be4c9e0eaee64b8e1934eaee0a7737d9ec1cd7a5142c6a742337",
+  "progress_tail": {
+    "capture": "saved",
+    "generation": 0,
+    "gpu_conversion_tick": 600,
+    "gpu_draw_tick": 600,
+    "gpu_physics_tick": 600,
+    "last_draw_tick": 600,
+    "observed_tick": 600,
+    "phase": "complete",
+    "scenario": "jointed-stack",
+    "submitted_tick": 600
+  },
+  "report": {
+    "nexus": "0.7.0",
+    "bevy": "0.20.1",
+    "tick_seconds": 0.016666666666666666,
+    "shared_device": true,
+    "notice": "",
+    "screenshot": {
+      "generation": 0,
+      "tick": 600,
+      "path": "/tmp/nexus-bevy-qualification-2026-12-02/native-jointed-stack-current3cb.png",
+      "width": 2240,
+      "height": 1400,
+      "bytes": 451900
+    },
+    "generation": 0,
+    "scenario": "jointed-stack",
+    "topology": "jointed",
+    "phase": "complete",
+    "error": null,
+    "tick_limit": 600,
+    "submitted_tick": 600,
+    "observed_tick": 600,
+    "last_draw_tick": 600,
+    "active_instances": 67,
+    "active_hinges": 1,
+    "added_bodies": 0,
+    "removed_bodies": 0,
+    "moved_body_slots": 0,
+    "gpu": {
+      "adapter": "Apple M3 Max",
+      "wgpu_backend": "Metal",
+      "device_type": "IntegratedGpu",
+      "max_buffer_size": 4294967295,
+      "max_storage_binding_size": 4294967292,
+      "max_workgroup_storage_size": 32768,
+      "storage_buffers_per_shader_stage": 29,
+      "timestamp_query_supported": true,
+      "timestamp_query_unavailable_reason": null,
+      "same_device_handle": true,
+      "same_queue_handle": true
+    },
+    "metrics": {
+      "pipeline_init_cpu_ms": 99.203709,
+      "scene_init_cpu_ms": 1.523916,
+      "physics_encode_submit_cpu_ms": 1694.8990940000006,
+      "audit_encode_submit_cpu_ms": 15.516791999999995,
+      "conversion_encode_submit_cpu_ms": 13.724990000000021,
+      "draw_encode_cpu_ms": 4.116769999999981,
+      "mapped_readback_bytes": 16116,
+      "gpu_physics_ms": 4.296793,
+      "gpu_physics_tick": 600,
+      "gpu_conversion_ms": 0.004166,
+      "gpu_conversion_tick": 600,
+      "gpu_conversion_clock": {
+        "begin": "6119607942631500",
+        "end": "6119607942635666",
+        "period_ns": 1.0,
+        "unavailable_reason": null
+      },
+      "gpu_draw_ms": null,
+      "gpu_draw_tick": 600,
+      "gpu_draw_clock": {
+        "begin": "6119608941831500",
+        "end": "6119607942686291",
+        "period_ns": 1.0,
+        "unavailable_reason": "end timestamp precedes start"
+      },
+      "gpu_timestamp_readback_bytes": 6512,
+      "adapter_instances_allocations": 1,
+      "draw_calls": 1128
+    },
+    "observations": [
+      {
+        "generation": 0,
+        "tick": 0,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.4,
+              1.05,
+              -1.6
+            ],
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "render_translation": [
+              -3.4,
+              1.05,
+              -1.6
+            ],
+            "render_rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97,
+              3.1499999,
+              0.83000004
+            ],
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "render_translation": [
+              -0.97,
+              3.1499999,
+              0.83000004
+            ],
+            "render_rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.85,
+              2.3,
+              0.0
+            ],
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "render_translation": [
+              3.9599998,
+              2.3799999,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              0.0,
+              0.1097783,
+              0.0,
+              0.9939561
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 0,
+        "peak_collision_pairs": 0,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 23.025791
+      },
+      {
+        "generation": 0,
+        "tick": 1,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.4,
+              1.0482968,
+              -1.6
+            ],
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "render_translation": [
+              -3.4,
+              1.0482968,
+              -1.6
+            ],
+            "render_rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97,
+              3.1482968,
+              0.83000004
+            ],
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "render_translation": [
+              -0.97,
+              3.1482968,
+              0.83000004
+            ],
+            "render_rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.85,
+              2.3004472,
+              1.2075873e-15
+            ],
+            "rotation_xyzw": [
+              4.3912343e-12,
+              -5.4850707e-17,
+              0.00027955777,
+              0.99999994
+            ],
+            "render_translation": [
+              3.959955,
+              2.3805087,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -3.0689374e-05,
+              0.10977829,
+              0.00027786815,
+              0.993956
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 0,
+        "peak_collision_pairs": 0,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 31.613374999999998
+      },
+      {
+        "generation": 0,
+        "tick": 15,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.4,
+              0.73832816,
+              -1.6
+            ],
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "render_translation": [
+              -3.4,
+              0.73832816,
+              -1.6
+            ],
+            "render_rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97,
+              2.8383281,
+              0.83000004
+            ],
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "render_translation": [
+              -0.97,
+              2.8383281,
+              0.83000004
+            ],
+            "render_rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.8473833,
+              2.3646762,
+              3.8723563e-11
+            ],
+            "rotation_xyzw": [
+              5.5195665e-10,
+              -4.220233e-12,
+              0.040455673,
+              0.99918133
+            ],
+            "render_translation": [
+              3.9505556,
+              2.4533074,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.0044411547,
+              0.10968843,
+              0.040211163,
+              0.99314237
+            ],
+            "render_position_error_m": 1.4901161e-08,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 0,
+        "peak_collision_pairs": 0,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 8.140625
+      },
+      {
+        "generation": 0,
+        "tick": 30,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.4016147,
+              0.3212075,
+              -1.5997341
+            ],
+            "rotation_xyzw": [
+              0.0008793974,
+              0.0026067805,
+              0.00056015776,
+              0.99999607
+            ],
+            "render_translation": [
+              -3.4016147,
+              0.3212075,
+              -1.5997341
+            ],
+            "render_rotation_xyzw": [
+              0.0008793974,
+              0.0026067805,
+              0.00056015776,
+              0.99999607
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.9692492,
+              2.2420993,
+              0.82635224
+            ],
+            "rotation_xyzw": [
+              -2.9274074e-06,
+              -0.0011523529,
+              0.00022562461,
+              0.9999993
+            ],
+            "render_translation": [
+              -0.9692492,
+              2.2420993,
+              0.82635224
+            ],
+            "render_rotation_xyzw": [
+              -2.9274074e-06,
+              -0.0011523529,
+              0.00022562461,
+              0.9999993
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.8261917,
+              2.4937325,
+              -4.0026693e-10
+            ],
+            "rotation_xyzw": [
+              -1.6670011e-09,
+              5.3845504e-11,
+              0.121993445,
+              0.9925309
+            ],
+            "render_translation": [
+              3.9135442,
+              2.5979893,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.013392234,
+              0.108958356,
+              0.12125613,
+              0.9865321
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 9.313226e-10
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 48,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 8.315125
+      },
+      {
+        "generation": 0,
+        "tick": 45,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.4018152,
+              0.31977525,
+              -1.6001707
+            ],
+            "rotation_xyzw": [
+              -2.0809279e-05,
+              0.002442415,
+              -0.00024031028,
+              0.99999696
+            ],
+            "render_translation": [
+              -3.4018152,
+              0.31977525,
+              -1.6001707
+            ],
+            "render_rotation_xyzw": [
+              -2.0809279e-05,
+              0.002442415,
+              -0.00024031028,
+              0.99999696
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.9737041,
+              2.2368557,
+              0.8230595
+            ],
+            "rotation_xyzw": [
+              -0.00014546476,
+              -0.0025686345,
+              0.00015462334,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.9737041,
+              2.2368557,
+              0.8230595
+            ],
+            "render_rotation_xyzw": [
+              -0.00014546476,
+              -0.0025686345,
+              0.00015462334,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.7719512,
+              2.6446667,
+              2.0695345e-09
+            ],
+            "rotation_xyzw": [
+              6.323734e-09,
+              1.0176083e-10,
+              0.22087006,
+              0.97530323
+            ],
+            "render_translation": [
+              3.8367522,
+              2.7642527,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.024246734,
+              0.10706713,
+              0.21953514,
+              0.9694086
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 7.790083
+      },
+      {
+        "generation": 0,
+        "tick": 60,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.4017837,
+              0.31973672,
+              -1.6001823
+            ],
+            "rotation_xyzw": [
+              -2.649569e-06,
+              0.0024375024,
+              -6.058082e-05,
+              0.999997
+            ],
+            "render_translation": [
+              -3.4017837,
+              0.31973672,
+              -1.6001823
+            ],
+            "render_rotation_xyzw": [
+              -2.649569e-06,
+              0.0024375024,
+              -6.058082e-05,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97391444,
+              2.236548,
+              0.82337564
+            ],
+            "rotation_xyzw": [
+              -8.474039e-05,
+              -0.0025769973,
+              2.2983511e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97391444,
+              2.236548,
+              0.82337564
+            ],
+            "render_rotation_xyzw": [
+              -8.474039e-05,
+              -0.0025769973,
+              2.2983511e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.6704414,
+              2.805039,
+              1.0204987e-09
+            ],
+            "rotation_xyzw": [
+              2.2509898e-09,
+              1.0363562e-10,
+              0.33500406,
+              0.9422167
+            ],
+            "render_translation": [
+              3.7052476,
+              2.9365246,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.036776174,
+              0.10343495,
+              0.33297932,
+              0.936522
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.4592920000000005
+      },
+      {
+        "generation": 0,
+        "tick": 60,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.4017837,
+              0.31973672,
+              -1.6001823
+            ],
+            "rotation_xyzw": [
+              -2.649569e-06,
+              0.0024375024,
+              -6.058082e-05,
+              0.999997
+            ],
+            "render_translation": [
+              -3.4017837,
+              0.31973672,
+              -1.6001823
+            ],
+            "render_rotation_xyzw": [
+              -2.649569e-06,
+              0.0024375024,
+              -6.058082e-05,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97391444,
+              2.236548,
+              0.82337564
+            ],
+            "rotation_xyzw": [
+              -8.474039e-05,
+              -0.0025769973,
+              2.2983511e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97391444,
+              2.236548,
+              0.82337564
+            ],
+            "render_rotation_xyzw": [
+              -8.474039e-05,
+              -0.0025769973,
+              2.2983511e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.6704414,
+              2.805039,
+              1.0204987e-09
+            ],
+            "rotation_xyzw": [
+              2.2509898e-09,
+              1.0363562e-10,
+              0.33500406,
+              0.9422167
+            ],
+            "render_translation": [
+              3.7052476,
+              2.9365246,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.036776174,
+              0.10343495,
+              0.33297932,
+              0.936522
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 8.207
+      },
+      {
+        "generation": 0,
+        "tick": 76,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.4017859,
+              0.31972665,
+              -1.6001815
+            ],
+            "rotation_xyzw": [
+              5.220806e-07,
+              0.0024378228,
+              -1.0155094e-05,
+              0.999997
+            ],
+            "render_translation": [
+              -3.4017859,
+              0.31972665,
+              -1.6001815
+            ],
+            "render_rotation_xyzw": [
+              5.220806e-07,
+              0.0024378228,
+              -1.0155094e-05,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97391784,
+              2.2364652,
+              0.8235026
+            ],
+            "rotation_xyzw": [
+              -5.5253207e-05,
+              -0.0025763297,
+              5.7719294e-06,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97391784,
+              2.2364652,
+              0.8235026
+            ],
+            "render_rotation_xyzw": [
+              -5.5253207e-05,
+              -0.0025763297,
+              5.7719294e-06,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.481044,
+              2.97396,
+              -3.7005579e-09
+            ],
+            "rotation_xyzw": [
+              -5.0630624e-09,
+              -1.313003e-10,
+              0.48021024,
+              0.8771534
+            ],
+            "render_translation": [
+              3.4729166,
+              3.1097317,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.05271667,
+              0.09629241,
+              0.4773079,
+              0.871852
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.522833
+      },
+      {
+        "generation": 0,
+        "tick": 90,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.4017909,
+              0.31972474,
+              -1.6001818
+            ],
+            "rotation_xyzw": [
+              -1.268774e-06,
+              0.002438055,
+              -1.6798477e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.4017909,
+              0.31972474,
+              -1.6001818
+            ],
+            "render_rotation_xyzw": [
+              -1.268774e-06,
+              0.002438055,
+              -1.6798477e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97398144,
+              2.2364457,
+              0.82350963
+            ],
+            "rotation_xyzw": [
+              -5.3841966e-05,
+              -0.0025759751,
+              2.060656e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97398144,
+              2.2364457,
+              0.82350963
+            ],
+            "render_rotation_xyzw": [
+              -5.3841966e-05,
+              -0.0025759751,
+              2.060656e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.2074225,
+              3.0843823,
+              -2.1182952e-08
+            ],
+            "rotation_xyzw": [
+              -2.125588e-08,
+              -1.8426383e-10,
+              0.6337301,
+              0.7735542
+            ],
+            "render_translation": [
+              3.1506314,
+              3.2079735,
+              0.15999998
+            ],
+            "render_rotation_xyzw": [
+              -0.06956983,
+              0.08491947,
+              0.6298999,
+              0.76887894
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 7.7853330000000005
+      },
+      {
+        "generation": 0,
+        "tick": 105,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.2439604e-06,
+              0.002438137,
+              1.1901693e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.2439604e-06,
+              0.002438137,
+              1.1901693e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.9740052,
+              2.2364402,
+              0.82350975
+            ],
+            "rotation_xyzw": [
+              -5.4024258e-05,
+              -0.0025758545,
+              2.610909e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.9740052,
+              2.2364402,
+              0.82350975
+            ],
+            "render_rotation_xyzw": [
+              -5.4024258e-05,
+              -0.0025758545,
+              2.610909e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              2.7712507,
+              3.0499172,
+              2.4082997e-08
+            ],
+            "rotation_xyzw": [
+              1.8037657e-08,
+              -4.7392895e-10,
+              0.82110167,
+              0.57078195
+            ],
+            "render_translation": [
+              2.6579378,
+              3.1251514,
+              0.16000003
+            ],
+            "render_rotation_xyzw": [
+              -0.09013913,
+              0.06265947,
+              0.816139,
+              0.5673322
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 7.789875
+      },
+      {
+        "generation": 0,
+        "tick": 120,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.499299e-06,
+              0.0024381534,
+              1.5673232e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.499299e-06,
+              0.0024381534,
+              1.5673232e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.9740126,
+              2.2364402,
+              0.8235079
+            ],
+            "rotation_xyzw": [
+              -5.444051e-05,
+              -0.0025758261,
+              2.8159597e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.9740126,
+              2.2364402,
+              0.8235079
+            ],
+            "render_rotation_xyzw": [
+              -5.444051e-05,
+              -0.0025758261,
+              2.8159597e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              2.3210614,
+              2.6298475,
+              9.616575e-09
+            ],
+            "rotation_xyzw": [
+              6.1646728e-09,
+              3.963979e-11,
+              0.9775138,
+              0.21087162
+            ],
+            "render_translation": [
+              2.1878633,
+              2.602311,
+              0.16000001
+            ],
+            "render_rotation_xyzw": [
+              -0.107309796,
+              0.023149129,
+              0.9716058,
+              0.20959713
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.110417
+      },
+      {
+        "generation": 0,
+        "tick": 120,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.499299e-06,
+              0.0024381534,
+              1.5673232e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.499299e-06,
+              0.0024381534,
+              1.5673232e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.9740126,
+              2.2364402,
+              0.8235079
+            ],
+            "rotation_xyzw": [
+              -5.444051e-05,
+              -0.0025758261,
+              2.8159597e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.9740126,
+              2.2364402,
+              0.8235079
+            ],
+            "render_rotation_xyzw": [
+              -5.444051e-05,
+              -0.0025758261,
+              2.8159597e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              2.3210614,
+              2.6298475,
+              9.616575e-09
+            ],
+            "rotation_xyzw": [
+              6.1646728e-09,
+              3.963979e-11,
+              0.9775138,
+              0.21087162
+            ],
+            "render_translation": [
+              2.1878633,
+              2.602311,
+              0.16000001
+            ],
+            "render_rotation_xyzw": [
+              -0.107309796,
+              0.023149129,
+              0.9716058,
+              0.20959713
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 8.571250000000001
+      },
+      {
+        "generation": 0,
+        "tick": 135,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.526547e-06,
+              0.0024381538,
+              1.4882502e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.526547e-06,
+              0.0024381538,
+              1.4882502e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.9740142,
+              2.2364402,
+              0.8235072
+            ],
+            "rotation_xyzw": [
+              -5.4611744e-05,
+              -0.0025758191,
+              2.8640297e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.9740142,
+              2.2364402,
+              0.8235072
+            ],
+            "render_rotation_xyzw": [
+              -5.4611744e-05,
+              -0.0025758191,
+              2.8640297e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              2.3899765,
+              1.8476952,
+              7.867437e-09
+            ],
+            "rotation_xyzw": [
+              5.3439186e-09,
+              -6.7508127e-10,
+              0.9552206,
+              -0.29589465
+            ],
+            "render_translation": [
+              2.3444614,
+              1.719522,
+              0.16000001
+            ],
+            "render_rotation_xyzw": [
+              -0.10486249,
+              -0.032482814,
+              0.94944733,
+              -0.2941063
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 8.3300025e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 8.692917
+      },
+      {
+        "generation": 0,
+        "tick": 151,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.5138106e-06,
+              0.0024381506,
+              1.4135644e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.5138106e-06,
+              0.0024381506,
+              1.4135644e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4665834e-05,
+              -0.0025758154,
+              2.8706658e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4665834e-05,
+              -0.0025758154,
+              2.8706658e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.1519082,
+              1.5064242,
+              -2.5433497e-08
+            ],
+            "rotation_xyzw": [
+              -2.1524952e-08,
+              -1.9887423e-09,
+              0.6605409,
+              -0.75079006
+            ],
+            "render_translation": [
+              3.2452672,
+              1.4075099,
+              0.15999997
+            ],
+            "render_rotation_xyzw": [
+              -0.07251307,
+              -0.08242046,
+              0.6565486,
+              -0.74625236
+            ],
+            "render_position_error_m": 2.6656008e-07,
+            "render_rotation_error": 7.450581e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.592959
+      },
+      {
+        "generation": 0,
+        "tick": 165,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.491726e-06,
+              0.0024381506,
+              1.395919e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.491726e-06,
+              0.0024381506,
+              1.395919e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.466817e-05,
+              -0.0025758122,
+              2.8671882e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.466817e-05,
+              -0.0025758122,
+              2.8671882e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.6408193,
+              1.7605587,
+              -4.573891e-10
+            ],
+            "rotation_xyzw": [
+              4.954137e-09,
+              -2.2495998e-09,
+              0.36160251,
+              -0.93233234
+            ],
+            "render_translation": [
+              3.7759943,
+              1.7454684,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.039696105,
+              -0.10234986,
+              0.35941702,
+              -0.9266974
+            ],
+            "render_position_error_m": 1.20137e-07,
+            "render_rotation_error": 5.9604645e-08
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 8.188917
+      },
+      {
+        "generation": 0,
+        "tick": 180,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4920218e-06,
+              0.0024381506,
+              1.3969578e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4920218e-06,
+              0.0024381506,
+              1.3969578e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.467479e-05,
+              -0.0025758117,
+              2.8656743e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.467479e-05,
+              -0.0025758117,
+              2.8656743e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.8209198,
+              2.0862098,
+              -3.890475e-09
+            ],
+            "rotation_xyzw": [
+              -1.6054554e-09,
+              -2.2148796e-09,
+              0.134848,
+              -0.9908663
+            ],
+            "render_translation": [
+              3.9482977,
+              2.1339047,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.014803385,
+              -0.10877562,
+              0.134033,
+              -0.9848776
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 7.508563e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.445291
+      },
+      {
+        "generation": 0,
+        "tick": 180,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4920218e-06,
+              0.0024381506,
+              1.3969578e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4920218e-06,
+              0.0024381506,
+              1.3969578e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.467479e-05,
+              -0.0025758117,
+              2.8656743e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.467479e-05,
+              -0.0025758117,
+              2.8656743e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.8209198,
+              2.0862098,
+              -3.890475e-09
+            ],
+            "rotation_xyzw": [
+              -1.6054554e-09,
+              -2.2148796e-09,
+              0.134848,
+              -0.9908663
+            ],
+            "render_translation": [
+              3.9482977,
+              2.1339047,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.014803385,
+              -0.10877562,
+              0.134033,
+              -0.9848776
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 7.508563e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 8.316417
+      },
+      {
+        "generation": 0,
+        "tick": 195,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4917515e-06,
+              0.0024381506,
+              1.396711e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4917515e-06,
+              0.0024381506,
+              1.396711e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4679316e-05,
+              -0.0025758117,
+              2.8657187e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4679316e-05,
+              -0.0025758117,
+              2.8657187e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.8496497,
+              2.3239121,
+              -3.513528e-09
+            ],
+            "rotation_xyzw": [
+              1.2557752e-10,
+              -2.194522e-09,
+              -0.014946615,
+              -0.9998883
+            ],
+            "render_translation": [
+              3.9572093,
+              2.407164,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              0.0016408141,
+              -0.109766036,
+              -0.014856279,
+              -0.99384505
+            ],
+            "render_position_error_m": 2.3888379e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 7.806083
+      },
+      {
+        "generation": 0,
+        "tick": 211,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4920414e-06,
+              0.0024381506,
+              1.3972201e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4920414e-06,
+              0.0024381506,
+              1.3972201e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4680087e-05,
+              -0.0025758117,
+              2.8665107e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4680087e-05,
+              -0.0025758117,
+              2.8665107e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.8190644,
+              2.5203376,
+              -4.5949924e-09
+            ],
+            "rotation_xyzw": [
+              5.136216e-09,
+              -2.1938598e-09,
+              -0.13906114,
+              -0.9902838
+            ],
+            "render_translation": [
+              3.9027762,
+              2.6275394,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              0.015265901,
+              -0.108711675,
+              -0.13822067,
+              -0.9842986
+            ],
+            "render_position_error_m": 3.375039e-07,
+            "render_rotation_error": 7.508563e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.597625
+      },
+      {
+        "generation": 0,
+        "tick": 226,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.491822e-06,
+              0.0024381506,
+              1.3963381e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.491822e-06,
+              0.0024381506,
+              1.3963381e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4680186e-05,
+              -0.0025758115,
+              2.8672814e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4680186e-05,
+              -0.0025758115,
+              2.8672814e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.749903,
+              2.6874866,
+              -5.321949e-10
+            ],
+            "rotation_xyzw": [
+              -7.184365e-09,
+              -2.193614e-09,
+              -0.25012812,
+              -0.9682127
+            ],
+            "render_translation": [
+              3.8073905,
+              2.8107553,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              0.027458632,
+              -0.106288746,
+              -0.24861637,
+              -0.9623609
+            ],
+            "render_position_error_m": 1.4901161e-08,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 12.662042
+      },
+      {
+        "generation": 0,
+        "tick": 240,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4914934e-06,
+              0.0024381506,
+              1.396584e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4914934e-06,
+              0.0024381506,
+              1.396584e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4681812e-05,
+              -0.0025758115,
+              2.8674445e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4681812e-05,
+              -0.0025758115,
+              2.8674445e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.6390357,
+              2.8413415,
+              -2.3032695e-10
+            ],
+            "rotation_xyzw": [
+              -5.4254623e-09,
+              -2.2647013e-09,
+              -0.3631208,
+              -0.9317421
+            ],
+            "render_translation": [
+              3.6658936,
+              2.9746778,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              0.039862778,
+              -0.102285065,
+              -0.36092612,
+              -0.9261107
+            ],
+            "render_position_error_m": 2.3888379e-07,
+            "render_rotation_error": 7.450581e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 10.597209
+      },
+      {
+        "generation": 0,
+        "tick": 241,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4925682e-06,
+              0.0024381506,
+              1.3968394e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4925682e-06,
+              0.0024381506,
+              1.3968394e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4682077e-05,
+              -0.0025758115,
+              2.8674222e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4682077e-05,
+              -0.0025758115,
+              2.8674222e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.6288316,
+              2.8522391,
+              -1.4005389e-08
+            ],
+            "rotation_xyzw": [
+              1.816777e-08,
+              -2.1998976e-09,
+              -0.37179866,
+              -0.9283134
+            ],
+            "render_translation": [
+              3.6531968,
+              2.9860537,
+              0.15999998
+            ],
+            "render_rotation_xyzw": [
+              0.040815443,
+              -0.10190867,
+              -0.36955154,
+              -0.9227027
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 7.450581e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.166084
+      },
+      {
+        "generation": 0,
+        "tick": 256,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4918745e-06,
+              0.0024381506,
+              1.3958695e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4918745e-06,
+              0.0024381506,
+              1.3958695e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.468234e-05,
+              -0.0025758115,
+              2.8673445e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.468234e-05,
+              -0.0025758115,
+              2.8673445e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.4251778,
+              3.0065873,
+              1.905452e-08
+            ],
+            "rotation_xyzw": [
+              -2.6524006e-08,
+              -1.878801e-09,
+              -0.51528454,
+              -0.8570192
+            ],
+            "render_translation": [
+              3.4061062,
+              3.1412582,
+              0.16000001
+            ],
+            "render_rotation_xyzw": [
+              0.056567036,
+              -0.09408211,
+              -0.5121702,
+              -0.8518394
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 6.078334
+      },
+      {
+        "generation": 0,
+        "tick": 271,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4913875e-06,
+              0.0024381506,
+              1.396459e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4913875e-06,
+              0.0024381506,
+              1.396459e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.468177e-05,
+              -0.0025758115,
+              2.8674809e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.468177e-05,
+              -0.0025758115,
+              2.8674809e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.0936055,
+              3.0988395,
+              -4.3290322e-09
+            ],
+            "rotation_xyzw": [
+              2.1107243e-09,
+              -1.8184383e-09,
+              -0.68756646,
+              -0.7261214
+            ],
+            "render_translation": [
+              3.0197198,
+              3.2130363,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              0.07547988,
+              -0.079712376,
+              -0.6834109,
+              -0.7217328
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.171916
+      },
+      {
+        "generation": 0,
+        "tick": 286,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4911185e-06,
+              0.0024381506,
+              1.3966243e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4911185e-06,
+              0.0024381506,
+              1.3966243e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4681586e-05,
+              -0.0025758115,
+              2.8674374e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4681586e-05,
+              -0.0025758115,
+              2.8674374e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              2.6237035,
+              2.977028,
+              3.2779706e-08
+            ],
+            "rotation_xyzw": [
+              -2.4232977e-08,
+              -1.4550634e-09,
+              -0.8754516,
+              -0.48330572
+            ],
+            "render_translation": [
+              2.4973943,
+              3.0274856,
+              0.16000003
+            ],
+            "render_rotation_xyzw": [
+              0.09610557,
+              -0.053056482,
+              -0.87016046,
+              -0.48038468
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.789333
+      },
+      {
+        "generation": 0,
+        "tick": 300,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4908552e-06,
+              0.0024381506,
+              1.39672e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4908552e-06,
+              0.0024381506,
+              1.39672e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.468212e-05,
+              -0.0025758115,
+              2.8674249e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.468212e-05,
+              -0.0025758115,
+              2.8674249e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              2.2669744,
+              2.4644413,
+              1.6344332e-08
+            ],
+            "rotation_xyzw": [
+              -1.0478455e-08,
+              -1.9532111e-09,
+              -0.9946487,
+              -0.103314586
+            ],
+            "render_translation": [
+              2.142881,
+              2.4087567,
+              0.16000001
+            ],
+            "render_rotation_xyzw": [
+              0.10919083,
+              -0.011341701,
+              -0.98863715,
+              -0.10269016
+            ],
+            "render_position_error_m": 1.4901161e-08,
+            "render_rotation_error": 7.450581e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.715750000000001
+      },
+      {
+        "generation": 0,
+        "tick": 301,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4919125e-06,
+              0.0024381506,
+              1.3973234e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4919125e-06,
+              0.0024381506,
+              1.3973234e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.468182e-05,
+              -0.0025758115,
+              2.867416e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.468182e-05,
+              -0.0025758115,
+              2.867416e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              2.2578506,
+              2.412584,
+              1.0211314e-09
+            ],
+            "rotation_xyzw": [
+              -5.154808e-10,
+              1.3198745e-09,
+              -0.9975096,
+              -0.0705305
+            ],
+            "render_translation": [
+              2.1376882,
+              2.348858,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              0.10950491,
+              -0.0077427165,
+              -0.99148077,
+              -0.07010422
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 4.940458
+      },
+      {
+        "generation": 0,
+        "tick": 316,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4918243e-06,
+              0.0024381506,
+              1.397098e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4918243e-06,
+              0.0024381506,
+              1.397098e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4682943e-05,
+              -0.0025758112,
+              2.8673165e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4682943e-05,
+              -0.0025758112,
+              2.8673165e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              2.5663211,
+              1.6626134,
+              3.5727098e-08
+            ],
+            "rotation_xyzw": [
+              -2.4912412e-08,
+              4.5368827e-11,
+              -0.895684,
+              0.44469115
+            ],
+            "render_translation": [
+              2.5635545,
+              1.5266268,
+              0.16000003
+            ],
+            "render_rotation_xyzw": [
+              0.098326646,
+              0.048817437,
+              -0.8902706,
+              0.4420035
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.4971250000000005
+      },
+      {
+        "generation": 0,
+        "tick": 330,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4918543e-06,
+              0.0024381506,
+              1.3966875e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4918543e-06,
+              0.0024381506,
+              1.3966875e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.468355e-05,
+              -0.0025758112,
+              2.8672526e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.468355e-05,
+              -0.0025758112,
+              2.8672526e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.264165,
+              1.5291142,
+              -6.903326e-09
+            ],
+            "rotation_xyzw": [
+              6.9613506e-09,
+              1.9362678e-10,
+              -0.60511184,
+              0.79614055
+            ],
+            "render_translation": [
+              3.3706903,
+              1.4445428,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              0.066428155,
+              0.087398954,
+              -0.6014546,
+              0.7913287
+            ],
+            "render_position_error_m": 1.20137e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 7.811458
+      },
+      {
+        "generation": 0,
+        "tick": 345,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.492153e-06,
+              0.0024381506,
+              1.3966824e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.492153e-06,
+              0.0024381506,
+              1.3966824e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4683253e-05,
+              -0.0025758112,
+              2.8672832e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4683253e-05,
+              -0.0025758112,
+              2.8672832e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.70553,
+              1.8413807,
+              3.6373997e-09
+            ],
+            "rotation_xyzw": [
+              -4.72578e-09,
+              -8.2268253e-10,
+              -0.30051637,
+              0.95377666
+            ],
+            "render_translation": [
+              3.8415217,
+              1.8438735,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              0.032990173,
+              0.10470398,
+              -0.29870006,
+              0.9480121
+            ],
+            "render_position_error_m": 1.4901161e-08,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 7.8782499999999995
+      },
+      {
+        "generation": 0,
+        "tick": 360,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4909646e-06,
+              0.0024381506,
+              1.3961582e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4909646e-06,
+              0.0024381506,
+              1.3961582e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4682e-05,
+              -0.0025758108,
+              2.8674638e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4682e-05,
+              -0.0025758108,
+              2.8674638e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.8354015,
+              2.1478043,
+              1.8465491e-09
+            ],
+            "rotation_xyzw": [
+              -3.733691e-09,
+              -7.894498e-10,
+              -0.09555818,
+              0.99542385
+            ],
+            "render_translation": [
+              3.958612,
+              2.2054164,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              0.010490211,
+              0.10927594,
+              -0.094980635,
+              0.9894076
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.533209
+      },
+      {
+        "generation": 0,
+        "tick": 360,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4909646e-06,
+              0.0024381506,
+              1.3961582e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4909646e-06,
+              0.0024381506,
+              1.3961582e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4682e-05,
+              -0.0025758108,
+              2.8674638e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4682e-05,
+              -0.0025758108,
+              2.8674638e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.8354015,
+              2.1478043,
+              1.8465491e-09
+            ],
+            "rotation_xyzw": [
+              -3.733691e-09,
+              -7.894498e-10,
+              -0.09555818,
+              0.99542385
+            ],
+            "render_translation": [
+              3.958612,
+              2.2054164,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              0.010490211,
+              0.10927594,
+              -0.094980635,
+              0.9894076
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 7.970417
+      },
+      {
+        "generation": 0,
+        "tick": 375,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4914223e-06,
+              0.0024381506,
+              1.3968555e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4914223e-06,
+              0.0024381506,
+              1.3968555e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4681605e-05,
+              -0.00257581,
+              2.8673738e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4681605e-05,
+              -0.00257581,
+              2.8673738e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.8470006,
+              2.3692837,
+              1.2042258e-09
+            ],
+            "rotation_xyzw": [
+              -7.873871e-10,
+              -7.8584544e-10,
+              0.04334261,
+              0.9990603
+            ],
+            "render_translation": [
+              3.949659,
+              2.4585094,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.0047580786,
+              0.10967514,
+              0.04308065,
+              0.993022
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 4.656613e-10
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 18.262917
+      },
+      {
+        "generation": 0,
+        "tick": 390,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4908868e-06,
+              0.0024381506,
+              1.3965029e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4908868e-06,
+              0.0024381506,
+              1.3965029e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4681987e-05,
+              -0.00257581,
+              2.867239e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4681987e-05,
+              -0.00257581,
+              2.867239e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.8106089,
+              2.547957,
+              -7.9312536e-11
+            ],
+            "rotation_xyzw": [
+              -5.338079e-09,
+              -7.819754e-10,
+              0.15691595,
+              0.98761195
+            ],
+            "render_translation": [
+              3.8903964,
+              2.658111,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.017225971,
+              0.10841836,
+              0.15596756,
+              0.9816429
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 7.478542
+      },
+      {
+        "generation": 0,
+        "tick": 406,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4912545e-06,
+              0.0024381506,
+              1.3965306e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4912545e-06,
+              0.0024381506,
+              1.3965306e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.468384e-05,
+              -0.00257581,
+              2.8672168e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.468384e-05,
+              -0.00257581,
+              2.8672168e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.7275887,
+              2.7253048,
+              4.03969e-09
+            ],
+            "rotation_xyzw": [
+              6.967046e-09,
+              -6.2998856e-10,
+              0.27660543,
+              0.9609836
+            ],
+            "render_translation": [
+              3.7782261,
+              2.851542,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.030365266,
+              0.10549514,
+              0.27493364,
+              0.95517546
+            ],
+            "render_position_error_m": 1.4901161e-08,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 8.051417
+      },
+      {
+        "generation": 0,
+        "tick": 420,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.491658e-06,
+              0.0024381506,
+              1.3966337e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.491658e-06,
+              0.0024381506,
+              1.3966337e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4684693e-05,
+              -0.0025758098,
+              2.8671966e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4684693e-05,
+              -0.0025758098,
+              2.8671966e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.6024628,
+              2.878619,
+              5.208878e-09
+            ],
+            "rotation_xyzw": [
+              6.9337154e-09,
+              -5.80655e-10,
+              0.39333808,
+              0.9193939
+            ],
+            "render_translation": [
+              3.620564,
+              3.0134237,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.043179978,
+              0.1009295,
+              0.39096078,
+              0.91383713
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 4.412375
+      },
+      {
+        "generation": 0,
+        "tick": 421,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4915669e-06,
+              0.0024381506,
+              1.396422e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4915669e-06,
+              0.0024381506,
+              1.396422e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4684075e-05,
+              -0.0025758098,
+              2.8672664e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4684075e-05,
+              -0.0025758098,
+              2.8672664e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.5909708,
+              2.8893778,
+              5.726796e-09
+            ],
+            "rotation_xyzw": [
+              7.778623e-09,
+              -4.7323356e-10,
+              0.40236482,
+              0.9154794
+            ],
+            "render_translation": [
+              3.6064162,
+              3.0245125,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.04417092,
+              0.10049977,
+              0.39993295,
+              0.9099463
+            ],
+            "render_position_error_m": 2.3888379e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.971792
+      },
+      {
+        "generation": 0,
+        "tick": 435,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4911244e-06,
+              0.0024381506,
+              1.3966667e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4911244e-06,
+              0.0024381506,
+              1.3966667e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4681666e-05,
+              -0.0025758098,
+              2.8674685e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4681666e-05,
+              -0.0025758098,
+              2.8674685e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.3813145,
+              3.0281878,
+              -1.1154118e-09
+            ],
+            "rotation_xyzw": [
+              -2.4619495e-09,
+              -7.9864293e-10,
+              0.54123265,
+              0.8408729
+            ],
+            "render_translation": [
+              3.3540518,
+              3.161442,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.0594156,
+              0.092309594,
+              0.5379615,
+              0.8357907
+            ],
+            "render_position_error_m": 3.3717478e-07,
+            "render_rotation_error": 3.7252903e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 7.783416
+      },
+      {
+        "generation": 0,
+        "tick": 451,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4906542e-06,
+              0.0024381506,
+              1.3963472e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4906542e-06,
+              0.0024381506,
+              1.3963472e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.468166e-05,
+              -0.0025758091,
+              2.8674023e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.468166e-05,
+              -0.0025758091,
+              2.8674023e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              2.9960139,
+              3.0982103,
+              -4.7739435e-10
+            ],
+            "rotation_xyzw": [
+              -4.3532916e-10,
+              -3.5149845e-11,
+              0.73057514,
+              0.6828323
+            ],
+            "render_translation": [
+              2.9087734,
+              3.2025611,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.0802013,
+              0.07496017,
+              0.72615963,
+              0.67870533
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.689459
+      },
+      {
+        "generation": 0,
+        "tick": 466,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4919877e-06,
+              0.0024381506,
+              1.3961192e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4919877e-06,
+              0.0024381506,
+              1.3961192e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4681794e-05,
+              -0.0025758091,
+              2.8673396e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4681794e-05,
+              -0.0025758091,
+              2.8673396e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              2.5122516,
+              2.8924007,
+              1.5044485e-08
+            ],
+            "rotation_xyzw": [
+              1.6777056e-08,
+              1.4488333e-08,
+              0.91436505,
+              0.40489066
+            ],
+            "render_translation": [
+              2.3790827,
+              2.9200783,
+              0.16000001
+            ],
+            "render_rotation_xyzw": [
+              -0.100377426,
+              0.044448223,
+              0.9088387,
+              0.40244353
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.758
+      },
+      {
+        "generation": 0,
+        "tick": 480,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.491327e-06,
+              0.0024381506,
+              1.3961817e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.491327e-06,
+              0.0024381506,
+              1.3961817e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.468316e-05,
+              -0.0025758091,
+              2.8672917e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.468316e-05,
+              -0.0025758091,
+              2.8672917e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              2.2500951,
+              2.2815742,
+              -7.819516e-09
+            ],
+            "rotation_xyzw": [
+              -4.8853646e-09,
+              -2.1620275e-10,
+              0.99993366,
+              -0.011515723
+            ],
+            "render_translation": [
+              2.1419668,
+              2.199062,
+              0.15999998
+            ],
+            "render_rotation_xyzw": [
+              -0.10977102,
+              -0.0012641767,
+              0.99389017,
+              -0.011446123
+            ],
+            "render_position_error_m": 1.4901161e-08,
+            "render_rotation_error": 7.450581e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.473125
+      },
+      {
+        "generation": 0,
+        "tick": 480,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.491327e-06,
+              0.0024381506,
+              1.3961817e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.491327e-06,
+              0.0024381506,
+              1.3961817e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.468316e-05,
+              -0.0025758091,
+              2.8672917e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.468316e-05,
+              -0.0025758091,
+              2.8672917e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              2.2500951,
+              2.2815742,
+              -7.819516e-09
+            ],
+            "rotation_xyzw": [
+              -4.8853646e-09,
+              -2.1620275e-10,
+              0.99993366,
+              -0.011515723
+            ],
+            "render_translation": [
+              2.1419668,
+              2.199062,
+              0.15999998
+            ],
+            "render_rotation_xyzw": [
+              -0.10977102,
+              -0.0012641767,
+              0.99389017,
+              -0.011446123
+            ],
+            "render_position_error_m": 1.4901161e-08,
+            "render_rotation_error": 7.450581e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 8.771625
+      },
+      {
+        "generation": 0,
+        "tick": 495,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4912117e-06,
+              0.0024381506,
+              1.3969225e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4912117e-06,
+              0.0024381506,
+              1.3969225e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4683456e-05,
+              -0.0025758091,
+              2.8672708e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4683456e-05,
+              -0.0025758091,
+              2.8672708e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              2.6835027,
+              1.5887481,
+              8.384246e-09
+            ],
+            "rotation_xyzw": [
+              5.1109326e-09,
+              1.6754618e-09,
+              0.8538293,
+              -0.52055305
+            ],
+            "render_translation": [
+              2.7042313,
+              1.4543222,
+              0.16000001
+            ],
+            "render_rotation_xyzw": [
+              -0.093731925,
+              -0.057145428,
+              0.8486689,
+              -0.5174069
+            ],
+            "render_position_error_m": 2.3888379e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 8.480375
+      },
+      {
+        "generation": 0,
+        "tick": 511,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4917074e-06,
+              0.0024381506,
+              1.3970772e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4917074e-06,
+              0.0024381506,
+              1.3970772e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4681797e-05,
+              -0.0025758091,
+              2.8674638e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4681797e-05,
+              -0.0025758091,
+              2.8674638e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.440097,
+              1.6014824,
+              4.1931433e-08
+            ],
+            "rotation_xyzw": [
+              -4.0569437e-09,
+              3.2724717e-08,
+              0.5061705,
+              -0.86243343
+            ],
+            "render_translation": [
+              3.5635772,
+              1.5444506,
+              0.16000004
+            ],
+            "render_rotation_xyzw": [
+              -0.05556654,
+              -0.09467644,
+              0.50311124,
+              -0.85722095
+            ],
+            "render_position_error_m": 2.6656008e-07,
+            "render_rotation_error": 7.450581e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.612458
+      },
+      {
+        "generation": 0,
+        "tick": 525,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4917224e-06,
+              0.0024381506,
+              1.3967028e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4917224e-06,
+              0.0024381506,
+              1.3967028e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4681608e-05,
+              -0.0025758091,
+              2.8674667e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4681608e-05,
+              -0.0025758091,
+              2.8674667e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.753837,
+              1.9196665,
+              5.253973e-09
+            ],
+            "rotation_xyzw": [
+              2.737206e-09,
+              2.690571e-09,
+              0.24518478,
+              -0.96947634
+            ],
+            "render_translation": [
+              3.8886437,
+              1.9377539,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.026915966,
+              -0.10642746,
+              0.2437029,
+              -0.9636169
+            ],
+            "render_position_error_m": 1.20137e-07,
+            "render_rotation_error": 7.450581e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 8.666875
+      },
+      {
+        "generation": 0,
+        "tick": 540,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4910366e-06,
+              0.0024381506,
+              1.3965459e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4910366e-06,
+              0.0024381506,
+              1.3965459e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4681816e-05,
+              -0.0025758091,
+              2.8673883e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4681816e-05,
+              -0.0025758091,
+              2.8673883e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.8443093,
+              2.2046657,
+              4.2872967e-09
+            ],
+            "rotation_xyzw": [
+              8.548162e-10,
+              2.6247304e-09,
+              0.059689615,
+              -0.998217
+            ],
+            "render_translation": [
+              3.9630587,
+              2.2709873,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.0065526236,
+              -0.10958256,
+              0.059328858,
+              -0.99218386
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 7.450581e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 4.985792
+      },
+      {
+        "generation": 0,
+        "tick": 540,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4910366e-06,
+              0.0024381506,
+              1.3965459e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4910366e-06,
+              0.0024381506,
+              1.3965459e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4681816e-05,
+              -0.0025758091,
+              2.8673883e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4681816e-05,
+              -0.0025758091,
+              2.8673883e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.8443093,
+              2.2046657,
+              4.2872967e-09
+            ],
+            "rotation_xyzw": [
+              8.548162e-10,
+              2.6247304e-09,
+              0.059689615,
+              -0.998217
+            ],
+            "render_translation": [
+              3.9630587,
+              2.2709873,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              -0.0065526236,
+              -0.10958256,
+              0.059328858,
+              -0.99218386
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 7.450581e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 8.171916
+      },
+      {
+        "generation": 0,
+        "tick": 556,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4916583e-06,
+              0.0024381506,
+              1.3964834e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4916583e-06,
+              0.0024381506,
+              1.3964834e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.468303e-05,
+              -0.0025758091,
+              2.867353e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.468303e-05,
+              -0.0025758091,
+              2.867353e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.840218,
+              2.4247584,
+              4.348098e-09
+            ],
+            "rotation_xyzw": [
+              -1.10289e-09,
+              2.6471287e-09,
+              -0.07821307,
+              -0.9969367
+            ],
+            "render_translation": [
+              3.9363964,
+              2.5209339,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              0.0085860975,
+              -0.10944201,
+              -0.077740364,
+              -0.9909113
+            ],
+            "render_position_error_m": 2.3841858e-07,
+            "render_rotation_error": 0.0
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.510166000000001
+      },
+      {
+        "generation": 0,
+        "tick": 570,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.4917163e-06,
+              0.0024381506,
+              1.3963312e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.4917163e-06,
+              0.0024381506,
+              1.3963312e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4683787e-05,
+              -0.0025758091,
+              2.8672495e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4683787e-05,
+              -0.0025758091,
+              2.8672495e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.79696,
+              2.5864599,
+              5.3173865e-09
+            ],
+            "rotation_xyzw": [
+              -4.1183053e-09,
+              2.6364784e-09,
+              -0.18207991,
+              -0.9832837
+            ],
+            "render_translation": [
+              3.8710206,
+              2.7005432,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              0.01998842,
+              -0.10794321,
+              -0.18097943,
+              -0.9773408
+            ],
+            "render_position_error_m": 2.3888379e-07,
+            "render_rotation_error": 7.450581e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 8.30675
+      },
+      {
+        "generation": 0,
+        "tick": 585,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.491159e-06,
+              0.0024381506,
+              1.3970686e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.491159e-06,
+              0.0024381506,
+              1.3970686e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4683533e-05,
+              -0.0025758091,
+              2.8672712e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4683533e-05,
+              -0.0025758091,
+              2.8672712e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.7100132,
+              2.7520995,
+              1.1524554e-09
+            ],
+            "rotation_xyzw": [
+              5.833475e-09,
+              2.5174345e-09,
+              -0.29579622,
+              -0.9552511
+            ],
+            "render_translation": [
+              3.7555544,
+              2.8802633,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              0.03247201,
+              -0.10486584,
+              -0.29400846,
+              -0.9494777
+            ],
+            "render_position_error_m": 2.3888379e-07,
+            "render_rotation_error": 3.7252903e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 8.51625
+      },
+      {
+        "generation": 0,
+        "tick": 600,
+        "bodies": [
+          {
+            "id": 1,
+            "entity_instance": "4294967149",
+            "translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "rotation_xyzw": [
+              -2.49168e-06,
+              0.0024381506,
+              1.3970505e-06,
+              0.999997
+            ],
+            "render_translation": [
+              -3.401794,
+              0.3197242,
+              -1.6001819
+            ],
+            "render_rotation_xyzw": [
+              -2.49168e-06,
+              0.0024381506,
+              1.3970505e-06,
+              0.999997
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 64,
+            "entity_instance": "4294967086",
+            "translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "rotation_xyzw": [
+              -5.4682056e-05,
+              -0.0025758087,
+              2.8674562e-05,
+              0.99999666
+            ],
+            "render_translation": [
+              -0.97401416,
+              2.2364402,
+              0.82350683
+            ],
+            "render_rotation_xyzw": [
+              -5.4682056e-05,
+              -0.0025758087,
+              2.8674562e-05,
+              0.99999666
+            ],
+            "render_position_error_m": 0.0,
+            "render_rotation_error": 0.0
+          },
+          {
+            "id": 66,
+            "entity_instance": "4294967084",
+            "translation": [
+              3.5612848,
+              2.9153087,
+              -3.3443108e-09
+            ],
+            "rotation_xyzw": [
+              9.8439985e-09,
+              2.3192048e-09,
+              -0.4247955,
+              -0.9052893
+            ],
+            "render_translation": [
+              3.5700552,
+              3.0510402,
+              0.16
+            ],
+            "render_rotation_xyzw": [
+              0.046633337,
+              -0.09938112,
+              -0.42222807,
+              -0.8998178
+            ],
+            "render_position_error_m": 3.3717478e-07,
+            "render_rotation_error": 3.7252903e-09
+          }
+        ],
+        "missing_body_ids": [],
+        "discarded_body_ids": [],
+        "collision_pairs": 64,
+        "peak_collision_pairs": 64,
+        "pair_capacity": 2212,
+        "first_invalid_tick": null,
+        "invalid_reason": null,
+        "bytes": 316,
+        "latency_ms": 5.638042
+      }
+    ]
+  },
+  "screenshot": {
+    "valid_png_signature": true,
+    "width": 2240,
+    "height": 1400,
+    "bytes": 451900,
+    "sha256": "8efa5ec18e37b9fc6b54b0ce3b913810c101d00fc06e1ac87242b7186003cd21"
+  },
+  "analysis": {
+    "observation_count": 51,
+    "observed_ticks": [
+      0,
+      1,
+      15,
+      30,
+      45,
+      60,
+      60,
+      76,
+      90,
+      105,
+      120,
+      120,
+      135,
+      151,
+      165,
+      180,
+      180,
+      195,
+      211,
+      226,
+      240,
+      241,
+      256,
+      271,
+      286,
+      300,
+      301,
+      316,
+      330,
+      345,
+      360,
+      360,
+      375,
+      390,
+      406,
+      420,
+      421,
+      435,
+      451,
+      466,
+      480,
+      480,
+      495,
+      511,
+      525,
+      540,
+      540,
+      556,
+      570,
+      585,
+      600
+    ],
+    "motor_observation_count": 45,
+    "motor_observations": [
+      {
+        "tick": 0,
+        "raw_z_angle_rad": 0.0,
+        "unwrapped_z_angle_rad": 0,
+        "delta_rad": null,
+        "interval_speed_rad_s": null,
+        "arm_translation": [
+          3.85,
+          2.3,
+          0.0
+        ],
+        "world_anchor": [
+          3.05,
+          2.3,
+          0.0
+        ],
+        "anchor_drift_m": 0.0,
+        "render_position_error_m": 0.0,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 0,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 1,
+        "raw_z_angle_rad": 0.000559115558981498,
+        "unwrapped_z_angle_rad": 0.000559115558981498,
+        "delta_rad": 0.000559115558981498,
+        "interval_speed_rad_s": 0.033546933538889885,
+        "arm_translation": [
+          3.85,
+          2.3004472,
+          1.2075873e-15
+        ],
+        "world_anchor": [
+          3.050000125044075,
+          2.299999907594837,
+          -8.443396954631496e-16
+        ],
+        "anchor_drift_m": 1.5548226521825207e-07,
+        "render_position_error_m": 2.3841858e-07,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 0,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 15,
+        "raw_z_angle_rad": 0.08093343335421402,
+        "unwrapped_z_angle_rad": 0.08093343335421402,
+        "delta_rad": 0.08037431779523252,
+        "interval_speed_rad_s": 0.34446136197956795,
+        "arm_translation": [
+          3.8473833,
+          2.3646762,
+          3.8723563e-11
+        ],
+        "world_anchor": [
+          3.050001958364613,
+          2.3000001149533036,
+          -3.750926223080541e-12
+        ],
+        "anchor_drift_m": 1.9617355122609385e-06,
+        "render_position_error_m": 1.4901161e-08,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 0,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 30,
+        "raw_z_angle_rad": 0.2445961658171428,
+        "unwrapped_z_angle_rad": 0.2445961658171428,
+        "delta_rad": 0.16366273246292878,
+        "interval_speed_rad_s": 0.6546509298517151,
+        "arm_translation": [
+          3.8261917,
+          2.4937325,
+          -4.0026693e-10
+        ],
+        "world_anchor": [
+          3.0500035409967485,
+          2.3000008779840795,
+          1.0623523686181017e-11
+        ],
+        "anchor_drift_m": 3.648220664736428e-06,
+        "render_position_error_m": 2.3841858e-07,
+        "render_rotation_error": 9.313226e-10,
+        "collision_pairs": 48,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 45,
+        "raw_z_angle_rad": 0.44541295050916885,
+        "unwrapped_z_angle_rad": 0.44541295050916885,
+        "delta_rad": 0.20081678469202605,
+        "interval_speed_rad_s": 0.8032671387681042,
+        "arm_translation": [
+          3.7719512,
+          2.6446667,
+          2.0695345e-09
+        ],
+        "world_anchor": [
+          3.050004933447046,
+          2.30000224731473,
+          -6.426846908094592e-12
+        ],
+        "anchor_drift_m": 5.421192050900677e-06,
+        "render_position_error_m": 2.3841858e-07,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 60,
+        "raw_z_angle_rad": 0.6832190675144868,
+        "unwrapped_z_angle_rad": 0.6832190675144868,
+        "delta_rad": 0.23780611700531795,
+        "interval_speed_rad_s": 0.9512244680212718,
+        "arm_translation": [
+          3.6704414,
+          2.805039,
+          1.0204987e-09
+        ],
+        "world_anchor": [
+          3.0500057523463737,
+          2.3000047281603164,
+          -2.9810916223574625e-11
+        ],
+        "anchor_drift_m": 7.446139186565121e-06,
+        "render_position_error_m": 2.3841858e-07,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 76,
+        "raw_z_angle_rad": 1.0017887831360772,
+        "unwrapped_z_angle_rad": 1.0017887831360772,
+        "delta_rad": 0.3185697156215904,
+        "interval_speed_rad_s": 1.194636433580964,
+        "arm_translation": [
+          3.481044,
+          2.97396,
+          -3.7005579e-09
+        ],
+        "world_anchor": [
+          3.050006999361372,
+          2.300011128430694,
+          5.304349076729242e-12
+        ],
+        "anchor_drift_m": 1.3146597633501912e-05,
+        "render_position_error_m": 2.3841858e-07,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 90,
+        "raw_z_angle_rad": 1.3727315906718802,
+        "unwrapped_z_angle_rad": 1.3727315906718802,
+        "delta_rad": 0.370942807535803,
+        "interval_speed_rad_s": 1.5897548894391558,
+        "arm_translation": [
+          3.2074225,
+          3.0843823,
+          -2.1182952e-08
+        ],
+        "world_anchor": [
+          3.0500046434336157,
+          2.3000229711657285,
+          1.4177263741346102e-10
+        ],
+        "anchor_drift_m": 2.3435783125378576e-05,
+        "render_position_error_m": 0.0,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 105,
+        "raw_z_angle_rad": 1.9266769275745612,
+        "unwrapped_z_angle_rad": 1.9266769275745612,
+        "delta_rad": 0.553945336902681,
+        "interval_speed_rad_s": 2.215781347610724,
+        "arm_translation": [
+          2.7712507,
+          3.0499172,
+          2.4082997e-08
+        ],
+        "world_anchor": [
+          3.0499834239628623,
+          2.3000451802386292,
+          -4.7019601327429654e-11
+        ],
+        "anchor_drift_m": 4.8125034751156655e-05,
+        "render_position_error_m": 0.0,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 120,
+        "raw_z_angle_rad": 2.716659579655213,
+        "unwrapped_z_angle_rad": 2.716659579655213,
+        "delta_rad": 0.7899826520806519,
+        "interval_speed_rad_s": 3.1599306083226075,
+        "arm_translation": [
+          2.3210614,
+          2.6298475,
+          9.616575e-09
+        ],
+        "world_anchor": [
+          3.049914566704704,
+          2.30003963027463,
+          -1.1735124401409819e-11
+        ],
+        "anchor_drift_m": 9.417752710923017e-05,
+        "render_position_error_m": 0.0,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 135,
+        "raw_z_angle_rad": 3.7423765875205137,
+        "unwrapped_z_angle_rad": 3.7423765875205137,
+        "delta_rad": 1.0257170078653006,
+        "interval_speed_rad_s": 4.1028680314612025,
+        "arm_translation": [
+          2.3899765,
+          1.8476952,
+          7.867437e-09
+        ],
+        "world_anchor": [
+          3.049890731462976,
+          2.299926664175664,
+          1.9647887464072628e-11
+        ],
+        "anchor_drift_m": 0.00013159694644770465,
+        "render_position_error_m": 0.0,
+        "render_rotation_error": 8.3300025e-09,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 151,
+        "raw_z_angle_rad": 4.840107354917858,
+        "unwrapped_z_angle_rad": 4.840107354917858,
+        "delta_rad": 1.0977307673973447,
+        "interval_speed_rad_s": 4.116490377740043,
+        "arm_translation": [
+          3.1519082,
+          1.5064242,
+          -2.5433497e-08
+        ],
+        "world_anchor": [
+          3.0500110489164958,
+          2.2999082671095263,
+          -2.955144123546593e-10
+        ],
+        "anchor_drift_m": 9.239589682687177e-05,
+        "render_position_error_m": 2.6656008e-07,
+        "render_rotation_error": 7.450581e-09,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 165,
+        "raw_z_angle_rad": 5.543213014282487,
+        "unwrapped_z_angle_rad": 5.543213014282487,
+        "delta_rad": 0.7031056593646285,
+        "interval_speed_rad_s": 3.013309968705551,
+        "arm_translation": [
+          3.6408193,
+          1.7605587,
+          -4.573891e-10
+        ],
+        "world_anchor": [
+          3.05002950038128,
+          2.2999726428770773,
+          3.212493442185969e-11
+        ],
+        "anchor_drift_m": 4.0232880461982785e-05,
+        "render_position_error_m": 1.20137e-07,
+        "render_rotation_error": 5.9604645e-08,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 180,
+        "raw_z_angle_rad": 6.012665188722554,
+        "unwrapped_z_angle_rad": 6.012665188722554,
+        "delta_rad": 0.46945217444006726,
+        "interval_speed_rad_s": 1.877808697760269,
+        "arm_translation": [
+          3.8209198,
+          2.0862098,
+          -3.890475e-09
+        ],
+        "world_anchor": [
+          3.0500141729664,
+          2.2999959421158396,
+          -3.2647793637311433e-11
+        ],
+        "anchor_drift_m": 1.4742435363127607e-05,
+        "render_position_error_m": 2.3841858e-07,
+        "render_rotation_error": 7.508563e-09,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 195,
+        "raw_z_angle_rad": -6.253290964242544,
+        "unwrapped_z_angle_rad": 6.313079650116627,
+        "delta_rad": 0.30041446139407313,
+        "interval_speed_rad_s": 1.2016578455762925,
+        "arm_translation": [
+          3.8496497,
+          2.3239121,
+          -3.513528e-09
+        ],
+        "world_anchor": [
+          3.050007142079933,
+          2.3000001872590325,
+          3.181291787109797e-13
+        ],
+        "anchor_drift_m": 7.144534394777476e-06,
+        "render_position_error_m": 2.3888379e-07,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 211,
+        "raw_z_angle_rad": -6.00415874832382,
+        "unwrapped_z_angle_rad": 6.5622118660353514,
+        "delta_rad": 0.24913221591872414,
+        "interval_speed_rad_s": 0.9342458096952155,
+        "arm_translation": [
+          3.8190644,
+          2.5203376,
+          -4.5949924e-09
+        ],
+        "world_anchor": [
+          3.0500052010529592,
+          2.300001609357549,
+          2.387459465196845e-11
+        ],
+        "anchor_drift_m": 5.4443533691199725e-06,
+        "render_position_error_m": 3.375039e-07,
+        "render_rotation_error": 7.508563e-09,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 226,
+        "raw_z_angle_rad": -5.77756012529351,
+        "unwrapped_z_angle_rad": 6.7888104890656615,
+        "delta_rad": 0.2265986230303101,
+        "interval_speed_rad_s": 0.9063944921212403,
+        "arm_translation": [
+          3.749903,
+          2.6874866,
+          -5.321949e-10
+        ],
+        "world_anchor": [
+          3.050005522263575,
+          2.3000030441422017,
+          -9.197743433600555e-12
+        ],
+        "anchor_drift_m": 6.305727296708993e-06,
+        "render_position_error_m": 1.4901161e-08,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 240,
+        "raw_z_angle_rad": -5.539955046612294,
+        "unwrapped_z_angle_rad": 7.026415567746877,
+        "delta_rad": 0.2376050786812156,
+        "interval_speed_rad_s": 1.0183074800623526,
+        "arm_translation": [
+          3.6390357,
+          2.8413415,
+          -2.3032695e-10
+        ],
+        "world_anchor": [
+          3.050006444628224,
+          2.300005601206912,
+          -6.29601497777632e-12
+        ],
+        "anchor_drift_m": 8.538545064409765e-06,
+        "render_position_error_m": 2.3888379e-07,
+        "render_rotation_error": 7.450581e-09,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 241,
+        "raw_z_angle_rad": -5.521293656896336,
+        "unwrapped_z_angle_rad": 7.045076957462835,
+        "delta_rad": 0.018661389715957988,
+        "interval_speed_rad_s": 1.1196833829574793,
+        "arm_translation": [
+          3.6288316,
+          2.8522391,
+          -1.4005389e-08
+        ],
+        "world_anchor": [
+          3.050006389724473,
+          2.3000060149119297,
+          6.972613903366413e-11
+        ],
+        "anchor_drift_m": 8.775405652780894e-06,
+        "render_position_error_m": 0.0,
+        "render_rotation_error": 7.450581e-09,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 256,
+        "raw_z_angle_rad": -5.2005060923215005,
+        "unwrapped_z_angle_rad": 7.365864522037671,
+        "delta_rad": 0.3207875645748359,
+        "interval_speed_rad_s": 1.2831502582993437,
+        "arm_translation": [
+          3.4251778,
+          3.0065873,
+          1.905452e-08
+        ],
+        "world_anchor": [
+          3.0500068514608185,
+          2.3000133092109314,
+          -2.3706672110086175e-10
+        ],
+        "anchor_drift_m": 1.4969222124986898e-05,
+        "render_position_error_m": 2.3841858e-07,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 271,
+        "raw_z_angle_rad": -4.766920657948396,
+        "unwrapped_z_angle_rad": 7.7994499564107755,
+        "delta_rad": 0.4335854343731045,
+        "interval_speed_rad_s": 1.734341737492418,
+        "arm_translation": [
+          3.0936055,
+          3.0988395,
+          -4.3290322e-09
+        ],
+        "world_anchor": [
+          3.0500017190670903,
+          2.3000287471548093,
+          1.0564011871455737e-10
+        ],
+        "anchor_drift_m": 2.879850866474984e-05,
+        "render_position_error_m": 2.3841858e-07,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 286,
+        "raw_z_angle_rad": -4.150446317012174,
+        "unwrapped_z_angle_rad": 8.415924297346997,
+        "delta_rad": 0.6164743409362217,
+        "interval_speed_rad_s": 2.4658973637448867,
+        "arm_translation": [
+          2.6237035,
+          2.977028,
+          3.2779706e-08
+        ],
+        "world_anchor": [
+          3.049968306308096,
+          2.3000507746189562,
+          -3.87868371688871e-11
+        ],
+        "anchor_drift_m": 5.985442370171643e-05,
+        "render_position_error_m": 2.3841858e-07,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 300,
+        "raw_z_angle_rad": -3.3485911987214734,
+        "unwrapped_z_angle_rad": 9.217779415637699,
+        "delta_rad": 0.801855118290701,
+        "interval_speed_rad_s": 3.4365219355315757,
+        "arm_translation": [
+          2.2669744,
+          2.4644413,
+          1.6344332e-08
+        ],
+        "world_anchor": [
+          3.049896058258704,
+          2.3000225501504987,
+          -8.60631614623354e-12
+        ],
+        "anchor_drift_m": 0.00010635974271840795,
+        "render_position_error_m": 1.4901161e-08,
+        "render_rotation_error": 7.450581e-09,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 301,
+        "raw_z_angle_rad": -3.282770871991005,
+        "unwrapped_z_angle_rad": 9.283599742368168,
+        "delta_rad": 0.06582032673046845,
+        "interval_speed_rad_s": 3.949219603828107,
+        "arm_translation": [
+          2.2578506,
+          2.412584,
+          1.0211314e-09
+        ],
+        "world_anchor": [
+          3.0498912433474556,
+          2.3000162386515197,
+          4.9469871939311996e-11
+        ],
+        "anchor_drift_m": 0.00010996228115040637,
+        "render_position_error_m": 0.0,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 316,
+        "raw_z_angle_rad": -2.2199338547469942,
+        "unwrapped_z_angle_rad": 10.346436759612178,
+        "delta_rad": 1.0628370172440107,
+        "interval_speed_rad_s": 4.251348068976043,
+        "arm_translation": [
+          2.5663211,
+          1.6626134,
+          3.5727098e-08
+        ],
+        "world_anchor": [
+          3.0499208245696003,
+          2.2998977967945597,
+          5.754005767164627e-11
+        ],
+        "anchor_drift_m": 0.00012928357970435714,
+        "render_position_error_m": 0.0,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 330,
+        "raw_z_angle_rad": -1.2998125884484224,
+        "unwrapped_z_angle_rad": 11.26655802591075,
+        "delta_rad": 0.9201212662985718,
+        "interval_speed_rad_s": 3.9433768555653077,
+        "arm_translation": [
+          3.264165,
+          1.5291142,
+          -6.903326e-09
+        ],
+        "world_anchor": [
+          3.050021542253097,
+          2.299920716974579,
+          8.315368252005239e-11
+        ],
+        "anchor_drift_m": 8.215757292176865e-05,
+        "render_position_error_m": 1.20137e-07,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 345,
+        "raw_z_angle_rad": -0.6104680041015766,
+        "unwrapped_z_angle_rad": 11.955902610257596,
+        "delta_rad": 0.6893445843468458,
+        "interval_speed_rad_s": 2.757378337387383,
+        "arm_translation": [
+          3.70553,
+          1.8413807,
+          3.6373997e-09
+        ],
+        "world_anchor": [
+          3.050026141820763,
+          2.299981499446279,
+          1.0967226524424054e-10
+        ],
+        "anchor_drift_m": 3.202600944250346e-05,
+        "render_position_error_m": 1.4901161e-08,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 360,
+        "raw_z_angle_rad": -0.19140841994345226,
+        "unwrapped_z_angle_rad": 12.374962194415719,
+        "delta_rad": 0.4190595841581244,
+        "interval_speed_rad_s": 1.6762383366324975,
+        "arm_translation": [
+          3.8354015,
+          2.1478043,
+          1.8465491e-09
+        ],
+        "world_anchor": [
+          3.05001168522386,
+          2.299997726295349,
+          1.8354098495824073e-11
+        ],
+        "anchor_drift_m": 1.1904376905134933e-05,
+        "render_position_error_m": 2.3841858e-07,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 375,
+        "raw_z_angle_rad": 0.08671238103497697,
+        "unwrapped_z_angle_rad": 12.653082995394149,
+        "delta_rad": 0.27812080097842923,
+        "interval_speed_rad_s": 1.112483203913717,
+        "arm_translation": [
+          3.8470006,
+          2.3692837,
+          1.2042258e-09
+        ],
+        "world_anchor": [
+          3.0500063309465792,
+          2.3000006904809873,
+          2.6584895268782946e-12
+        ],
+        "anchor_drift_m": 6.368488720696064e-06,
+        "render_position_error_m": 0.0,
+        "render_rotation_error": 4.656613e-10,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 390,
+        "raw_z_angle_rad": 0.3151342798134068,
+        "unwrapped_z_angle_rad": 12.88150489417258,
+        "delta_rad": 0.22842189877842983,
+        "interval_speed_rad_s": 0.9136875951137193,
+        "arm_translation": [
+          3.8106089,
+          2.547957,
+          -7.9312536e-11
+        ],
+        "world_anchor": [
+          3.050005084583044,
+          2.300001692215036,
+          2.52338445024318e-11
+        ],
+        "anchor_drift_m": 5.3587849802188305e-06,
+        "render_position_error_m": 0.0,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 406,
+        "raw_z_angle_rad": 0.5605198134552039,
+        "unwrapped_z_angle_rad": 13.126890427814375,
+        "delta_rad": 0.24538553364179705,
+        "interval_speed_rad_s": 0.9201957511567389,
+        "arm_translation": [
+          3.7275887,
+          2.7253048,
+          4.03969e-09
+        ],
+        "world_anchor": [
+          3.050005602248776,
+          2.3000035489584834,
+          -1.2360286411834015e-11
+        ],
+        "anchor_drift_m": 6.631764295127138e-06,
+        "render_position_error_m": 1.4901161e-08,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 420,
+        "raw_z_angle_rad": 0.808519054764429,
+        "unwrapped_z_angle_rad": 13.3748896691236,
+        "delta_rad": 0.24799924130922513,
+        "interval_speed_rad_s": 1.0628538913252505,
+        "arm_translation": [
+          3.6024628,
+          2.878619,
+          5.208878e-09
+        ],
+        "world_anchor": [
+          3.0500065522849384,
+          2.300006789776461,
+          -8.953948331090811e-12
+        ],
+        "anchor_drift_m": 9.435756583774926e-06,
+        "render_position_error_m": 2.3841858e-07,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 421,
+        "raw_z_angle_rad": 0.8281970757767821,
+        "unwrapped_z_angle_rad": 13.394567690135954,
+        "delta_rad": 0.019678021012353164,
+        "interval_speed_rad_s": 1.1806812607411898,
+        "arm_translation": [
+          3.5909708,
+          2.8893778,
+          5.726796e-09
+        ],
+        "world_anchor": [
+          3.050006717397812,
+          2.3000070736084672,
+          2.586828990156144e-11
+        ],
+        "anchor_drift_m": 9.754966433488402e-06,
+        "render_position_error_m": 2.3888379e-07,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 435,
+        "raw_z_angle_rad": 1.1438046624110698,
+        "unwrapped_z_angle_rad": 13.710175276770242,
+        "delta_rad": 0.3156075866342877,
+        "interval_speed_rad_s": 1.3526039427183758,
+        "arm_translation": [
+          3.3813145,
+          3.0281878,
+          -1.1154118e-09
+        ],
+        "world_anchor": [
+          3.050006950281636,
+          2.300015211231704,
+          -5.7923391299875194e-11
+        ],
+        "anchor_drift_m": 1.672387469386056e-05,
+        "render_position_error_m": 3.3717478e-07,
+        "render_rotation_error": 3.7252903e-09,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 451,
+        "raw_z_angle_rad": 1.6383277307472814,
+        "unwrapped_z_angle_rad": 14.204698345106454,
+        "delta_rad": 0.4945230683362116,
+        "interval_speed_rad_s": 1.8544615062607936,
+        "arm_translation": [
+          2.9960139,
+          3.0982103,
+          -4.7739435e-10
+        ],
+        "world_anchor": [
+          3.049997956297631,
+          2.3000338149295647,
+          -6.931609988657733e-12
+        ],
+        "anchor_drift_m": 3.387663178136599e-05,
+        "render_position_error_m": 0.0,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 466,
+        "raw_z_angle_rad": 2.3078741109945184,
+        "unwrapped_z_angle_rad": 14.874244725353691,
+        "delta_rad": 0.669546380247237,
+        "interval_speed_rad_s": 2.678185520988948,
+        "arm_translation": [
+          2.5122516,
+          2.8924007,
+          1.5044485e-08
+        ],
+        "world_anchor": [
+          3.0499531114584046,
+          2.3000521102793066,
+          -1.1417570019682761e-10
+        ],
+        "anchor_drift_m": 7.010004666448011e-05,
+        "render_position_error_m": 2.3841858e-07,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 480,
+        "raw_z_angle_rad": 3.16462460939458,
+        "unwrapped_z_angle_rad": 15.730995223753752,
+        "delta_rad": 0.8567504984000616,
+        "interval_speed_rad_s": 3.671787850285978,
+        "arm_translation": [
+          2.2500951,
+          2.2815742,
+          -7.819516e-09
+        ],
+        "world_anchor": [
+          3.0498828190415925,
+          2.299998134475098,
+          5.32377429239755e-13
+        ],
+        "anchor_drift_m": 0.00011719580707691872,
+        "render_position_error_m": 1.4901161e-08,
+        "render_rotation_error": 7.450581e-09,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 495,
+        "raw_z_angle_rad": 4.236589786973063,
+        "unwrapped_z_angle_rad": 16.802960401332236,
+        "delta_rad": 1.071965177578483,
+        "interval_speed_rad_s": 4.287860710313932,
+        "arm_translation": [
+          2.6835027,
+          1.5887481,
+          8.384246e-09
+        ],
+        "world_anchor": [
+          3.049941857661584,
+          2.299889614070984,
+          6.5967930341269505e-12
+        ],
+        "anchor_drift_m": 0.0001247621130035798,
+        "render_position_error_m": 2.3888379e-07,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 511,
+        "raw_z_angle_rad": 5.22170804133982,
+        "unwrapped_z_angle_rad": 17.788078655698992,
+        "delta_rad": 0.9851182543667569,
+        "interval_speed_rad_s": 3.6941934538753385,
+        "arm_translation": [
+          3.440097,
+          1.6014824,
+          4.1931433e-08
+        ],
+        "world_anchor": [
+          3.0500307201124017,
+          2.2999437767677042,
+          6.041746881846161e-11
+        ],
+        "anchor_drift_m": 6.406853483382943e-05,
+        "render_position_error_m": 2.6656008e-07,
+        "render_rotation_error": 7.450581e-09,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 525,
+        "raw_z_angle_rad": 5.787764723221547,
+        "unwrapped_z_angle_rad": 18.35413533758072,
+        "delta_rad": 0.5660566818817268,
+        "interval_speed_rad_s": 2.4259572080645433,
+        "arm_translation": [
+          3.753837,
+          1.9196665,
+          5.253973e-09
+        ],
+        "world_anchor": [
+          3.0500219221498375,
+          2.2999878490209684,
+          6.667117576287942e-12
+        ],
+        "anchor_drift_m": 2.5064455807496384e-05,
+        "render_position_error_m": 1.20137e-07,
+        "render_rotation_error": 7.450581e-09,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 540,
+        "raw_z_angle_rad": 6.16373507664721,
+        "unwrapped_z_angle_rad": 18.730105691006383,
+        "delta_rad": 0.37597035342566354,
+        "interval_speed_rad_s": 1.5038814137026542,
+        "arm_translation": [
+          3.8443093,
+          2.2046657,
+          4.2872967e-09
+        ],
+        "world_anchor": [
+          3.050009860222157,
+          2.299998801466328,
+          1.3578051087098615e-11
+        ],
+        "anchor_drift_m": 9.932797387842362e-06,
+        "render_position_error_m": 0.0,
+        "render_rotation_error": 7.450581e-09,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 556,
+        "raw_z_angle_rad": -6.126599248033133,
+        "unwrapped_z_angle_rad": 19.00614198068521,
+        "delta_rad": 0.276036289678828,
+        "interval_speed_rad_s": 1.035136086295605,
+        "arm_translation": [
+          3.840218,
+          2.4247584,
+          4.348098e-09
+        ],
+        "world_anchor": [
+          3.05000565491012,
+          2.3000008321557295,
+          -1.2350261480943827e-11
+        ],
+        "anchor_drift_m": 5.715810670913378e-06,
+        "render_position_error_m": 2.3841858e-07,
+        "render_rotation_error": 0.0,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 570,
+        "raw_z_angle_rad": -5.916982677675564,
+        "unwrapped_z_angle_rad": 19.215758551042782,
+        "delta_rad": 0.20961657035756964,
+        "interval_speed_rad_s": 0.8983567301038698,
+        "arm_translation": [
+          3.79696,
+          2.5864599,
+          5.3173865e-09
+        ],
+        "world_anchor": [
+          3.050004949800973,
+          2.3000019678392527,
+          -3.024053119776515e-11
+        ],
+        "anchor_drift_m": 5.326623789922725e-06,
+        "render_position_error_m": 2.3888379e-07,
+        "render_rotation_error": 7.450581e-09,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 585,
+        "raw_z_angle_rad": -5.682607467539234,
+        "unwrapped_z_angle_rad": 19.45013376117911,
+        "delta_rad": 0.23437521013632967,
+        "interval_speed_rad_s": 0.9375008405453187,
+        "arm_translation": [
+          3.7100132,
+          2.7520995,
+          1.1524554e-09
+        ],
+        "world_anchor": [
+          3.0500058460260613,
+          2.3000040367506527,
+          6.563584665847934e-11
+        ],
+        "anchor_drift_m": 7.104320977331782e-06,
+        "render_position_error_m": 2.3888379e-07,
+        "render_rotation_error": 3.7252903e-09,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      },
+      {
+        "tick": 600,
+        "raw_z_angle_rad": -5.40571331797403,
+        "unwrapped_z_angle_rad": 19.727027910744315,
+        "delta_rad": 0.2768941495652042,
+        "interval_speed_rad_s": 1.1075765982608168,
+        "arm_translation": [
+          3.5612848,
+          2.9153087,
+          -3.3443108e-09
+        ],
+        "world_anchor": [
+          3.0500067469124,
+          2.3000081866589603,
+          -1.2894840227023024e-11
+        ],
+        "anchor_drift_m": 1.0608591417980364e-05,
+        "render_position_error_m": 3.3717478e-07,
+        "render_rotation_error": 3.7252903e-09,
+        "collision_pairs": 64,
+        "first_invalid_tick": null
+      }
+    ],
+    "mean_angular_speed_rad_s": 1.9727027910744315,
+    "mean_speed_over_finite_intervals_rad_s": 1.940293096779932,
+    "max_world_anchor_drift_m": 0.00013159694644770465,
+    "body1_samples": [
+      {
+        "tick": 0,
+        "y": 1.05,
+        "collision_pairs": 0
+      },
+      {
+        "tick": 1,
+        "y": 1.0482968,
+        "collision_pairs": 0
+      },
+      {
+        "tick": 15,
+        "y": 0.73832816,
+        "collision_pairs": 0
+      },
+      {
+        "tick": 30,
+        "y": 0.3212075,
+        "collision_pairs": 48
+      },
+      {
+        "tick": 45,
+        "y": 0.31977525,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 60,
+        "y": 0.31973672,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 76,
+        "y": 0.31972665,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 90,
+        "y": 0.31972474,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 105,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 120,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 135,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 151,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 165,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 180,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 195,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 211,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 226,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 240,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 241,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 256,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 271,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 286,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 300,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 301,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 316,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 330,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 345,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 360,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 375,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 390,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 406,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 420,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 421,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 435,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 451,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 466,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 480,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 495,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 511,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 525,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 540,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 556,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 570,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 585,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      },
+      {
+        "tick": 600,
+        "y": 0.3197242,
+        "collision_pairs": 64
+      }
+    ],
+    "body1_drop_m": 0.7302758,
+    "finite_pose_data": true,
+    "max_render_position_error_m": 3.375039e-07,
+    "max_render_rotation_error": 5.9604645e-08,
+    "max_peak_collision_pairs": 64,
+    "invalid_observation_count": 0,
+    "gpu_timing": {
+      "gpu_physics_ms": 4.296793,
+      "gpu_physics_tick": 600,
+      "gpu_conversion_ms": 0.004166,
+      "gpu_conversion_tick": 600,
+      "gpu_conversion_clock": {
+        "begin": "6119607942631500",
+        "end": "6119607942635666",
+        "period_ns": 1.0,
+        "unavailable_reason": null
+      },
+      "gpu_draw_ms": null,
+      "gpu_draw_tick": 600,
+      "gpu_draw_clock": {
+        "begin": "6119608941831500",
+        "end": "6119607942686291",
+        "period_ns": 1.0,
+        "unavailable_reason": "end timestamp precedes start"
+      },
+      "gpu_timestamp_readback_bytes": 6512
+    }
+  }
+}

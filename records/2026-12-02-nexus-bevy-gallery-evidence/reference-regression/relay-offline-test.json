@@ -1,0 +1,40 @@
+{
+  "source": "/Users/rozgo/VeoveoAI/tools/devtools-relay/relay.mjs",
+  "source_sha256": "bb290c5af542c1670a73f676cfdaae8f1c59fc9bf6a6fbe757aed08d28eed3b4",
+  "node": "v23.11.0",
+  "scratch": "/tmp/devtools-relay-offline-bN20sD",
+  "checks": [
+    {
+      "case": "occupied-port",
+      "port": 55353,
+      "exit_code": 0,
+      "signal": null,
+      "stdout": "Relay already active or connecting on 127.0.0.1:55353",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "case": "pending-client",
+      "response": {
+        "id": "pending",
+        "error": {
+          "code": -32000,
+          "message": "DevTools relay is waiting for the Chrome connection"
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "open-client",
+      "response": {
+        "id": "open",
+        "result": {
+          "echo": "Open.probe"
+        }
+      },
+      "stdout": "relay on 127.0.0.1:55354, waiting for Chrome connection",
+      "passed": true
+    }
+  ],
+  "exit_code": 0
+}
