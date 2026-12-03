@@ -437,6 +437,14 @@ resulting interval in the run evidence. Distances use the authored world units
 - [x] Exercise the common HUD on native Metal, record the Bevy schedule and Nexus solver timings, and validate the six WebAssembly packages. [Live diagnostics, inputs and measured scope](records/2026-12-03-nexus-gallery-diagnostics.md)
 - [ ] Run the updated HUD and navigation directly in the owner’s Chrome through the existing approved relay when it is available.
 
+### O.2 Bridge hardening and two downstream consumers
+
+- [ ] Reproduce the corrected 3D GPU mesh ordering, split 2D viewport rendering, elapsed tick time and lifecycle/constraint contracts.
+- [ ] Requalify the six examples, explain the controlled pile discrepancy and retain historical comparison thresholds.
+- [ ] Compare direct, physics-only, rendered and instrumented execution on native and Chrome, including supported culling and native threading.
+- [ ] Qualify planar Dynamic insertion and 3D Compound at upstream settings from the public API.
+- [ ] Record the deterministic and platform evidence before independent final review. [Qualification protocol](records/2026-12-03-nexus-bevy-hardening-protocol.md)
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in

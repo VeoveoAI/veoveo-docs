@@ -2801,6 +2801,10 @@ The six examples now share one live Bevy/Nexus HUD, camera navigation, pause and
 
 The selected milestone covers MPM and standard-material rigid meshes. Imported robots, Axionomy integration, shadow qualification and large-scene culling remain outside these six examples.
 
+### Bevy/Nexus hardening before gallery expansion
+
+An active goal covers render ordering, fixed time, lifecycle and joint validation, split viewports, matched performance measurements, and the deterministic 4k pile discrepancy. The next two downstream consumers are 2D Dynamic insertion and 3D Compound. The six existing examples keep their published qualification tolerances. [Audit](records/2026-12-03-nexus-bevy-integration-audit.md) · [Qualification protocol](records/2026-12-03-nexus-bevy-hardening-protocol.md)
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
