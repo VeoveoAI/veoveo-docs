@@ -2792,6 +2792,7 @@ and a 2D lattice of fixed impulse joints.
 - [x] Compile the two standalone 3D rigid-body consumers for native and WASM. Eight library tests cover the fixed clock, slot bookkeeping and previous reference behavior on `75a8629`. [Measured checks](records/2026-12-02-nexus-bevy-gallery-fixed-ticks.md)
 - [x] Add the multibody, sand, dam and lattice consumers, including the planar crate and a bounded exact-tick observation API. All six have source as of `b5568a4`.
 - [x] Draw the first two rigid-body scenes with Bevy standard materials on the Mac GPU. Dynamic insertion returned 105, 105 and 205 bodies at ticks 1, 2 and 3. The 4k pile returned four selected poses and its bounds at tick 60. [Dynamic insertion](records/2026-12-02-nexus-bevy-gallery-evidence/first-native/dynamic-short/summary.json) and [Box pile](records/2026-12-02-nexus-bevy-gallery-evidence/first-native/box-pile-tick60/summary.json)
+- [x] Complete the six full native runs and save their GPU captures. [Native evidence](records/2026-12-02-nexus-bevy-gallery-native.md)
 - [ ] Make upstream reference measurements for the six authored configurations.
 - [ ] Implement all six examples against the public Bevy 0.20.1 interface and exercise the installation from a clean application.
 - [ ] Compare each scene on native WebGPU and in the owner's Chrome, including deterministic lifecycle and fixed-update checks.
