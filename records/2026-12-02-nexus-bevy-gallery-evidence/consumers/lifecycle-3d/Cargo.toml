@@ -1,0 +1,16 @@
+[package]
+name = "nexus-clean-consumer-3d"
+version = "0.1.0"
+edition = "2024"
+publish = false
+autobins = false
+
+[workspace]
+
+[dependencies]
+bevy = "=0.20.1"
+bevy_nexus3d = { git = "https://github.com/VeoveoAI/nexus.git", rev = "9473b4fb2ef1754e596801ea28612d21ca6e90f7", features = ["mesh"] }
+
+[[bin]]
+name = "nexus-lifecycle-3d"
+path = "src/main.rs"

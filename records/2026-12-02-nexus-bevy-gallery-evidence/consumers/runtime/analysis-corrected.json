@@ -1,0 +1,53 @@
+{
+  "method": "offline corrected analysis: respect 2D Vec2 versus 3D Vec3 translation serialization; no application reruns",
+  "source_summary_path": "/tmp/nexus-bevy-baselines-2026-12-02/followup-builds/consumer-smoke/summary.json",
+  "source_summary_sha256": "360c39c95bb988f26154b84946babb2b24ca255967bac82262d2304707bbc6e8",
+  "runs": [
+    {
+      "name": "nexus-clean-consumer-2d",
+      "binary_bytes": 142924256,
+      "binary_sha256": "d258dde93599f80d6a65c3080d727a54a9ba8ae696aee7063740531fa46882db",
+      "exit_code": 0,
+      "elapsed_seconds": 5.189,
+      "report": {
+        "dimension": 2,
+        "shared_device": true,
+        "tick": 30,
+        "active_bodies": 1,
+        "entity_bits": 4294966848,
+        "readback_bytes": 32,
+        "initial_y": 3,
+        "translation": [
+          0.0,
+          1.7635317
+        ]
+      },
+      "validation_errors": [],
+      "pass": true
+    },
+    {
+      "name": "nexus-clean-consumer-3d",
+      "binary_bytes": 144230752,
+      "binary_sha256": "8ff4de475c6cf371cb865a21cac623d69e1ec70e9cbba011557fafcb45477255",
+      "exit_code": 0,
+      "elapsed_seconds": 3.768,
+      "report": {
+        "dimension": 3,
+        "shared_device": true,
+        "tick": 30,
+        "active_bodies": 1,
+        "entity_bits": 4294966847,
+        "readback_bytes": 60,
+        "initial_y": 3,
+        "translation": [
+          0.0,
+          1.7635317,
+          0.0
+        ]
+      },
+      "validation_errors": [],
+      "pass": true
+    }
+  ],
+  "all_passed": true
+}

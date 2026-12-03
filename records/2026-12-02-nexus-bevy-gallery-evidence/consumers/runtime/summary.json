@@ -1,0 +1,80 @@
+{
+  "source_rev": "9473b4fb2ef1754e596801ea28612d21ca6e90f7",
+  "bevy": "0.20.1",
+  "workspace_lock_sha256": {
+    "2d": "932185d779321b693a6a6407ad89c69f509c00105b7fd0b3d463b3b680f28164",
+    "3d": "d780f7b677a944868101739737c933368e12b5b6c61870e75dd42b8cce24a6d0"
+  },
+  "runs": [
+    {
+      "name": "nexus-clean-consumer-2d",
+      "binary": "/tmp/nexus-bevy-baselines-2026-12-02/external-consumer-target/release/nexus-clean-consumer-2d",
+      "binary_bytes": 142924256,
+      "binary_sha256": "d258dde93599f80d6a65c3080d727a54a9ba8ae696aee7063740531fa46882db",
+      "cwd": "/tmp/nexus-bevy-baselines-2026-12-02/external-consumer-9473/consumer-2d",
+      "started_utc": "2026-12-03T01:33:03.381063+00:00",
+      "ended_utc": "2026-12-03T01:33:08.569839+00:00",
+      "elapsed_seconds": 5.189,
+      "outer_timeout_seconds": 65,
+      "timed_out": false,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/followup-builds/consumer-smoke/2d.log",
+      "log_bytes": 1172,
+      "log_sha256": "d1e0301d63bdfd1164df11ba90f1df0a3fd44b7dde50d2a0478e666be6d6e72e",
+      "report_count": 1,
+      "report": {
+        "dimension": 2,
+        "shared_device": true,
+        "tick": 30,
+        "active_bodies": 1,
+        "entity_bits": 4294966848,
+        "readback_bytes": 32,
+        "initial_y": 3,
+        "translation": [
+          0.0,
+          1.7635317
+        ]
+      },
+      "diagnostic_errors": [],
+      "validation_errors": [
+        "invalid_pose"
+      ],
+      "pass": false
+    },
+    {
+      "name": "nexus-clean-consumer-3d",
+      "binary": "/tmp/nexus-bevy-baselines-2026-12-02/external-consumer-target/release/nexus-clean-consumer-3d",
+      "binary_bytes": 144230752,
+      "binary_sha256": "8ff4de475c6cf371cb865a21cac623d69e1ec70e9cbba011557fafcb45477255",
+      "cwd": "/tmp/nexus-bevy-baselines-2026-12-02/external-consumer-9473/consumer-3d",
+      "started_utc": "2026-12-03T01:33:08.570276+00:00",
+      "ended_utc": "2026-12-03T01:33:12.338686+00:00",
+      "elapsed_seconds": 3.768,
+      "outer_timeout_seconds": 65,
+      "timed_out": false,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/followup-builds/consumer-smoke/3d.log",
+      "log_bytes": 1177,
+      "log_sha256": "d2c2d6deb2ed8778e3e1b3b67c02af9af3f7e9619920c464c3c46202a6afcaa7",
+      "report_count": 1,
+      "report": {
+        "dimension": 3,
+        "shared_device": true,
+        "tick": 30,
+        "active_bodies": 1,
+        "entity_bits": 4294966847,
+        "readback_bytes": 60,
+        "initial_y": 3,
+        "translation": [
+          0.0,
+          1.7635317,
+          0.0
+        ]
+      },
+      "diagnostic_errors": [],
+      "validation_errors": [],
+      "pass": true
+    }
+  ],
+  "all_passed": false
+}
