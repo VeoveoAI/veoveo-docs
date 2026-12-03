@@ -1,0 +1,40 @@
+{
+  "defined_utc": "2026-12-03T01:03:00Z",
+  "reason": "Four default native pile bounds exceeded the predeclared 1 m margin against two upstream repeats. Both use default nondeterministic solver ordering.",
+  "initial_upstream_repeats": 2,
+  "initial_port_repeats": 1,
+  "initial_outside": [
+    {
+      "tick": 240,
+      "bound": "minimum.x"
+    },
+    {
+      "tick": 240,
+      "bound": "minimum.y"
+    },
+    {
+      "tick": 240,
+      "bound": "maximum.x"
+    },
+    {
+      "tick": 600,
+      "bound": "minimum.x"
+    }
+  ],
+  "follow_up": {
+    "matched_deterministic": [
+      "upstream",
+      "Bevy native"
+    ],
+    "new_default_upstream_repeats": 12,
+    "new_default_native_bevy_repeats": 6,
+    "ticks": [
+      1,
+      60,
+      240,
+      600
+    ],
+    "margin_m": 1.0,
+    "report": "Preserve original comparison and per-run misses. Report full spread of the new sample for both implementations, including all runs."
+  }
+}
