@@ -1,0 +1,683 @@
+{
+  "label": "joints",
+  "requested_url": "http://127.0.0.1:8791/gallery/joints/?probe-ticks=1,60,120,300&fixed-per-frame=4",
+  "ticks": [
+    1,
+    60,
+    120,
+    300
+  ],
+  "started_utc": "2026-12-03T01:21:57.315Z",
+  "timing_ms": {
+    "first_document": 424,
+    "first_status": 424,
+    "first_submitted_tick": 2195,
+    "complete": 6137,
+    "stable": 6505
+  },
+  "last_activity": [
+    {
+      "elapsed_ms": 424,
+      "submitted_tick": 0,
+      "receipts": 0,
+      "complete": false
+    },
+    {
+      "elapsed_ms": 2195,
+      "submitted_tick": 21,
+      "receipts": 1,
+      "complete": false
+    },
+    {
+      "elapsed_ms": 2557,
+      "submitted_tick": 49,
+      "receipts": 1,
+      "complete": false
+    },
+    {
+      "elapsed_ms": 2913,
+      "submitted_tick": 72,
+      "receipts": 2,
+      "complete": false
+    },
+    {
+      "elapsed_ms": 3271,
+      "submitted_tick": 104,
+      "receipts": 2,
+      "complete": false
+    },
+    {
+      "elapsed_ms": 3623,
+      "submitted_tick": 120,
+      "receipts": 2,
+      "complete": false
+    },
+    {
+      "elapsed_ms": 3977,
+      "submitted_tick": 156,
+      "receipts": 3,
+      "complete": false
+    },
+    {
+      "elapsed_ms": 4329,
+      "submitted_tick": 184,
+      "receipts": 3,
+      "complete": false
+    },
+    {
+      "elapsed_ms": 4692,
+      "submitted_tick": 212,
+      "receipts": 3,
+      "complete": false
+    },
+    {
+      "elapsed_ms": 5045,
+      "submitted_tick": 240,
+      "receipts": 3,
+      "complete": false
+    },
+    {
+      "elapsed_ms": 5423,
+      "submitted_tick": 268,
+      "receipts": 3,
+      "complete": false
+    },
+    {
+      "elapsed_ms": 5776,
+      "submitted_tick": 296,
+      "receipts": 3,
+      "complete": false
+    },
+    {
+      "elapsed_ms": 6137,
+      "submitted_tick": 300,
+      "receipts": 4,
+      "complete": true
+    }
+  ],
+  "navigation_events": [
+    {
+      "method": "Page.domContentEventFired",
+      "elapsed_ms": 19
+    },
+    {
+      "method": "Page.loadEventFired",
+      "elapsed_ms": 120
+    }
+  ],
+  "polling_errors": [],
+  "page": {
+    "href": "http://127.0.0.1:8791/gallery/joints/?probe-ticks=1,60,120,300&fixed-per-frame=4",
+    "title": "Nexus \u00b7 Joints (multibody)",
+    "dom_progress": "Tick 300 \u00b7 221 bodies \u00b7 355 joints",
+    "dom_error": "",
+    "visibility": "visible",
+    "canvas": {
+      "x": 215,
+      "y": 96.6953125,
+      "width": 1298,
+      "height": 696.3359375,
+      "top": 96.6953125,
+      "right": 1513,
+      "bottom": 793.03125,
+      "left": 215
+    },
+    "canvas_pixels": [
+      [
+        2596,
+        1393
+      ]
+    ],
+    "viewport": [
+      1728,
+      941,
+      2
+    ],
+    "time_origin_ms": 1796260917317.4,
+    "resources": [
+      {
+        "url": "http://127.0.0.1:8791/gallery/joints/nexus_gallery.js",
+        "initiator": "script",
+        "start_ms": 12.100000381469727,
+        "duration_ms": 9.800000190734863,
+        "transfer_bytes": 300,
+        "encoded_body_bytes": 111610,
+        "decoded_body_bytes": 111610
+      },
+      {
+        "url": "http://127.0.0.1:8791/gallery/joints/nexus_gallery_bg.wasm",
+        "initiator": "fetch",
+        "start_ms": 122.40000057220459,
+        "duration_ms": 37.19999980926514,
+        "transfer_bytes": 300,
+        "encoded_body_bytes": 77494110,
+        "decoded_body_bytes": 77494110
+      }
+    ]
+  },
+  "status": {
+    "active_bodies": 221,
+    "additions": 221,
+    "authored_tick": 300,
+    "capture": {
+      "height": 1393,
+      "png_bytes": null,
+      "rgba_bytes": 14464912,
+      "tick": 300,
+      "width": 2596
+    },
+    "checkpoints": [
+      {
+        "active_bodies": 221,
+        "additions": 221,
+        "clock_frame_delta_ms": 66.666668,
+        "gpu_multibody_dof_slots_per_batch": 333,
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 82,
+          "pass_sum_ms": 21.037055999999996,
+          "tick": 1,
+          "unavailable": null
+        },
+        "impulse_joints": 162,
+        "multibodies": 26,
+        "multibody_dofs": 411,
+        "multibody_joints": 193,
+        "observation": {
+          "body_origin_bounds": null,
+          "collision_pair_capacity": 8192,
+          "collision_pairs": 0,
+          "discarded": [],
+          "first_invalid_tick": null,
+          "invalid_reason": null,
+          "missing": [],
+          "particle_positions": [],
+          "peak_collision_pairs": 0,
+          "poses": [
+            {
+              "entity": "4294967082",
+              "name": "actuated prismatic base",
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "translation": [
+                25,
+                5,
+                0
+              ]
+            },
+            {
+              "entity": "4294967081",
+              "name": "actuated prismatic first link",
+              "rotation": [
+                0,
+                0,
+                -1.2278084327022043e-08,
+                1
+              ],
+              "translation": [
+                25.00236701965332,
+                5.002366065979004,
+                2
+              ]
+            },
+            {
+              "entity": "4294966520",
+              "name": "limited spherical base",
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "translation": [
+                -5,
+                0,
+                0
+              ]
+            },
+            {
+              "entity": "4294966519",
+              "name": "limited spherical first link",
+              "rotation": [
+                0.00015927165804896504,
+                0,
+                0,
+                1
+              ],
+              "translation": [
+                -5,
+                -0.0009556299773976207,
+                3
+              ]
+            }
+          ],
+          "readback_bytes": 156,
+          "tick": 1
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 1,
+        "wall_frame_delta_ms": 87.6
+      },
+      {
+        "active_bodies": 221,
+        "additions": 221,
+        "clock_frame_delta_ms": 66.666668,
+        "gpu_multibody_dof_slots_per_batch": 333,
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 82,
+          "pass_sum_ms": 12.713983999999998,
+          "tick": 60,
+          "unavailable": null
+        },
+        "impulse_joints": 162,
+        "multibodies": 26,
+        "multibody_dofs": 411,
+        "multibody_joints": 193,
+        "observation": {
+          "body_origin_bounds": null,
+          "collision_pair_capacity": 8192,
+          "collision_pairs": 11,
+          "discarded": [],
+          "first_invalid_tick": null,
+          "invalid_reason": null,
+          "missing": [],
+          "particle_positions": [],
+          "peak_collision_pairs": 11,
+          "poses": [
+            {
+              "entity": "4294967082",
+              "name": "actuated prismatic base",
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "translation": [
+                25,
+                5,
+                0
+              ]
+            },
+            {
+              "entity": "4294967081",
+              "name": "actuated prismatic first link",
+              "rotation": [
+                0,
+                0,
+                -1.2278084327022043e-08,
+                1
+              ],
+              "translation": [
+                26.349458694458008,
+                6.349458694458008,
+                2
+              ]
+            },
+            {
+              "entity": "4294966520",
+              "name": "limited spherical base",
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "translation": [
+                -5,
+                0,
+                0
+              ]
+            },
+            {
+              "entity": "4294966519",
+              "name": "limited spherical first link",
+              "rotation": [
+                0.5574472546577454,
+                0,
+                0,
+                0.8302123546600342
+              ],
+              "translation": [
+                -5,
+                -2.7767977714538574,
+                1.1355153322219849
+              ]
+            }
+          ],
+          "readback_bytes": 156,
+          "tick": 60
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 60,
+        "wall_frame_delta_ms": 6.2
+      },
+      {
+        "active_bodies": 221,
+        "additions": 221,
+        "clock_frame_delta_ms": 66.666668,
+        "gpu_multibody_dof_slots_per_batch": 333,
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 82,
+          "pass_sum_ms": 12.779519999999998,
+          "tick": 120,
+          "unavailable": null
+        },
+        "impulse_joints": 162,
+        "multibodies": 26,
+        "multibody_dofs": 411,
+        "multibody_joints": 193,
+        "observation": {
+          "body_origin_bounds": null,
+          "collision_pair_capacity": 8192,
+          "collision_pairs": 3,
+          "discarded": [],
+          "first_invalid_tick": null,
+          "invalid_reason": null,
+          "missing": [],
+          "particle_positions": [],
+          "peak_collision_pairs": 21,
+          "poses": [
+            {
+              "entity": "4294967082",
+              "name": "actuated prismatic base",
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "translation": [
+                25,
+                5,
+                0
+              ]
+            },
+            {
+              "entity": "4294967081",
+              "name": "actuated prismatic first link",
+              "rotation": [
+                0,
+                0,
+                -1.2278084327022043e-08,
+                1
+              ],
+              "translation": [
+                27.745851516723633,
+                7.745851516723633,
+                2
+              ]
+            },
+            {
+              "entity": "4294966520",
+              "name": "limited spherical base",
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "translation": [
+                -5,
+                0,
+                0
+              ]
+            },
+            {
+              "entity": "4294966519",
+              "name": "limited spherical first link",
+              "rotation": [
+                0.963619589805603,
+                0,
+                0,
+                0.2672775089740753
+              ],
+              "translation": [
+                -5,
+                -1.5453232526779175,
+                -2.5713765621185303
+              ]
+            }
+          ],
+          "readback_bytes": 156,
+          "tick": 120
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 120,
+        "wall_frame_delta_ms": 9.700000000000001
+      },
+      {
+        "active_bodies": 221,
+        "additions": 221,
+        "clock_frame_delta_ms": 66.666668,
+        "gpu_multibody_dof_slots_per_batch": 333,
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 82,
+          "pass_sum_ms": 12.648447999999997,
+          "tick": 300,
+          "unavailable": null
+        },
+        "impulse_joints": 162,
+        "multibodies": 26,
+        "multibody_dofs": 411,
+        "multibody_joints": 193,
+        "observation": {
+          "body_origin_bounds": null,
+          "collision_pair_capacity": 8192,
+          "collision_pairs": 12,
+          "discarded": [],
+          "first_invalid_tick": null,
+          "invalid_reason": null,
+          "missing": [],
+          "particle_positions": [],
+          "peak_collision_pairs": 29,
+          "poses": [
+            {
+              "entity": "4294967082",
+              "name": "actuated prismatic base",
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "translation": [
+                25,
+                5,
+                0
+              ]
+            },
+            {
+              "entity": "4294967081",
+              "name": "actuated prismatic first link",
+              "rotation": [
+                0,
+                0,
+                -1.2278084327022043e-08,
+                1
+              ],
+              "translation": [
+                28.535459518432617,
+                8.535459518432617,
+                2
+              ]
+            },
+            {
+              "entity": "4294966520",
+              "name": "limited spherical base",
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "translation": [
+                -5,
+                0,
+                0
+              ]
+            },
+            {
+              "entity": "4294966519",
+              "name": "limited spherical first link",
+              "rotation": [
+                0.05912964046001434,
+                0,
+                0,
+                0.9982503056526184
+              ],
+              "translation": [
+                -5,
+                -0.35415714979171753,
+                2.97902250289917
+              ]
+            }
+          ],
+          "readback_bytes": 156,
+          "tick": 300
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 300,
+        "wall_frame_delta_ms": 43.3
+      }
+    ],
+    "clock_frame_delta_ms": 66.666668,
+    "complete": true,
+    "deterministic": false,
+    "encode_submit_cpu_ms": 1080.6999890000018,
+    "error": null,
+    "example": "Joints (multibody)",
+    "gpu_multibody_dof_slots_per_batch": 333,
+    "gpu_rigid_impulse_joints": 0,
+    "gpu_step_timing": {
+      "pass_capacity": 2048,
+      "pass_count": 82,
+      "pass_sum_ms": 12.648447999999997,
+      "tick": 300,
+      "unavailable": null
+    },
+    "impulse_joints": 162,
+    "mapped_readback_bytes": 1092,
+    "moved_slots": 0,
+    "multibodies": 26,
+    "multibody_dofs": 411,
+    "multibody_joints": 193,
+    "observation": {
+      "body_origin_bounds": null,
+      "collision_pair_capacity": 8192,
+      "collision_pairs": 12,
+      "discarded": [],
+      "first_invalid_tick": null,
+      "invalid_reason": null,
+      "missing": [],
+      "particle_positions": [],
+      "peak_collision_pairs": 29,
+      "poses": [
+        {
+          "entity": "4294967082",
+          "name": "actuated prismatic base",
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "translation": [
+            25,
+            5,
+            0
+          ]
+        },
+        {
+          "entity": "4294967081",
+          "name": "actuated prismatic first link",
+          "rotation": [
+            0,
+            0,
+            -1.2278084327022043e-08,
+            1
+          ],
+          "translation": [
+            28.535459518432617,
+            8.535459518432617,
+            2
+          ]
+        },
+        {
+          "entity": "4294966520",
+          "name": "limited spherical base",
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "translation": [
+            -5,
+            0,
+            0
+          ]
+        },
+        {
+          "entity": "4294966519",
+          "name": "limited spherical first link",
+          "rotation": [
+            0.05912964046001434,
+            0,
+            0,
+            0.9982503056526184
+          ],
+          "translation": [
+            -5,
+            -0.35415714979171753,
+            2.97902250289917
+          ]
+        }
+      ],
+      "readback_bytes": 156,
+      "tick": 300
+    },
+    "particles": 0,
+    "ready": true,
+    "removals": 0,
+    "shared_device": true,
+    "submitted_tick": 300,
+    "target_tick": 300,
+    "wall_frame_delta_ms": 13.5
+  },
+  "screenshot": {
+    "path": "/tmp/nexus-bevy-baselines-2026-12-02/validate-9473/chrome-exact/joints/capture.png",
+    "bytes": 208899,
+    "sha256": "dd0a4b6ce20e3b021762a4a59d742960642183d45a68d5c7bbb35e916e2cdc21",
+    "width": 3456,
+    "height": 1882
+  },
+  "local_artifacts": null,
+  "assertion_failures": [],
+  "shader_diagnostics": [],
+  "console_errors": [],
+  "elapsed_ms": 6610,
+  "finished_utc": "2026-12-03T01:22:03.924Z",
+  "status_sha256": "19a7f39332a2afa99eb26a5ff84045a79017614a942a2d6af9d5b0777cfdb1e3",
+  "pass": true,
+  "raw_receipt": {
+    "bytes": 18759,
+    "sha256": "be4633752ad2c041f4312b84f432c474f5148277b8f641c3f06c1dfe5ccbc58c"
+  },
+  "browser_event_count": 4
+}
