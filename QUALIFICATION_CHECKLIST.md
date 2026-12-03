@@ -403,6 +403,20 @@ and record each numerical threshold before examining the corresponding port
 result. Use early free-flight poses for integration accuracy and settled
 distribution bounds for contact-heavy piles.
 
+For each scalar, use the repeated upstream range at the same tick, expanded
+on both sides by the following absolute margin. Record the reference range and
+resulting interval in the run evidence. Distances use the authored world units
+(metres). Runtime and transfer costs are measured quantities.
+
+| Quantity | Margin and scope |
+|---|---|
+| Unconstrained initial fall and newly emitted particle | 0.001 m per coordinate before first contact. Compare the same authored body or emission slot. |
+| Box pile | 0.001 m for early selected free bodies. At contact-heavy checkpoints, 1 m per outer bound (about one box). Both sides must include the same population and ground definition. |
+| 3D joint | 0.02 m for prismatic travel and anchor error perpendicular to the allowed axis. For a limited angular coordinate compare the same relative joint frame within 0.02 rad. |
+| 2D welded lattice | 0.0001 m for each pinned position and 0.02 m for the separation of a named pair of welded anchors. |
+| 2D fluid | 0.2 m for the 99th percentile surge front (one MPM cell), plus any declared histogram quantization on the port. Log the exact maximum separately so isolated droplets remain visible. |
+| 3D sand after contact | Check the emitted count and cadence exactly. Compare early matched trajectories as above and report later sampled positions and contact behavior separately. |
+
 | Example | Measurement | Upstream reference | Bevy native | Bevy Chrome |
 |---|---|---|---|---|
 | 3D Dynamic insertion | Exact insertion ticks and counts through 50,000 additions, selected falling and contacting body poses, live state retained across batches | Pending | Pending | Pending |
