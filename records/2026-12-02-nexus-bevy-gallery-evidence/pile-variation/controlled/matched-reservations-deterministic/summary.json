@@ -1,0 +1,462 @@
+{
+  "scenario": "Box pile (4k)",
+  "mode": "matched-reservations-deterministic",
+  "upstream_commit": "c94e14bd1a8a20408a1fb159364b57a5347c0198",
+  "diagnostics_manifest_sha256": "b4c52c944dcba50956419ca41a5750ab41467ec8ef815144820b7ae3c504d597",
+  "backend_import_patch_sha256": "73cab53c9a1141acaa416125784d68cd83a7f06bc1c941174400b8b7ba97663d",
+  "binary_bytes": 41464608,
+  "binary_sha256": "025e948f591c645e0e54b88f4c157aac511cea7abd4e6643935ef88caa36d73f",
+  "command": [
+    "/tmp/nexus-bevy-baselines-2026-12-02/followup-builds/artifacts/upstream-box-reservation/all_examples3",
+    "--deterministic",
+    "--example",
+    "boxPile4K",
+    "--headless",
+    "--run",
+    "--snapshot",
+    "602",
+    "/tmp/nexus-bevy-baselines-2026-12-02/box-pile-controlled-modes/matched-reservations-deterministic/capture.png"
+  ],
+  "environment": {
+    "NEXUS_BOX_PILE_MATCH_RESERVATIONS": "1",
+    "deterministic": true
+  },
+  "started_utc": "2026-12-03T01:40:41.346409+00:00",
+  "finished_utc": "2026-12-03T01:40:46.226445+00:00",
+  "elapsed_seconds": 4.88,
+  "exit_code": 0,
+  "timed_out": false,
+  "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/box-pile-controlled-modes/matched-reservations-deterministic/combined.log",
+  "log_bytes": 5763,
+  "log_sha256": "4f22d3725548ceaa649a527f7f41cc5e2400a490f93a889bd0ea934cc631c4b6",
+  "setup": [
+    {
+      "matched_reservations": true,
+      "initial_aabb_pair_estimate": 926,
+      "initial_aabb_max_degree": 14,
+      "requested_body_capacity": 4001,
+      "requested_pair_capacity": 130000,
+      "requested_color_budget": 63,
+      "initial_pair_resize_policy": "Fixed",
+      "initial_color_resize_policy": "Fixed"
+    }
+  ],
+  "diagnostics": [
+    {
+      "scenario": "Box pile (4k)",
+      "tick": 1,
+      "matched_reservations": true,
+      "deterministic": true,
+      "friction_model": "FrictionModel(0)",
+      "rbd_steps_per_frame": 1,
+      "solver_substeps": 4,
+      "body_pose_slots": 4001,
+      "pair_capacity_before": 130000,
+      "pair_capacity_after": 130000,
+      "pair_candidates": 428,
+      "pair_overflow": 0,
+      "color_budget_before": 63,
+      "color_budget_after": 63,
+      "coloring_converged": true
+    },
+    {
+      "scenario": "Box pile (4k)",
+      "tick": 60,
+      "matched_reservations": true,
+      "deterministic": true,
+      "friction_model": "FrictionModel(1)",
+      "rbd_steps_per_frame": 1,
+      "solver_substeps": 4,
+      "body_pose_slots": 4001,
+      "pair_capacity_before": 130000,
+      "pair_capacity_after": 130000,
+      "pair_candidates": 3423,
+      "pair_overflow": 0,
+      "color_budget_before": 63,
+      "color_budget_after": 63,
+      "coloring_converged": true
+    },
+    {
+      "scenario": "Box pile (4k)",
+      "tick": 240,
+      "matched_reservations": true,
+      "deterministic": true,
+      "friction_model": "FrictionModel(1)",
+      "rbd_steps_per_frame": 1,
+      "solver_substeps": 4,
+      "body_pose_slots": 4001,
+      "pair_capacity_before": 130000,
+      "pair_capacity_after": 130000,
+      "pair_candidates": 15544,
+      "pair_overflow": 0,
+      "color_budget_before": 63,
+      "color_budget_after": 63,
+      "coloring_converged": true
+    },
+    {
+      "scenario": "Box pile (4k)",
+      "tick": 600,
+      "matched_reservations": true,
+      "deterministic": true,
+      "friction_model": "FrictionModel(1)",
+      "rbd_steps_per_frame": 1,
+      "solver_substeps": 4,
+      "body_pose_slots": 4001,
+      "pair_capacity_before": 130000,
+      "pair_capacity_after": 130000,
+      "pair_candidates": 16242,
+      "pair_overflow": 0,
+      "color_budget_before": 63,
+      "color_budget_after": 63,
+      "coloring_converged": true
+    }
+  ],
+  "matches": [
+    {
+      "scenario": "Box pile (4k)",
+      "tick": 1,
+      "active_bodies": 4001,
+      "dynamic_bodies": 4000,
+      "impulse_joints": 0,
+      "logical_readback_bytes": 128032,
+      "readback_ms": 49.747375000000005,
+      "body_origin_bounds": [
+        [
+          -16.000546,
+          -16.000008,
+          0.0
+        ],
+        [
+          14.400001,
+          14.400001,
+          16.398373
+        ]
+      ],
+      "poses": [
+        {
+          "identity": "211",
+          "gpu_slot": 211,
+          "translation": [
+            0.0,
+            0.0,
+            1.998264
+          ],
+          "rotation": [
+            -0.06662156,
+            -0.08594286,
+            -0.95341444,
+            -0.2813829
+          ]
+        },
+        {
+          "identity": "1411",
+          "gpu_slot": 1411,
+          "translation": [
+            0.0,
+            0.0,
+            6.7982645
+          ],
+          "rotation": [
+            0.12603724,
+            0.050730303,
+            -0.65534365,
+            0.74301124
+          ]
+        },
+        {
+          "identity": "2611",
+          "gpu_slot": 2611,
+          "translation": [
+            0.0,
+            0.0,
+            11.598265
+          ],
+          "rotation": [
+            0.59486157,
+            0.73129153,
+            0.17676526,
+            0.283031
+          ]
+        },
+        {
+          "identity": "3811",
+          "gpu_slot": 3811,
+          "translation": [
+            0.0,
+            0.0,
+            16.398266
+          ],
+          "rotation": [
+            0.9852774,
+            -0.12063762,
+            -0.108641736,
+            -0.0535903
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Box pile (4k)",
+      "tick": 60,
+      "active_bodies": 4001,
+      "dynamic_bodies": 4000,
+      "impulse_joints": 0,
+      "logical_readback_bytes": 128032,
+      "readback_ms": 2.6345,
+      "body_origin_bounds": [
+        [
+          -16.362303,
+          -16.51241,
+          0.0
+        ],
+        [
+          15.121662,
+          15.295924,
+          11.379958
+        ]
+      ],
+      "poses": [
+        {
+          "identity": "211",
+          "gpu_slot": 211,
+          "translation": [
+            -0.12738037,
+            -0.10188435,
+            0.9327812
+          ],
+          "rotation": [
+            -0.001450663,
+            -0.007266737,
+            -0.9617875,
+            -0.2736966
+          ]
+        },
+        {
+          "identity": "1411",
+          "gpu_slot": 1411,
+          "translation": [
+            -0.17078114,
+            0.06309347,
+            3.2702336
+          ],
+          "rotation": [
+            0.6181945,
+            -0.3407451,
+            -0.38712224,
+            0.5931818
+          ]
+        },
+        {
+          "identity": "2611",
+          "gpu_slot": 2611,
+          "translation": [
+            0.0,
+            0.0,
+            6.5791698
+          ],
+          "rotation": [
+            0.59486157,
+            0.73129153,
+            0.17676526,
+            0.283031
+          ]
+        },
+        {
+          "identity": "3811",
+          "gpu_slot": 3811,
+          "translation": [
+            0.0,
+            0.0,
+            11.379183
+          ],
+          "rotation": [
+            0.9852774,
+            -0.12063762,
+            -0.108641736,
+            -0.0535903
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Box pile (4k)",
+      "tick": 240,
+      "active_bodies": 4001,
+      "dynamic_bodies": 4000,
+      "impulse_joints": 0,
+      "logical_readback_bytes": 128032,
+      "readback_ms": 3.0128749999999997,
+      "body_origin_bounds": [
+        [
+          -26.115929,
+          -25.917528,
+          0.0
+        ],
+        [
+          24.453022,
+          24.347769,
+          8.438546
+        ]
+      ],
+      "poses": [
+        {
+          "identity": "211",
+          "gpu_slot": 211,
+          "translation": [
+            -0.13955247,
+            -0.100826345,
+            0.9272081
+          ],
+          "rotation": [
+            0.00041449486,
+            0.00057401694,
+            -0.95548147,
+            -0.29505053
+          ]
+        },
+        {
+          "identity": "1411",
+          "gpu_slot": 1411,
+          "translation": [
+            -0.6345811,
+            0.2073891,
+            3.1841807
+          ],
+          "rotation": [
+            0.6089386,
+            -0.41729996,
+            -0.42595834,
+            0.52308124
+          ]
+        },
+        {
+          "identity": "2611",
+          "gpu_slot": 2611,
+          "translation": [
+            0.67856085,
+            -1.0240327,
+            3.4802697
+          ],
+          "rotation": [
+            0.32412034,
+            0.89155227,
+            -0.021051174,
+            0.3156538
+          ]
+        },
+        {
+          "identity": "3811",
+          "gpu_slot": 3811,
+          "translation": [
+            1.9765764,
+            -0.7071358,
+            4.2701325
+          ],
+          "rotation": [
+            0.2691682,
+            -0.23029701,
+            -0.91404647,
+            -0.19756229
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Box pile (4k)",
+      "tick": 600,
+      "active_bodies": 4001,
+      "dynamic_bodies": 4000,
+      "impulse_joints": 0,
+      "logical_readback_bytes": 128032,
+      "readback_ms": 3.1695830000000003,
+      "body_origin_bounds": [
+        [
+          -27.522608,
+          -28.036871,
+          0.0
+        ],
+        [
+          25.173119,
+          28.6291,
+          8.0890665
+        ]
+      ],
+      "poses": [
+        {
+          "identity": "211",
+          "gpu_slot": 211,
+          "translation": [
+            -0.13976628,
+            -0.10093068,
+            0.9272163
+          ],
+          "rotation": [
+            0.00046981405,
+            0.000672562,
+            -0.9555034,
+            -0.29497895
+          ]
+        },
+        {
+          "identity": "1411",
+          "gpu_slot": 1411,
+          "translation": [
+            -0.6388075,
+            0.20731923,
+            3.1833353
+          ],
+          "rotation": [
+            0.6093491,
+            -0.41739208,
+            -0.42538992,
+            0.5229923
+          ]
+        },
+        {
+          "identity": "2611",
+          "gpu_slot": 2611,
+          "translation": [
+            0.6762174,
+            -1.0253696,
+            3.4779556
+          ],
+          "rotation": [
+            0.3223195,
+            0.8923544,
+            -0.021186845,
+            0.3152221
+          ]
+        },
+        {
+          "identity": "3811",
+          "gpu_slot": 3811,
+          "translation": [
+            2.0403194,
+            -0.71517533,
+            4.129021
+          ],
+          "rotation": [
+            0.3384757,
+            -0.26160365,
+            -0.8849077,
+            -0.18421781
+          ]
+        }
+      ]
+    }
+  ],
+  "screenshot": {
+    "path": "/tmp/nexus-bevy-baselines-2026-12-02/box-pile-controlled-modes/matched-reservations-deterministic/capture.png",
+    "exists": true,
+    "bytes": 556278,
+    "sha256": "e6f677898a05dc11683b8ff05a0c54253fd51f3efdbb343c48006d48aa1d4834",
+    "valid_png": true,
+    "dimensions": [
+      1600,
+      1200
+    ]
+  },
+  "shader_diagnostics": [],
+  "validation_errors": [],
+  "pass": true
+}

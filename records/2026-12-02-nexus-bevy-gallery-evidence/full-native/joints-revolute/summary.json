@@ -1,0 +1,470 @@
+{
+  "source_commit": "9883af2657089cc223654338f5ae1ed83b148397",
+  "source_tree": "5536e83fa8c1d1fd4270b0f23f885c6acee93d44",
+  "binary_sha256": "215ddbfd05ee4cdbdff6ffcaae14af299098243a4df6e551d1159903f1c28e3e",
+  "binary_bytes": 85051648,
+  "command": [
+    "/tmp/nexus-bevy-baselines-2026-12-02/followup-builds/artifacts/joints-9883/joints",
+    "--probe-ticks",
+    "1,60,120,300",
+    "--fixed-per-frame",
+    "4",
+    "--joint-probe",
+    "revolute",
+    "--screenshot",
+    "/tmp/nexus-bevy-baselines-2026-12-02/jointed-probes/native-9883/capture.png"
+  ],
+  "started_utc": "2026-12-03T01:41:34.433316+00:00",
+  "finished_utc": "2026-12-03T01:42:14.301621+00:00",
+  "elapsed_seconds": 39.869,
+  "exit_code": 0,
+  "timeout": false,
+  "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/jointed-probes/native-9883/combined.log",
+  "log_bytes": 7069,
+  "log_sha256": "24f5ce0b8073e91dc5e76e593504fa78d0df499b2a3b19fa3d3f17ac5662f645",
+  "report_count": 1,
+  "report": {
+    "active_bodies": 221,
+    "additions": 221,
+    "authored_tick": 300,
+    "capture": {
+      "height": 1560,
+      "png_bytes": 241330,
+      "rgba_bytes": 14976000,
+      "tick": 300,
+      "width": 2400
+    },
+    "checkpoints": [
+      {
+        "active_bodies": 221,
+        "additions": 221,
+        "clock_frame_delta_ms": 66.666668,
+        "gpu_multibody_dof_slots_per_batch": 333,
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 82,
+          "pass_sum_ms": 31.31186999999999,
+          "tick": 1,
+          "unavailable": null
+        },
+        "impulse_joints": 162,
+        "multibodies": 26,
+        "multibody_dofs": 411,
+        "multibody_joints": 193,
+        "observation": {
+          "body_origin_bounds": null,
+          "collision_pair_capacity": 8192,
+          "collision_pairs": 0,
+          "discarded": [],
+          "first_invalid_tick": null,
+          "invalid_reason": null,
+          "missing": [],
+          "particle_positions": [],
+          "peak_collision_pairs": 0,
+          "poses": [
+            {
+              "entity": "4294967047",
+              "name": "limited revolute base",
+              "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "translation": [
+                34.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "entity": "4294967046",
+              "name": "limited revolute first platform",
+              "rotation": [
+                -1.5502296549902568e-19,
+                -1.2688053274700906e-08,
+                1.4155635864876448e-11,
+                1.0
+              ],
+              "translation": [
+                34.0,
+                0.0,
+                6.0
+              ]
+            },
+            {
+              "entity": "4294967045",
+              "name": "limited revolute second platform",
+              "rotation": [
+                5.886124181108433e-19,
+                -2.5376104773044972e-08,
+                -6.880814928250656e-12,
+                1.0
+              ],
+              "translation": [
+                34.0,
+                2.9079246989038826e-18,
+                11.999999046325684
+              ]
+            }
+          ],
+          "readback_bytes": 124,
+          "tick": 1
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 1,
+        "wall_frame_delta_ms": 1005.3132090000001
+      },
+      {
+        "active_bodies": 221,
+        "additions": 221,
+        "clock_frame_delta_ms": 66.666668,
+        "gpu_multibody_dof_slots_per_batch": 333,
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 82,
+          "pass_sum_ms": 16.996214999999996,
+          "tick": 60,
+          "unavailable": null
+        },
+        "impulse_joints": 162,
+        "multibodies": 26,
+        "multibody_dofs": 411,
+        "multibody_joints": 193,
+        "observation": {
+          "body_origin_bounds": null,
+          "collision_pair_capacity": 8192,
+          "collision_pairs": 11,
+          "discarded": [],
+          "first_invalid_tick": null,
+          "invalid_reason": null,
+          "missing": [],
+          "particle_positions": [],
+          "peak_collision_pairs": 11,
+          "poses": [
+            {
+              "entity": "4294967047",
+              "name": "limited revolute base",
+              "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "translation": [
+                34.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "entity": "4294967046",
+              "name": "limited revolute first platform",
+              "rotation": [
+                1.299589186265493e-10,
+                -9.542623358171909e-10,
+                0.037626758217811584,
+                0.9992918372154236
+              ],
+              "translation": [
+                34.0,
+                0.0,
+                6.0
+              ]
+            },
+            {
+              "entity": "4294967045",
+              "name": "limited revolute second platform",
+              "rotation": [
+                7.463043377731182e-11,
+                -1.4260343128569275e-08,
+                4.836082098336192e-06,
+                1.0
+              ],
+              "translation": [
+                34.0,
+                3.734857756398924e-09,
+                12.000000953674316
+              ]
+            }
+          ],
+          "readback_bytes": 124,
+          "tick": 60
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 60,
+        "wall_frame_delta_ms": 51.211125
+      },
+      {
+        "active_bodies": 221,
+        "additions": 221,
+        "clock_frame_delta_ms": 66.666668,
+        "gpu_multibody_dof_slots_per_batch": 333,
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 82,
+          "pass_sum_ms": 17.613206999999996,
+          "tick": 120,
+          "unavailable": null
+        },
+        "impulse_joints": 162,
+        "multibodies": 26,
+        "multibody_dofs": 411,
+        "multibody_joints": 193,
+        "observation": {
+          "body_origin_bounds": null,
+          "collision_pair_capacity": 8192,
+          "collision_pairs": 3,
+          "discarded": [],
+          "first_invalid_tick": null,
+          "invalid_reason": null,
+          "missing": [],
+          "particle_positions": [],
+          "peak_collision_pairs": 21,
+          "poses": [
+            {
+              "entity": "4294967047",
+              "name": "limited revolute base",
+              "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "translation": [
+                34.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "entity": "4294967046",
+              "name": "limited revolute first platform",
+              "rotation": [
+                9.043055193558303e-10,
+                -6.662137508328669e-09,
+                0.05095123127102852,
+                0.9987011551856995
+              ],
+              "translation": [
+                34.0,
+                0.0,
+                6.0
+              ]
+            },
+            {
+              "entity": "4294967045",
+              "name": "limited revolute second platform",
+              "rotation": [
+                2.6861141089185026e-10,
+                -3.72835229356383e-09,
+                -0.04298299551010132,
+                0.9990758299827576
+              ],
+              "translation": [
+                34.0,
+                -6.249163408966751e-10,
+                12.0
+              ]
+            }
+          ],
+          "readback_bytes": 124,
+          "tick": 120
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 120,
+        "wall_frame_delta_ms": 67.499916
+      },
+      {
+        "active_bodies": 221,
+        "additions": 221,
+        "clock_frame_delta_ms": 66.666668,
+        "gpu_multibody_dof_slots_per_batch": 333,
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 82,
+          "pass_sum_ms": 17.251753,
+          "tick": 300,
+          "unavailable": null
+        },
+        "impulse_joints": 162,
+        "multibodies": 26,
+        "multibody_dofs": 411,
+        "multibody_joints": 193,
+        "observation": {
+          "body_origin_bounds": null,
+          "collision_pair_capacity": 8192,
+          "collision_pairs": 12,
+          "discarded": [],
+          "first_invalid_tick": null,
+          "invalid_reason": null,
+          "missing": [],
+          "particle_positions": [],
+          "peak_collision_pairs": 29,
+          "poses": [
+            {
+              "entity": "4294967047",
+              "name": "limited revolute base",
+              "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "translation": [
+                34.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "entity": "4294967046",
+              "name": "limited revolute first platform",
+              "rotation": [
+                1.8974985471764683e-10,
+                -4.242242113150496e-09,
+                -0.008497168309986591,
+                0.9999638795852661
+              ],
+              "translation": [
+                34.0,
+                0.0,
+                6.0
+              ]
+            },
+            {
+              "entity": "4294967045",
+              "name": "limited revolute second platform",
+              "rotation": [
+                1.4695057393154798e-09,
+                6.335433955229064e-09,
+                -0.1082838848233223,
+                0.9941200017929077
+              ],
+              "translation": [
+                34.0,
+                1.3251938213443282e-08,
+                12.0
+              ]
+            }
+          ],
+          "readback_bytes": 124,
+          "tick": 300
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 300,
+        "wall_frame_delta_ms": 75.827292
+      }
+    ],
+    "clock_frame_delta_ms": 66.666668,
+    "complete": true,
+    "deterministic": false,
+    "encode_submit_cpu_ms": 1438.9455829999997,
+    "error": null,
+    "example": "Joints (multibody)",
+    "gpu_multibody_dof_slots_per_batch": 333,
+    "gpu_rigid_impulse_joints": 0,
+    "gpu_step_timing": {
+      "pass_capacity": 2048,
+      "pass_count": 82,
+      "pass_sum_ms": 17.251753,
+      "tick": 300,
+      "unavailable": null
+    },
+    "impulse_joints": 162,
+    "mapped_readback_bytes": 868,
+    "moved_slots": 0,
+    "multibodies": 26,
+    "multibody_dofs": 411,
+    "multibody_joints": 193,
+    "observation": {
+      "body_origin_bounds": null,
+      "collision_pair_capacity": 8192,
+      "collision_pairs": 12,
+      "discarded": [],
+      "first_invalid_tick": null,
+      "invalid_reason": null,
+      "missing": [],
+      "particle_positions": [],
+      "peak_collision_pairs": 29,
+      "poses": [
+        {
+          "entity": "4294967047",
+          "name": "limited revolute base",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "translation": [
+            34.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "entity": "4294967046",
+          "name": "limited revolute first platform",
+          "rotation": [
+            1.8974985471764683e-10,
+            -4.242242113150496e-09,
+            -0.008497168309986591,
+            0.9999638795852661
+          ],
+          "translation": [
+            34.0,
+            0.0,
+            6.0
+          ]
+        },
+        {
+          "entity": "4294967045",
+          "name": "limited revolute second platform",
+          "rotation": [
+            1.4695057393154798e-09,
+            6.335433955229064e-09,
+            -0.1082838848233223,
+            0.9941200017929077
+          ],
+          "translation": [
+            34.0,
+            1.3251938213443282e-08,
+            12.0
+          ]
+        }
+      ],
+      "readback_bytes": 124,
+      "tick": 300
+    },
+    "particles": 0,
+    "ready": true,
+    "removals": 0,
+    "shared_device": true,
+    "submitted_tick": 300,
+    "target_tick": 300,
+    "wall_frame_delta_ms": 10.924625
+  },
+  "shader_diagnostics": [],
+  "screenshot": {
+    "path": "/tmp/nexus-bevy-baselines-2026-12-02/jointed-probes/native-9883/capture.png",
+    "exists": true,
+    "bytes": 241330,
+    "sha256": "f566885ae7d02daaae01ece9383657db834d2b1fc202d1687a575545198cccbc",
+    "png": true,
+    "dimensions": [
+      2400,
+      1560
+    ]
+  },
+  "validation_errors": [],
+  "pass": true
+}
