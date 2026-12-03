@@ -1,0 +1,67 @@
+{
+  "source": "/tmp/nexus-gallery-diagnostics-2026-12-03/source-final-02dbc27",
+  "head": "02dbc27b108a7a04e83906fcec4ba84dd1e0862b",
+  "tree": "b77cb75efb50449fe270a51c638aee746978d92b",
+  "lock_sha256": "7091f207beb19de170e9d7aebd5e6fad5c06074e3b6e574ad5f6a8ec7c002a60",
+  "target": "/Users/rozgo/VeoveoAI/nexus/target",
+  "destination": "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/gallery-02dbc27",
+  "results": [
+    {
+      "name": "native_2d",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--examples"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 15.667,
+      "log": {
+        "filename": "native_2d.log",
+        "size": 2759,
+        "sha256": "34607b4bfcc5e5b674031579947441dd97934804f850e61888fcb0848e7f7818"
+      }
+    },
+    {
+      "name": "native_3d",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--examples"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 18.946,
+      "log": {
+        "filename": "native_3d.log",
+        "size": 2759,
+        "sha256": "531c10b328bef1b35342487036668ddb68409e2a59642b281a88d6b60f8288c9"
+      }
+    },
+    {
+      "name": "wasm_package",
+      "argv": [
+        "sh",
+        "crates/bevy_nexus3d/web/package-gallery.sh",
+        "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/gallery-02dbc27"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 119.021,
+      "log": {
+        "filename": "wasm_package.log",
+        "size": 5518,
+        "sha256": "81fc05238c28eaa0b5691b3e71f805aae0c5e58b88fb1d055d847fde248017e1"
+      }
+    }
+  ]
+}

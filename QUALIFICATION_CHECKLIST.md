@@ -434,6 +434,9 @@ resulting interval in the run evidence. Distances use the authored world units
 - [x] Verify shared-device drawing, bounded CPU observations and visible output on both platforms for all six examples.
 - [x] Complete the final read-only review after implementation and platform probes. The measured late pile differences remain open. [Final qualification and tool audit](records/2026-12-02-nexus-bevy-gallery-qualification.md#independent-final-review)
 
+- [x] Exercise the common HUD on native Metal, record the Bevy schedule and Nexus solver timings, and validate the six WebAssembly packages. [Live diagnostics, inputs and measured scope](records/2026-12-03-nexus-gallery-diagnostics.md)
+- [ ] Run the updated HUD and navigation directly in the owner’s Chrome through the existing approved relay when it is available.
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in

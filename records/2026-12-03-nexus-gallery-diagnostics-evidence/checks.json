@@ -1,0 +1,194 @@
+{
+  "commit": "c23b80cfb0e69bd3e76218cde47d339a1345ee1a",
+  "lock_sha256": "7091f207beb19de170e9d7aebd5e6fad5c06074e3b6e574ad5f6a8ec7c002a60",
+  "steps": [
+    {
+      "name": "fmt",
+      "argv": [
+        "cargo",
+        "fmt",
+        "--all",
+        "--",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.569,
+      "log_identity": {
+        "file": "fmt.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "shared_tests",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus_shared",
+        "--features",
+        "pan-input,orbit-input"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 35.266,
+      "log_identity": {
+        "file": "shared_tests.log",
+        "bytes": 4056,
+        "sha256": "947d258b628c56f25fd8ce7cac67b9ade34a2c6d2ca9d90372e03d37ade5718b"
+      }
+    },
+    {
+      "name": "2d_native",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--examples"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 36.903,
+      "log_identity": {
+        "file": "2d_native.log",
+        "bytes": 4070,
+        "sha256": "1f434a7fc28a350f32c73e4e6687e1f9f16508f443d34b87367dd10ddbf0df5a"
+      }
+    },
+    {
+      "name": "3d_native",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--examples"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 62.003,
+      "log_identity": {
+        "file": "3d_native.log",
+        "bytes": 4003,
+        "sha256": "417a6522527fc9f234c4e45653cffbb61d145a7e24cf37eecac47fb0c861c5ac"
+      }
+    },
+    {
+      "name": "2d_wasm",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--examples",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 39.019,
+      "log_identity": {
+        "file": "2d_wasm.log",
+        "bytes": 3993,
+        "sha256": "95e3bed3316c23a0b11b5fb72d203763086c849ae2ecd51726c485753a1d6d93"
+      }
+    },
+    {
+      "name": "3d_wasm",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--examples",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 62.839,
+      "log_identity": {
+        "file": "3d_wasm.log",
+        "bytes": 3966,
+        "sha256": "b7706695b0ef5cfeffb9876b1cabbba00d54da75ed50aec35497c4aa95736fe1"
+      }
+    },
+    {
+      "name": "2d_clippy",
+      "argv": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--all-targets",
+        "--no-deps",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 34.695,
+      "log_identity": {
+        "file": "2d_clippy.log",
+        "bytes": 2699,
+        "sha256": "4f53969d311744e3d1dd488c82238ad281da641c6cc38bab393d7da8bee9c3b5"
+      }
+    },
+    {
+      "name": "3d_clippy",
+      "argv": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--all-targets",
+        "--no-deps",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 57.707,
+      "log_identity": {
+        "file": "3d_clippy.log",
+        "bytes": 2699,
+        "sha256": "94a88caba48df4551bd20ee0fec28e2b20ffd67a4ab47db52da2bf730b5521a2"
+      }
+    },
+    {
+      "name": "2d_gpu_timing_no_ui",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gpu-timing",
+        "--lib"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 14.662,
+      "log_identity": {
+        "file": "2d_gpu_timing_no_ui.log",
+        "bytes": 3458,
+        "sha256": "9366cb2cec20bd3d449b01e81ebc5383c77e157a4e96e182489e098b67a0b0b8"
+      }
+    }
+  ]
+}

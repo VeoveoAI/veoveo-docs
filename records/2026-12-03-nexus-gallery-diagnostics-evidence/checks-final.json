@@ -1,0 +1,133 @@
+{
+  "source": "/tmp/nexus-gallery-diagnostics-2026-12-03/source-final-02dbc27",
+  "head": "02dbc27b108a7a04e83906fcec4ba84dd1e0862b",
+  "tree": "b77cb75efb50449fe270a51c638aee746978d92b",
+  "lock_sha256": "7091f207beb19de170e9d7aebd5e6fad5c06074e3b6e574ad5f6a8ec7c002a60",
+  "target": "/Users/rozgo/VeoveoAI/nexus/target",
+  "results": [
+    {
+      "name": "fmt",
+      "argv": [
+        "cargo",
+        "fmt",
+        "--all",
+        "--",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.573,
+      "log": {
+        "filename": "fmt.log",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "shared_tests",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus_shared",
+        "--features",
+        "pan-input,orbit-input"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.336,
+      "log": {
+        "filename": "shared_tests.log",
+        "size": 2840,
+        "sha256": "1178dffcb5bcfffd29c0da2be55496d61153196b19781019765dbc42c127e9d4"
+      }
+    },
+    {
+      "name": "2d_check",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--examples"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 37.12,
+      "log": {
+        "filename": "2d_check.log",
+        "size": 2769,
+        "sha256": "37f6f625ee532647cbeb9a07e118cf4bba83ea3e486d5a93f52cb588c113a9ee"
+      }
+    },
+    {
+      "name": "3d_check",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--examples"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 62.334,
+      "log": {
+        "filename": "3d_check.log",
+        "size": 2769,
+        "sha256": "c5cc37a7ec6e313a90ca0e0fd9d8a83b4e6a8ef8097e2394aee58c4c0050d4f6"
+      }
+    },
+    {
+      "name": "2d_clippy",
+      "argv": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--all-targets",
+        "--no-deps",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 10.865,
+      "log": {
+        "filename": "2d_clippy.log",
+        "size": 2769,
+        "sha256": "23bf3d7cbfa2864e95ab8494165e5ce5209079da60e3a2bdc991de41211da47f"
+      }
+    },
+    {
+      "name": "3d_clippy",
+      "argv": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--all-targets",
+        "--no-deps",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 10.97,
+      "log": {
+        "filename": "3d_clippy.log",
+        "size": 2769,
+        "sha256": "f387b2fa583e636ab95097aa7f4cd5cc7c038ff61bda86ca22bbd77613515a5b"
+      }
+    }
+  ]
+}

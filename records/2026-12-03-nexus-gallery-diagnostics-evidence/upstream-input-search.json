@@ -1,0 +1,20 @@
+{
+  "revision": "c94e14bd1a8a20408a1fb159364b57a5347c0198",
+  "scopes": [
+    "crates/examples2d",
+    "crates/examples3d",
+    "src_viewer"
+  ],
+  "rust_files": 78,
+  "terms": "mouse|cursor|pointer|[Gg]rab|[Dd]rag|ray.?cast|picking",
+  "matches": [
+    "src_viewer/ui.rs:239:        gravity_drag(ui, \"gravity\", &mut s.mpm_gravity);",
+    "src_viewer/ui.rs:437:                ui.add(egui::DragValue::new(&mut s.lbvh_depth).range(0..=max_depth));",
+    "src_viewer/ui.rs:460:/// A labelled per-component drag editor for a gravity vector (2D or 3D).",
+    "src_viewer/ui.rs:461:fn gravity_drag(ui: &mut egui::Ui, label: &str, g: &mut nexus::rbd::math::Vector) {",
+    "src_viewer/ui.rs:464:        ui.add(egui::DragValue::new(&mut g.x).speed(0.1).prefix(\"x \"));",
+    "src_viewer/ui.rs:465:        ui.add(egui::DragValue::new(&mut g.y).speed(0.1).prefix(\"y \"));",
+    "src_viewer/ui.rs:467:        ui.add(egui::DragValue::new(&mut g.z).speed(0.1).prefix(\"z \"));",
+    "src_viewer/viewer.rs:1758:    /// [`Self::set_raytracer_samples_per_frame`]) to converge before grabbing"
+  ]
+}

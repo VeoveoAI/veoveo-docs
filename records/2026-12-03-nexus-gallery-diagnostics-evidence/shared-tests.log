@@ -1,0 +1,116 @@
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> crates/examples3d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+57 ~ #path = "bench_joints3.rs"
+58 + [lints]
+59 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+57 ~ #path = "bench_joints3.rs"
+58 + [lints]
+   |
+warning: `nexus_examples_3d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> website/docs-examples/rust3d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+15 ~ cpu = ["nexus3d/cpu"]
+16 + [lints]
+17 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+15 ~ cpu = ["nexus3d/cpu"]
+16 + [lints]
+   |
+warning: `nexus-guide-3d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> crates/examples2d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+35 ~ path = "all_examples2.rs"
+36 + [lints]
+37 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+35 ~ path = "all_examples2.rs"
+36 + [lints]
+   |
+warning: `nexus_examples_2d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> website/docs-examples/rust2d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+15 ~ cpu = ["nexus2d/cpu"]
+16 + [lints]
+17 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+15 ~ cpu = ["nexus2d/cpu"]
+16 + [lints]
+   |
+warning: `nexus-guide-2d` (manifest) generated 1 warning
+   Compiling uuid v1.29.3
+   Compiling bevy_reflect v0.20.1
+   Compiling accesskit v0.24.1
+   Compiling bevy_ecs v0.20.1
+   Compiling bevy_math v0.20.1
+   Compiling bevy_curve v0.20.1
+   Compiling bevy_color v0.20.1
+   Compiling bevy_shape v0.20.1
+   Compiling bevy_app v0.20.1
+   Compiling bevy_time v0.20.1
+   Compiling bevy_transform v0.20.1
+   Compiling bevy_diagnostic v0.20.1
+   Compiling bevy_asset v0.20.1
+   Compiling bevy_input v0.20.1
+   Compiling bevy_log v0.20.1
+   Compiling bevy_clipboard v0.20.1
+   Compiling bevy_a11y v0.20.1
+   Compiling bevy_window v0.20.1
+   Compiling bevy_mesh v0.20.1
+   Compiling bevy_image v0.20.1
+   Compiling bevy_camera v0.20.1
+   Compiling bevy_shader v0.20.1
+   Compiling bevy_material v0.20.1
+   Compiling bevy_text v0.20.1
+   Compiling bevy_extract v0.20.1
+   Compiling bevy_light v0.20.1
+   Compiling bevy_render v0.20.1
+   Compiling bevy_sprite v0.20.1
+   Compiling bevy_input_focus v0.20.1
+   Compiling bevy_picking v0.20.1
+   Compiling bevy_ui v0.20.1
+   Compiling bevy_core_pipeline v0.20.1
+   Compiling bevy_sprite_render v0.20.1
+   Compiling bevy_ui_render v0.20.1
+   Compiling bevy_camera_controller v0.20.1
+   Compiling bevy_internal v0.20.1
+   Compiling bevy v0.20.1
+   Compiling bevy_nexus_shared v0.7.0 (/private/tmp/nexus-gallery-diagnostics-2026-12-03/source-c23/crates/bevy_nexus_shared)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 34.00s
+     Running unittests src/lib.rs (/Users/rozgo/VeoveoAI/nexus/target/debug/build/bevy_nexus_shared/1ead9d0e6ecc14b9/out/bevy_nexus_shared-1ead9d0e6ecc14b9)
+
+running 5 tests
+test tests::pending_mapping_stops_multi_tick_drain_until_the_exact_copy ... ok
+test gallery::tests::wall_average_warms_up_and_drops_old_intervals ... ok
+test gallery::tests::capture_keeps_the_manual_visibility_preference ... ok
+test timing::tests::gpu_timing_distinguishes_valid_durations_from_saturated_and_wrapped_samples ... ok
+test navigation::tests::paused_single_step_uses_exact_fixed_loop_even_after_a_slow_frame ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests bevy_nexus_shared
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

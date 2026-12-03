@@ -2797,6 +2797,8 @@ cases covering a pile of 4,000 boxes and a 64 × 64 welded lattice.
 - [x] Compare every scene in native Bevy and the owner’s Chrome through its final tick. Retain the default pile’s late bound misses and measure the controlled deterministic case separately. [Physics comparison](records/2026-12-02-nexus-bevy-gallery-default-parity.md)
 - [x] Complete the independent final review. The six examples run on native and Chrome. Five meet all declared physics comparisons. The default pile misses several late bounds and the matched deterministic browser builds reproduce different pile extents. [Qualification and evidence](records/2026-12-02-nexus-bevy-gallery-qualification.md)
 
+The six examples now share one live Bevy/Nexus HUD, camera navigation, pause and exact single-step controls. Native receipts include GPU solver samples in both dimensions. The next proposed interaction is picking and pulling a simulated rigid body in the 4k pile. [Live diagnostics, inputs and measured scope](records/2026-12-03-nexus-gallery-diagnostics.md)
+
 The selected milestone covers MPM and standard-material rigid meshes. Imported robots, Axionomy integration, shadow qualification and large-scene culling remain outside these six examples.
 
 ## Later
