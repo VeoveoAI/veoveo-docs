@@ -1,0 +1,447 @@
+{
+  "started_utc": "2026-12-03T19:24:48.884Z",
+  "target_id": "8E83D395EC6A28121E2F0A7705E6A593",
+  "relay": "existing 127.0.0.1:9334",
+  "cases": [
+    {
+      "label": "dam-break-live",
+      "scene": "dam-break",
+      "started_utc": "2026-12-03T19:24:48.895Z",
+      "actions": [
+        {
+          "action": "real CDP click canvas to focus",
+          "point": {
+            "x": 1071.68,
+            "y": 598.0571875
+          },
+          "focus_after": "nexus-canvas"
+        },
+        {
+          "action": "Space pause",
+          "before_tick": 47,
+          "after_tick": 47,
+          "steady_tick": 47,
+          "paused": true,
+          "fixed_update_iterations": 0,
+          "wall_fps": 120.07204310579142,
+          "render": {
+            "completed_frames": 194,
+            "extract_commands_to_post_cleanup_wall_ms": 0.8000010000000001
+          }
+        },
+        {
+          "action": "N single paused step",
+          "before_tick": 47,
+          "after_tick": 48,
+          "stable_tick": 48,
+          "paused": true,
+          "fixed_update_iterations": 0
+        },
+        {
+          "action": "D toggle detailed HUD",
+          "hud_text_changed": true,
+          "hud_text": "120.0 FPS | 8.33 ms/frame\nShared GPU | BrowserWebGpu | Other | name unavailable\nTick 48 | 60 Hz fixed | paused\nBodies 5 | colliders 5\nJoints 0 | particles 80000\nNexus CPU step 1.60 ms | GPU 17.37 ms @ tick 1\nBevy Update 0.00 ms | Render 0.90 ms\nH HUD | D details | Space pause | N step\nBevy frames 486 | render frames 485 | entities 273\nFixedUpdate 0 | FixedPostUpdate backlog 0 ticks\nObservation age 47 ticks | mapped 6448 B\nNexus CPU step total 90.40 ms\nReserved 5 bodies | configured 8192 pairs | 80000 particles\nRigid solver substeps 4 | MPM substeps 25\nSample 1 | peak pairs 5 | healthy\nTimed solver passes 257 / 2048"
+        },
+        {
+          "action": "real CDP left-drag",
+          "before_tick": 48,
+          "after_tick": 48,
+          "paused": true,
+          "camera_pixels_changed": true
+        },
+        {
+          "action": "real CDP wheel zoom",
+          "before_tick": 48,
+          "after_tick": 48,
+          "paused": true,
+          "camera_pixels_changed": true
+        }
+      ],
+      "captures": {
+        "initial": {
+          "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/final-58b/live-controls/dam-break-live-initial.png",
+          "bytes": 187608,
+          "sha256": "f05ea6038ed817e47b591d71698eed13b47ac633b071083044335159c9dad5a1",
+          "png": true,
+          "width": 3456,
+          "height": 1882
+        },
+        "hud_visible": {
+          "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/final-58b/live-controls/dam-break-live-hud-visible.png",
+          "bytes": 213770,
+          "sha256": "12d46f81d3131c2e9f5b393c9dd086b651e03f88d1ef5b7ad806013f955034c1",
+          "png": true,
+          "width": 3456,
+          "height": 1882
+        },
+        "hud_hidden": {
+          "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/final-58b/live-controls/dam-break-live-hud-hidden.png",
+          "bytes": 137647,
+          "sha256": "6f6b8c9d5d8a7e0c2234f1ed1a9aa97c2d85689bfb4a59750800bbc62d895ffc",
+          "png": true,
+          "width": 3456,
+          "height": 1882
+        },
+        "hud_restored": {
+          "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/final-58b/live-controls/dam-break-live-hud-restored.png",
+          "bytes": 214078,
+          "sha256": "492c3e837e91fe3328fb6e4d6a24da22928ba5602368f236f2f3a9f550935cd1",
+          "png": true,
+          "width": 3456,
+          "height": 1882
+        },
+        "camera_before": {
+          "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/final-58b/live-controls/dam-break-live-camera-before.png",
+          "bytes": 305874,
+          "sha256": "9a3fc796a795599be2699f150712c5ea6265f664023427b45cca7a4585209810",
+          "png": true,
+          "width": 3456,
+          "height": 1882
+        },
+        "camera_after_drag": {
+          "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/final-58b/live-controls/dam-break-live-camera-after-drag.png",
+          "bytes": 303780,
+          "sha256": "f26e4e23314efd4c3ff99cee9feb78d1274e5c228b9319d8199fa9bda457c050",
+          "png": true,
+          "width": 3456,
+          "height": 1882
+        },
+        "camera_after_wheel": {
+          "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/final-58b/live-controls/dam-break-live-camera-after-wheel.png",
+          "bytes": 326986,
+          "sha256": "d07dd9299b3e47e6c65e51ccb667a7805f0548572263d92a3ed29c18b8ff14d2",
+          "png": true,
+          "width": 3456,
+          "height": 1882
+        }
+      },
+      "assertion_failures": [],
+      "initial": {
+        "url": "http://127.0.0.1:8791/gallery-58b/dam-break/",
+        "title": "Nexus · Bevy examples",
+        "tick": 5,
+        "paused": false,
+        "status": {
+          "active_bodies": 5,
+          "active_colliders": 5,
+          "additions": 5,
+          "authored_tick": 5,
+          "capture": null,
+          "checkpoints": [],
+          "clock_frame_delta_ms": 7.5,
+          "complete": false,
+          "deterministic": false,
+          "diagnostics": {
+            "bevy": {
+              "entity_count": 273,
+              "fixed_update_iterations": 1,
+              "latest_wall_ms": 7.4,
+              "main_frames": 4,
+              "mean_wall_ms": 29.400000333333335,
+              "previous_update_wall_ms": 0.19999899999999998,
+              "render": {
+                "completed_frames": 3,
+                "extract_commands_to_post_cleanup_wall_ms": 6.100001
+              },
+              "wall_fps": 34.01360505653509
+            },
+            "device": {
+              "adapter": null,
+              "device_type": "Other",
+              "wgpu_backend": "BrowserWebGpu"
+            },
+            "fixed_input_backlog_ticks": 1,
+            "hud_text": "Wall frame timing warming up\nInitializing physics | BrowserWebGpu | Other | name unavailable\nTick 0 | 60 Hz fixed\nBodies 0 | colliders 0\nJoints 0 | particles 0\nNexus CPU step pending | GPU awaiting sampled tick\nBevy Update pending | Render pending\nH HUD | D details | Space pause | N step\nBevy frames 1 | render frames 0 | entities pending\nFixedUpdate 0 | FixedPostUpdate backlog 0 ticks\nObservation age pending ticks | mapped 0 B\nNexus CPU step total pending\nReserved 5 bodies | configured 8192 pairs | 80000 particles\nRigid solver substeps 4 | MPM substeps 25",
+            "observation_age_ticks": null,
+            "physics": {
+              "articulated_joints": 0,
+              "authored_tick": 5,
+              "bodies": 5,
+              "body_reservation": 5,
+              "colliders": 5,
+              "configured_pair_capacity": 8192,
+              "encode_submit_cpu_total_ms": 25.099999999999998,
+              "error": null,
+              "fixed_hz": 59.99999880000003,
+              "gpu_solver_sample": null,
+              "impulse_joints": 0,
+              "last_cpu_step_ms": 1.4000009999999998,
+              "mapped_readback_bytes": 0,
+              "mpm_solver_substeps": 25,
+              "observation": null,
+              "particle_reservation": 80000,
+              "particles": 80000,
+              "paused": false,
+              "rigid_solver_substeps": 4,
+              "shared_device": true,
+              "submitted_tick": 4
+            }
+          },
+          "encode_submit_cpu_ms": 25.099999999999998,
+          "error": null,
+          "example": "Dam break",
+          "gpu_rigid_impulse_joints": 0,
+          "gpu_step_timing": null,
+          "impulse_joints": 0,
+          "mapped_readback_bytes": 0,
+          "moved_slots": 0,
+          "observation": null,
+          "particles": 80000,
+          "removals": 0,
+          "shared_device": true,
+          "submitted_tick": 4,
+          "target_tick": null,
+          "wall_frame_delta_ms": 7.4
+        },
+        "canvas": {
+          "x": 215,
+          "y": 96.6953125,
+          "width": 1298,
+          "height": 696.3359375,
+          "top": 96.6953125,
+          "right": 1513,
+          "bottom": 793.03125,
+          "left": 215
+        }
+      },
+      "final": {
+        "tick": 48,
+        "paused": true,
+        "shared_device": true,
+        "wall_fps": 120.15620306398326,
+        "render": {
+          "completed_frames": 786,
+          "extract_commands_to_post_cleanup_wall_ms": 0.8
+        },
+        "bevy_entity_count": 273,
+        "physics_error": null
+      },
+      "pass": true,
+      "finished_utc": "2026-12-03T19:24:56.543Z"
+    },
+    {
+      "label": "box-pile-live",
+      "scene": "box-pile",
+      "started_utc": "2026-12-03T19:24:56.544Z",
+      "actions": [
+        {
+          "action": "real CDP click canvas to focus",
+          "point": {
+            "x": 1071.68,
+            "y": 598.0571875
+          },
+          "focus_after": "nexus-canvas"
+        },
+        {
+          "action": "Space pause",
+          "before_tick": 59,
+          "after_tick": 59,
+          "steady_tick": 59,
+          "paused": true,
+          "fixed_update_iterations": 0,
+          "wall_fps": 120.09284500968089,
+          "render": {
+            "completed_frames": 191,
+            "extract_commands_to_post_cleanup_wall_ms": 1.399999
+          }
+        },
+        {
+          "action": "N single paused step",
+          "before_tick": 59,
+          "after_tick": 60,
+          "stable_tick": 60,
+          "paused": true,
+          "fixed_update_iterations": 0
+        },
+        {
+          "action": "D toggle detailed HUD",
+          "hud_text_changed": true,
+          "hud_text": "120.0 FPS | 8.33 ms/frame\nShared GPU | BrowserWebGpu | Other | name unavailable\nTick 60 | 60 Hz fixed | paused\nBodies 4001 | colliders 4001\nJoints 0 | particles 0\nNexus CPU step 2.50 ms | GPU 11.67 ms @ tick 60\nBevy Update 0.00 ms | Render 1.30 ms\nH HUD | D details | Space pause | N step\nBevy frames 523 | render frames 522 | entities 4299\nFixedUpdate 0 | FixedPostUpdate backlog 0 ticks\nObservation age 0 ticks | mapped 376 B\nNexus CPU step total 143.40 ms\nReserved 4001 bodies | configured 130000 pairs\nRigid solver substeps 4\nSample 60 | peak pairs 3444/130000 | healthy\nTimed solver passes 35 / 2048"
+        },
+        {
+          "action": "real CDP right-drag",
+          "before_tick": 60,
+          "after_tick": 60,
+          "paused": true,
+          "camera_pixels_changed": true
+        },
+        {
+          "action": "real CDP wheel zoom",
+          "before_tick": 60,
+          "after_tick": 60,
+          "paused": true,
+          "camera_pixels_changed": true
+        }
+      ],
+      "captures": {
+        "initial": {
+          "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/final-58b/live-controls/box-pile-live-initial.png",
+          "bytes": 414005,
+          "sha256": "3a2098028ad1378e1e37824b920c7b9f3993b6b855ffb3243c82753d7407765a",
+          "png": true,
+          "width": 3456,
+          "height": 1882
+        },
+        "hud_visible": {
+          "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/final-58b/live-controls/box-pile-live-hud-visible.png",
+          "bytes": 397957,
+          "sha256": "e3f2e1a2d6d50b528fc62856f0436dfc1deb94567d49cf68addc26be70a02641",
+          "png": true,
+          "width": 3456,
+          "height": 1882
+        },
+        "hud_hidden": {
+          "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/final-58b/live-controls/box-pile-live-hud-hidden.png",
+          "bytes": 323304,
+          "sha256": "e10736f6232d2f171e8ab1e9545aec1543ec6d90b96058a68f2deaed2abda9c3",
+          "png": true,
+          "width": 3456,
+          "height": 1882
+        },
+        "hud_restored": {
+          "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/final-58b/live-controls/box-pile-live-hud-restored.png",
+          "bytes": 397582,
+          "sha256": "d86f509c7ee3a27f931a326b7ff5f23a32d3f318e7642c8e23edf7617e7ed9f5",
+          "png": true,
+          "width": 3456,
+          "height": 1882
+        },
+        "camera_before": {
+          "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/final-58b/live-controls/box-pile-live-camera-before.png",
+          "bytes": 481707,
+          "sha256": "f11762b97646b12196364a6e13765271219ba454da102ea1e289b76199566791",
+          "png": true,
+          "width": 3456,
+          "height": 1882
+        },
+        "camera_after_drag": {
+          "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/final-58b/live-controls/box-pile-live-camera-after-drag.png",
+          "bytes": 542022,
+          "sha256": "6ef9676309f95ecfedaedddb5155b44dc36289e6f883f61b30337c979b2250c5",
+          "png": true,
+          "width": 3456,
+          "height": 1882
+        },
+        "camera_after_wheel": {
+          "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/final-58b/live-controls/box-pile-live-camera-after-wheel.png",
+          "bytes": 257879,
+          "sha256": "2e24bad84ddc0ec6fc58c8e64f6ef173ad4155ed80a85891b10275c385459a0c",
+          "png": true,
+          "width": 3456,
+          "height": 1882
+        }
+      },
+      "assertion_failures": [],
+      "initial": {
+        "url": "http://127.0.0.1:8791/gallery-58b/box-pile/",
+        "title": "Nexus · Bevy examples",
+        "tick": 0,
+        "paused": false,
+        "status": {
+          "active_bodies": 0,
+          "active_colliders": 0,
+          "additions": 0,
+          "authored_tick": 0,
+          "capture": null,
+          "checkpoints": [],
+          "clock_frame_delta_ms": 0,
+          "complete": false,
+          "deterministic": false,
+          "diagnostics": {
+            "bevy": {
+              "entity_count": null,
+              "fixed_update_iterations": 0,
+              "latest_wall_ms": null,
+              "main_frames": 1,
+              "mean_wall_ms": null,
+              "previous_update_wall_ms": null,
+              "render": {
+                "completed_frames": 0,
+                "extract_commands_to_post_cleanup_wall_ms": null
+              },
+              "wall_fps": null
+            },
+            "device": {
+              "adapter": null,
+              "device_type": "Other",
+              "wgpu_backend": "BrowserWebGpu"
+            },
+            "fixed_input_backlog_ticks": 0,
+            "hud_text": "Wall frame timing warming up\nInitializing physics | BrowserWebGpu | Other | name unavailable\nTick 0 | 60 Hz fixed\nBodies 0 | colliders 0\nJoints 0 | particles 0\nNexus CPU step pending | GPU awaiting sampled tick\nBevy Update pending | Render pending\nH HUD | D details | Space pause | N step\nBevy frames 1 | render frames 0 | entities pending\nFixedUpdate 0 | FixedPostUpdate backlog 0 ticks\nObservation age pending ticks | mapped 0 B\nNexus CPU step total pending\nReserved 4001 bodies | configured 130000 pairs\nRigid solver substeps 4",
+            "observation_age_ticks": null,
+            "physics": {
+              "articulated_joints": 0,
+              "authored_tick": 0,
+              "bodies": 0,
+              "body_reservation": 4001,
+              "colliders": 0,
+              "configured_pair_capacity": 130000,
+              "encode_submit_cpu_total_ms": null,
+              "error": null,
+              "fixed_hz": 59.99999880000003,
+              "gpu_solver_sample": null,
+              "impulse_joints": 0,
+              "last_cpu_step_ms": null,
+              "mapped_readback_bytes": 0,
+              "mpm_solver_substeps": null,
+              "observation": null,
+              "particle_reservation": null,
+              "particles": 0,
+              "paused": false,
+              "rigid_solver_substeps": 4,
+              "shared_device": false,
+              "submitted_tick": 0
+            }
+          },
+          "encode_submit_cpu_ms": 0,
+          "error": null,
+          "example": "Box pile (4,000)",
+          "friction_model": null,
+          "gpu_multibody_dof_slots_per_batch": 0,
+          "gpu_rigid_impulse_joints": 0,
+          "gpu_step_timing": null,
+          "impulse_joints": 0,
+          "mapped_readback_bytes": 0,
+          "moved_slots": 0,
+          "multibodies": 0,
+          "multibody_dofs": 0,
+          "multibody_joints": 0,
+          "observation": null,
+          "particles": 0,
+          "ready": false,
+          "removals": 0,
+          "shared_device": false,
+          "submitted_tick": 0,
+          "target_tick": null,
+          "wall_frame_delta_ms": null
+        },
+        "canvas": {
+          "x": 215,
+          "y": 96.6953125,
+          "width": 1298,
+          "height": 696.3359375,
+          "top": 96.6953125,
+          "right": 1513,
+          "bottom": 793.03125,
+          "left": 215
+        }
+      },
+      "final": {
+        "tick": 60,
+        "paused": true,
+        "shared_device": true,
+        "wall_fps": 119.8992443324937,
+        "render": {
+          "completed_frames": 831,
+          "extract_commands_to_post_cleanup_wall_ms": 1.2
+        },
+        "bevy_entity_count": 4299,
+        "physics_error": null
+      },
+      "pass": true,
+      "finished_utc": "2026-12-03T19:25:05.894Z"
+    }
+  ],
+  "errors": [],
+  "finished_utc": "2026-12-03T19:25:05.895Z"
+}

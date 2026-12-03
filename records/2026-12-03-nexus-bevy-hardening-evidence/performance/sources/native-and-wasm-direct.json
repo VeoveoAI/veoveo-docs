@@ -1,0 +1,60 @@
+{
+  "source": "/tmp/nexus-bevy-integration-audit-2026-12-03/box-matched-direct/source",
+  "source_basis": "c94 direct-control source plus frozen direct-perf.patch; source bytes verified by parent SHA256SUMS",
+  "source_manifest": "/tmp/nexus-bevy-integration-audit-2026-12-03/box-matched-direct/SHA256SUMS",
+  "source_manifest_sha256": "d7ef895e33f3f9b8e265b2f7684169ecdf58b79c1979ac3c07f9ad0a0884c947",
+  "lock_sha256": "55392f5346432720583ed471fe7c158a915ba01398a35a47e171e8a4ccf06684",
+  "steps": [
+    {
+      "name": "native",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "nexus_examples_3d",
+        "--features",
+        "box-browser-reference",
+        "--bin",
+        "box_browser_reference"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 146.901,
+      "log": "/tmp/nexus-bevy-integration-audit-2026-12-03/direct-benchmark-build/native.log",
+      "log_sha256": "b8d4100b091bad7c724e85e67bf5530efdaf43b2b8b12143900b9f178e10c3bb",
+      "artifact": {
+        "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/direct-benchmark-target/release/box_browser_reference",
+        "bytes": 16415712,
+        "sha256": "a9ff4d4d0994d5759d4535b8c6ed07eb82103db7acf1df1deeda4e5d23cb0574"
+      }
+    },
+    {
+      "name": "wasm",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "nexus_examples_3d",
+        "--features",
+        "box-browser-reference",
+        "--bin",
+        "box_browser_reference",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 100.684,
+      "log": "/tmp/nexus-bevy-integration-audit-2026-12-03/direct-benchmark-build/wasm.log",
+      "log_sha256": "ed9dab6e5dbe3fb867da3ec08a2011b16ca00634a35edc32305bca249eff7777",
+      "artifact": {
+        "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/direct-benchmark-target/wasm32-unknown-unknown/release/box_browser_reference.wasm",
+        "bytes": 16275789,
+        "sha256": "eeb3db369b4e0d9d4f4d0b8e87965d3d765ab47d9f5cca8fd9ce32794767c7d8"
+      }
+    }
+  ],
+  "complete": true
+}

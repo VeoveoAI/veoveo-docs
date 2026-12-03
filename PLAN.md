@@ -2803,7 +2803,7 @@ The selected milestone covers MPM and standard-material rigid meshes. Imported r
 
 ### Bevy/Nexus hardening before gallery expansion
 
-An active goal covers render ordering, fixed time, lifecycle and joint validation, split viewports, matched performance measurements, and the deterministic 4k pile discrepancy. The next two downstream consumers are 2D Dynamic insertion and 3D Compound. The six existing examples keep their published qualification tolerances. [Audit](records/2026-12-03-nexus-bevy-integration-audit.md) · [Qualification protocol](records/2026-12-03-nexus-bevy-hardening-protocol.md)
+The eight-scene gallery runs the hardened fork on native Metal and in the owner’s Chrome. Fixed-clock, render-order, viewport and topology regressions passed. The deterministic pile matches direct Nexus at five checkpoints, and the original default-mode bound misses remain recorded. Matched overhead, culling and threading qualification and final review are in progress. [Measured results](records/2026-12-03-nexus-bevy-hardening.md) [Audit](records/2026-12-03-nexus-bevy-integration-audit.md) · [Qualification protocol](records/2026-12-03-nexus-bevy-hardening-protocol.md)
 
 ## Later
 

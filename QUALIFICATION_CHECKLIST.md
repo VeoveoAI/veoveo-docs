@@ -435,14 +435,14 @@ resulting interval in the run evidence. Distances use the authored world units
 - [x] Complete the final read-only review after implementation and platform probes. The measured late pile differences remain open. [Final qualification and tool audit](records/2026-12-02-nexus-bevy-gallery-qualification.md#independent-final-review)
 
 - [x] Exercise the common HUD on native Metal, record the Bevy schedule and Nexus solver timings, and validate the six WebAssembly packages. [Live diagnostics, inputs and measured scope](records/2026-12-03-nexus-gallery-diagnostics.md)
-- [ ] Run the updated HUD and navigation directly in the owner’s Chrome through the existing approved relay when it is available.
+- [x] Exercised the HUD, single-step, pause and 2D/3D navigation in the owner’s Chrome over the approved relay. [Real input and screenshots](records/2026-12-03-nexus-bevy-hardening.md#interactive-controls-and-diagnostics)
 
 ### O.2 Bridge hardening and two downstream consumers
 
-- [ ] Reproduce the corrected 3D GPU mesh ordering, split 2D viewport rendering, elapsed tick time and lifecycle/constraint contracts.
-- [ ] Requalify the six examples, explain the controlled pile discrepancy and retain historical comparison thresholds.
+- [x] Reproduced the corrected 3D GPU mesh ordering, split 2D viewport rendering, elapsed tick time and lifecycle/constraint contracts. [Regression evidence](records/2026-12-03-nexus-bevy-hardening.md#sparse-gpu-mesh-overwrite)
+- [x] Requalified the six examples. Correcting first-tick friction closed the controlled pile discrepancy. Native and Chrome each retained four late default-mode misses under the historical tolerances. [Pile evidence](records/2026-12-03-nexus-bevy-hardening.md#why-the-4000-box-pile-diverged-in-chrome)
 - [ ] Compare direct, physics-only, rendered and instrumented execution on native and Chrome, including supported culling and native threading.
-- [ ] Qualify planar Dynamic insertion and 3D Compound at upstream settings from the public API.
+- [x] Qualified planar Dynamic insertion and 3D Compound through the public API on native and Chrome. Independent Git consumers exercised planar slot reuse and three rotated collider children on native GPU. [Downstream measurements](records/2026-12-03-nexus-bevy-hardening.md#independent-public-api-consumers)
 - [ ] Record the deterministic and platform evidence before independent final review. [Qualification protocol](records/2026-12-03-nexus-bevy-hardening-protocol.md)
 
 ## G. Model-driven acceptance (last)
