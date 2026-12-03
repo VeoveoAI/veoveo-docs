@@ -1,0 +1,456 @@
+{
+  "scenario": "pyramid",
+  "repeat": 2,
+  "upstream_commit": "c94e14bd1a8a20408a1fb159364b57a5347c0198",
+  "instrumented_commit": "e0945cfb7e04f75fac8b7c4c7d5b078ad0ba0f61",
+  "lock_sha256": "b65a95f52b2263504713f2bacedc49f6b1206f39eea1e413a4ca39ff30b198a4",
+  "binary": {
+    "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/reference-artifacts/all_examples3",
+    "bytes": 41450704,
+    "sha256": "67359c5bea096c91069639a1571b4072724017f6b78d4aa3c782a7fa9b8f44fe"
+  },
+  "normal_viewer_defaults": true,
+  "deterministic_flag": false,
+  "expected_ticks": [
+    1,
+    2,
+    3,
+    60,
+    120
+  ],
+  "snapshot_frame": 122,
+  "command": [
+    "/tmp/nexus-bevy-rigid-expansion-2026-12-03/reference-artifacts/all_examples3",
+    "--example",
+    "pyramid",
+    "--headless",
+    "--run",
+    "--snapshot",
+    "122",
+    "/tmp/nexus-bevy-rigid-expansion-2026-12-03/reference-runs/pyramid/repeat-02/capture.png"
+  ],
+  "timeout_s": 900,
+  "started_utc": "2026-12-03T21:43:38.475147+00:00",
+  "returncode": 0,
+  "elapsed_seconds": 1.663,
+  "finished_utc": "2026-12-03T21:43:40.138765+00:00",
+  "configured_pair_capacity": 170000,
+  "actual_capacity_by_tick": [
+    {
+      "tick": 1,
+      "capacity": 170000,
+      "gpu_pair_demand": 2500
+    },
+    {
+      "tick": 2,
+      "capacity": 170000,
+      "gpu_pair_demand": 2500
+    },
+    {
+      "tick": 3,
+      "capacity": 170000,
+      "gpu_pair_demand": 2500
+    },
+    {
+      "tick": 60,
+      "capacity": 170000,
+      "gpu_pair_demand": 75584
+    },
+    {
+      "tick": 120,
+      "capacity": 204157,
+      "gpu_pair_demand": 160865
+    }
+  ],
+  "capacity_growth": true,
+  "records": [
+    {
+      "tick": 1,
+      "bodies": 42926,
+      "colliders": 42926,
+      "broad_pairs_gpu": 2500,
+      "broad_pairs_cpu_feedback": 0,
+      "pair_capacity": 170000,
+      "read_ms": 44.094916,
+      "pose_payload_bytes": 1373632,
+      "pair_payload_bytes": 4,
+      "subjects": [
+        {
+          "name": "cube-base",
+          "slot": 1276,
+          "translation": [
+            12.499974,
+            0.99997824,
+            12.499985
+          ],
+          "rotation": [
+            5.8801284e-06,
+            4.0858372e-11,
+            -1.4953106e-06,
+            1.0
+          ]
+        },
+        {
+          "name": "cube-above",
+          "slot": 3701,
+          "translation": [
+            11.25,
+            3.498297,
+            11.25
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "cube-middle",
+          "slot": 37713,
+          "translation": [
+            11.25,
+            63.498295,
+            11.25
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "cube-apex",
+          "slot": 42925,
+          "translation": [
+            11.25,
+            123.4983,
+            11.25
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 2,
+      "bodies": 42926,
+      "colliders": 42926,
+      "broad_pairs_gpu": 2500,
+      "broad_pairs_cpu_feedback": 2500,
+      "pair_capacity": 170000,
+      "read_ms": 1.071333,
+      "pose_payload_bytes": 1373632,
+      "pair_payload_bytes": 4,
+      "subjects": [
+        {
+          "name": "cube-base",
+          "slot": 1276,
+          "translation": [
+            12.499989,
+            0.9999669,
+            12.499995
+          ],
+          "rotation": [
+            3.215462e-06,
+            4.6341826e-11,
+            1.0774107e-07,
+            1.0
+          ]
+        },
+        {
+          "name": "cube-above",
+          "slot": 3701,
+          "translation": [
+            11.25,
+            3.4938688,
+            11.25
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "cube-middle",
+          "slot": 37713,
+          "translation": [
+            11.25,
+            63.493866,
+            11.25
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "cube-apex",
+          "slot": 42925,
+          "translation": [
+            11.25,
+            123.493866,
+            11.25
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 3,
+      "bodies": 42926,
+      "colliders": 42926,
+      "broad_pairs_gpu": 2500,
+      "broad_pairs_cpu_feedback": 2500,
+      "pair_capacity": 170000,
+      "read_ms": 1.504667,
+      "pose_payload_bytes": 1373632,
+      "pair_payload_bytes": 4,
+      "subjects": [
+        {
+          "name": "cube-base",
+          "slot": 1276,
+          "translation": [
+            12.499987,
+            0.99995834,
+            12.499995
+          ],
+          "rotation": [
+            1.8173487e-06,
+            4.8462224e-11,
+            7.0744164e-07,
+            1.0
+          ]
+        },
+        {
+          "name": "cube-above",
+          "slot": 3701,
+          "translation": [
+            11.25,
+            3.4867158,
+            11.25
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "cube-middle",
+          "slot": 37713,
+          "translation": [
+            11.25,
+            63.486713,
+            11.25
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "cube-apex",
+          "slot": 42925,
+          "translation": [
+            11.25,
+            123.48671,
+            11.25
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 60,
+      "bodies": 42926,
+      "colliders": 42926,
+      "broad_pairs_gpu": 75584,
+      "broad_pairs_cpu_feedback": 75560,
+      "pair_capacity": 170000,
+      "read_ms": 2.895459,
+      "pose_payload_bytes": 1373632,
+      "pair_payload_bytes": 4,
+      "subjects": [
+        {
+          "name": "cube-base",
+          "slot": 1276,
+          "translation": [
+            12.492182,
+            0.9963693,
+            12.504374
+          ],
+          "rotation": [
+            -0.0001999525,
+            -0.00046394853,
+            0.00026758216,
+            0.9999998
+          ]
+        },
+        {
+          "name": "cube-above",
+          "slot": 3701,
+          "translation": [
+            11.252859,
+            2.9957411,
+            11.210864
+          ],
+          "rotation": [
+            0.00012943757,
+            -9.4080686e-05,
+            0.00013825085,
+            1.0
+          ]
+        },
+        {
+          "name": "cube-middle",
+          "slot": 37713,
+          "translation": [
+            11.25,
+            58.574554,
+            11.25
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "cube-apex",
+          "slot": 42925,
+          "translation": [
+            11.25,
+            118.57456,
+            11.25
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 120,
+      "bodies": 42926,
+      "colliders": 42926,
+      "broad_pairs_gpu": 160865,
+      "broad_pairs_cpu_feedback": 160852,
+      "pair_capacity": 204157,
+      "read_ms": 4.26,
+      "pose_payload_bytes": 1373632,
+      "pair_payload_bytes": 4,
+      "subjects": [
+        {
+          "name": "cube-base",
+          "slot": 1276,
+          "translation": [
+            12.492851,
+            0.9968985,
+            12.503464
+          ],
+          "rotation": [
+            2.4994966e-05,
+            -0.00047803097,
+            -0.0003501294,
+            0.9999998
+          ]
+        },
+        {
+          "name": "cube-above",
+          "slot": 3701,
+          "translation": [
+            11.258101,
+            2.990157,
+            11.214883
+          ],
+          "rotation": [
+            0.0007675807,
+            -0.00024215187,
+            0.0004621582,
+            0.99999964
+          ]
+        },
+        {
+          "name": "cube-middle",
+          "slot": 37713,
+          "translation": [
+            11.258188,
+            50.840275,
+            11.249788
+          ],
+          "rotation": [
+            0.00040054324,
+            -0.0020631857,
+            0.0027475136,
+            0.99999404
+          ]
+        },
+        {
+          "name": "cube-apex",
+          "slot": 42925,
+          "translation": [
+            11.25,
+            103.839066,
+            11.25
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    }
+  ],
+  "sample_count": 5,
+  "screenshot": {
+    "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/reference-runs/pyramid/repeat-02/capture.png",
+    "exists": true,
+    "bytes": 641291,
+    "sha256": "cc8b97fccaa1481fc7f46d900d39ff4122942af49bd00a2e6f4efeff1ddb0150",
+    "png_signature": true,
+    "dimensions": [
+      1600,
+      1200
+    ]
+  },
+  "raw_stdout": {
+    "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/reference-runs/pyramid/repeat-02/stdout.log",
+    "bytes": 3592,
+    "sha256": "2a80d729e13f0d54b4f32984d80207801d4dc1e0c16aa78bb98f5dec263fd67a"
+  },
+  "raw_stderr": {
+    "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/reference-runs/pyramid/repeat-02/stderr.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "validation_errors": []
+}

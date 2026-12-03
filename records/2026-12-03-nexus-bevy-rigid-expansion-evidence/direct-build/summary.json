@@ -1,0 +1,44 @@
+{
+  "source": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/upstream-observe",
+  "revision": "e0945cfb7e04f75fac8b7c4c7d5b078ad0ba0f61",
+  "lock_sha256": "b65a95f52b2263504713f2bacedc49f6b1206f39eea1e413a4ca39ff30b198a4",
+  "target_dir": "/tmp/nexus-bevy-baselines-2026-12-02/upstream-target",
+  "argv": [
+    "cargo",
+    "build",
+    "--locked",
+    "--release",
+    "-p",
+    "nexus_examples_2d",
+    "-p",
+    "nexus_examples_3d",
+    "--bin",
+    "all_examples2",
+    "--bin",
+    "all_examples3"
+  ],
+  "started_utc": "2026-12-03T21:37:35.726826+00:00",
+  "timeout_s": 1200,
+  "exit_code": 0,
+  "elapsed_s": 92.706,
+  "finished_utc": "2026-12-03T21:39:08.433017+00:00",
+  "log": {
+    "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/upstream-build/build.log",
+    "bytes": 3617,
+    "sha256": "4f518ceba12bf97f222398414c17acdd2e9ac81624d21e3347f91630d918e3cf"
+  },
+  "artifacts": [
+    {
+      "path": "/tmp/nexus-bevy-baselines-2026-12-02/upstream-target/release/all_examples2",
+      "bytes": 31263696,
+      "sha256": "9dc6d5bb8bc5ddc62222cfb2a29e1fd9e89dea38148d84ae9d8403e6bcb23b14",
+      "rigid_expansion_marker": true
+    },
+    {
+      "path": "/tmp/nexus-bevy-baselines-2026-12-02/upstream-target/release/all_examples3",
+      "bytes": 41450704,
+      "sha256": "67359c5bea096c91069639a1571b4072724017f6b78d4aa3c782a7fa9b8f44fe",
+      "rigid_expansion_marker": true
+    }
+  ]
+}

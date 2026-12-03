@@ -1,0 +1,654 @@
+{
+  "source": {
+    "repo": "/Users/rozgo/VeoveoAI/nexus",
+    "revision": "16593baa1535b450ab5a50dd4e0010d45c1b9d58",
+    "worktree": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/nexus-16593",
+    "clean_worktree": true
+  },
+  "validation": {
+    "summary": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/validation-16593/summary.json",
+    "completed": true,
+    "steps": [
+      {
+        "name": "fmt",
+        "argv": [
+          "cargo",
+          "fmt",
+          "--all",
+          "--",
+          "--check"
+        ],
+        "exit_code": 0,
+        "elapsed_s": 0.738,
+        "log": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/validation-16593/fmt.log",
+        "log_bytes": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "coloring-tests-cpu",
+        "argv": [
+          "cargo",
+          "test",
+          "--locked",
+          "-p",
+          "nexus_rbd3d",
+          "--features",
+          "cpu",
+          "--lib",
+          "coloring_round_tests"
+        ],
+        "exit_code": 0,
+        "elapsed_s": 57.901,
+        "log": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/validation-16593/coloring-tests-cpu.log",
+        "log_bytes": 3572,
+        "log_sha256": "e17fc0d77c038d9b5e893659d3392d57c2fbde98f4775c683f714a7e3f092791"
+      },
+      {
+        "name": "coloring-tests-default",
+        "argv": [
+          "cargo",
+          "test",
+          "--locked",
+          "-p",
+          "nexus_rbd3d",
+          "--lib",
+          "coloring_round_tests"
+        ],
+        "exit_code": 0,
+        "elapsed_s": 12.407,
+        "log": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/validation-16593/coloring-tests-default.log",
+        "log_bytes": 2944,
+        "log_sha256": "0932b9635ba324757ccb83043a0cddf6bca498b48a2fe99f68b28954f209a9c8"
+      },
+      {
+        "name": "clippy-3d",
+        "argv": [
+          "cargo",
+          "clippy",
+          "--locked",
+          "-p",
+          "bevy_nexus3d",
+          "--features",
+          "gallery",
+          "--all-targets",
+          "--no-deps",
+          "--",
+          "-D",
+          "warnings"
+        ],
+        "exit_code": 0,
+        "elapsed_s": 28.213,
+        "log": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/validation-16593/clippy-3d.log",
+        "log_bytes": 2713,
+        "log_sha256": "90f6e6fa38b9505985ff72b007632ff56870bddc5cc9213be72922f56756fbeb"
+      },
+      {
+        "name": "clippy-2d",
+        "argv": [
+          "cargo",
+          "clippy",
+          "--locked",
+          "-p",
+          "bevy_nexus2d",
+          "--features",
+          "gallery",
+          "--all-targets",
+          "--no-deps",
+          "--",
+          "-D",
+          "warnings"
+        ],
+        "exit_code": 0,
+        "elapsed_s": 34.121,
+        "log": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/validation-16593/clippy-2d.log",
+        "log_bytes": 2713,
+        "log_sha256": "cfd89f8bad1afbd0d033e00f800bda2ea70e8cd528816dbbde9ae2cedde2a46a"
+      },
+      {
+        "name": "check-native-3d",
+        "argv": [
+          "cargo",
+          "check",
+          "--locked",
+          "-p",
+          "bevy_nexus3d",
+          "--features",
+          "gallery",
+          "--examples"
+        ],
+        "exit_code": 0,
+        "elapsed_s": 9.603,
+        "log": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/validation-16593/check-native-3d.log",
+        "log_bytes": 2712,
+        "log_sha256": "619c84de423b642545e995307c72438d39c94c15ca1c942e46cbad4bb19089c4"
+      },
+      {
+        "name": "check-native-2d",
+        "argv": [
+          "cargo",
+          "check",
+          "--locked",
+          "-p",
+          "bevy_nexus2d",
+          "--features",
+          "gallery",
+          "--examples"
+        ],
+        "exit_code": 0,
+        "elapsed_s": 8.566,
+        "log": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/validation-16593/check-native-2d.log",
+        "log_bytes": 2712,
+        "log_sha256": "c74826a0e754594af6d88b8799c781002cca070bfe76e68b99534ea446129ce5"
+      },
+      {
+        "name": "check-wasm-3d",
+        "argv": [
+          "cargo",
+          "check",
+          "--locked",
+          "-p",
+          "bevy_nexus3d",
+          "--features",
+          "gallery",
+          "--examples",
+          "--target",
+          "wasm32-unknown-unknown"
+        ],
+        "exit_code": 0,
+        "elapsed_s": 63.35,
+        "log": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/validation-16593/check-wasm-3d.log",
+        "log_bytes": 2713,
+        "log_sha256": "89497ae3c7b855bfa040aabdbf07802387c84c48b3f752632a5cdc6dc74d62fc"
+      },
+      {
+        "name": "check-wasm-2d",
+        "argv": [
+          "cargo",
+          "check",
+          "--locked",
+          "-p",
+          "bevy_nexus2d",
+          "--features",
+          "gallery",
+          "--examples",
+          "--target",
+          "wasm32-unknown-unknown"
+        ],
+        "exit_code": 0,
+        "elapsed_s": 35.5,
+        "log": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/validation-16593/check-wasm-2d.log",
+        "log_bytes": 2713,
+        "log_sha256": "93eb8bbfec45586fd27189ad7f22075a053bdb65f4d7a75b1c31aca50bc7f0f8"
+      },
+      {
+        "name": "release-native-3d",
+        "argv": [
+          "cargo",
+          "build",
+          "--locked",
+          "--release",
+          "-p",
+          "bevy_nexus3d",
+          "--features",
+          "gallery",
+          "--examples"
+        ],
+        "exit_code": 0,
+        "elapsed_s": 67.107,
+        "log": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/validation-16593/release-native-3d.log",
+        "log_bytes": 2703,
+        "log_sha256": "db2f77faecf90fb534bc7e501f3107541f6c0cec4e2a275f439917c357d5fcc5"
+      },
+      {
+        "name": "release-native-2d",
+        "argv": [
+          "cargo",
+          "build",
+          "--locked",
+          "--release",
+          "-p",
+          "bevy_nexus2d",
+          "--features",
+          "gallery",
+          "--examples"
+        ],
+        "exit_code": 0,
+        "elapsed_s": 38.467,
+        "log": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/validation-16593/release-native-2d.log",
+        "log_bytes": 2703,
+        "log_sha256": "e0b2e456608d50224a1b251c819884032224e191483fc77a1ea98156ec603d96"
+      },
+      {
+        "name": "release-wasm-3d",
+        "argv": [
+          "cargo",
+          "build",
+          "--locked",
+          "--release",
+          "-p",
+          "bevy_nexus3d",
+          "--features",
+          "gallery",
+          "--examples",
+          "--target",
+          "wasm32-unknown-unknown"
+        ],
+        "exit_code": 0,
+        "elapsed_s": 58.784,
+        "log": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/validation-16593/release-wasm-3d.log",
+        "log_bytes": 2703,
+        "log_sha256": "45df95c42d0bd358b8e955e275bf597984a6b8fbbaef8960eaeaaebc524568e8"
+      },
+      {
+        "name": "release-wasm-2d",
+        "argv": [
+          "cargo",
+          "build",
+          "--locked",
+          "--release",
+          "-p",
+          "bevy_nexus2d",
+          "--features",
+          "gallery",
+          "--examples",
+          "--target",
+          "wasm32-unknown-unknown"
+        ],
+        "exit_code": 0,
+        "elapsed_s": 34.434,
+        "log": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/validation-16593/release-wasm-2d.log",
+        "log_bytes": 2703,
+        "log_sha256": "24127e49e252f4d456ff25e24ece38b8f09af69947523386294ab59cd6ccf012"
+      }
+    ]
+  },
+  "diagnostic_128_rounds": {
+    "summary": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/pyramid-coloring/native-rounds-128/run.json",
+    "comparison": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/pyramid-coloring/rounds-128-comparison.json",
+    "t20_clean": true,
+    "raw_stdout_sha256": "983b2c18041b7adf966ee63a01cc92bffeb0eb70cdb80e862248f9b61cceea53"
+  },
+  "gallery": {
+    "package_summary": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/package-gallery-16593.json",
+    "source_revision": "16593baa1535b450ab5a50dd4e0010d45c1b9d58",
+    "package_elapsed_s": 36.78951224964112,
+    "package_log_sha256": "e83b65d633c462b5169795b041510017ac4579afdac2fb9228fb9ed8d7f02e32",
+    "staged_manifest": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/staged-gallery-16593.json",
+    "staged_scenes": [
+      "box-pile",
+      "compound-colliders",
+      "compound-colliders-2d",
+      "dam-break",
+      "dynamic-insertion",
+      "dynamic-insertion-2d",
+      "joint-lattice",
+      "joints",
+      "pyramid",
+      "sand-emitter"
+    ],
+    "staged_files": 31,
+    "staged_bytes": 1001943114,
+    "promotion": {
+      "promoted_utc": "2026-12-03T22:49:28Z",
+      "server_root": "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a",
+      "stable_path": "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/gallery",
+      "previous_target": "gallery-58b",
+      "new_target": "gallery-16593",
+      "staged_directory": "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/gallery-16593",
+      "source_revision": "16593baa1535b450ab5a50dd4e0010d45c1b9d58",
+      "previous_directory_preserved": true
+    },
+    "stable_http": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/http-stable-gallery-16593.json",
+    "stable_http_passed": true,
+    "stable_http_checks": 30,
+    "stable_http_elapsed_s": 1.379,
+    "legacy_alias_http": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/http-legacy-aliases-16593.json",
+    "legacy_alias_passed": true,
+    "legacy_alias_checks": 6,
+    "browser_index": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-stable-index-16593/summary.json",
+    "browser_index_passed": true,
+    "browser_index_scene_count": 10
+  },
+  "native_runs": [
+    {
+      "scene": "pyramid",
+      "source_revision": "16593baa1535b450ab5a50dd4e0010d45c1b9d58",
+      "binary": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/nexus-target-16593/release/examples/pyramid",
+        "bytes": 113870160,
+        "sha256": "e5d2644bbf7c949dcec1adfb168e4c461240befbc2bd897049c8d6dc03b4ff37"
+      },
+      "exit_code": 0,
+      "elapsed_s": 6.515,
+      "ticks": [
+        1,
+        2,
+        3,
+        20,
+        60,
+        120,
+        180,
+        240,
+        360,
+        480,
+        600
+      ],
+      "counts": {
+        "bodies": 42926,
+        "colliders": 42926,
+        "particles": null
+      },
+      "peak_pairs": null,
+      "first_invalid_tick": null,
+      "coloring": {
+        "color_reservation": 63,
+        "round_floor": 128,
+        "scheduled_round_budget": 128
+      },
+      "wall_fps": 38.81141075903376,
+      "wall_ms_latest": 13.587792,
+      "capture": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/native-runs-16593/pyramid/capture.png",
+        "bytes": 513653,
+        "sha256": "04cb75d54c79d5c4f24f13e793ca215893b068856afad3b965712d19ea9d96ad",
+        "png": true,
+        "dimensions": [
+          2400,
+          1560
+        ]
+      },
+      "receipt": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/native-runs-16593/pyramid/summary.json"
+    },
+    {
+      "scene": "box-pile",
+      "source_revision": "16593baa1535b450ab5a50dd4e0010d45c1b9d58",
+      "binary": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/nexus-target-16593/release/examples/box-pile",
+        "bytes": 113834320,
+        "sha256": "ef85249b847f4ff9aeb1566230cc069d05190ce57449d8eb9a1ffdffaa822960"
+      },
+      "exit_code": 0,
+      "elapsed_s": 4.617,
+      "ticks": [
+        1,
+        2,
+        60,
+        240,
+        600
+      ],
+      "counts": {
+        "bodies": 4001,
+        "colliders": 4001,
+        "particles": null
+      },
+      "peak_pairs": null,
+      "first_invalid_tick": null,
+      "coloring": {
+        "color_reservation": 63,
+        "round_floor": null,
+        "scheduled_round_budget": 63
+      },
+      "wall_fps": 59.84880568665094,
+      "wall_ms_latest": 13.236209,
+      "capture": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/native-runs-16593/box-pile/capture.png",
+        "bytes": 496012,
+        "sha256": "d3dd715b3c3489052845183584c4e71a78e262918c804afac98df1376a236d27",
+        "png": true,
+        "dimensions": [
+          2400,
+          1560
+        ]
+      },
+      "receipt": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/native-runs-16593/box-pile/summary.json"
+    },
+    {
+      "scene": "compound-colliders-2d",
+      "source_revision": "16593baa1535b450ab5a50dd4e0010d45c1b9d58",
+      "binary": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/nexus-target-16593/release/examples/compound-colliders-2d",
+        "bytes": 95411584,
+        "sha256": "239ea9dfd73b7fdcd0cb0951cbbc30ab79169c146a9cb6b85ed448949effd8f3"
+      },
+      "exit_code": 0,
+      "elapsed_s": 7.759,
+      "ticks": [
+        1,
+        2,
+        3,
+        60,
+        120,
+        600,
+        1200,
+        1800
+      ],
+      "counts": {
+        "bodies": 4003,
+        "colliders": 12003,
+        "particles": null
+      },
+      "peak_pairs": 17459,
+      "first_invalid_tick": null,
+      "coloring": null,
+      "wall_fps": 73.45170662127425,
+      "wall_ms_latest": 13.716125,
+      "capture": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/native-runs-16593/compound-colliders-2d/capture.png",
+        "bytes": 1031682,
+        "sha256": "62c739a47290f4ee1e84ab15d487ab9cdde56ea9f8c53bf35e239b5ed01d57a3",
+        "png": true,
+        "dimensions": [
+          2400,
+          1560
+        ]
+      },
+      "receipt": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/native-runs-16593/compound-colliders-2d/summary.json"
+    }
+  ],
+  "chrome_runs": [
+    {
+      "label": "compound-colliders-2d",
+      "url": "http://127.0.0.1:8791/gallery-16593/compound-colliders-2d/?probe-ticks=1,2,3,60,120,600,1200,1800&fixed-per-frame=4",
+      "pass": true,
+      "elapsed_ms": 18046,
+      "submitted_tick": 1800,
+      "counts": [
+        4003,
+        12003
+      ],
+      "peak_pairs": 17359,
+      "first_invalid_tick": null,
+      "coloring": null,
+      "screenshot": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-exact-16593-retry/compound-colliders-2d/capture.png",
+        "bytes": 409907,
+        "sha256": "c4733e6f54b94a7c04109dabcb5c3d7ad076649d4d76d367adc03719284b1bc0",
+        "width": 3456,
+        "height": 1882
+      },
+      "receipt": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-exact-16593-retry/compound-colliders-2d/summary.json"
+    },
+    {
+      "label": "pyramid",
+      "url": "http://127.0.0.1:8791/gallery-16593/pyramid/?probe-ticks=1,2,3,20,60,120,180,240,360,480,600&fixed-per-frame=4",
+      "pass": true,
+      "elapsed_ms": 9385,
+      "submitted_tick": 600,
+      "counts": [
+        42926,
+        42926
+      ],
+      "peak_pairs": 164302,
+      "first_invalid_tick": null,
+      "coloring": {
+        "color_reservation": 63,
+        "round_floor": 128,
+        "scheduled_round_budget": 128
+      },
+      "screenshot": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-exact-16593-retry/pyramid/capture.png",
+        "bytes": 380972,
+        "sha256": "1dc11b3776777b9f1c0487a3e5c091bac6687fa541c4e46d942ec4562ab6963f",
+        "width": 3456,
+        "height": 1882
+      },
+      "receipt": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-exact-16593-retry/pyramid/summary.json"
+    },
+    {
+      "label": "box-pile-deterministic",
+      "url": "http://127.0.0.1:8791/gallery-16593/box-pile/?probe-ticks=1,2,60,240,600&fixed-per-frame=4&deterministic=true",
+      "pass": true,
+      "elapsed_ms": 8279,
+      "submitted_tick": 600,
+      "counts": [
+        4001,
+        4001
+      ],
+      "peak_pairs": 16276,
+      "first_invalid_tick": null,
+      "coloring": {
+        "color_reservation": 63,
+        "round_floor": null,
+        "scheduled_round_budget": 63
+      },
+      "screenshot": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-final-16593/box-pile-deterministic/capture.png",
+        "bytes": 418478,
+        "sha256": "072b40aa8577bcf1942886695773035397a1721f058a7aed320fd386472a3472",
+        "width": 3456,
+        "height": 1882
+      },
+      "receipt": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-final-16593/box-pile-deterministic/summary.json"
+    },
+    {
+      "label": "dam-break",
+      "url": "http://127.0.0.1:8791/gallery-16593/dam-break/?probe-ticks=1,60,120,240,300,600&fixed-per-frame=4",
+      "pass": true,
+      "elapsed_ms": 7456,
+      "submitted_tick": 600,
+      "counts": [
+        5,
+        5
+      ],
+      "peak_pairs": 5,
+      "first_invalid_tick": null,
+      "coloring": null,
+      "screenshot": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-final-16593/dam-break/capture.png",
+        "bytes": 562184,
+        "sha256": "357508dd7715ef0a3c1ba42f143b10274b39abdc8a539077038b768d1387ba8a",
+        "width": 3456,
+        "height": 1882
+      },
+      "receipt": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-final-16593/dam-break/summary.json"
+    },
+    {
+      "label": "dynamic-insertion-2d",
+      "url": "http://127.0.0.1:8791/gallery-16593/dynamic-insertion-2d/?probe-ticks=1,2,3,799,800&fixed-per-frame=4",
+      "pass": true,
+      "elapsed_ms": 8552,
+      "submitted_tick": 800,
+      "counts": [
+        20003,
+        20003
+      ],
+      "peak_pairs": 25124,
+      "first_invalid_tick": null,
+      "coloring": null,
+      "screenshot": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-final-16593/dynamic-insertion-2d/capture.png",
+        "bytes": 421440,
+        "sha256": "580465c1af9084fe21e1ecd9c1e64d53c75f1307d9c9343960d4ca29516c464c",
+        "width": 3456,
+        "height": 1882
+      },
+      "receipt": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-final-16593/dynamic-insertion-2d/summary.json"
+    },
+    {
+      "label": "joint-lattice",
+      "url": "http://127.0.0.1:8791/gallery-16593/joint-lattice/?probe-ticks=1,60,120&fixed-per-frame=4",
+      "pass": true,
+      "elapsed_ms": 2008,
+      "submitted_tick": 120,
+      "counts": [
+        4096,
+        4096
+      ],
+      "peak_pairs": 0,
+      "first_invalid_tick": null,
+      "coloring": null,
+      "screenshot": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-final-16593/joint-lattice/capture.png",
+        "bytes": 168831,
+        "sha256": "b0d6ef7bce50d34c741690052a29c3ec9be60699a669f681e5e5778488b2f731",
+        "width": 3456,
+        "height": 1882
+      },
+      "receipt": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-final-16593/joint-lattice/summary.json"
+    },
+    {
+      "label": "compound-colliders-2d",
+      "url": "http://127.0.0.1:8791/gallery/compound-colliders-2d/?probe-ticks=1,2,3,60,120,600,1200,1800&fixed-per-frame=4",
+      "pass": true,
+      "elapsed_ms": 17341,
+      "submitted_tick": 1800,
+      "counts": [
+        4003,
+        12003
+      ],
+      "peak_pairs": 17123,
+      "first_invalid_tick": null,
+      "coloring": null,
+      "screenshot": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-stable-exact-16593/compound-colliders-2d/capture.png",
+        "bytes": 394729,
+        "sha256": "b9f0e1beb3c04997736f62e1a3b0b1e473ff69b93630cfdcc52e10cc464e52e7",
+        "width": 3456,
+        "height": 1882
+      },
+      "receipt": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-stable-exact-16593/compound-colliders-2d/summary.json"
+    },
+    {
+      "label": "pyramid",
+      "url": "http://127.0.0.1:8791/gallery/pyramid/?probe-ticks=1,2,3,20,60,120,180,240,360,480,600&fixed-per-frame=4",
+      "pass": true,
+      "elapsed_ms": 9873,
+      "submitted_tick": 600,
+      "counts": [
+        42926,
+        42926
+      ],
+      "peak_pairs": 164289,
+      "first_invalid_tick": null,
+      "coloring": {
+        "color_reservation": 63,
+        "round_floor": 128,
+        "scheduled_round_budget": 128
+      },
+      "screenshot": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-stable-exact-16593/pyramid/capture.png",
+        "bytes": 381540,
+        "sha256": "3cdf69aaf7b40b445b1f6ded33de519150ba64dbe258563759a9e4656c033d1f",
+        "width": 3456,
+        "height": 1882
+      },
+      "receipt": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-stable-exact-16593/pyramid/summary.json"
+    }
+  ],
+  "interactive_input": {
+    "receipt": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-interaction-16593/summary.json",
+    "passed": true,
+    "pixel_differences": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-interaction-16593/pixel-differences.json"
+  },
+  "runtime_services": {
+    "http": "http://127.0.0.1:8791/gallery/",
+    "http_server_pid": 78370,
+    "relay_pid": 77639,
+    "task_target_closed": true,
+    "target_close_receipt": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-task-target-close.json"
+  },
+  "known_harness_attempt": {
+    "first_chrome_attempt": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-exact-16593-runner.json",
+    "cause": "NEXUS_CHROME_SITE_ROOT was set one directory too deep, so the runner duplicated gallery-16593 in local paths; actual Chrome status, screenshots and browser resources were recorded. Corrected retry set site root to the server root and all pages passed."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "source_sha256": "287b1396588ea132092efe7e73a2130e8ce45756e137608eaaec00af424ecf05",
+  "manifest_sha256": "b79e95effe36963e7bc7d2c538ace082400ee48e0af0cc217cc7883f5ae296d5",
+  "steps": [
+    {
+      "tag": "lock",
+      "argv": [
+        "cargo",
+        "generate-lockfile"
+      ],
+      "started_utc": "2026-12-03T22:19:17.334590+00:00",
+      "elapsed_s": 5.117,
+      "exit_code": 0,
+      "log": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/planar-shelves-run-5422-online-evidence/lock.log",
+        "bytes": 99,
+        "sha256": "65fae04bf78d52b2f750ec3c50b58e7fab558bbfbaa94eb7d0a06b0408f2b66d"
+      }
+    },
+    {
+      "tag": "build",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "--bin",
+        "nexus-planar-shelves"
+      ],
+      "started_utc": "2026-12-03T22:19:22.452366+00:00",
+      "elapsed_s": 84.129,
+      "exit_code": 0,
+      "log": {
+        "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/planar-shelves-run-5422-online-evidence/build.log",
+        "bytes": 2174,
+        "sha256": "9c75d12c24bc40ecc4cf0c1bfe9387101cc6179ae3b0953beebd9d458185c48b"
+      }
+    }
+  ]
+}

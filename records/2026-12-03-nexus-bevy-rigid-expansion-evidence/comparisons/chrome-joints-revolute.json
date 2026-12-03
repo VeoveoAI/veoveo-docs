@@ -1,0 +1,426 @@
+{
+  "scene": "joints-revolute",
+  "platform": "chrome",
+  "reference_inputs": [
+    {
+      "name": "combined.log",
+      "bytes": 8390,
+      "sha256": "d24ba77368be9527060adc4531b6e128e0fbb0159dab1a7cd84ed8691bf2c70f"
+    },
+    {
+      "name": "combined.log",
+      "bytes": 8392,
+      "sha256": "2f509e207cf66441481ecc59d88927233460faa87a4ec764e5c94545e72fcfdd"
+    }
+  ],
+  "port_input": {
+    "name": "summary.json",
+    "bytes": 27643,
+    "sha256": "9da59ade5fa0ed89789df5a951c5003a834e4270a8204f812530b3f8dd9a05c6"
+  },
+  "checked_scalars": 28,
+  "out_of_tolerance": 0,
+  "mapped_readback_bytes": 952,
+  "checkpoints": [
+    {
+      "tick": 1,
+      "physics_readback_bytes": 136,
+      "upstream_logical_readback_bytes": [
+        null,
+        null
+      ],
+      "quantities": [
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 221,
+          "bevy": 221,
+          "passed": true
+        },
+        {
+          "quantity": "authored.impulse_joints",
+          "expected": 162,
+          "bevy": 162,
+          "passed": true
+        },
+        {
+          "quantity": "authored.multibody_joints",
+          "expected": 193,
+          "bevy": 193,
+          "passed": true
+        },
+        {
+          "quantity": "first_joint.signed_local_z_rad",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 2.8311131217151342e-11,
+          "margin": 0.02,
+          "accepted": [
+            -0.02,
+            0.02
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "first_joint.anchor_separation_m",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 0.0,
+          "margin": 0.02,
+          "accepted": [
+            -0.02,
+            0.02
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "second_joint.signed_local_z_rad",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": -4.207301174119493e-11,
+          "margin": 0.02,
+          "accepted": [
+            -0.02,
+            0.02
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "second_joint.anchor_separation_m",
+          "upstream": [
+            9.536743e-07,
+            9.536743e-07
+          ],
+          "upstream_range": [
+            9.536743e-07,
+            9.536743e-07
+          ],
+          "bevy": 1.0011108881555046e-06,
+          "margin": 0.02,
+          "accepted": [
+            -0.0199990463257,
+            0.0200009536743
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tick": 60,
+      "physics_readback_bytes": 136,
+      "upstream_logical_readback_bytes": [
+        null,
+        null
+      ],
+      "quantities": [
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 221,
+          "bevy": 221,
+          "passed": true
+        },
+        {
+          "quantity": "authored.impulse_joints",
+          "expected": 162,
+          "bevy": 162,
+          "passed": true
+        },
+        {
+          "quantity": "authored.multibody_joints",
+          "expected": 193,
+          "bevy": 193,
+          "passed": true
+        },
+        {
+          "quantity": "first_joint.signed_local_z_rad",
+          "upstream": [
+            0.07527137,
+            0.07527137
+          ],
+          "upstream_range": [
+            0.07527137,
+            0.07527137
+          ],
+          "bevy": 0.07527174082926624,
+          "margin": 0.02,
+          "accepted": [
+            0.05527137,
+            0.09527137000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "first_joint.anchor_separation_m",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 0.0,
+          "margin": 0.02,
+          "accepted": [
+            -0.02,
+            0.02
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "second_joint.signed_local_z_rad",
+          "upstream": [
+            -0.07526159,
+            -0.07526159
+          ],
+          "upstream_range": [
+            -0.07526159,
+            -0.07526159
+          ],
+          "bevy": -0.07526205161750088,
+          "margin": 0.02,
+          "accepted": [
+            -0.09526159000000001,
+            -0.05526159
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "second_joint.anchor_separation_m",
+          "upstream": [
+            9.536856e-07,
+            9.536856e-07
+          ],
+          "upstream_range": [
+            9.536856e-07,
+            9.536856e-07
+          ],
+          "bevy": 1.7103977099609877e-07,
+          "margin": 0.02,
+          "accepted": [
+            -0.019999046314400002,
+            0.0200009536856
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tick": 120,
+      "physics_readback_bytes": 136,
+      "upstream_logical_readback_bytes": [
+        null,
+        null
+      ],
+      "quantities": [
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 221,
+          "bevy": 221,
+          "passed": true
+        },
+        {
+          "quantity": "authored.impulse_joints",
+          "expected": 162,
+          "bevy": 162,
+          "passed": true
+        },
+        {
+          "quantity": "authored.multibody_joints",
+          "expected": 193,
+          "bevy": 193,
+          "passed": true
+        },
+        {
+          "quantity": "first_joint.signed_local_z_rad",
+          "upstream": [
+            0.10194659,
+            0.10194659
+          ],
+          "upstream_range": [
+            0.10194659,
+            0.10194659
+          ],
+          "bevy": 0.1019446921646785,
+          "margin": 0.02,
+          "accepted": [
+            0.08194659,
+            0.12194659000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "first_joint.anchor_separation_m",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 0.0,
+          "margin": 0.02,
+          "accepted": [
+            -0.02,
+            0.02
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "second_joint.signed_local_z_rad",
+          "upstream": [
+            -0.18793917,
+            -0.18793917
+          ],
+          "upstream_range": [
+            -0.18793917,
+            -0.18793917
+          ],
+          "bevy": -0.1879388761722498,
+          "margin": 0.02,
+          "accepted": [
+            -0.20793916999999998,
+            -0.16793917
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "second_joint.anchor_separation_m",
+          "upstream": [
+            6.723726e-10,
+            6.723726e-10
+          ],
+          "upstream_range": [
+            6.723726e-10,
+            6.723726e-10
+          ],
+          "bevy": 1.6412473937897437e-07,
+          "margin": 0.02,
+          "accepted": [
+            -0.019999999327627402,
+            0.0200000006723726
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tick": 300,
+      "physics_readback_bytes": 136,
+      "upstream_logical_readback_bytes": [
+        null,
+        null
+      ],
+      "quantities": [
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 221,
+          "bevy": 221,
+          "passed": true
+        },
+        {
+          "quantity": "authored.impulse_joints",
+          "expected": 162,
+          "bevy": 162,
+          "passed": true
+        },
+        {
+          "quantity": "authored.multibody_joints",
+          "expected": 193,
+          "bevy": 193,
+          "passed": true
+        },
+        {
+          "quantity": "first_joint.signed_local_z_rad",
+          "upstream": [
+            -0.016994476,
+            -0.016994476
+          ],
+          "upstream_range": [
+            -0.016994476,
+            -0.016994476
+          ],
+          "bevy": -0.01869751909560735,
+          "margin": 0.02,
+          "accepted": [
+            -0.036994476,
+            0.003005523999999999
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "first_joint.anchor_separation_m",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 0.0,
+          "margin": 0.02,
+          "accepted": [
+            -0.02,
+            0.02
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "second_joint.signed_local_z_rad",
+          "upstream": [
+            -0.19999862,
+            -0.19999862
+          ],
+          "upstream_range": [
+            -0.19999862,
+            -0.19999862
+          ],
+          "bevy": -0.20000424047204346,
+          "margin": 0.02,
+          "accepted": [
+            -0.21999861999999998,
+            -0.17999862
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "second_joint.anchor_separation_m",
+          "upstream": [
+            4.784306e-07,
+            4.784306e-07
+          ],
+          "upstream_range": [
+            4.784306e-07,
+            4.784306e-07
+          ],
+          "bevy": 5.320443896456222e-08,
+          "margin": 0.02,
+          "accepted": [
+            -0.019999521569400002,
+            0.0200004784306
+          ],
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

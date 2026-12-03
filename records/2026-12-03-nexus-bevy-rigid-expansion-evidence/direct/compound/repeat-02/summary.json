@@ -1,0 +1,336 @@
+{
+  "scenario": "compound",
+  "repeat": 2,
+  "upstream_commit": "c94e14bd1a8a20408a1fb159364b57a5347c0198",
+  "instrumented_commit": "e0945cfb7e04f75fac8b7c4c7d5b078ad0ba0f61",
+  "lock_sha256": "b65a95f52b2263504713f2bacedc49f6b1206f39eea1e413a4ca39ff30b198a4",
+  "binary": {
+    "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/reference-artifacts/all_examples2",
+    "bytes": 31263696,
+    "sha256": "9dc6d5bb8bc5ddc62222cfb2a29e1fd9e89dea38148d84ae9d8403e6bcb23b14"
+  },
+  "normal_viewer_defaults": true,
+  "deterministic_flag": false,
+  "expected_ticks": [
+    1,
+    2,
+    3,
+    60,
+    120
+  ],
+  "snapshot_frame": 122,
+  "command": [
+    "/tmp/nexus-bevy-rigid-expansion-2026-12-03/reference-artifacts/all_examples2",
+    "--example",
+    "compound",
+    "--headless",
+    "--run",
+    "--snapshot",
+    "122",
+    "/tmp/nexus-bevy-rigid-expansion-2026-12-03/reference-runs/compound/repeat-02/capture.png"
+  ],
+  "timeout_s": 900,
+  "started_utc": "2026-12-03T21:44:15.370693+00:00",
+  "returncode": 0,
+  "elapsed_seconds": 0.428,
+  "finished_utc": "2026-12-03T21:44:15.798835+00:00",
+  "configured_pair_capacity": 40000,
+  "actual_capacity_by_tick": [
+    {
+      "tick": 1,
+      "capacity": 40000,
+      "gpu_pair_demand": 2
+    },
+    {
+      "tick": 2,
+      "capacity": 40000,
+      "gpu_pair_demand": 2
+    },
+    {
+      "tick": 3,
+      "capacity": 40000,
+      "gpu_pair_demand": 2
+    },
+    {
+      "tick": 60,
+      "capacity": 40000,
+      "gpu_pair_demand": 62
+    },
+    {
+      "tick": 120,
+      "capacity": 40000,
+      "gpu_pair_demand": 1708
+    }
+  ],
+  "capacity_growth": false,
+  "records": [
+    {
+      "tick": 1,
+      "bodies": 4003,
+      "colliders": 12003,
+      "broad_pairs_gpu": 2,
+      "broad_pairs_cpu_feedback": 0,
+      "pair_capacity": 40000,
+      "read_ms": 14.037374999999999,
+      "pose_payload_bytes": 192048,
+      "pair_payload_bytes": 4,
+      "subjects": [
+        {
+          "name": "U-bottom",
+          "slot": 13,
+          "translation": [
+            0.0,
+            5.9982967
+          ],
+          "angle": 0.0
+        },
+        {
+          "name": "U-above",
+          "slot": 33,
+          "translation": [
+            0.3,
+            14.998296
+          ],
+          "angle": 0.0
+        },
+        {
+          "name": "U-middle",
+          "slot": 2013,
+          "translation": [
+            0.0,
+            905.9983
+          ],
+          "angle": 0.0
+        },
+        {
+          "name": "U-top",
+          "slot": 3993,
+          "translation": [
+            0.3,
+            1796.9983
+          ],
+          "angle": 0.0
+        }
+      ]
+    },
+    {
+      "tick": 2,
+      "bodies": 4003,
+      "colliders": 12003,
+      "broad_pairs_gpu": 2,
+      "broad_pairs_cpu_feedback": 2,
+      "pair_capacity": 40000,
+      "read_ms": 0.745583,
+      "pose_payload_bytes": 192048,
+      "pair_payload_bytes": 4,
+      "subjects": [
+        {
+          "name": "U-bottom",
+          "slot": 13,
+          "translation": [
+            0.0,
+            5.993868
+          ],
+          "angle": 0.0
+        },
+        {
+          "name": "U-above",
+          "slot": 33,
+          "translation": [
+            0.3,
+            14.993869
+          ],
+          "angle": 0.0
+        },
+        {
+          "name": "U-middle",
+          "slot": 2013,
+          "translation": [
+            0.0,
+            905.99384
+          ],
+          "angle": 0.0
+        },
+        {
+          "name": "U-top",
+          "slot": 3993,
+          "translation": [
+            0.3,
+            1796.9939
+          ],
+          "angle": 0.0
+        }
+      ]
+    },
+    {
+      "tick": 3,
+      "bodies": 4003,
+      "colliders": 12003,
+      "broad_pairs_gpu": 2,
+      "broad_pairs_cpu_feedback": 2,
+      "pair_capacity": 40000,
+      "read_ms": 1.419875,
+      "pose_payload_bytes": 192048,
+      "pair_payload_bytes": 4,
+      "subjects": [
+        {
+          "name": "U-bottom",
+          "slot": 13,
+          "translation": [
+            0.0,
+            5.9867153
+          ],
+          "angle": 0.0
+        },
+        {
+          "name": "U-above",
+          "slot": 33,
+          "translation": [
+            0.3,
+            14.986714
+          ],
+          "angle": 0.0
+        },
+        {
+          "name": "U-middle",
+          "slot": 2013,
+          "translation": [
+            0.0,
+            905.9867
+          ],
+          "angle": 0.0
+        },
+        {
+          "name": "U-top",
+          "slot": 3993,
+          "translation": [
+            0.3,
+            1796.9867
+          ],
+          "angle": 0.0
+        }
+      ]
+    },
+    {
+      "tick": 60,
+      "bodies": 4003,
+      "colliders": 12003,
+      "broad_pairs_gpu": 62,
+      "broad_pairs_cpu_feedback": 22,
+      "pair_capacity": 40000,
+      "read_ms": 1.126375,
+      "pose_payload_bytes": 192048,
+      "pair_payload_bytes": 4,
+      "subjects": [
+        {
+          "name": "U-bottom",
+          "slot": 13,
+          "translation": [
+            0.0006724526,
+            1.8943174
+          ],
+          "angle": 0.00010187646
+        },
+        {
+          "name": "U-above",
+          "slot": 33,
+          "translation": [
+            0.30055857,
+            10.25041
+          ],
+          "angle": -0.00013495136
+        },
+        {
+          "name": "U-middle",
+          "slot": 2013,
+          "translation": [
+            0.0,
+            901.0745
+          ],
+          "angle": 0.0
+        },
+        {
+          "name": "U-top",
+          "slot": 3993,
+          "translation": [
+            0.3,
+            1792.0745
+          ],
+          "angle": 0.0
+        }
+      ]
+    },
+    {
+      "tick": 120,
+      "bodies": 4003,
+      "colliders": 12003,
+      "broad_pairs_gpu": 1708,
+      "broad_pairs_cpu_feedback": 1667,
+      "pair_capacity": 40000,
+      "read_ms": 1.0341250000000002,
+      "pose_payload_bytes": 192048,
+      "pair_payload_bytes": 4,
+      "subjects": [
+        {
+          "name": "U-bottom",
+          "slot": 13,
+          "translation": [
+            -0.025176417,
+            1.8956972
+          ],
+          "angle": 0.0009765136
+        },
+        {
+          "name": "U-above",
+          "slot": 33,
+          "translation": [
+            0.2568503,
+            10.279796
+          ],
+          "angle": 0.0051122787
+        },
+        {
+          "name": "U-middle",
+          "slot": 2013,
+          "translation": [
+            0.0,
+            886.33905
+          ],
+          "angle": 0.0
+        },
+        {
+          "name": "U-top",
+          "slot": 3993,
+          "translation": [
+            0.3,
+            1777.3389
+          ],
+          "angle": 0.0
+        }
+      ]
+    }
+  ],
+  "sample_count": 5,
+  "screenshot": {
+    "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/reference-runs/compound/repeat-02/capture.png",
+    "exists": true,
+    "bytes": 200809,
+    "sha256": "fdebdac3a21ad1ba54c3db8170be24506fdc293c1c18130efa6bd3374034e14f",
+    "png_signature": true,
+    "dimensions": [
+      1600,
+      1200
+    ]
+  },
+  "raw_stdout": {
+    "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/reference-runs/compound/repeat-02/stdout.log",
+    "bytes": 2651,
+    "sha256": "df006b64929d7585ce24607b0de3049a54743754b41251fd1bda8912b5d125cd"
+  },
+  "raw_stderr": {
+    "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/reference-runs/compound/repeat-02/stderr.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "validation_errors": []
+}

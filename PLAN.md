@@ -2807,7 +2807,7 @@ The eight-scene gallery runs the hardened fork on native Metal and in the ownerâ
 
 ### Rigid gallery expansion and articulated contacts
 
-The next ports are the 50-layer 3D Pyramid and the planar Compound with 4,000 U bodies. Both run at their upstream counts. The shared 3D health check will qualify the effective articulated contact reservation before larger jointed workloads. [Measurement plan](records/2026-12-03-nexus-bevy-rigid-expansion-protocol.md)
+The ten-entry Bevy 0.20.1 gallery includes the full-size 3D Pyramid and planar Compound. The published fork supports planar child colliders, a separate coloring round budget for dense contact graphs, and measured articulated contact-capacity overflow. Metal and Chrome reached tick 600 for Pyramid and 1,800 for Compound. [Qualification and release](records/2026-12-03-nexus-bevy-rigid-expansion.md)
 
 ## Later
 

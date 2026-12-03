@@ -1,0 +1,682 @@
+{
+  "label": "joint-lattice",
+  "requested_url": "http://127.0.0.1:8791/gallery-16593/joint-lattice/?probe-ticks=1,60,120&fixed-per-frame=4",
+  "ticks": [
+    1,
+    60,
+    120
+  ],
+  "started_utc": "2026-12-03T22:45:25.702Z",
+  "timing_ms": {
+    "first_document": 361,
+    "first_status": 724,
+    "first_submitted_tick": 1084,
+    "complete": 1463,
+    "stable": 1832
+  },
+  "last_activity": [
+    {
+      "elapsed_ms": 724,
+      "submitted_tick": 0,
+      "receipts": 0,
+      "complete": false
+    },
+    {
+      "elapsed_ms": 1084,
+      "submitted_tick": 53,
+      "receipts": 1,
+      "complete": false
+    },
+    {
+      "elapsed_ms": 1463,
+      "submitted_tick": 120,
+      "receipts": 3,
+      "complete": true
+    }
+  ],
+  "navigation_events": [
+    {
+      "method": "Page.domContentEventFired",
+      "elapsed_ms": 22
+    },
+    {
+      "method": "Page.loadEventFired",
+      "elapsed_ms": 124
+    }
+  ],
+  "browser_events": [
+    {
+      "elapsed_ms": 502,
+      "method": "Runtime.consoleAPICalled",
+      "text": "%cINFO%c /Users/rozgo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_winit-0.20.1/src/system.rs:67%c Creating new window Nexus · Joint lattice (64 × 64) (63v0) color: whitesmoke; background: #444 color: gray; font-style: italic color: inherit",
+      "level": "log",
+      "url": "http://127.0.0.1:8791/gallery-16593/joint-lattice/nexus_gallery.js"
+    },
+    {
+      "elapsed_ms": 523,
+      "method": "Runtime.consoleAPICalled",
+      "text": "%cINFO%c /Users/rozgo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render-0.20.1/src/renderer/mod.rs:310%c AdapterInfo { name: \"\", vendor: 0, device: 0, device_type: Other, device_pci_bus_id: \"\", driver: \"\", driver_info: \"\", backend: BrowserWebGpu, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: None, limit_bucket: None } color: whitesmoke; background: #444 color: gray; font-style: italic color: inherit",
+      "level": "log",
+      "url": "http://127.0.0.1:8791/gallery-16593/joint-lattice/nexus_gallery.js"
+    },
+    {
+      "elapsed_ms": 601,
+      "method": "Runtime.consoleAPICalled",
+      "text": "%cINFO%c /Users/rozgo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render-0.20.1/src/batching/gpu_preprocessing.rs:1595%c Some GPU preprocessing are limited on this device. color: whitesmoke; background: #444 color: gray; font-style: italic color: inherit",
+      "level": "log",
+      "url": "http://127.0.0.1:8791/gallery-16593/joint-lattice/nexus_gallery.js"
+    }
+  ],
+  "polling_errors": [],
+  "page": {
+    "href": "http://127.0.0.1:8791/gallery-16593/joint-lattice/?probe-ticks=1,60,120&fixed-per-frame=4",
+    "title": "Nexus · Joint lattice (64 × 64)",
+    "dom_progress": "Loading",
+    "dom_error": "",
+    "visibility": "visible",
+    "canvas": {
+      "x": 215,
+      "y": 96.6953125,
+      "width": 1298,
+      "height": 696.3359375,
+      "top": 96.6953125,
+      "right": 1513,
+      "bottom": 793.03125,
+      "left": 215
+    },
+    "canvas_pixels": [
+      [
+        2596,
+        1393
+      ]
+    ],
+    "viewport": [
+      1728,
+      941,
+      2
+    ],
+    "time_origin_ms": 1796337925705.1,
+    "resources": [
+      {
+        "url": "http://127.0.0.1:8791/gallery-16593/joint-lattice/nexus_gallery.js",
+        "initiator": "script",
+        "start_ms": 12.200000762939453,
+        "duration_ms": 12.09999942779541,
+        "transfer_bytes": 111827,
+        "encoded_body_bytes": 111527,
+        "decoded_body_bytes": 111527
+      },
+      {
+        "url": "http://127.0.0.1:8791/gallery-16593/joint-lattice/nexus_gallery_bg.wasm",
+        "initiator": "fetch",
+        "start_ms": 131,
+        "duration_ms": 248.20000076293945,
+        "transfer_bytes": 88964740,
+        "encoded_body_bytes": 88964440,
+        "decoded_body_bytes": 88964440
+      }
+    ]
+  },
+  "status": {
+    "active_bodies": 4096,
+    "active_colliders": 4096,
+    "additions": 4096,
+    "authored_tick": 120,
+    "capture": {
+      "height": 1393,
+      "hud_excluded": true,
+      "png_bytes": null,
+      "rgba_bytes": 14464912,
+      "tick": 120,
+      "width": 2596
+    },
+    "checkpoints": [
+      {
+        "active_bodies": 4096,
+        "active_colliders": 4096,
+        "additions": 4096,
+        "clock_frame_delta_ms": 66.666668,
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 12427,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 9.1,
+            "main_frames": 8,
+            "mean_wall_ms": 56.50000000000001,
+            "previous_update_wall_ms": 0.2,
+            "render": {
+              "completed_frames": 7,
+              "extract_commands_to_post_cleanup_wall_ms": 1.3
+            },
+            "wall_fps": 17.699115044247787
+          },
+          "device": {
+            "adapter": null,
+            "device_type": "Other",
+            "wgpu_backend": "BrowserWebGpu"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "Wall frame timing warming up\nShared device ready | BrowserWebGpu | Other | name unavailable\nTick 0 | 60 Hz fixed | paused\nBodies 0 | colliders 0\nJoints 0 | particles 0\nNexus CPU step pending | GPU awaiting sampled tick\nBevy Update 2.50 ms | Render 35.20 ms\nH HUD | D details | Space pause | N step\nBevy frames 2 | render frames 1 | entities 12420\nFixedUpdate 1 | FixedPostUpdate backlog 1 ticks\nObservation age pending ticks | mapped 0 B\nNexus CPU step total pending\nReserved 4096 bodies | configured 32004 pairs\nRigid solver substeps 4",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 1,
+            "bodies": 4096,
+            "body_reservation": 4096,
+            "colliders": 4096,
+            "configured_pair_capacity": 32004,
+            "encode_submit_cpu_total_ms": 17.5,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 35,
+              "pass_sum_ms": 4.25984,
+              "tick": 1,
+              "unavailable": null
+            },
+            "impulse_joints": 8064,
+            "last_cpu_step_ms": 17.5,
+            "mapped_readback_bytes": 80,
+            "mpm_solver_substeps": null,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 0,
+              "readback_bytes": 80,
+              "tick": 1
+            },
+            "particle_reservation": null,
+            "particles": 0,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 1
+          }
+        },
+        "gpu_rigid_impulse_joints": 8064,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 4.25984,
+          "tick": 1,
+          "unavailable": null
+        },
+        "impulse_joints": 8064,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "peak_pairs": 0,
+          "poses": [
+            {
+              "angle": 0,
+              "created_tick": 1,
+              "entity": "4294966974",
+              "name": "left pin",
+              "translation": [
+                0,
+                63
+              ]
+            },
+            {
+              "angle": 0,
+              "created_tick": 1,
+              "entity": "4294962942",
+              "name": "right pin",
+              "translation": [
+                63,
+                63
+              ]
+            },
+            {
+              "angle": 0,
+              "created_tick": 1,
+              "entity": "4294964958",
+              "name": "center lower",
+              "translation": [
+                32,
+                30.99826431274414
+              ]
+            },
+            {
+              "angle": 0,
+              "created_tick": 1,
+              "entity": "4294964957",
+              "name": "center upper",
+              "translation": [
+                32,
+                31.99826431274414
+              ]
+            }
+          ],
+          "readback_bytes": 80,
+          "surge": null,
+          "tick": 1
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 1,
+        "wall_frame_delta_ms": 9.1
+      },
+      {
+        "active_bodies": 4096,
+        "active_colliders": 4096,
+        "additions": 4096,
+        "clock_frame_delta_ms": 66.666668,
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 12427,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 8.200001,
+            "main_frames": 29,
+            "mean_wall_ms": 21.521428607142862,
+            "previous_update_wall_ms": 0.10000099999999999,
+            "render": {
+              "completed_frames": 28,
+              "extract_commands_to_post_cleanup_wall_ms": 1.099999
+            },
+            "wall_fps": 46.465316882732616
+          },
+          "device": {
+            "adapter": null,
+            "device_type": "Other",
+            "wgpu_backend": "BrowserWebGpu"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "40.9 FPS | 24.45 ms/frame\nShared GPU | BrowserWebGpu | Other | name unavailable\nTick 57 | 60 Hz fixed | paused\nBodies 4096 | colliders 4096\nJoints 8064 | particles 0\nNexus CPU step 1.00 ms | GPU 4.26 ms @ tick 1\nBevy Update 0.10 ms | Render 5.20 ms\nH HUD | D details | Space pause | N step\nBevy frames 23 | render frames 22 | entities 12427\nFixedUpdate 3 | FixedPostUpdate backlog 3 ticks\nObservation age 56 ticks | mapped 80 B\nNexus CPU step total 76.20 ms\nReserved 4096 bodies | configured 32004 pairs\nRigid solver substeps 4\nSample 1 | peak pairs 0 | healthy\nTimed solver passes 35 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 60,
+            "bodies": 4096,
+            "body_reservation": 4096,
+            "colliders": 4096,
+            "configured_pair_capacity": 32004,
+            "encode_submit_cpu_total_ms": 79.399998,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 35,
+              "pass_sum_ms": 2.0971520000000003,
+              "tick": 60,
+              "unavailable": null
+            },
+            "impulse_joints": 8064,
+            "last_cpu_step_ms": 1.099999,
+            "mapped_readback_bytes": 160,
+            "mpm_solver_substeps": null,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 0,
+              "readback_bytes": 80,
+              "tick": 60
+            },
+            "particle_reservation": null,
+            "particles": 0,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 60
+          }
+        },
+        "gpu_rigid_impulse_joints": 8064,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 2.0971520000000003,
+          "tick": 60,
+          "unavailable": null
+        },
+        "impulse_joints": 8064,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "peak_pairs": 0,
+          "poses": [
+            {
+              "angle": 0,
+              "created_tick": 1,
+              "entity": "4294966974",
+              "name": "left pin",
+              "translation": [
+                0,
+                63
+              ]
+            },
+            {
+              "angle": 0,
+              "created_tick": 1,
+              "entity": "4294962942",
+              "name": "right pin",
+              "translation": [
+                63,
+                63
+              ]
+            },
+            {
+              "angle": 1.1121068865804773e-7,
+              "created_tick": 1,
+              "entity": "4294964958",
+              "name": "center lower",
+              "translation": [
+                32,
+                27.886980056762695
+              ]
+            },
+            {
+              "angle": 1.1121066734176566e-7,
+              "created_tick": 1,
+              "entity": "4294964957",
+              "name": "center upper",
+              "translation": [
+                32,
+                28.886980056762695
+              ]
+            }
+          ],
+          "readback_bytes": 80,
+          "surge": null,
+          "tick": 60
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 60,
+        "wall_frame_delta_ms": 8.200001
+      },
+      {
+        "active_bodies": 4096,
+        "active_colliders": 4096,
+        "additions": 4096,
+        "clock_frame_delta_ms": 66.666668,
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 12427,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 8.200000000000001,
+            "main_frames": 50,
+            "mean_wall_ms": 16.53877551020409,
+            "previous_update_wall_ms": 0.099999,
+            "render": {
+              "completed_frames": 49,
+              "extract_commands_to_post_cleanup_wall_ms": 0.8
+            },
+            "wall_fps": 60.46396841066137
+          },
+          "device": {
+            "adapter": null,
+            "device_type": "Other",
+            "wgpu_backend": "BrowserWebGpu"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "57.3 FPS | 17.45 ms/frame\nShared GPU | BrowserWebGpu | Other | name unavailable\nTick 116 | 60 Hz fixed | paused\nBodies 4096 | colliders 4096\nJoints 8064 | particles 0\nNexus CPU step 1.00 ms | GPU 2.10 ms @ tick 60\nBevy Update 0.00 ms | Render 4.90 ms\nH HUD | D details | Space pause | N step\nBevy frames 44 | render frames 43 | entities 12427\nFixedUpdate 4 | FixedPostUpdate backlog 4 ticks\nObservation age 56 ticks | mapped 160 B\nNexus CPU step total 134.50 ms\nReserved 4096 bodies | configured 32004 pairs\nRigid solver substeps 4\nSample 60 | peak pairs 0 | healthy\nTimed solver passes 35 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 120,
+            "bodies": 4096,
+            "body_reservation": 4096,
+            "colliders": 4096,
+            "configured_pair_capacity": 32004,
+            "encode_submit_cpu_total_ms": 138.49999699999998,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 35,
+              "pass_sum_ms": 2.097152000000001,
+              "tick": 120,
+              "unavailable": null
+            },
+            "impulse_joints": 8064,
+            "last_cpu_step_ms": 1,
+            "mapped_readback_bytes": 240,
+            "mpm_solver_substeps": null,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 0,
+              "readback_bytes": 80,
+              "tick": 120
+            },
+            "particle_reservation": null,
+            "particles": 0,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 120
+          }
+        },
+        "gpu_rigid_impulse_joints": 8064,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 2.097152000000001,
+          "tick": 120,
+          "unavailable": null
+        },
+        "impulse_joints": 8064,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "peak_pairs": 0,
+          "poses": [
+            {
+              "angle": 0,
+              "created_tick": 1,
+              "entity": "4294966974",
+              "name": "left pin",
+              "translation": [
+                0,
+                63
+              ]
+            },
+            {
+              "angle": 0,
+              "created_tick": 1,
+              "entity": "4294962942",
+              "name": "right pin",
+              "translation": [
+                63,
+                63
+              ]
+            },
+            {
+              "angle": 4.0805394974086084e-7,
+              "created_tick": 1,
+              "entity": "4294964958",
+              "name": "center lower",
+              "translation": [
+                31.999996185302734,
+                29.751707077026367
+              ]
+            },
+            {
+              "angle": 4.080540065842797e-7,
+              "created_tick": 1,
+              "entity": "4294964957",
+              "name": "center upper",
+              "translation": [
+                31.999996185302734,
+                30.751707077026367
+              ]
+            }
+          ],
+          "readback_bytes": 80,
+          "surge": null,
+          "tick": 120
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 120,
+        "wall_frame_delta_ms": 8.200000000000001
+      }
+    ],
+    "clock_frame_delta_ms": 66.666668,
+    "complete": true,
+    "deterministic": false,
+    "diagnostics": {
+      "bevy": {
+        "entity_count": 12429,
+        "fixed_update_iterations": 0,
+        "latest_wall_ms": 6.099999,
+        "main_frames": 54,
+        "mean_wall_ms": 15.928301886792463,
+        "previous_update_wall_ms": 0.7,
+        "render": {
+          "completed_frames": 53,
+          "extract_commands_to_post_cleanup_wall_ms": 0.9
+        },
+        "wall_fps": 62.781331438047815
+      },
+      "device": {
+        "adapter": null,
+        "device_type": "Other",
+        "wgpu_backend": "BrowserWebGpu"
+      },
+      "fixed_input_backlog_ticks": 0,
+      "hud_text": "57.3 FPS | 17.45 ms/frame\nShared GPU | BrowserWebGpu | Other | name unavailable\nTick 116 | 60 Hz fixed | paused\nBodies 4096 | colliders 4096\nJoints 8064 | particles 0\nNexus CPU step 1.00 ms | GPU 2.10 ms @ tick 60\nBevy Update 0.00 ms | Render 4.90 ms\nH HUD | D details | Space pause | N step\nBevy frames 44 | render frames 43 | entities 12427\nFixedUpdate 4 | FixedPostUpdate backlog 4 ticks\nObservation age 56 ticks | mapped 160 B\nNexus CPU step total 134.50 ms\nReserved 4096 bodies | configured 32004 pairs\nRigid solver substeps 4\nSample 60 | peak pairs 0 | healthy\nTimed solver passes 35 / 2048",
+      "observation_age_ticks": 0,
+      "physics": {
+        "articulated_joints": 0,
+        "authored_tick": 120,
+        "bodies": 4096,
+        "body_reservation": 4096,
+        "colliders": 4096,
+        "configured_pair_capacity": 32004,
+        "encode_submit_cpu_total_ms": 138.49999699999998,
+        "error": null,
+        "fixed_hz": 59.99999880000003,
+        "gpu_solver_sample": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 2.097152000000001,
+          "tick": 120,
+          "unavailable": null
+        },
+        "impulse_joints": 8064,
+        "last_cpu_step_ms": 1,
+        "mapped_readback_bytes": 240,
+        "mpm_solver_substeps": null,
+        "observation": {
+          "effective_pair_capacity": null,
+          "first_invalid_tick": null,
+          "peak_pairs": 0,
+          "readback_bytes": 80,
+          "tick": 120
+        },
+        "particle_reservation": null,
+        "particles": 0,
+        "paused": true,
+        "rigid_solver_substeps": 4,
+        "shared_device": true,
+        "submitted_tick": 120
+      }
+    },
+    "encode_submit_cpu_ms": 138.49999699999998,
+    "error": null,
+    "example": "Joint lattice (64 × 64)",
+    "gpu_rigid_impulse_joints": 8064,
+    "gpu_step_timing": {
+      "pass_capacity": 2048,
+      "pass_count": 35,
+      "pass_sum_ms": 2.097152000000001,
+      "tick": 120,
+      "unavailable": null
+    },
+    "impulse_joints": 8064,
+    "mapped_readback_bytes": 240,
+    "moved_slots": 0,
+    "observation": {
+      "first_invalid_tick": null,
+      "missing": [],
+      "peak_pairs": 0,
+      "poses": [
+        {
+          "angle": 0,
+          "created_tick": 1,
+          "entity": "4294966974",
+          "name": "left pin",
+          "translation": [
+            0,
+            63
+          ]
+        },
+        {
+          "angle": 0,
+          "created_tick": 1,
+          "entity": "4294962942",
+          "name": "right pin",
+          "translation": [
+            63,
+            63
+          ]
+        },
+        {
+          "angle": 4.0805394974086084e-7,
+          "created_tick": 1,
+          "entity": "4294964958",
+          "name": "center lower",
+          "translation": [
+            31.999996185302734,
+            29.751707077026367
+          ]
+        },
+        {
+          "angle": 4.080540065842797e-7,
+          "created_tick": 1,
+          "entity": "4294964957",
+          "name": "center upper",
+          "translation": [
+            31.999996185302734,
+            30.751707077026367
+          ]
+        }
+      ],
+      "readback_bytes": 80,
+      "surge": null,
+      "tick": 120
+    },
+    "particles": 0,
+    "removals": 0,
+    "shared_device": true,
+    "submitted_tick": 120,
+    "target_tick": 120,
+    "wall_frame_delta_ms": 6.099999
+  },
+  "screenshot": {
+    "path": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/chrome-final-16593/joint-lattice/capture.png",
+    "bytes": 168831,
+    "sha256": "b0d6ef7bce50d34c741690052a29c3ec9be60699a669f681e5e5778488b2f731",
+    "width": 3456,
+    "height": 1882
+  },
+  "local_artifacts": [
+    {
+      "path": "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/gallery-16593/joint-lattice/index.html",
+      "bytes": 2820,
+      "sha256": "c398420105ee599f459ea5bd1b239a9c54de65705f57372913ab997c04016b6f"
+    },
+    {
+      "path": "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/gallery-16593/joint-lattice/nexus_gallery.js",
+      "bytes": 111527,
+      "sha256": "bd009f446e65c2c27be1b669810bd214ddceebe88fde236c8b12d67ea48533ea"
+    },
+    {
+      "path": "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/gallery-16593/joint-lattice/nexus_gallery_bg.wasm",
+      "bytes": 88964440,
+      "sha256": "9474187f684faa513ee8c9e0da5b8d1fdedf0b6c76c608595a651411b5751f4b"
+    }
+  ],
+  "assertion_failures": [],
+  "shader_diagnostics": [],
+  "console_errors": [],
+  "elapsed_ms": 2008,
+  "finished_utc": "2026-12-03T22:45:27.710Z",
+  "status_sha256": "a1e9b3ec6ef79102e2c8234290f7ffb100d099385c556c2fb6ec43b352e104e2",
+  "pass": true
+}

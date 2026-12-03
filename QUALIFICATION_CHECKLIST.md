@@ -447,10 +447,10 @@ resulting interval in the run evidence. Distances use the authored world units
 
 ### O.3 Rigid gallery expansion
 
-- [ ] Compare the full-size Pyramid and planar Compound in native Bevy and Chrome against two pinned direct runs each.
-- [ ] Qualify planar collider ownership, contact on rotated child shapes and shared adapter regressions.
-- [ ] Exercise an undersized and an adequate 3D articulated contact allocation and verify the first failing tick.
-- [ ] Qualify the ten-entry gallery, publish the code and record the independent evidence review.
+- [x] Compare the full-size Pyramid and planar Compound in native Bevy and Chrome against two pinned direct runs each.
+- [x] Qualify planar collider ownership, contact on rotated child shapes and shared adapter regressions.
+- [x] Exercise an undersized and an adequate 3D articulated contact allocation and verify the first failing tick.
+- [x] Qualify the ten-entry gallery, publish the code and record the independent evidence review. [Engineering record](records/2026-12-03-nexus-bevy-rigid-expansion.md)
 
 ## G. Model-driven acceptance (last)
 
