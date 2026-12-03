@@ -1,0 +1,59 @@
+{
+  "basis": "Supplemental same-browser RBD solver comparison, browser shader portability patched",
+  "upstream_commit": "c94e14bd1a8a20408a1fb159364b57a5347c0198",
+  "shader_portability_commit": "e1e461f1449e9a603d79a9141d6e7dacec99f844",
+  "shader_portability_files": [
+    "src_rbd_shaders/dynamics/multibody/compute_dynamics_pre.rs",
+    "src_rbd_shaders/dynamics/multibody/crba.rs",
+    "src_rbd_shaders/utils/linalg.rs"
+  ],
+  "read_only_convergence_getter_commit": "c207797810cc4f9602244a8bd50bd96181a9192e",
+  "comparison_native_lock_sha256": "b65a95f52b2263504713f2bacedc49f6b1206f39eea1e413a4ca39ff30b198a4",
+  "lock_sha256": "e38d58a5890075002ebb0c4b5d675ad49c9b0a301a9784c07b45b2edd276bc3d",
+  "patch_sha256": "75f91e1604924117454321e6ce2bb411333fe18ef50fe1dd9cdabb45ce32f360",
+  "files": {
+    "crates/examples3d/Cargo.toml": {
+      "before_sha256": "17b80824b4d36ecf295eb63ca0d60e4a64954977ecceac20c3686b183875e0f9",
+      "after_sha256": "6e412b2527bfa28fa9e2534b1249dda592c07c559b9c436454617838f699d216"
+    },
+    "crates/examples3d/stress_scenes/builder.rs": {
+      "before_sha256": "9615c2333ec2311ac402901dc05662f1a3e1ab678f20ef3ee9749643fcc9580d",
+      "after_sha256": "5390f74f8fe602c04b7a2561f03cd7c0910aaefe85b544629e58a139d0325139"
+    },
+    "src_rbd/pipeline/rbd_state.rs": {
+      "before_sha256": "0520c529b236b48b919b939e48c338cbeddf25c7e6fe0c00134a69d957dec15a",
+      "after_sha256": "694633a89628823173c18e096b345ffb370ed41435d7e311fdbf911b78f72f44"
+    },
+    "src_rbd_shaders/dynamics/multibody/compute_dynamics_pre.rs": {
+      "before_sha256": "ce9d9d176ec2bd554e4caebe0a06686128c352acefc041ec1cf49f92a84cbbfe",
+      "after_sha256": "b23b9dee2e352ee921d3aa424aa4cf92f58101b499f24d5935380e0a31e1cd58"
+    },
+    "src_rbd_shaders/dynamics/multibody/crba.rs": {
+      "before_sha256": "32b09661d48bc3738e2cf796558d12e041a323fc1eff6268d4fc39753b3badcb",
+      "after_sha256": "ac97f92ebe9c4c7c2a4006a6b1c10c8c52638de69b4114868ce480f4a82d3637"
+    },
+    "src_rbd_shaders/utils/linalg.rs": {
+      "before_sha256": "e9d2dde388c86429f435ab22205c0efede4f0920ec156d9237b55987065f3317",
+      "after_sha256": "c41b147f4afe6a3a4475336676d8971378791079c7b5205f4fac8df9b7847d50"
+    },
+    "crates/examples3d/box_browser_reference.rs": {
+      "before_sha256": null,
+      "after_sha256": "a807c424c77b673fb9db0de2a958c9f554ce34428f3c2a24b4e51a1f73123bc8"
+    },
+    "crates/examples3d/web/box_browser_reference.html": {
+      "before_sha256": null,
+      "after_sha256": "4e5b53eb218dd6cd12fe9dc6dc369d10fa61ccd6c7a7285e6392d27f96e2c7bb"
+    }
+  },
+  "unmodified_authorship": {
+    "crates/examples3d/stress_scenes/box_pile.rs": "783df66cf97ee66ea1c8fc7a8491ae49b849718af7634d3ca13d98f460d910d7",
+    "crates/examples3d/stress_scenes/common.rs": "4df5b7be21a615417035595bbc77abb474729ba3e02b6339fb534f9148f6368f"
+  },
+  "expected_checkpoints": [
+    1,
+    60,
+    240,
+    600
+  ],
+  "wasm_bindgen_version": "0.2.130"
+}

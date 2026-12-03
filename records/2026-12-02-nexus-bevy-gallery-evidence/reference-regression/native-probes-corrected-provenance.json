@@ -1,0 +1,116 @@
+{
+  "source_commit": "3cb42ef7868bcf91dc63c63671aa35dce451ec27",
+  "source_tree": "eb548abf8edaef7beb64456c8251736624206de8",
+  "cargo_lock_sha256": "b0814037445516d302dfeb8080254d6008faaaf1b91933cb30a6fa2816ee8a55",
+  "binary_sha256": "f4ab7e98527fe7eba70e8b55a6cc944789b81cc91d2c401b5e52da97a1508480",
+  "binary_path": "/tmp/nexus-bevy-baselines-2026-12-02/followup-builds/artifacts/nexus-bevy-reference-3cb-native",
+  "binary_size_bytes": 67110672,
+  "harness_live_main_head": "cdef487942226729808147d6d5988cbddb0e0ca0",
+  "harness_note": "Original probe runner read the main checkout HEAD at execution; binary was copied from immutable worktree build record above.",
+  "scenarios": [
+    {
+      "scenario": "jointed-stack",
+      "exit_code": 0,
+      "elapsed_seconds": 14.233461583033204,
+      "phase": "complete",
+      "submitted_tick": 600,
+      "observed_tick": 600,
+      "last_draw_tick": 600,
+      "screenshot": {
+        "valid_png_signature": true,
+        "width": 2240,
+        "height": 1400,
+        "bytes": 451900,
+        "sha256": "8efa5ec18e37b9fc6b54b0ce3b913810c101d00fc06e1ac87242b7186003cd21"
+      },
+      "log_sha256": "ec2fe687840009cef77ea4aee1215ad2cc8539becb2fc9a8796ed34f70020d20",
+      "progress_sha256": "d732f762a8d5be4c9e0eaee64b8e1934eaee0a7737d9ec1cd7a5142c6a742337",
+      "analysis": {
+        "observation_count": 51,
+        "motor_observation_count": 45,
+        "mean_angular_speed_rad_s": 1.9727027910744315,
+        "mean_speed_over_finite_intervals_rad_s": 1.940293096779932,
+        "max_world_anchor_drift_m": 0.00013159694644770465,
+        "body1_drop_m": 0.7302758,
+        "finite_pose_data": true,
+        "max_render_position_error_m": 3.375039e-07,
+        "max_render_rotation_error": 5.9604645e-08,
+        "max_peak_collision_pairs": 64,
+        "invalid_observation_count": 0,
+        "gpu_timing": {
+          "gpu_physics_ms": 4.296793,
+          "gpu_physics_tick": 600,
+          "gpu_conversion_ms": 0.004166,
+          "gpu_conversion_tick": 600,
+          "gpu_conversion_clock": {
+            "begin": "6119607942631500",
+            "end": "6119607942635666",
+            "period_ns": 1.0,
+            "unavailable_reason": null
+          },
+          "gpu_draw_ms": null,
+          "gpu_draw_tick": 600,
+          "gpu_draw_clock": {
+            "begin": "6119608941831500",
+            "end": "6119607942686291",
+            "period_ns": 1.0,
+            "unavailable_reason": "end timestamp precedes start"
+          },
+          "gpu_timestamp_readback_bytes": 6512
+        }
+      }
+    },
+    {
+      "scenario": "reserved-slots",
+      "exit_code": 0,
+      "elapsed_seconds": 11.609900332987309,
+      "phase": "complete",
+      "submitted_tick": 600,
+      "observed_tick": 600,
+      "last_draw_tick": 600,
+      "screenshot": {
+        "valid_png_signature": true,
+        "width": 2240,
+        "height": 1400,
+        "bytes": 456407,
+        "sha256": "7d1baba3852655c295aa9394677aaa0cb981eb9d6fb92daa7a777c04e0e00b29"
+      },
+      "log_sha256": "24514c6833485823af0e7a1b55e400a921aa23e5d932559fcb176e957a12234f",
+      "progress_sha256": "e4fc3b5bef6647c13fe7f26bbc744f5de4f977824485d9a506f39c2ed54d0ac2",
+      "analysis": {
+        "observation_count": 15,
+        "motor_observation_count": 0,
+        "mean_angular_speed_rad_s": null,
+        "mean_speed_over_finite_intervals_rad_s": null,
+        "max_world_anchor_drift_m": null,
+        "body1_drop_m": null,
+        "finite_pose_data": true,
+        "max_render_position_error_m": 0.0,
+        "max_render_rotation_error": 0.0,
+        "max_peak_collision_pairs": 7,
+        "invalid_observation_count": 0,
+        "gpu_timing": {
+          "gpu_physics_ms": 3.279793,
+          "gpu_physics_tick": 600,
+          "gpu_conversion_ms": 0.010583,
+          "gpu_conversion_tick": 600,
+          "gpu_conversion_clock": {
+            "begin": "6119621266224750",
+            "end": "6119621266235333",
+            "period_ns": 1.0,
+            "unavailable_reason": null
+          },
+          "gpu_draw_ms": 0.118041,
+          "gpu_draw_tick": 600,
+          "gpu_draw_clock": {
+            "begin": "6119622266596500",
+            "end": "6119622266714541",
+            "period_ns": 1.0,
+            "unavailable_reason": null
+          },
+          "gpu_timestamp_readback_bytes": 5456
+        }
+      }
+    }
+  ]
+}

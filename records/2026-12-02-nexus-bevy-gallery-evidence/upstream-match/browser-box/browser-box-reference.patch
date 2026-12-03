@@ -1,0 +1,563 @@
+diff --git a/crates/examples3d/Cargo.toml b/crates/examples3d/Cargo.toml
+index 0a31262..9da5d8a 100644
+--- a/crates/examples3d/Cargo.toml
++++ b/crates/examples3d/Cargo.toml
+@@ -7,6 +7,7 @@ publish = false
+ 
+ [features]
+ default = []
++box-browser-reference = ["dep:futures", "dep:serde_json", "dep:wasm-bindgen", "dep:wasm-bindgen-futures"]
+ cpu = ["nexus_viewer3d/cpu"]
+ cpu-parallel = ["cpu", "nexus_viewer3d/cpu-parallel"]
+ cuda = ["nexus_viewer3d/cuda"]
+@@ -31,6 +32,10 @@ anyhow = { workspace = true }
+ 
+ [target.'cfg(target_arch = "wasm32")'.dependencies]
+ getrandom = { workspace = true }
++futures = { workspace = true, optional = true }
++serde_json = { version = "1", optional = true }
++wasm-bindgen = { version = "=0.2.130", optional = true }
++wasm-bindgen-futures = { version = "=0.4.80", optional = true }
+ 
+ # The URDF/MJCF robot loaders read their assets from the filesystem, so the
+ # corresponding demos are native-only.
+@@ -55,3 +60,8 @@ path = "all_examples3.rs"
+ #[[bin]]
+ #name = "bench_joints3"
+ #path = "bench_joints3.rs"
++
++[[bin]]
++name = "box_browser_reference"
++path = "box_browser_reference.rs"
++required-features = ["box-browser-reference"]
+diff --git a/crates/examples3d/stress_scenes/builder.rs b/crates/examples3d/stress_scenes/builder.rs
+index b63c692..e0b9a3d 100644
+--- a/crates/examples3d/stress_scenes/builder.rs
++++ b/crates/examples3d/stress_scenes/builder.rs
+@@ -352,6 +352,15 @@ pub fn build_state(scene: &Scene) -> (NexusState, Vec<RenderShape>) {
+         .rbd_collisions((2 * pairs as u32).max(4096));
+     // A body's constraints all need distinct colors.
+     capacities.rbd.solver_colors = (max_degree as u32 + 8).max(capacities.rbd.solver_colors);
++    build_state_with_capacities(scene, capacities)
++}
++
++/// Shared Rapier conversion for the viewer and the finite WebGPU comparison.
++pub fn build_state_with_capacities(
++    scene: &Scene,
++    capacities: NexusCapacities,
++) -> (NexusState, Vec<RenderShape>) {
++    let n = scene.bodies.len();
+     let mut state = NexusState::new(capacities);
+     let groups = collision_groups(scene);
+ 
+diff --git a/src_rbd/pipeline/rbd_state.rs b/src_rbd/pipeline/rbd_state.rs
+index d795df9..c14ce5a 100644
+--- a/src_rbd/pipeline/rbd_state.rs
++++ b/src_rbd/pipeline/rbd_state.rs
+@@ -724,6 +724,16 @@ impl RbdState {
+         &self.collision_pairs_len
+     }
+ 
++    /// GPU Topo-GC convergence flag from the latest step. Nonzero indicates
++    /// convergence. Zero indicates the coloring budget ran out before a round
++    /// could confirm convergence. The flag is meaningful after the step that
++    /// wrote it, and only when [`Self::rb_contacts_inert`] is false.
++    /// Queue an ordered read before executing the next step to attribute the
++    /// value to this step.
++    pub fn coloring_converged_gpu(&self) -> &Tensor<u32> {
++        &self.uncolored
++    }
++
+     /// The max number a collision pairs the state can currently store.
+     pub fn collision_pairs_capacity(&self) -> u32 {
+         self.collision_pairs.capacity() as u32
+diff --git a/src_rbd_shaders/dynamics/multibody/compute_dynamics_pre.rs b/src_rbd_shaders/dynamics/multibody/compute_dynamics_pre.rs
+index 26875f8..cd4890d 100644
+--- a/src_rbd_shaders/dynamics/multibody/compute_dynamics_pre.rs
++++ b/src_rbd_shaders/dynamics/multibody/compute_dynamics_pre.rs
+@@ -11,6 +11,8 @@
+ use glamx::Vec4;
+ use khal_std::glamx::UVec3;
+ use khal_std::index::MaybeIndexUnchecked;
++#[cfg(feature = "dim3")]
++use khal_std::iter::StepRng;
+ use khal_std::macros::{spirv, spirv_bindgen};
+ use khal_std::sync::workgroup_memory_barrier_with_group_sync;
+ 
+@@ -794,7 +796,8 @@ fn update_body_jacobians_direct(
+     wa: WsAddr,
+     jac: &mut [f32],
+ ) {
+-    for dof in (lane..ndofs).step_by(lanes as usize) {
++    // Standard StepBy introduces implicit exits before the caller's barriers.
++    for dof in StepRng::new(lane..ndofs, lanes) {
+         let owner = dof_owner(stat, num_links, dof);
+         let link = stat.get(owner as usize);
+         let parent_rot = if owner == 0 {
+diff --git a/src_rbd_shaders/dynamics/multibody/crba.rs b/src_rbd_shaders/dynamics/multibody/crba.rs
+index 260ab20..a78ae2c 100644
+--- a/src_rbd_shaders/dynamics/multibody/crba.rs
++++ b/src_rbd_shaders/dynamics/multibody/crba.rs
+@@ -131,7 +131,9 @@ fn accumulate_subtree(
+     moment: &mut Vec3,
+     inertia: &mut Mat3,
+ ) {
+-    if link.ancestor_dofs[(lane / 32) as usize] & (1 << (lane % 32)) == 0 {
++    // The caller checks lane < ndofs, and the multibody limit is 64 DOFs.
++    // Avoid a GPU bounds-check exit inside divergent work before a barrier.
++    if link.ancestor_dofs.read((lane / 32) as usize) & (1 << (lane % 32)) == 0 {
+         return;
+     }
+     let im = link.local_mprops.inv_mass.x;
+diff --git a/src_rbd_shaders/utils/linalg.rs b/src_rbd_shaders/utils/linalg.rs
+index 209674f..e946d31 100644
+--- a/src_rbd_shaders/utils/linalg.rs
++++ b/src_rbd_shaders/utils/linalg.rs
+@@ -13,6 +13,7 @@
+ use glamx::Vec2;
+ use glamx::{Mat3, Vec3};
+ use khal_std::index::MaybeIndexUnchecked;
++use khal_std::iter::StepRng;
+ 
+ /// Maximum number of DOFs per multibody that operations stack-allocating scratch
+ /// space assume. If a multibody exceeds this, callers must split or extend the
+@@ -210,7 +211,7 @@ pub fn gemm_mat3_lhs(buf: &mut [f32], c: MatSlice, alpha: f32, a: Mat3, b: MatSl
+ }
+ 
+ /// Lane-parallel `dst += alpha * src` over two disjoint views of the same
+-/// buffer: each lane owns the columns `lane, lane + lanes, …`.
++/// buffer: each lane owns the columns `lane, lane + lanes, …`. `lanes` is positive.
+ #[inline]
+ pub fn axpy_mat_par(
+     buf: &mut [f32],
+@@ -220,17 +221,13 @@ pub fn axpy_mat_par(
+     lane: u32,
+     lanes: u32,
+ ) {
+-    let mut c = lane;
+-    // NOTE: `for`-style loop (rust-gpu miscompiles `while`).
+-    for _ in 0..dst.cols.div_ceil(lanes) {
+-        if c < dst.cols {
+-            for r in 0..dst.rows {
+-                let cur = buf.read(dst.idx(r, c));
+-                let s = buf.read(src.idx(r, c));
+-                buf.write(dst.idx(r, c), cur + alpha * s);
+-            }
++    // Keep division-by-zero checks out of lanes that later meet a barrier.
++    for c in StepRng::new(lane..dst.cols, lanes) {
++        for r in 0..dst.rows {
++            let cur = buf.read(dst.idx(r, c));
++            let s = buf.read(src.idx(r, c));
++            buf.write(dst.idx(r, c), cur + alpha * s);
+         }
+-        c += lanes;
+     }
+ }
+ 
+@@ -1337,3 +1334,34 @@ pub fn gemv_tr_spatial_split_par(
+ // Note: parallel `lu_decompose_par` / `lu_solve_in_place_par` variants were
+ // explored but did not pay off at typical multibody sizes. The kernels in
+ // `super::dynamics::multibody::lu` use the sequential primitives instead.
++
++#[cfg(test)]
++mod tests {
++    use super::{MatSlice, axpy_mat_par};
++
++    #[test]
++    fn axpy_mat_par_updates_each_lanes_columns_once() {
++        let dst = MatSlice::dense(0, 3, 5);
++        let src = MatSlice::dense(15, 3, 5);
++        let initial: [f32; 30] = core::array::from_fn(|i| i as f32);
++
++        for lanes in [1, 2, 4, 8] {
++            let mut matrix = initial;
++            for lane in 0..lanes {
++                axpy_mat_par(&mut matrix, dst, 0.5, src, lane, lanes);
++                for col in 0..dst.cols {
++                    for row in 0..dst.rows {
++                        let entry = dst.idx(row, col);
++                        let expected = if col % lanes <= lane {
++                            initial[entry] + 0.5 * initial[src.idx(row, col)]
++                        } else {
++                            initial[entry]
++                        };
++                        assert_eq!(matrix[entry], expected);
++                    }
++                }
++                assert_eq!(matrix[15..], initial[15..]);
++            }
++        }
++    }
++}
+diff --git a/crates/examples3d/box_browser_reference.rs b/crates/examples3d/box_browser_reference.rs
+new file mode 100644
+index 0000000..4a3a9b2
+--- /dev/null
++++ b/crates/examples3d/box_browser_reference.rs
+@@ -0,0 +1,310 @@
++#[cfg(target_arch = "wasm32")]
++#[path = "stress_scenes/box_pile.rs"]
++mod box_pile;
++#[cfg(target_arch = "wasm32")]
++#[path = "stress_scenes/builder.rs"]
++mod builder;
++#[cfg(target_arch = "wasm32")]
++#[path = "stress_scenes/common.rs"]
++mod common;
++
++#[cfg(target_arch = "wasm32")]
++mod reference {
++    use std::{
++        cell::RefCell,
++        sync::{Arc, Mutex},
++    };
++
++    use anyhow::{Context, Result, ensure};
++    use futures::channel::oneshot;
++    use khal::{
++        backend::{Backend, GpuBackend, webgpu::WebGpu},
++        re_exports::wgpu,
++    };
++    use nexus3d::{
++        prelude::{NexusCapacities, NexusPipeline, NexusPipelineMask, NexusState},
++        rbd::{dynamics::FrictionModel, pipeline::RbdResizePolicy},
++    };
++    use rapier3d::prelude::{Pose, Vector};
++    use serde_json::{Value, json};
++    use wasm_bindgen::prelude::*;
++
++    use super::{
++        box_pile::box_pile_4k,
++        builder::{GRAVITY, RenderShape, build_state_with_capacities},
++    };
++
++    const UPSTREAM: &str = "c94e14bd1a8a20408a1fb159364b57a5347c0198";
++    const PORTABILITY: &str = "e1e461f1449e9a603d79a9141d6e7dacec99f844";
++    const CHECKPOINTS: [u64; 4] = [1, 60, 240, 600];
++    const BODIES: u32 = 4_001;
++    const PAIRS: u32 = 130_000;
++    const COLORS: u32 = 63;
++    const SELECTED: [usize; 4] = [211, 1411, 2611, 3811];
++
++    thread_local! {
++        static REPORT: RefCell<Value> = RefCell::new(json!({
++            "scenario": "Box pile (4k)",
++            "mode": "supplemental-c94-browser-webgpu-matched-reservations",
++            "upstream_commit": UPSTREAM,
++            "portability_commit": PORTABILITY,
++            "stage": "loading",
++            "submitted_tick": 0,
++            "completed_tick": 0,
++            "complete": false,
++            "error": null,
++            "checkpoints": [],
++        }));
++    }
++
++    fn update(f: impl FnOnce(&mut Value)) {
++        REPORT.with(|report| f(&mut report.borrow_mut()));
++    }
++
++    #[wasm_bindgen]
++    pub fn status_json() -> String {
++        REPORT.with(|report| report.borrow().to_string())
++    }
++
++    #[wasm_bindgen]
++    pub async fn run_reference() {
++        match run().await {
++            Ok(()) => update(|report| {
++                report["stage"] = json!("complete");
++                report["complete"] = json!(true);
++            }),
++            Err(error) => update(|report| {
++                report["stage"] = json!("error");
++                report["error"] = json!(format!("{error:#}"));
++            }),
++        }
++    }
++
++    type DeviceError = Arc<Mutex<Option<String>>>;
++
++    fn check_device_error(error: &DeviceError) -> Result<()> {
++        let error = error.lock().expect("device error lock");
++        ensure!(error.is_none(), "{}", error.as_deref().unwrap_or_default());
++        Ok(())
++    }
++
++    async fn ready_gpu() -> Result<(WebGpu, DeviceError)> {
++        let instance = wgpu::Instance::new(wgpu::InstanceDescriptor {
++            backends: wgpu::Backends::BROWSER_WEBGPU,
++            ..wgpu::InstanceDescriptor::new_without_display_handle()
++        });
++        let adapter = instance
++            .request_adapter(&wgpu::RequestAdapterOptions {
++                power_preference: wgpu::PowerPreference::HighPerformance,
++                ..Default::default()
++            })
++            .await
++            .context("request BrowserWebGPU adapter")?;
++        let info = adapter.get_info();
++        ensure!(
++            info.backend == wgpu::Backend::BrowserWebGpu,
++            "unexpected adapter backend {info:?}"
++        );
++        let limits = adapter.limits();
++        ensure!(
++            limits.max_compute_workgroup_storage_size >= 19_904,
++            "WebGPU workgroup storage too small: {limits:?}"
++        );
++        let (device, queue) = adapter
++            .request_device(&wgpu::DeviceDescriptor {
++                label: Some("independent Nexus Box pile"),
++                required_limits: limits,
++                required_features: adapter.features(),
++                ..Default::default()
++            })
++            .await
++            .context("request BrowserWebGPU device")?;
++        let limits = device.limits();
++        update(|report| {
++            report["device"] = json!({
++                "backend": format!("{:?}", info.backend),
++                "name": info.name,
++                "driver": info.driver,
++                "driver_info": info.driver_info,
++                "vendor": info.vendor,
++                "device": info.device,
++                "features": format!("{:?}", device.features()),
++                "max_buffer_size": limits.max_buffer_size,
++                "max_storage_buffer_binding_size": limits.max_storage_buffer_binding_size,
++                "max_compute_workgroup_storage_size": limits.max_compute_workgroup_storage_size,
++                "max_storage_buffers_per_shader_stage": limits.max_storage_buffers_per_shader_stage,
++            });
++        });
++        let error = DeviceError::default();
++        let uncaptured = error.clone();
++        device.on_uncaptured_error(Arc::new(move |failure: wgpu::Error| {
++            uncaptured
++                .lock()
++                .expect("device error lock")
++                .get_or_insert_with(|| failure.to_string());
++        }));
++        let lost = error.clone();
++        device.set_device_lost_callback(move |reason, message| {
++            lost.lock()
++                .expect("device error lock")
++                .get_or_insert_with(|| format!("WebGPU device lost ({reason:?}): {message}"));
++        });
++        Ok((WebGpu::from_device(instance, adapter, device, queue), error))
++    }
++
++    async fn completed(queue: &wgpu::Queue, error: &DeviceError) -> Result<()> {
++        let (tx, rx) = oneshot::channel();
++        queue.on_submitted_work_done(move || {
++            let _ = tx.send(());
++        });
++        rx.await.context("WebGPU completion callback dropped")?;
++        check_device_error(error)
++    }
++
++    async fn run() -> Result<()> {
++        update(|report| report["stage"] = json!("requesting-device"));
++        let (gpu, device_error) = ready_gpu().await?;
++        let backend = GpuBackend::WebGpu(gpu.clone());
++        let mut caps = NexusCapacities::default()
++            .rbd_bodies(BODIES)
++            .rbd_collisions(PAIRS);
++        caps.rbd.solver_colors = COLORS;
++        caps.rbd.collisions_resize_policy = RbdResizePolicy::Fixed;
++        caps.rbd.solver_colors_resize_policy = RbdResizePolicy::Fixed;
++
++        let authored = box_pile_4k();
++        let (mut state, shapes) = build_state_with_capacities(&authored, caps);
++        ensure!(
++            shapes.len() == BODIES as usize && authored.joints.is_empty(),
++            "unexpected upstream Box pile topology"
++        );
++        let mut pipeline = NexusPipeline::default();
++        state.set_deterministic(&backend, true);
++        update(|report| report["stage"] = json!("compiling-rbd"));
++        let validation = gpu.device().push_error_scope(wgpu::ErrorFilter::Validation);
++        let preload = pipeline.preload_pipelines(&backend, NexusPipelineMask::RBD);
++        let failure = validation.pop().await;
++        ensure!(failure.is_none(), "RBD pipeline validation: {failure:?}");
++        preload.context("preload c94 RBD pipeline")?;
++        check_device_error(&device_error)?;
++
++        state
++            .finalize(&backend)
++            .await
++            .context("finalize c94 Rapier world")?;
++        ensure!(
++            state.counts().rigid_bodies == BODIES as usize,
++            "incorrect finalized body count"
++        );
++        state.set_rbd_gravity(&backend, GRAVITY);
++        update(|report| {
++            report["stage"] = json!("stepping");
++            report["settings"] = json!({
++                "deterministic": state.deterministic(),
++                "rbd_steps_per_frame": state.rbd_steps_per_frame(),
++                "solver_substeps": state.rbd_substeps(),
++                "gravity": GRAVITY,
++                "body_capacity": BODIES,
++                "collision_pair_capacity": PAIRS,
++                "color_budget": COLORS,
++                "friction_order": ["Coulomb on tick 1", "Simplified from tick 2"],
++            });
++        });
++
++        for tick in 1..=600 {
++            pipeline
++                .simulate(&backend, &mut state, None)
++                .await
++                .with_context(|| format!("submit physics tick {tick}"))?;
++            ensure!(
++                state.steps() == tick,
++                "unexpected NexusState step counter at {tick}"
++            );
++            let checkpoint = CHECKPOINTS.contains(&tick);
++            // Bound outstanding submissions and let the browser process device
++            // errors. Checkpoint data is copied only after that tick is fenced.
++            if checkpoint || tick % 8 == 0 {
++                update(|report| report["submitted_tick"] = json!(tick));
++                completed(gpu.queue(), &device_error).await?;
++                update(|report| report["completed_tick"] = json!(tick));
++            }
++            if checkpoint {
++                let sample = read_checkpoint(&backend, &state, &shapes, tick).await?;
++                check_device_error(&device_error)?;
++                update(|report| report["checkpoints"].as_array_mut().unwrap().push(sample));
++            }
++            if tick == 1 {
++                // The native upstream viewer selects this model after its
++                // first completed tick. Preserve the measured native order.
++                state.set_rbd_friction_model(FrictionModel::Simplified);
++            }
++        }
++        check_device_error(&device_error)
++    }
++
++    async fn read_checkpoint(
++        backend: &GpuBackend,
++        state: &NexusState,
++        shapes: &[RenderShape],
++        tick: u64,
++    ) -> Result<Value> {
++        let rbd = state.rbd.as_ref().context("missing rigid state")?;
++        let poses = backend
++            .slow_read_vec::<Pose>(rbd.body_poses().buffer())
++            .await?;
++        let pairs = backend
++            .slow_read_vec::<u32>(rbd.collision_pairs_len_gpu().buffer())
++            .await?;
++        let color = backend
++            .slow_read_vec::<u32>(rbd.coloring_converged_gpu().buffer())
++            .await?;
++        ensure!(
++            poses.len() == shapes.len() && pairs.len() == 1 && color.len() == 1,
++            "invalid readback dimensions at tick {tick}"
++        );
++        let (mut min, mut max) = (
++            Vector::splat(f32::INFINITY),
++            Vector::splat(f32::NEG_INFINITY),
++        );
++        for pose in &poses {
++            ensure!(
++                pose.translation.is_finite() && pose.rotation.is_finite(),
++                "nonfinite pose on tick {tick}"
++            );
++            min = min.min(pose.translation);
++            max = max.max(pose.translation);
++        }
++        let selected: Vec<_> = SELECTED
++            .iter()
++            .map(|&index| -> Result<Value> {
++                let slot = state
++                    .rigid_body_gpu_index(0, shapes[index].handle)
++                    .context("missing named body")?;
++                let pose = poses.get(slot as usize).context("invalid pose slot")?;
++                Ok(json!({
++                    "identity": index.to_string(),
++                    "gpu_slot": slot,
++                    "translation": pose.translation.to_array(),
++                    "rotation": pose.rotation.to_array(),
++                }))
++            })
++            .collect::<Result<_>>()?;
++        let pair_capacity = rbd.collision_pairs_capacity();
++        Ok(json!({
++            "tick": tick,
++            "active_bodies": state.counts().rigid_bodies,
++            "body_origin_bounds": [min.to_array(), max.to_array()],
++            "poses": selected,
++            "logical_readback_bytes": poses.len() * size_of::<Pose>() + 2 * size_of::<u32>(),
++            "deterministic": rbd.deterministic(),
++            "friction_model": format!("{:?}", rbd.friction_model()),
++            "pair_capacity": pair_capacity,
++            "pair_candidates": pairs[0],
++            "pair_overflow": pairs[0].saturating_sub(pair_capacity),
++            "color_budget": rbd.max_colors(),
++            "coloring_converged": color[0] != 0,
++        }))
++    }
++}
++
++fn main() {}
+diff --git a/crates/examples3d/web/box_browser_reference.html b/crates/examples3d/web/box_browser_reference.html
+new file mode 100644
+index 0000000..6b4d0da
+--- /dev/null
++++ b/crates/examples3d/web/box_browser_reference.html
+@@ -0,0 +1,50 @@
++<!doctype html>
++<html lang="en">
++<head>
++<meta charset="utf-8">
++<meta name="viewport" content="width=device-width">
++<title>Nexus Box pile WebGPU comparison</title>
++<style>
++body { font: 16px system-ui, sans-serif; max-width: 64rem; margin: 3rem auto; padding: 0 1rem; }
++pre { background: #101926; color: #f0f6fc; padding: 1rem; overflow: auto; }
++</style>
++</head>
++<body>
++<h1>Nexus Box pile WebGPU comparison</h1>
++<p>Compute-only diagnostic using the upstream scene and solver with browser shader portability fixes.</p>
++<pre id="status" aria-live="off">Loading WASM</pre>
++<script type="module">
++const started = performance.now();
++const output = document.querySelector('#status');
++let report = { complete: false, error: null, stage: 'loading-wasm', submitted_tick: 0, completed_tick: 0 };
++let read = () => report;
++let failed = false;
++let finish = null;
++function current() {
++  return { ...(failed ? report : read()), elapsed_ms: finish ?? performance.now() - started };
++}
++function display() {
++  output.textContent = JSON.stringify(current(), null, 2);
++}
++window.nexusBoxReference = { status: current };
++try {
++  const app = await import('./box_browser_reference.js');
++  await app.default();
++  read = () => JSON.parse(app.status_json());
++  const refresh = setInterval(display, 250);
++  try {
++    await app.run_reference();
++  } finally {
++    clearInterval(refresh);
++  }
++} catch (error) {
++  try { report = read(); } catch {}
++  report = { ...report, complete: false, error: String(error?.stack ?? error), stage: 'error' };
++  failed = true;
++  console.error(error);
++}
++finish = performance.now() - started;
++display();
++</script>
++</body>
++</html>
