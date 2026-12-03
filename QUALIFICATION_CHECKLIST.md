@@ -445,6 +445,13 @@ resulting interval in the run evidence. Distances use the authored world units
 - [x] Qualified planar Dynamic insertion and 3D Compound through the public API on native and Chrome. Independent Git consumers exercised planar slot reuse and three rotated collider children on native GPU. [Downstream measurements](records/2026-12-03-nexus-bevy-hardening.md#independent-public-api-consumers)
 - [x] Recorded deterministic and platform evidence, then completed the independent final review. [Review and scope](records/2026-12-03-nexus-bevy-hardening.md#final-evidence-review) · [Qualification protocol](records/2026-12-03-nexus-bevy-hardening-protocol.md)
 
+### O.3 Rigid gallery expansion
+
+- [ ] Compare the full-size Pyramid and planar Compound in native Bevy and Chrome against two pinned direct runs each.
+- [ ] Qualify planar collider ownership, contact on rotated child shapes and shared adapter regressions.
+- [ ] Exercise an undersized and an adequate 3D articulated contact allocation and verify the first failing tick.
+- [ ] Qualify the ten-entry gallery, publish the code and record the independent evidence review.
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in

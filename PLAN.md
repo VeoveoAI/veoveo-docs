@@ -2805,6 +2805,10 @@ The selected milestone covers MPM and standard-material rigid meshes. Imported r
 
 The eight-scene gallery runs the hardened fork on native Metal and in the owner’s Chrome. Fixed-clock, render-order, viewport and topology regressions passed. The deterministic pile matches direct Nexus at five checkpoints, and the original default-mode bound misses remain recorded. All 54 matched benchmark executions and the final evidence review are complete. The measurements support retaining the current gallery threading and culling defaults on the tested hardware. The fresh Metal query diagnostic left live pose-pass timing unresolved. [Measured results](records/2026-12-03-nexus-bevy-hardening.md) [Audit](records/2026-12-03-nexus-bevy-integration-audit.md) · [Qualification protocol](records/2026-12-03-nexus-bevy-hardening-protocol.md)
 
+### Rigid gallery expansion and articulated contacts
+
+The next ports are the 50-layer 3D Pyramid and the planar Compound with 4,000 U bodies. Both run at their upstream counts. The shared 3D health check will qualify the effective articulated contact reservation before larger jointed workloads. [Measurement plan](records/2026-12-03-nexus-bevy-rigid-expansion-protocol.md)
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.
