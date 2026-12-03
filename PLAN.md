@@ -2778,6 +2778,22 @@ exact MiMo-V2.6-Pro acceptance passed with documented limitations and no blocker
 [Qualification evidence](records/2026-12-02-nexus-bevy-qualification.md).
 
 Qualification is section O of the [checklist](QUALIFICATION_CHECKLIST.md#o-nexusbevy-adapter).
+
+### Six upstream examples through the public Bevy API
+
+Active. The [adapter design](https://github.com/VeoveoAI/nexus/blob/bevy-0.20.1/crates/bevy_nexus3d/DESIGN.md#next-milestone-for-the-bevy-api)
+selects two examples from each upstream gallery category. Implementation starts
+with 3D Dynamic insertion, followed by the 4k Box pile using the same components.
+The other selected scenes exercise multibody joints, water, a live sand emitter
+and a 2D lattice of fixed impulse joints.
+
+- [x] Select six exact upstream sources and specify the observable behaviors.
+- [x] Introduce ECS body/collider authoring and preserve deferred body edits per fixed tick. Seven library tests, scoped Clippy and the WASM reference check pass on `6bfed31`.
+- [x] Compile the two standalone 3D rigid-body consumers for native and WASM. Eight library tests cover the fixed clock, slot bookkeeping and previous reference behavior on `75a8629`. [Measured checks](records/2026-12-02-nexus-bevy-gallery-fixed-ticks.md)
+- [ ] Make upstream reference measurements for the six authored configurations.
+- [ ] Implement all six examples against the public Bevy 0.20.1 interface and exercise the installation from a clean application.
+- [ ] Compare each scene on native WebGPU and in the owner's Chrome, including deterministic lifecycle and fixed-update checks.
+- [ ] Record the measurements and complete the final qualification in section O.1 of the [checklist](QUALIFICATION_CHECKLIST.md#o1-six-upstream-nexus-examples).
 MPM, imported robots, Axionomy integration, standard-material PBR/shadows and
 large-scene culling follow the first interoperability gate.
 

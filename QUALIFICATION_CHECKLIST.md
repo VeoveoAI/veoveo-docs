@@ -388,6 +388,36 @@ it does not qualify a binary.
 | O6 | Instrumentation and finite reports. | Record source/build identities and bytes, CPU encode/submit, available GPU timestamps, cold compilation, readback bytes/latency and clear unavailable measurements. | pass: final source/artifact identities and native/browser timings recorded; reversed and below-resolution clocks explicitly distinguished. |
 | O7 | Final model-driven acceptance after O1–O6. | Explicit `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro`, recorded tool outcomes reviewed; no model substitution. | pass with limitations: exact model verified in export, 660.500 s, 70 audited tool calls, no blocking findings. [Trace](records/2026-12-02-nexus-bevy-qualification.md#final-model-acceptance) |
 
+### O.1 Six upstream Nexus examples
+
+Use Bevy `=0.20.1` and the six configurations in the
+[adapter design](https://github.com/VeoveoAI/nexus/blob/bevy-0.20.1/crates/bevy_nexus3d/DESIGN.md#next-milestone-for-the-bevy-api).
+Record upstream and port revisions, device, renderer, settings, timing boundaries,
+readback bytes, reference variation and tolerances. Compare the same simulation
+tick. A reduced scene or run length receives its own label.
+
+Counts, spawn and emission ticks, pin identities and joint topology use exact
+comparisons. For continuous quantities, select physical units and matched tick
+samples ahead of the comparison. Estimate variation from repeated upstream runs
+and record each numerical threshold before examining the corresponding port
+result. Use early free-flight poses for integration accuracy and settled
+distribution bounds for contact-heavy piles.
+
+| Example | Measurement | Upstream reference | Bevy native | Bevy Chrome |
+|---|---|---|---|---|
+| 3D Dynamic insertion | Exact insertion ticks and counts through 50,000 additions, selected falling and contacting body poses, live state retained across batches | Pending | Pending | Pending |
+| 3D Box pile (4k) | Authored seed, 4,000 dynamic bodies and ground, sampled physical poses, aggregate bounds and draw/readback cost | Pending | Pending | Pending |
+| 3D Joints (multibody) | Assemblies, joint kinds, motor motion, anchor errors and active limits for articulated bodies | Pending | Pending | Pending |
+| 2D Dam break | Authored water column and tank, particle count, 25 substeps, surge-front position | Pending | Pending | Pending |
+| 3D Sand emitter | Emission ticks, particle counts through first skipped emission, representative particle trajectory | Pending | Pending | Pending |
+| 2D Joint lattice 64x64 | 4,096 bodies, 8,064 fixed joints, pinned corners, collision groups and sampled joint-anchor error | Pending | Pending | Pending |
+
+- [ ] Prove deferred entity changes, multiple fixed updates in one render frame, survivor mappings and app-owned fixed rate with deterministic checks.
+- [ ] Review each consumer's lifecycle, scheduling and rendering against the tagged Bevy 0.20.1 examples and the 0.20 migration guide. Resolve deprecated adapter or example APIs reported by the scoped lint.
+- [ ] Run the clean public dependency installation, locked native and WASM builds, scoped linting and the original reference regression.
+- [ ] Verify shared-device drawing, bounded CPU observations and actual visible output for the selected examples.
+- [ ] Complete final model-driven acceptance after implementation and platform probes pass.
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in

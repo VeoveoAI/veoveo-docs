@@ -1,0 +1,78 @@
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> website/docs-examples/rust2d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+15 ~ cpu = ["nexus2d/cpu"]
+16 + [lints]
+17 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+15 ~ cpu = ["nexus2d/cpu"]
+16 + [lints]
+   |
+warning: `nexus-guide-2d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> crates/examples3d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+57 ~ #path = "bench_joints3.rs"
+58 + [lints]
+59 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+57 ~ #path = "bench_joints3.rs"
+58 + [lints]
+   |
+warning: `nexus_examples_3d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> crates/examples2d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+35 ~ path = "all_examples2.rs"
+36 + [lints]
+37 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+35 ~ path = "all_examples2.rs"
+36 + [lints]
+   |
+warning: `nexus_examples_2d` (manifest) generated 1 warning
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> website/docs-examples/rust3d/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+15 ~ cpu = ["nexus3d/cpu"]
+16 + [lints]
+17 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+15 ~ cpu = ["nexus3d/cpu"]
+16 + [lints]
+   |
+warning: `nexus-guide-3d` (manifest) generated 1 warning
+   Compiling nexus_rbd_shaders3d v0.7.0 (/private/tmp/nexus-bevy-baselines-2026-12-02/nexus-75a/crates/nexus_rbd_shaders3d)
+   Compiling nexus_rbd3d v0.7.0 (/private/tmp/nexus-bevy-baselines-2026-12-02/nexus-75a/crates/nexus_rbd3d)
+   Compiling bevy_nexus3d v0.7.0 (/private/tmp/nexus-bevy-baselines-2026-12-02/nexus-75a/crates/bevy_nexus3d)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 26.69s
+     Running unittests src/lib.rs (/tmp/nexus-bevy-baselines-2026-12-02/consumer-target/debug/build/bevy_nexus3d/5840490308263509/out/bevy_nexus3d-5840490308263509)
+
+running 8 tests
+test physics::visual::tests::hidden_body_disables_write_when_its_mesh_slot_is_reused ... ok
+test control::tests::fixed_requests_are_bounded_and_pause_discards_them ... ok
+test control::tests::reset_disqualifies_old_requests_and_clears_failed_interval ... ok
+test world::tests::replacement_despawn_cannot_delete_the_fresh_entity ... ok
+test physics::tests::preflight_and_swap_removal_preserve_survivor_lookup ... ok
+test tests::reset_waits_for_a_current_authored_snapshot ... ok
+test fixed_input::tests::deferred_body_edits_keep_their_tick_across_fixed_updates ... ok
+test fixed_input::tests::backlog_stops_authoring_without_dropping_sealed_ticks ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
