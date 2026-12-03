@@ -1,0 +1,586 @@
+{
+  "source_report_sha256": "3c1f0376de8115b8b934d38d23c1c6814d1a88cd07ad3f96476f88250152de90",
+  "passed": true,
+  "errors": [],
+  "planned": 4,
+  "success": 4,
+  "physics": [
+    {
+      "reference": "native-r1-direct",
+      "trial": "native-r1-single-physics-only",
+      "adapter_identity": "adapter names agree",
+      "passes": true,
+      "exact_components": true,
+      "checkpoints": [
+        {
+          "tick": 1,
+          "max_position_component_delta_m": 0.0,
+          "max_quaternion_component_delta": 0.0,
+          "max_bounds_component_delta_m": 0.0,
+          "direct_pairs": 428,
+          "trial_pairs": 428,
+          "passes": true
+        },
+        {
+          "tick": 2,
+          "max_position_component_delta_m": 0.0,
+          "max_quaternion_component_delta": 0.0,
+          "max_bounds_component_delta_m": 0.0,
+          "direct_pairs": 429,
+          "trial_pairs": 429,
+          "passes": true
+        },
+        {
+          "tick": 60,
+          "max_position_component_delta_m": 0.0,
+          "max_quaternion_component_delta": 0.0,
+          "max_bounds_component_delta_m": 0.0,
+          "direct_pairs": 3427,
+          "trial_pairs": 3427,
+          "passes": true
+        },
+        {
+          "tick": 240,
+          "max_position_component_delta_m": 0.0,
+          "max_quaternion_component_delta": 0.0,
+          "max_bounds_component_delta_m": 0.0,
+          "direct_pairs": 15784,
+          "trial_pairs": 15784,
+          "passes": true
+        },
+        {
+          "tick": 600,
+          "max_position_component_delta_m": 0.0,
+          "max_quaternion_component_delta": 0.0,
+          "max_bounds_component_delta_m": 0.0,
+          "direct_pairs": 16435,
+          "trial_pairs": 16435,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "reference": "native-r1-direct",
+      "trial": "native-r1-single-presented",
+      "adapter_identity": "adapter names agree",
+      "passes": true,
+      "exact_components": true,
+      "checkpoints": [
+        {
+          "tick": 1,
+          "max_position_component_delta_m": 0.0,
+          "max_quaternion_component_delta": 0.0,
+          "max_bounds_component_delta_m": 0.0,
+          "direct_pairs": 428,
+          "trial_pairs": 428,
+          "passes": true
+        },
+        {
+          "tick": 2,
+          "max_position_component_delta_m": 0.0,
+          "max_quaternion_component_delta": 0.0,
+          "max_bounds_component_delta_m": 0.0,
+          "direct_pairs": 429,
+          "trial_pairs": 429,
+          "passes": true
+        },
+        {
+          "tick": 60,
+          "max_position_component_delta_m": 0.0,
+          "max_quaternion_component_delta": 0.0,
+          "max_bounds_component_delta_m": 0.0,
+          "direct_pairs": 3427,
+          "trial_pairs": 3427,
+          "passes": true
+        },
+        {
+          "tick": 240,
+          "max_position_component_delta_m": 0.0,
+          "max_quaternion_component_delta": 0.0,
+          "max_bounds_component_delta_m": 0.0,
+          "direct_pairs": 15784,
+          "trial_pairs": 15784,
+          "passes": true
+        },
+        {
+          "tick": 600,
+          "max_position_component_delta_m": 0.0,
+          "max_quaternion_component_delta": 0.0,
+          "max_bounds_component_delta_m": 0.0,
+          "direct_pairs": 16435,
+          "trial_pairs": 16435,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "reference": "native-r1-direct",
+      "trial": "native-r1-single-full",
+      "adapter_identity": "adapter names agree",
+      "passes": true,
+      "exact_components": true,
+      "checkpoints": [
+        {
+          "tick": 1,
+          "max_position_component_delta_m": 0.0,
+          "max_quaternion_component_delta": 0.0,
+          "max_bounds_component_delta_m": 0.0,
+          "direct_pairs": 428,
+          "trial_pairs": 428,
+          "passes": true
+        },
+        {
+          "tick": 2,
+          "max_position_component_delta_m": 0.0,
+          "max_quaternion_component_delta": 0.0,
+          "max_bounds_component_delta_m": 0.0,
+          "direct_pairs": 429,
+          "trial_pairs": 429,
+          "passes": true
+        },
+        {
+          "tick": 60,
+          "max_position_component_delta_m": 0.0,
+          "max_quaternion_component_delta": 0.0,
+          "max_bounds_component_delta_m": 0.0,
+          "direct_pairs": 3427,
+          "trial_pairs": 3427,
+          "passes": true
+        },
+        {
+          "tick": 240,
+          "max_position_component_delta_m": 0.0,
+          "max_quaternion_component_delta": 0.0,
+          "max_bounds_component_delta_m": 0.0,
+          "direct_pairs": 15784,
+          "trial_pairs": 15784,
+          "passes": true
+        },
+        {
+          "tick": 600,
+          "max_position_component_delta_m": 0.0,
+          "max_quaternion_component_delta": 0.0,
+          "max_bounds_component_delta_m": 0.0,
+          "direct_pairs": 16435,
+          "trial_pairs": 16435,
+          "passes": true
+        }
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "id": "native-r1-direct",
+      "platform": "native",
+      "profile": "direct",
+      "threading": "direct",
+      "culling": null,
+      "camera": null,
+      "sampling": "cpu",
+      "device": {
+        "backend": "Metal",
+        "adapter": "Apple M3 Max",
+        "gpu_mesh_preprocessing": null,
+        "gpu_culling_supported": null
+      },
+      "warm_ticks": [
+        121,
+        600
+      ],
+      "metrics_ms": {
+        "solver_step_per_tick": {
+          "samples": 480,
+          "median_ms": 2.2844375,
+          "p95_ms": 2.662834
+        },
+        "apply_per_tick": {
+          "unavailable": "not measured by this trial"
+        },
+        "apply_minus_solver_per_tick": {
+          "unavailable": "not measured by this trial"
+        },
+        "group_encode_submit": {
+          "samples": 120,
+          "median_ms": 9.222479,
+          "p95_ms": 10.429958
+        },
+        "group_post_submit_completion_wait": {
+          "samples": 120,
+          "median_ms": 8.6602915,
+          "p95_ms": 9.510959
+        },
+        "main_frame_schedule": {
+          "unavailable": "not measured by this trial"
+        },
+        "main_frame_start_interval": {
+          "unavailable": "not measured by this trial"
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "unavailable": "not measured by this trial"
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "unavailable": "not measured by this trial"
+        }
+      },
+      "startup": {
+        "run_to_first_submission_ms": 20542.195,
+        "run_to_solver_ready_ms": 20535.690958
+      },
+      "paused": {
+        "unavailable": "paused window was not requested"
+      },
+      "counters": {
+        "main_excluded_partial_or_checkpoint_frames": {
+          "unavailable": "counter not emitted by this trial"
+        },
+        "render_excluded_partial_or_checkpoint_frames": {
+          "unavailable": "counter not emitted by this trial"
+        },
+        "mesh_pose_dispatches_all_frames": {
+          "unavailable": "counter not emitted by this trial"
+        },
+        "mesh_assignment_upload_bytes_all_frames": {
+          "unavailable": "counter not emitted by this trial"
+        },
+        "nexus_health_submissions": {
+          "unavailable": "counter not emitted by this trial"
+        }
+      },
+      "gpu_solver": {
+        "unit": "ms of recorded GPU execution",
+        "samples": [],
+        "measured_warm_sample_count": 0,
+        "requested": false,
+        "unavailable": "sampling disabled for CPU comparison"
+      },
+      "gpu_mesh_conversion": {
+        "unavailable": "mesh pass timestamps not emitted by this trial"
+      },
+      "transfer_bytes": {
+        "checkpoint_sum": 640200,
+        "production_mapped_total": null
+      },
+      "identity": "4d6f13b9c0cdbdc6999a4bc11aa069efbd8ed3c25db017f38d30ee3b79c8f77e"
+    },
+    {
+      "id": "native-r1-single-physics-only",
+      "platform": "native",
+      "profile": "physics-only",
+      "threading": "single",
+      "culling": "no-frustum-culling",
+      "camera": "onscreen",
+      "sampling": "cpu",
+      "device": {
+        "backend": "Metal",
+        "adapter": "Apple M3 Max",
+        "gpu_mesh_preprocessing": true,
+        "gpu_culling_supported": true
+      },
+      "warm_ticks": [
+        121,
+        600
+      ],
+      "metrics_ms": {
+        "solver_step_per_tick": {
+          "samples": 480,
+          "median_ms": 2.5555835,
+          "p95_ms": 2.903625
+        },
+        "apply_per_tick": {
+          "samples": 480,
+          "median_ms": 2.5779164999999997,
+          "p95_ms": 2.924458
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": 480,
+          "median_ms": 0.019916500000000115,
+          "p95_ms": 0.03291599999999928
+        },
+        "group_encode_submit": {
+          "unavailable": "not measured by this trial"
+        },
+        "group_post_submit_completion_wait": {
+          "unavailable": "not measured by this trial"
+        },
+        "main_frame_schedule": {
+          "samples": 120,
+          "median_ms": 0.20506249999999998,
+          "p95_ms": 0.2335
+        },
+        "main_frame_start_interval": {
+          "samples": 120,
+          "median_ms": 16.612000000000002,
+          "p95_ms": 23.505249999999997
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": 120,
+          "median_ms": 16.221416500000004,
+          "p95_ms": 23.113584
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": 0,
+          "unavailable": "no qualifying samples"
+        }
+      },
+      "startup": {
+        "benchmark_install_to_first_submission_ms": 1238.198625,
+        "benchmark_install_to_solver_ready_ms": 194.974042
+      },
+      "paused": {
+        "unavailable": "paused window was not requested"
+      },
+      "counters": {
+        "main_excluded_partial_or_checkpoint_frames": {
+          "value": 5
+        },
+        "render_excluded_partial_or_checkpoint_frames": {
+          "value": 5
+        },
+        "mesh_pose_dispatches_all_frames": {
+          "value": 0
+        },
+        "mesh_assignment_upload_bytes_all_frames": {
+          "value": 0
+        },
+        "nexus_health_submissions": {
+          "value": 600
+        }
+      },
+      "gpu_solver": {
+        "unit": "ms of recorded GPU execution",
+        "samples": [],
+        "measured_warm_sample_count": 0,
+        "requested": false,
+        "unavailable": "sampling disabled for CPU comparison"
+      },
+      "gpu_mesh_conversion": {
+        "unit": "ms of recorded GPU execution",
+        "samples": [],
+        "measured_warm_sample_count": 0,
+        "timestamp_query_supported": true,
+        "readback_bytes": 0,
+        "error": null,
+        "unavailable": "sampling disabled"
+      },
+      "transfer_bytes": {
+        "checkpoint_sum": 940,
+        "production_mapped_total": 2444
+      },
+      "identity": "80eca335cf666ba3d773f988c67260fe2247b424375b15333e4952d3fcf1f7b7"
+    },
+    {
+      "id": "native-r1-single-presented",
+      "platform": "native",
+      "profile": "presented",
+      "threading": "single",
+      "culling": "no-frustum-culling",
+      "camera": "onscreen",
+      "sampling": "cpu",
+      "device": {
+        "backend": "Metal",
+        "adapter": "Apple M3 Max",
+        "gpu_mesh_preprocessing": true,
+        "gpu_culling_supported": true
+      },
+      "warm_ticks": [
+        121,
+        600
+      ],
+      "metrics_ms": {
+        "solver_step_per_tick": {
+          "samples": 480,
+          "median_ms": 2.6140415,
+          "p95_ms": 2.9795
+        },
+        "apply_per_tick": {
+          "samples": 480,
+          "median_ms": 2.6335414999999998,
+          "p95_ms": 3.000583
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": 480,
+          "median_ms": 0.021479500000000096,
+          "p95_ms": 0.03558299999999992
+        },
+        "group_encode_submit": {
+          "unavailable": "not measured by this trial"
+        },
+        "group_post_submit_completion_wait": {
+          "unavailable": "not measured by this trial"
+        },
+        "main_frame_schedule": {
+          "samples": 120,
+          "median_ms": 0.279583,
+          "p95_ms": 0.32045799999999997
+        },
+        "main_frame_start_interval": {
+          "samples": 120,
+          "median_ms": 16.6047915,
+          "p95_ms": 23.093167
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": 120,
+          "median_ms": 16.0753335,
+          "p95_ms": 22.574125000000002
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": 120,
+          "median_ms": 0.0022500000000000003,
+          "p95_ms": 0.002791
+        }
+      },
+      "startup": {
+        "benchmark_install_to_first_submission_ms": 273.277416,
+        "benchmark_install_to_solver_ready_ms": 185.61320800000001
+      },
+      "paused": {
+        "unavailable": "paused window was not requested"
+      },
+      "counters": {
+        "main_excluded_partial_or_checkpoint_frames": {
+          "value": 10
+        },
+        "render_excluded_partial_or_checkpoint_frames": {
+          "value": 10
+        },
+        "mesh_pose_dispatches_all_frames": {
+          "value": 170
+        },
+        "mesh_assignment_upload_bytes_all_frames": {
+          "value": 256064
+        },
+        "nexus_health_submissions": {
+          "value": 600
+        }
+      },
+      "gpu_solver": {
+        "unit": "ms of recorded GPU execution",
+        "samples": [],
+        "measured_warm_sample_count": 0,
+        "requested": false,
+        "unavailable": "sampling disabled for CPU comparison"
+      },
+      "gpu_mesh_conversion": {
+        "unit": "ms of recorded GPU execution",
+        "samples": [],
+        "measured_warm_sample_count": 0,
+        "timestamp_query_supported": true,
+        "readback_bytes": 0,
+        "error": null,
+        "unavailable": "sampling disabled"
+      },
+      "transfer_bytes": {
+        "checkpoint_sum": 940,
+        "production_mapped_total": 2444
+      },
+      "identity": "8e94bbaa76f54d12260d21b3b0f4b9c5ad28b1fde24e71731c92e2e97300706a"
+    },
+    {
+      "id": "native-r1-single-full",
+      "platform": "native",
+      "profile": "full",
+      "threading": "single",
+      "culling": "no-frustum-culling",
+      "camera": "onscreen",
+      "sampling": "cpu",
+      "device": {
+        "backend": "Metal",
+        "adapter": "Apple M3 Max",
+        "gpu_mesh_preprocessing": true,
+        "gpu_culling_supported": true
+      },
+      "warm_ticks": [
+        121,
+        600
+      ],
+      "metrics_ms": {
+        "solver_step_per_tick": {
+          "samples": 480,
+          "median_ms": 2.610333,
+          "p95_ms": 2.950125
+        },
+        "apply_per_tick": {
+          "samples": 480,
+          "median_ms": 2.6348125,
+          "p95_ms": 2.981709
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": 480,
+          "median_ms": 0.020625000000000115,
+          "p95_ms": 0.03587499999999988
+        },
+        "group_encode_submit": {
+          "unavailable": "not measured by this trial"
+        },
+        "group_post_submit_completion_wait": {
+          "unavailable": "not measured by this trial"
+        },
+        "main_frame_schedule": {
+          "samples": 120,
+          "median_ms": 0.3173335,
+          "p95_ms": 0.39191600000000004
+        },
+        "main_frame_start_interval": {
+          "samples": 120,
+          "median_ms": 16.6524165,
+          "p95_ms": 23.91375
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": 120,
+          "median_ms": 16.072875,
+          "p95_ms": 19.683333
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": 120,
+          "median_ms": 0.0022915,
+          "p95_ms": 0.0030410000000000003
+        }
+      },
+      "startup": {
+        "benchmark_install_to_first_submission_ms": 376.752584,
+        "benchmark_install_to_solver_ready_ms": 192.116417
+      },
+      "paused": {
+        "unavailable": "paused window was not requested"
+      },
+      "counters": {
+        "main_excluded_partial_or_checkpoint_frames": {
+          "value": 10
+        },
+        "render_excluded_partial_or_checkpoint_frames": {
+          "value": 10
+        },
+        "mesh_pose_dispatches_all_frames": {
+          "value": 170
+        },
+        "mesh_assignment_upload_bytes_all_frames": {
+          "value": 256064
+        },
+        "nexus_health_submissions": {
+          "value": 600
+        }
+      },
+      "gpu_solver": {
+        "unit": "ms of recorded GPU execution",
+        "samples": [],
+        "measured_warm_sample_count": 0,
+        "requested": false,
+        "unavailable": "sampling disabled for CPU comparison"
+      },
+      "gpu_mesh_conversion": {
+        "unit": "ms of recorded GPU execution",
+        "samples": [],
+        "measured_warm_sample_count": 0,
+        "timestamp_query_supported": true,
+        "readback_bytes": 0,
+        "error": null,
+        "unavailable": "sampling disabled"
+      },
+      "transfer_bytes": {
+        "checkpoint_sum": 940,
+        "production_mapped_total": 2444
+      },
+      "identity": "3cf15d0634134a5ab9a4a7df6597c1adc7860938e67bce21f816209edcfca843"
+    }
+  ]
+}

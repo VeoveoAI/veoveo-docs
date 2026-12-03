@@ -1,0 +1,59 @@
+{
+  "source": "/tmp/nexus-bevy-integration-audit-2026-12-03/box-matched-direct-device-features/gpu",
+  "source_sha256_manifest": "414b444c833684a10dee332d3c663271a3aaa07a71fb87361022a33c8b72f546",
+  "lock_sha256": "55392f5346432720583ed471fe7c158a915ba01398a35a47e171e8a4ccf06684",
+  "target": "/tmp/nexus-bevy-integration-audit-2026-12-03/direct-gpu-target",
+  "steps": [
+    {
+      "label": "native",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "nexus_examples_3d",
+        "--features",
+        "box-browser-reference",
+        "--bin",
+        "box_browser_reference"
+      ],
+      "exit": 0,
+      "elapsed_s": 116.599,
+      "log": "/tmp/nexus-bevy-integration-audit-2026-12-03/direct-device-gpu-build/native.log",
+      "log_sha256": "cc3629e6b55c6ea1cb1633ffd05758b8e6990ceee72e8a063fe867f17e2af1e1",
+      "artifact": {
+        "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/direct-device-gpu-build/box_browser_reference.bin",
+        "bytes": 16458720,
+        "sha256": "a31edb2ca99fdeef9b1e2f85bb8df327ae0409371886f66a439ae029db3a59ae"
+      }
+    },
+    {
+      "label": "wasm",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "nexus_examples_3d",
+        "--features",
+        "box-browser-reference",
+        "--bin",
+        "box_browser_reference",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "exit": 0,
+      "elapsed_s": 80.585,
+      "log": "/tmp/nexus-bevy-integration-audit-2026-12-03/direct-device-gpu-build/wasm.log",
+      "log_sha256": "5e284dcde08ada29735d2457ba0eeb3119cfbfe1cfdd017999d203c742dd59d2",
+      "artifact": {
+        "path": "/tmp/nexus-bevy-integration-audit-2026-12-03/direct-device-gpu-build/box_browser_reference.wasm",
+        "bytes": 16305465,
+        "sha256": "66e0bd9234ca4f208710ce1dbabdd79f2e155c85ebb2fe3a83f6cb4e447a1d1e"
+      }
+    }
+  ],
+  "complete": true
+}

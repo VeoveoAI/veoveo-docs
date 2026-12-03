@@ -1,0 +1,1786 @@
+{
+  "audit_scope": "six Bevy mesh streams and two direct solver streams in the accepted matrix",
+  "mesh_classification": {
+    "device returned two zero clock values": 3,
+    "qualified": 52,
+    "same positive absolute timestamp interval used by multiple sample tags": 4,
+    "below exposed timer resolution": 22
+  },
+  "mesh_sample_count": 81,
+  "cases": {
+    "native-single-presented-gpu": {
+      "raw_receipt": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/bench-matrix-final-two-repeat/native-single-presented-gpu/stdout.log",
+        "bytes": 22724,
+        "sha256": "7b57690f3b951d484d2b0de6b3ef68b44f50a36879c5cbbd736aae2a52bfa6d3"
+      },
+      "binary_or_wasm_assets": {
+        "binary": {
+          "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/benchmark-build-b9-retry/box-pile-single.bin",
+          "bytes": 114095024,
+          "sha256": "ef1aa2da84292500c509424513f809f3e75efa9bea376d0185dab9f50806bec8"
+        }
+      },
+      "mesh": {
+        "samples": [
+          {
+            "stage": "live",
+            "index": 1,
+            "raw": {
+              "begin": "0",
+              "end": "0",
+              "period_ns": 1.0,
+              "unavailable_reason": "device returned two zero clock values"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "device returned two zero clock values"
+          },
+          {
+            "stage": "live",
+            "index": 60,
+            "raw": {
+              "begin": "6177562060661416",
+              "end": "6177562060669416",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.008,
+            "qualified_ms": 0.008,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 120,
+            "raw": {
+              "begin": "6177562360122166",
+              "end": "6177562360127041",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.004875,
+            "qualified_ms": 0.004875,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 180,
+            "raw": {
+              "begin": "6177562630889708",
+              "end": "6177562630894750",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005042,
+            "qualified_ms": 0.005042,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 240,
+            "raw": {
+              "begin": "6177562885277583",
+              "end": "6177562885282708",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005125,
+            "qualified_ms": 0.005125,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 300,
+            "raw": {
+              "begin": "6177563142507708",
+              "end": "6177563142512666",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.004958,
+            "qualified_ms": 0.004958,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 360,
+            "raw": {
+              "begin": "6177563425694666",
+              "end": "6177563425699958",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005292,
+            "qualified_ms": 0.005292,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 420,
+            "raw": {
+              "begin": "6177563684756166",
+              "end": "6177563684760833",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.004667,
+            "qualified_ms": 0.004667,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 480,
+            "raw": {
+              "begin": "6177563942519125",
+              "end": "6177563942524000",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.004875,
+            "qualified_ms": 0.004875,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 540,
+            "raw": {
+              "begin": "6177564199249458",
+              "end": "6177564199254250",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.004792,
+            "qualified_ms": 0.004792,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 600,
+            "raw": {
+              "begin": "6177564456636083",
+              "end": "6177564456640958",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.004875,
+            "qualified_ms": 0.004875,
+            "unavailable_reason": null
+          }
+        ],
+        "timestamp_interval_duplicates": [],
+        "classification": {
+          "device returned two zero clock values": 1,
+          "qualified": 10
+        },
+        "live_warm_ms": {
+          "samples": 8,
+          "median_ms": 0.0049165,
+          "p95_ms": 0.005292
+        },
+        "paused_ms": {
+          "samples": 0,
+          "median_ms": null,
+          "p95_ms": null
+        }
+      },
+      "solver": {
+        "samples": 4,
+        "raw_endpoints_present": false,
+        "rows": [
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 5.934581999999998,
+            "tick": 1,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.08904,
+            "tick": 60,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.144292999999999,
+            "tick": 240,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.065754999999999,
+            "tick": 600,
+            "unavailable": null
+          }
+        ],
+        "terminal": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 4.065754999999999,
+          "tick": 600,
+          "unavailable": null
+        }
+      }
+    },
+    "native-single-paused-presented-gpu": {
+      "raw_receipt": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/bench-matrix-final-two-repeat/native-single-paused-presented-gpu/stdout.log",
+        "bytes": 24135,
+        "sha256": "c9494b5634abb5f33a47241540fcb43261becca283f818dae34a12b7d5ddcb8a"
+      },
+      "binary_or_wasm_assets": {
+        "binary": {
+          "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/benchmark-build-b9-retry/box-pile-single.bin",
+          "bytes": 114095024,
+          "sha256": "ef1aa2da84292500c509424513f809f3e75efa9bea376d0185dab9f50806bec8"
+        }
+      },
+      "mesh": {
+        "samples": [
+          {
+            "stage": "live",
+            "index": 1,
+            "raw": {
+              "begin": "6177578722877708",
+              "end": "6177578722890250",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.012542,
+            "qualified_ms": null,
+            "unavailable_reason": "same positive absolute timestamp interval used by multiple sample tags"
+          },
+          {
+            "stage": "live",
+            "index": 60,
+            "raw": {
+              "begin": "6177578722877708",
+              "end": "6177578722890250",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.012542,
+            "qualified_ms": null,
+            "unavailable_reason": "same positive absolute timestamp interval used by multiple sample tags"
+          },
+          {
+            "stage": "live",
+            "index": 120,
+            "raw": {
+              "begin": "6177579053624375",
+              "end": "6177579053629416",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005041,
+            "qualified_ms": 0.005041,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 180,
+            "raw": {
+              "begin": "6177579323393416",
+              "end": "6177579323398625",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005209,
+            "qualified_ms": 0.005209,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 240,
+            "raw": {
+              "begin": "6177579578437458",
+              "end": "6177579578442083",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.004625,
+            "qualified_ms": 0.004625,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 300,
+            "raw": {
+              "begin": "6177579836821916",
+              "end": "6177579836827166",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.00525,
+            "qualified_ms": 0.00525,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 360,
+            "raw": {
+              "begin": "6177580114884583",
+              "end": "6177580114889416",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.004833,
+            "qualified_ms": 0.004833,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 420,
+            "raw": {
+              "begin": "6177580373179916",
+              "end": "6177580373184666",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.00475,
+            "qualified_ms": 0.00475,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 480,
+            "raw": {
+              "begin": "6177580630559583",
+              "end": "6177580630565458",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005875,
+            "qualified_ms": 0.005875,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 540,
+            "raw": {
+              "begin": "6177580888943416",
+              "end": "6177580888948083",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.004667,
+            "qualified_ms": 0.004667,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 600,
+            "raw": {
+              "begin": "6177581146241375",
+              "end": "6177581146251416",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.010041,
+            "qualified_ms": 0.010041,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "paused",
+            "index": 1,
+            "raw": {
+              "begin": "6177581403964208",
+              "end": "6177581403973000",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.008792,
+            "qualified_ms": 0.008792,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "paused",
+            "index": 30,
+            "raw": {
+              "begin": "6177581742201000",
+              "end": "6177581742206041",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005041,
+            "qualified_ms": null,
+            "unavailable_reason": "same positive absolute timestamp interval used by multiple sample tags"
+          },
+          {
+            "stage": "paused",
+            "index": 60,
+            "raw": {
+              "begin": "6177581742201000",
+              "end": "6177581742206041",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005041,
+            "qualified_ms": null,
+            "unavailable_reason": "same positive absolute timestamp interval used by multiple sample tags"
+          },
+          {
+            "stage": "paused",
+            "index": 90,
+            "raw": {
+              "begin": "6177581992261416",
+              "end": "6177581992277208",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.015792,
+            "qualified_ms": 0.015792,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "paused",
+            "index": 120,
+            "raw": {
+              "begin": "6177582252506666",
+              "end": "6177582252532500",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.025834,
+            "qualified_ms": 0.025834,
+            "unavailable_reason": null
+          }
+        ],
+        "timestamp_interval_duplicates": [
+          {
+            "begin": "6177578722877708",
+            "end": "6177578722890250",
+            "period_ns": 1.0,
+            "members": [
+              {
+                "stage": "live",
+                "index": 1
+              },
+              {
+                "stage": "live",
+                "index": 60
+              }
+            ]
+          },
+          {
+            "begin": "6177581742201000",
+            "end": "6177581742206041",
+            "period_ns": 1.0,
+            "members": [
+              {
+                "stage": "paused",
+                "index": 30
+              },
+              {
+                "stage": "paused",
+                "index": 60
+              }
+            ]
+          }
+        ],
+        "classification": {
+          "same positive absolute timestamp interval used by multiple sample tags": 4,
+          "qualified": 12
+        },
+        "live_warm_ms": {
+          "samples": 8,
+          "median_ms": 0.005020999999999999,
+          "p95_ms": 0.010041
+        },
+        "paused_ms": {
+          "samples": 3,
+          "median_ms": 0.015792,
+          "p95_ms": 0.025834
+        }
+      },
+      "solver": {
+        "samples": 4,
+        "raw_endpoints_present": false,
+        "rows": [
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 10.612205,
+            "tick": 1,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.131793000000001,
+            "tick": 60,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.118793,
+            "tick": 240,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.116752999999999,
+            "tick": 600,
+            "unavailable": null
+          }
+        ],
+        "terminal": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 4.116752999999999,
+          "tick": 600,
+          "unavailable": null
+        }
+      }
+    },
+    "native-multi-presented-gpu": {
+      "raw_receipt": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/bench-matrix-final-two-repeat/native-multi-presented-gpu/stdout.log",
+        "bytes": 22753,
+        "sha256": "fc18dc59b5cda0de08d490782e3add332c177487e4ebe31e15edf0eb07520571"
+      },
+      "binary_or_wasm_assets": {
+        "binary": {
+          "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/benchmark-build-b9-retry/box-pile-multi.bin",
+          "bytes": 116287920,
+          "sha256": "4f01ea649fdfc60d75eef3cff8974cc6dc98fa69ddf2cd42ba43e7bda8730016"
+        }
+      },
+      "mesh": {
+        "samples": [
+          {
+            "stage": "live",
+            "index": 1,
+            "raw": {
+              "begin": "0",
+              "end": "0",
+              "period_ns": 1.0,
+              "unavailable_reason": "device returned two zero clock values"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "device returned two zero clock values"
+          },
+          {
+            "stage": "live",
+            "index": 60,
+            "raw": {
+              "begin": "6177584610263875",
+              "end": "6177584610269833",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005958,
+            "qualified_ms": 0.005958,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 120,
+            "raw": {
+              "begin": "6177584988499166",
+              "end": "6177584988504000",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.004834,
+            "qualified_ms": 0.004834,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 180,
+            "raw": {
+              "begin": "6177585268471750",
+              "end": "6177585268477375",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005625,
+            "qualified_ms": 0.005625,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 240,
+            "raw": {
+              "begin": "6177585526019208",
+              "end": "6177585526024083",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.004875,
+            "qualified_ms": 0.004875,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 300,
+            "raw": {
+              "begin": "6177585788640833",
+              "end": "6177585788645541",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.004708,
+            "qualified_ms": 0.004708,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 360,
+            "raw": {
+              "begin": "6177586079746125",
+              "end": "6177586079751291",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005166,
+            "qualified_ms": 0.005166,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 420,
+            "raw": {
+              "begin": "6177586343735000",
+              "end": "6177586343740416",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005416,
+            "qualified_ms": 0.005416,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 480,
+            "raw": {
+              "begin": "6177586608265541",
+              "end": "6177586608270708",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005167,
+            "qualified_ms": 0.005167,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 540,
+            "raw": {
+              "begin": "6177586872184875",
+              "end": "6177586872189916",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005041,
+            "qualified_ms": 0.005041,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 600,
+            "raw": {
+              "begin": "6177587133992083",
+              "end": "6177587133997291",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005208,
+            "qualified_ms": 0.005208,
+            "unavailable_reason": null
+          }
+        ],
+        "timestamp_interval_duplicates": [],
+        "classification": {
+          "device returned two zero clock values": 1,
+          "qualified": 10
+        },
+        "live_warm_ms": {
+          "samples": 8,
+          "median_ms": 0.005166499999999999,
+          "p95_ms": 0.005625
+        },
+        "paused_ms": {
+          "samples": 0,
+          "median_ms": null,
+          "p95_ms": null
+        }
+      },
+      "solver": {
+        "samples": 4,
+        "raw_endpoints_present": false,
+        "rows": [
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 7.701624000000001,
+            "tick": 1,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.017500000000001,
+            "tick": 60,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.175875,
+            "tick": 240,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.134126999999999,
+            "tick": 600,
+            "unavailable": null
+          }
+        ],
+        "terminal": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 4.134126999999999,
+          "tick": 600,
+          "unavailable": null
+        }
+      }
+    },
+    "native-multi-paused-presented-gpu": {
+      "raw_receipt": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/bench-matrix-final-two-repeat/native-multi-paused-presented-gpu/stdout.log",
+        "bytes": 24103,
+        "sha256": "c35add5234765246d242a9cc9402c3eccc005a92103b3549b753421a18f5a154"
+      },
+      "binary_or_wasm_assets": {
+        "binary": {
+          "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/benchmark-build-b9-retry/box-pile-multi.bin",
+          "bytes": 116287920,
+          "sha256": "4f01ea649fdfc60d75eef3cff8974cc6dc98fa69ddf2cd42ba43e7bda8730016"
+        }
+      },
+      "mesh": {
+        "samples": [
+          {
+            "stage": "live",
+            "index": 1,
+            "raw": {
+              "begin": "0",
+              "end": "0",
+              "period_ns": 1.0,
+              "unavailable_reason": "device returned two zero clock values"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "device returned two zero clock values"
+          },
+          {
+            "stage": "live",
+            "index": 60,
+            "raw": {
+              "begin": "6177601367536500",
+              "end": "6177601367549041",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.012541,
+            "qualified_ms": 0.012541,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 120,
+            "raw": {
+              "begin": "6177601743837125",
+              "end": "6177601743842125",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005,
+            "qualified_ms": 0.005,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 180,
+            "raw": {
+              "begin": "6177602017652125",
+              "end": "6177602017657291",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005166,
+            "qualified_ms": 0.005166,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 240,
+            "raw": {
+              "begin": "6177602281263208",
+              "end": "6177602281268375",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005167,
+            "qualified_ms": 0.005167,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 300,
+            "raw": {
+              "begin": "6177602541776416",
+              "end": "6177602541781166",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.00475,
+            "qualified_ms": 0.00475,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 360,
+            "raw": {
+              "begin": "6177602822821083",
+              "end": "6177602822826375",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.005292,
+            "qualified_ms": 0.005292,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 420,
+            "raw": {
+              "begin": "6177603085399708",
+              "end": "6177603085404458",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.00475,
+            "qualified_ms": 0.00475,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 480,
+            "raw": {
+              "begin": "6177603344767125",
+              "end": "6177603344771916",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.004791,
+            "qualified_ms": 0.004791,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 540,
+            "raw": {
+              "begin": "6177603606909916",
+              "end": "6177603606914875",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.004959,
+            "qualified_ms": 0.004959,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 600,
+            "raw": {
+              "begin": "6177603870564166",
+              "end": "6177603870568958",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.004792,
+            "qualified_ms": 0.004792,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "paused",
+            "index": 1,
+            "raw": {
+              "begin": "6177604130779833",
+              "end": "6177604130785333",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.0055,
+            "qualified_ms": 0.0055,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "paused",
+            "index": 30,
+            "raw": {
+              "begin": "6177604237751583",
+              "end": "6177604237757708",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.006125,
+            "qualified_ms": 0.006125,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "paused",
+            "index": 60,
+            "raw": {
+              "begin": "6177604487878708",
+              "end": "6177604487884708",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.006,
+            "qualified_ms": 0.006,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "paused",
+            "index": 90,
+            "raw": {
+              "begin": "6177604762135500",
+              "end": "6177604762148791",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.013291,
+            "qualified_ms": 0.013291,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "paused",
+            "index": 120,
+            "raw": {
+              "begin": "6177605021542750",
+              "end": "6177605021604458",
+              "period_ns": 1.0,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.061708,
+            "qualified_ms": 0.061708,
+            "unavailable_reason": null
+          }
+        ],
+        "timestamp_interval_duplicates": [],
+        "classification": {
+          "device returned two zero clock values": 1,
+          "qualified": 15
+        },
+        "live_warm_ms": {
+          "samples": 8,
+          "median_ms": 0.0048755,
+          "p95_ms": 0.005292
+        },
+        "paused_ms": {
+          "samples": 5,
+          "median_ms": 0.006125,
+          "p95_ms": 0.061708
+        }
+      },
+      "solver": {
+        "samples": 4,
+        "raw_endpoints_present": false,
+        "rows": [
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 10.051458,
+            "tick": 1,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.591252,
+            "tick": 60,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.1340010000000005,
+            "tick": 240,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.085085000000001,
+            "tick": 600,
+            "unavailable": null
+          }
+        ],
+        "terminal": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 4.085085000000001,
+          "tick": 600,
+          "unavailable": null
+        }
+      }
+    },
+    "chrome-wasm-presented-gpu": {
+      "raw_receipt": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/bench-matrix-final-two-repeat/chrome-wasm-presented-gpu/stdout.log",
+        "bytes": 42748,
+        "sha256": "cba7e9d8dc008a2108b047e867a0fe4330e91d213410bbccff76f45b3d8ce64d"
+      },
+      "binary_or_wasm_assets": {
+        "page": {
+          "path": "/private/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/bench-bevy-b9/index.html",
+          "bytes": 2820,
+          "sha256": "c398420105ee599f459ea5bd1b239a9c54de65705f57372913ab997c04016b6f"
+        },
+        "javascript": {
+          "path": "/private/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/bench-bevy-b9/nexus_gallery.js",
+          "bytes": 112057,
+          "sha256": "f097f4bfe6605950c5e17e45579c69665e0436b0ae6c0e57ea1654a2ed911ced"
+        },
+        "wasm": {
+          "path": "/private/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/bench-bevy-b9/nexus_gallery_bg.wasm",
+          "bytes": 107656078,
+          "sha256": "865b5fd95d19f3cfc8acf369d5818f301e8d73da6cb035712793c74933bea128"
+        }
+      },
+      "mesh": {
+        "samples": [
+          {
+            "stage": "live",
+            "index": 1,
+            "raw": {
+              "begin": "6176959596462080",
+              "end": "6176959596462080",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 60,
+            "raw": {
+              "begin": "6177525785165824",
+              "end": "6177525785165824",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 120,
+            "raw": {
+              "begin": "6177526336258048",
+              "end": "6177526336258048",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 180,
+            "raw": {
+              "begin": "6177526846324736",
+              "end": "6177526846324736",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 240,
+            "raw": {
+              "begin": "6177527333191680",
+              "end": "6177527333191680",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 300,
+            "raw": {
+              "begin": "6177527837556736",
+              "end": "6177527837556736",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 360,
+            "raw": {
+              "begin": "6177528344412160",
+              "end": "6177528344477696",
+              "period_ns": 1,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.065536,
+            "qualified_ms": 0.065536,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 420,
+            "raw": {
+              "begin": "6177528839536640",
+              "end": "6177528839536640",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 480,
+            "raw": {
+              "begin": "6177529319194624",
+              "end": "6177529319194624",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 540,
+            "raw": {
+              "begin": "6177529797148672",
+              "end": "6177529797148672",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 600,
+            "raw": {
+              "begin": "6177530299613184",
+              "end": "6177530299678720",
+              "period_ns": 1,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.065536,
+            "qualified_ms": 0.065536,
+            "unavailable_reason": null
+          }
+        ],
+        "timestamp_interval_duplicates": [],
+        "classification": {
+          "below exposed timer resolution": 9,
+          "qualified": 2
+        },
+        "live_warm_ms": {
+          "samples": 2,
+          "median_ms": 0.065536,
+          "p95_ms": 0.065536
+        },
+        "paused_ms": {
+          "samples": 0,
+          "median_ms": null,
+          "p95_ms": null
+        }
+      },
+      "solver": {
+        "samples": 4,
+        "raw_endpoints_present": false,
+        "rows": [
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 12.779519999999996,
+            "tick": 1,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 5.505023999999998,
+            "tick": 60,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 5.242879999999999,
+            "tick": 240,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.784128,
+            "tick": 600,
+            "unavailable": null
+          }
+        ],
+        "terminal": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 4.784128,
+          "tick": 600,
+          "unavailable": null
+        }
+      }
+    },
+    "chrome-wasm-paused-presented-gpu": {
+      "raw_receipt": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/bench-matrix-final-two-repeat/chrome-wasm-paused-presented-gpu/stdout.log",
+        "bytes": 45651,
+        "sha256": "70217527fad150435973b43a7e40386591081d7562412023ec5d7162fe1f0e20"
+      },
+      "binary_or_wasm_assets": {
+        "page": {
+          "path": "/private/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/bench-bevy-b9/index.html",
+          "bytes": 2820,
+          "sha256": "c398420105ee599f459ea5bd1b239a9c54de65705f57372913ab997c04016b6f"
+        },
+        "javascript": {
+          "path": "/private/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/bench-bevy-b9/nexus_gallery.js",
+          "bytes": 112057,
+          "sha256": "f097f4bfe6605950c5e17e45579c69665e0436b0ae6c0e57ea1654a2ed911ced"
+        },
+        "wasm": {
+          "path": "/private/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/bench-bevy-b9/nexus_gallery_bg.wasm",
+          "bytes": 107656078,
+          "sha256": "865b5fd95d19f3cfc8acf369d5818f301e8d73da6cb035712793c74933bea128"
+        }
+      },
+      "mesh": {
+        "samples": [
+          {
+            "stage": "live",
+            "index": 1,
+            "raw": {
+              "begin": "6176991841026048",
+              "end": "6176991841026048",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 60,
+            "raw": {
+              "begin": "6177558013673472",
+              "end": "6177558013739008",
+              "period_ns": 1,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.065536,
+            "qualified_ms": 0.065536,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "live",
+            "index": 120,
+            "raw": {
+              "begin": "6177558545170432",
+              "end": "6177558545170432",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 180,
+            "raw": {
+              "begin": "6177559051829248",
+              "end": "6177559051829248",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 240,
+            "raw": {
+              "begin": "6177559563796480",
+              "end": "6177559563796480",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 300,
+            "raw": {
+              "begin": "6177560090378240",
+              "end": "6177560090378240",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 360,
+            "raw": {
+              "begin": "6177560594677760",
+              "end": "6177560594677760",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 420,
+            "raw": {
+              "begin": "6177561089409024",
+              "end": "6177561089409024",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 480,
+            "raw": {
+              "begin": "6177561583812608",
+              "end": "6177561583812608",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 540,
+            "raw": {
+              "begin": "6177562084573184",
+              "end": "6177562084573184",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "live",
+            "index": 600,
+            "raw": {
+              "begin": "6177562576879616",
+              "end": "6177562576879616",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "paused",
+            "index": 1,
+            "raw": {
+              "begin": "6177562666729472",
+              "end": "6177562666729472",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "paused",
+            "index": 30,
+            "raw": {
+              "begin": "6177562908884992",
+              "end": "6177562908884992",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "paused",
+            "index": 60,
+            "raw": {
+              "begin": "6177563159625728",
+              "end": "6177563159625728",
+              "period_ns": 1,
+              "unavailable_reason": "below exposed timer resolution"
+            },
+            "reported_ms": null,
+            "qualified_ms": null,
+            "unavailable_reason": "below exposed timer resolution"
+          },
+          {
+            "stage": "paused",
+            "index": 90,
+            "raw": {
+              "begin": "6177563408990208",
+              "end": "6177563409055744",
+              "period_ns": 1,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.065536,
+            "qualified_ms": 0.065536,
+            "unavailable_reason": null
+          },
+          {
+            "stage": "paused",
+            "index": 120,
+            "raw": {
+              "begin": "6177563658420224",
+              "end": "6177563658485760",
+              "period_ns": 1,
+              "unavailable_reason": null
+            },
+            "reported_ms": 0.065536,
+            "qualified_ms": 0.065536,
+            "unavailable_reason": null
+          }
+        ],
+        "timestamp_interval_duplicates": [],
+        "classification": {
+          "below exposed timer resolution": 13,
+          "qualified": 3
+        },
+        "live_warm_ms": {
+          "samples": 0,
+          "median_ms": null,
+          "p95_ms": null
+        },
+        "paused_ms": {
+          "samples": 2,
+          "median_ms": 0.065536,
+          "p95_ms": 0.065536
+        }
+      },
+      "solver": {
+        "samples": 4,
+        "raw_endpoints_present": false,
+        "rows": [
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 10.81344,
+            "tick": 1,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.915199999999999,
+            "tick": 60,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 6.422527999999998,
+            "tick": 240,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 5.701631999999998,
+            "tick": 600,
+            "unavailable": null
+          }
+        ],
+        "terminal": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 5.701631999999998,
+          "tick": 600,
+          "unavailable": null
+        }
+      }
+    },
+    "native-direct-gpu": {
+      "raw_receipt": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/bench-matrix-final-two-repeat/native-direct-gpu/stdout.log",
+        "bytes": 8551,
+        "sha256": "27acbdb73c1505691c24eb3c6911775f7fca0b304a630ff2d6ecbfad465704ae"
+      },
+      "binary_or_wasm_assets": {
+        "binary": {
+          "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/direct-device-gpu-build/box_browser_reference.bin",
+          "bytes": 16458720,
+          "sha256": "a31edb2ca99fdeef9b1e2f85bb8df327ae0409371886f66a439ae029db3a59ae"
+        }
+      },
+      "solver": {
+        "samples": 11,
+        "raw_endpoints_present": false,
+        "rows": [
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 12.608877999999999,
+            "readback_bytes": 560,
+            "tick": 1,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.9311240000000005,
+            "readback_bytes": 560,
+            "tick": 60,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.379501,
+            "readback_bytes": 560,
+            "tick": 120,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.11275,
+            "readback_bytes": 560,
+            "tick": 180,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.388207,
+            "readback_bytes": 560,
+            "tick": 240,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.3499989999999995,
+            "readback_bytes": 560,
+            "tick": 300,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.5495,
+            "readback_bytes": 560,
+            "tick": 360,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.480961,
+            "readback_bytes": 560,
+            "tick": 420,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.519379,
+            "readback_bytes": 560,
+            "tick": 480,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.419999,
+            "readback_bytes": 560,
+            "tick": 540,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.388836,
+            "readback_bytes": 560,
+            "tick": 600,
+            "unavailable": null
+          }
+        ]
+      }
+    },
+    "chrome-direct-gpu": {
+      "raw_receipt": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/bench-matrix-final-two-repeat/chrome-direct-gpu/stdout.log",
+        "bytes": 19902,
+        "sha256": "608719cbeb4ae62029fcd444c34fb6c13e0ff7d0fd4b3e421ebe39c25764f5e8"
+      },
+      "binary_or_wasm_assets": {
+        "page": {
+          "path": "/private/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/bench-direct-gpu-b9/index.html",
+          "bytes": 1190,
+          "sha256": "e6f97cf74ca81d350b47443cf6186bfe40dbafc3d6dbf6cd8ae8b61abe2f0590"
+        },
+        "javascript": {
+          "path": "/private/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/bench-direct-gpu-b9/box_browser_reference.js",
+          "bytes": 104242,
+          "sha256": "77d0219728eaec6847173024256285672bbcb06ff3316ac863c09b576f67585e"
+        },
+        "wasm": {
+          "path": "/private/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/bench-direct-gpu-b9/box_browser_reference_bg.wasm",
+          "bytes": 14517824,
+          "sha256": "1920efa74cf3f5e2e71169a777a6ea3945a75a51066a378967bd068fb3c02f5d"
+        }
+      },
+      "solver": {
+        "samples": 11,
+        "raw_endpoints_present": false,
+        "rows": [
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 11.796479999999995,
+            "readback_bytes": 560,
+            "tick": 1,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 5.701631999999998,
+            "readback_bytes": 560,
+            "tick": 60,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.325375999999999,
+            "readback_bytes": 560,
+            "tick": 120,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.456447999999999,
+            "readback_bytes": 560,
+            "tick": 180,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 6.488063999999999,
+            "readback_bytes": 560,
+            "tick": 240,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 5.701631999999999,
+            "readback_bytes": 560,
+            "tick": 300,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 5.242879999999999,
+            "readback_bytes": 560,
+            "tick": 360,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 5.5705599999999995,
+            "readback_bytes": 560,
+            "tick": 420,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 5.046271999999998,
+            "readback_bytes": 560,
+            "tick": 480,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 4.653056,
+            "readback_bytes": 560,
+            "tick": 540,
+            "unavailable": null
+          },
+          {
+            "pass_capacity": 2048,
+            "pass_count": 35,
+            "pass_sum_ms": 5.439487999999999,
+            "readback_bytes": 560,
+            "tick": 600,
+            "unavailable": null
+          }
+        ]
+      }
+    }
+  }
+}

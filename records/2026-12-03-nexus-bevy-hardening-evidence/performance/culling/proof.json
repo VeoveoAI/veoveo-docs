@@ -1,0 +1,1966 @@
+{
+  "source_revision": "de50a69ce9213206b414524cae8d1e9748e92636",
+  "binary": {
+    "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-target/release/examples/box-pile",
+    "bytes": 114080176,
+    "sha256": "451ad241a50507e2b13b965c1ad9e293901a5f8aab3c716edffe9c802fb9dce6"
+  },
+  "solver_tick": 600,
+  "passed": true,
+  "errors": [],
+  "byte_identical_paired_png": {
+    "onscreen": true,
+    "offscreen": true
+  },
+  "cases": {
+    "onscreen-no-frustum": {
+      "camera": "onscreen",
+      "culling": "no-frustum",
+      "command": [
+        "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/box-pile",
+        "--bench",
+        "presented",
+        "--gpu-sampling",
+        "false",
+        "--probe-ticks",
+        "1,2,60,240,600",
+        "--fixed-per-frame",
+        "4",
+        "--deterministic",
+        "true",
+        "--camera",
+        "onscreen",
+        "--culling",
+        "no-frustum",
+        "--culling-proof",
+        "true",
+        "--screenshot",
+        "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/onscreen-no-frustum/capture.png"
+      ],
+      "started_utc": "2026-12-03T20:02:50.615505+00:00",
+      "exit_code": 0,
+      "device": {
+        "backend": "Metal",
+        "device_type": "IntegratedGpu",
+        "gpu_culling_supported": true,
+        "gpu_mesh_preprocessing": true,
+        "name": "Apple M3 Max"
+      },
+      "capture": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/onscreen-no-frustum/capture.png",
+        "bytes": 496012,
+        "sha256": "d3dd715b3c3489052845183584c4e71a78e262918c804afac98df1376a236d27",
+        "width": 2400,
+        "height": 1560
+      },
+      "sample": {
+        "camera": "onscreen",
+        "camera_rotation": [
+          0.4879699647426605,
+          0.20212377607822418,
+          0.3249501585960388,
+          0.7844989895820618
+        ],
+        "camera_translation": [
+          33.0,
+          -33.0,
+          27.0
+        ],
+        "corner_pixel_raw": [
+          47,
+          44,
+          43,
+          255
+        ],
+        "mode": "no-frustum-culling",
+        "perspective_aspect_ratio": 1.5384615659713745,
+        "perspective_fov_radians": 0.7853981852531433,
+        "pixels_differing_from_corner": 3147802,
+        "post_cull_draw_count": null,
+        "uniform_frame": false
+      },
+      "physics": [
+        {
+          "tick": 1,
+          "friction_model": "coulomb",
+          "body_count": 4001,
+          "pair_count": 428,
+          "bounds": [
+            [
+              -16.000545501708984,
+              -16.00000762939453,
+              0.0
+            ],
+            [
+              14.40000057220459,
+              14.40000057220459,
+              16.398372650146484
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                0.0,
+                0.0,
+                1.998263955116272
+              ],
+              "rotation": [
+                -0.0666215568780899,
+                -0.08594285696744919,
+                -0.9534144401550293,
+                -0.28138288855552673
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                0.0,
+                0.0,
+                6.798264503479004
+              ],
+              "rotation": [
+                0.12603724002838135,
+                0.050730302929878235,
+                -0.6553436517715454,
+                0.7430112361907959
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.0,
+                0.0,
+                11.598264694213867
+              ],
+              "rotation": [
+                0.5948615670204163,
+                0.7312915325164795,
+                0.17676526308059692,
+                0.28303098678588867
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                0.0,
+                0.0,
+                16.398265838623047
+              ],
+              "rotation": [
+                0.9852774143218994,
+                -0.12063761800527573,
+                -0.10864173620939255,
+                -0.05359030142426491
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 2,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 429,
+          "bounds": [
+            [
+              -16.001012802124023,
+              -16.00000762939453,
+              0.0
+            ],
+            [
+              14.40000057220459,
+              14.40000057220459,
+              16.393951416015625
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                0.0,
+                0.0,
+                1.9937500953674316
+              ],
+              "rotation": [
+                -0.0666215568780899,
+                -0.08594285696744919,
+                -0.9534144401550293,
+                -0.28138288855552673
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                0.0,
+                0.0,
+                6.793750286102295
+              ],
+              "rotation": [
+                0.12603724002838135,
+                0.050730302929878235,
+                -0.6553436517715454,
+                0.7430112361907959
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.0,
+                0.0,
+                11.593751907348633
+              ],
+              "rotation": [
+                0.5948615670204163,
+                0.7312915325164795,
+                0.17676526308059692,
+                0.28303098678588867
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                0.0,
+                0.0,
+                16.393753051757812
+              ],
+              "rotation": [
+                0.9852774143218994,
+                -0.12063761800527573,
+                -0.10864173620939255,
+                -0.05359030142426491
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 60,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 3427,
+          "bounds": [
+            [
+              -16.362302780151367,
+              -16.512409210205078,
+              0.0
+            ],
+            [
+              15.121662139892578,
+              15.295924186706543,
+              11.379956245422363
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                -0.12738037109375,
+                -0.10188435018062592,
+                0.9327812194824219
+              ],
+              "rotation": [
+                -0.0014506629668176174,
+                -0.007266737055033445,
+                -0.9617875218391418,
+                -0.2736966013908386
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                -0.17078113555908203,
+                0.06309346854686737,
+                3.270233631134033
+              ],
+              "rotation": [
+                0.6181945204734802,
+                -0.34074509143829346,
+                -0.387122243642807,
+                0.5931817889213562
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.0,
+                0.0,
+                6.579169750213623
+              ],
+              "rotation": [
+                0.5948615670204163,
+                0.7312915325164795,
+                0.17676526308059692,
+                0.28303098678588867
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                0.0,
+                0.0,
+                11.379182815551758
+              ],
+              "rotation": [
+                0.9852774143218994,
+                -0.12063761800527573,
+                -0.10864173620939255,
+                -0.05359030142426491
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 240,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 15784,
+          "bounds": [
+            [
+              -24.131065368652344,
+              -25.918291091918945,
+              0.0
+            ],
+            [
+              24.4882755279541,
+              22.331247329711914,
+              8.427135467529297
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                -0.13998685777187347,
+                -0.10258255898952484,
+                0.9274088740348816
+              ],
+              "rotation": [
+                -3.384204683243297e-05,
+                -0.00014523793652188033,
+                -0.9554930925369263,
+                -0.29501327872276306
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                -0.3830583393573761,
+                0.13092918694019318,
+                3.187877655029297
+              ],
+              "rotation": [
+                0.5838257670402527,
+                -0.42006272077560425,
+                -0.4250592291355133,
+                0.5495629906654358
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.9545555710792542,
+                -0.10258302837610245,
+                4.119557857513428
+              ],
+              "rotation": [
+                0.6726459264755249,
+                0.7362834215164185,
+                -0.06615334749221802,
+                -0.03252388909459114
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                1.4055993556976318,
+                -1.0189224481582642,
+                4.179987907409668
+              ],
+              "rotation": [
+                -0.052786678075790405,
+                -0.028547003865242004,
+                -0.6668955683708191,
+                -0.7427306771278381
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 600,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 16435,
+          "bounds": [
+            [
+              -25.416671752929688,
+              -29.307571411132812,
+              0.0
+            ],
+            [
+              24.4882755279541,
+              27.2308406829834,
+              8.20486831665039
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                -0.14029179513454437,
+                -0.10258165746927261,
+                0.9273868203163147
+              ],
+              "rotation": [
+                6.26738037681207e-05,
+                -0.00010382120672147721,
+                -0.9554785490036011,
+                -0.2950606048107147
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                -0.37255534529685974,
+                0.12131379544734955,
+                3.1882400512695312
+              ],
+              "rotation": [
+                0.5843191146850586,
+                -0.4175647497177124,
+                -0.426717072725296,
+                0.5496575236320496
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.9628093242645264,
+                -0.09152933955192566,
+                4.118795394897461
+              ],
+              "rotation": [
+                0.6797212958335876,
+                0.7292399406433105,
+                -0.07314492762088776,
+                -0.028948243707418442
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                1.4035358428955078,
+                -1.0183017253875732,
+                4.180558204650879
+              ],
+              "rotation": [
+                -0.05355815961956978,
+                -0.02812016010284424,
+                -0.6666950583457947,
+                -0.7428717613220215
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        }
+      ],
+      "passed": true,
+      "elapsed_seconds": 29.868961,
+      "finished_utc": "2026-12-03T20:03:20.484730+00:00",
+      "stdout": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/onscreen-no-frustum/stdout.log",
+        "bytes": 20529,
+        "sha256": "b1d072744a340d83e721acc6277e4cef3a106c5f85b3d21eee830f21839a919d"
+      },
+      "stderr": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/onscreen-no-frustum/stderr.log",
+        "bytes": 773,
+        "sha256": "f4303e4c21c14f87e312973142c24d23b1c5414f3eba37213f91bc0217ae6e70"
+      }
+    },
+    "onscreen-no-cpu": {
+      "camera": "onscreen",
+      "culling": "no-cpu",
+      "command": [
+        "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/box-pile",
+        "--bench",
+        "presented",
+        "--gpu-sampling",
+        "false",
+        "--probe-ticks",
+        "1,2,60,240,600",
+        "--fixed-per-frame",
+        "4",
+        "--deterministic",
+        "true",
+        "--camera",
+        "onscreen",
+        "--culling",
+        "no-cpu",
+        "--culling-proof",
+        "true",
+        "--screenshot",
+        "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/onscreen-no-cpu/capture.png"
+      ],
+      "started_utc": "2026-12-03T20:03:21.988546+00:00",
+      "exit_code": 0,
+      "device": {
+        "backend": "Metal",
+        "device_type": "IntegratedGpu",
+        "gpu_culling_supported": true,
+        "gpu_mesh_preprocessing": true,
+        "name": "Apple M3 Max"
+      },
+      "capture": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/onscreen-no-cpu/capture.png",
+        "bytes": 496012,
+        "sha256": "d3dd715b3c3489052845183584c4e71a78e262918c804afac98df1376a236d27",
+        "width": 2400,
+        "height": 1560
+      },
+      "sample": {
+        "camera": "onscreen",
+        "camera_rotation": [
+          0.4879699647426605,
+          0.20212377607822418,
+          0.3249501585960388,
+          0.7844989895820618
+        ],
+        "camera_translation": [
+          33.0,
+          -33.0,
+          27.0
+        ],
+        "corner_pixel_raw": [
+          47,
+          44,
+          43,
+          255
+        ],
+        "mode": "no-cpu-culling",
+        "perspective_aspect_ratio": 1.5384615659713745,
+        "perspective_fov_radians": 0.7853981852531433,
+        "pixels_differing_from_corner": 3147802,
+        "post_cull_draw_count": null,
+        "uniform_frame": false
+      },
+      "physics": [
+        {
+          "tick": 1,
+          "friction_model": "coulomb",
+          "body_count": 4001,
+          "pair_count": 428,
+          "bounds": [
+            [
+              -16.000545501708984,
+              -16.00000762939453,
+              0.0
+            ],
+            [
+              14.40000057220459,
+              14.40000057220459,
+              16.398372650146484
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                0.0,
+                0.0,
+                1.998263955116272
+              ],
+              "rotation": [
+                -0.0666215568780899,
+                -0.08594285696744919,
+                -0.9534144401550293,
+                -0.28138288855552673
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                0.0,
+                0.0,
+                6.798264503479004
+              ],
+              "rotation": [
+                0.12603724002838135,
+                0.050730302929878235,
+                -0.6553436517715454,
+                0.7430112361907959
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.0,
+                0.0,
+                11.598264694213867
+              ],
+              "rotation": [
+                0.5948615670204163,
+                0.7312915325164795,
+                0.17676526308059692,
+                0.28303098678588867
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                0.0,
+                0.0,
+                16.398265838623047
+              ],
+              "rotation": [
+                0.9852774143218994,
+                -0.12063761800527573,
+                -0.10864173620939255,
+                -0.05359030142426491
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 2,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 429,
+          "bounds": [
+            [
+              -16.001012802124023,
+              -16.00000762939453,
+              0.0
+            ],
+            [
+              14.40000057220459,
+              14.40000057220459,
+              16.393951416015625
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                0.0,
+                0.0,
+                1.9937500953674316
+              ],
+              "rotation": [
+                -0.0666215568780899,
+                -0.08594285696744919,
+                -0.9534144401550293,
+                -0.28138288855552673
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                0.0,
+                0.0,
+                6.793750286102295
+              ],
+              "rotation": [
+                0.12603724002838135,
+                0.050730302929878235,
+                -0.6553436517715454,
+                0.7430112361907959
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.0,
+                0.0,
+                11.593751907348633
+              ],
+              "rotation": [
+                0.5948615670204163,
+                0.7312915325164795,
+                0.17676526308059692,
+                0.28303098678588867
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                0.0,
+                0.0,
+                16.393753051757812
+              ],
+              "rotation": [
+                0.9852774143218994,
+                -0.12063761800527573,
+                -0.10864173620939255,
+                -0.05359030142426491
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 60,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 3427,
+          "bounds": [
+            [
+              -16.362302780151367,
+              -16.512409210205078,
+              0.0
+            ],
+            [
+              15.121662139892578,
+              15.295924186706543,
+              11.379956245422363
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                -0.12738037109375,
+                -0.10188435018062592,
+                0.9327812194824219
+              ],
+              "rotation": [
+                -0.0014506629668176174,
+                -0.007266737055033445,
+                -0.9617875218391418,
+                -0.2736966013908386
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                -0.17078113555908203,
+                0.06309346854686737,
+                3.270233631134033
+              ],
+              "rotation": [
+                0.6181945204734802,
+                -0.34074509143829346,
+                -0.387122243642807,
+                0.5931817889213562
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.0,
+                0.0,
+                6.579169750213623
+              ],
+              "rotation": [
+                0.5948615670204163,
+                0.7312915325164795,
+                0.17676526308059692,
+                0.28303098678588867
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                0.0,
+                0.0,
+                11.379182815551758
+              ],
+              "rotation": [
+                0.9852774143218994,
+                -0.12063761800527573,
+                -0.10864173620939255,
+                -0.05359030142426491
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 240,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 15784,
+          "bounds": [
+            [
+              -24.131065368652344,
+              -25.918291091918945,
+              0.0
+            ],
+            [
+              24.4882755279541,
+              22.331247329711914,
+              8.427135467529297
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                -0.13998685777187347,
+                -0.10258255898952484,
+                0.9274088740348816
+              ],
+              "rotation": [
+                -3.384204683243297e-05,
+                -0.00014523793652188033,
+                -0.9554930925369263,
+                -0.29501327872276306
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                -0.3830583393573761,
+                0.13092918694019318,
+                3.187877655029297
+              ],
+              "rotation": [
+                0.5838257670402527,
+                -0.42006272077560425,
+                -0.4250592291355133,
+                0.5495629906654358
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.9545555710792542,
+                -0.10258302837610245,
+                4.119557857513428
+              ],
+              "rotation": [
+                0.6726459264755249,
+                0.7362834215164185,
+                -0.06615334749221802,
+                -0.03252388909459114
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                1.4055993556976318,
+                -1.0189224481582642,
+                4.179987907409668
+              ],
+              "rotation": [
+                -0.052786678075790405,
+                -0.028547003865242004,
+                -0.6668955683708191,
+                -0.7427306771278381
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 600,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 16435,
+          "bounds": [
+            [
+              -25.416671752929688,
+              -29.307571411132812,
+              0.0
+            ],
+            [
+              24.4882755279541,
+              27.2308406829834,
+              8.20486831665039
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                -0.14029179513454437,
+                -0.10258165746927261,
+                0.9273868203163147
+              ],
+              "rotation": [
+                6.26738037681207e-05,
+                -0.00010382120672147721,
+                -0.9554785490036011,
+                -0.2950606048107147
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                -0.37255534529685974,
+                0.12131379544734955,
+                3.1882400512695312
+              ],
+              "rotation": [
+                0.5843191146850586,
+                -0.4175647497177124,
+                -0.426717072725296,
+                0.5496575236320496
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.9628093242645264,
+                -0.09152933955192566,
+                4.118795394897461
+              ],
+              "rotation": [
+                0.6797212958335876,
+                0.7292399406433105,
+                -0.07314492762088776,
+                -0.028948243707418442
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                1.4035358428955078,
+                -1.0183017253875732,
+                4.180558204650879
+              ],
+              "rotation": [
+                -0.05355815961956978,
+                -0.02812016010284424,
+                -0.6666950583457947,
+                -0.7428717613220215
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        }
+      ],
+      "passed": true,
+      "elapsed_seconds": 3.224564,
+      "finished_utc": "2026-12-03T20:03:25.213179+00:00",
+      "stdout": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/onscreen-no-cpu/stdout.log",
+        "bytes": 20460,
+        "sha256": "f9254578eca932456cdc19262f8c26bc6c2f581123f9333cd11cbdc3b08ea574"
+      },
+      "stderr": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/onscreen-no-cpu/stderr.log",
+        "bytes": 773,
+        "sha256": "1f12a340506f6651703a9805fadc1acd457d63850b7e098ecf7365b2cd79bc1a"
+      }
+    },
+    "offscreen-no-frustum": {
+      "camera": "offscreen",
+      "culling": "no-frustum",
+      "command": [
+        "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/box-pile",
+        "--bench",
+        "presented",
+        "--gpu-sampling",
+        "false",
+        "--probe-ticks",
+        "1,2,60,240,600",
+        "--fixed-per-frame",
+        "4",
+        "--deterministic",
+        "true",
+        "--camera",
+        "offscreen",
+        "--culling",
+        "no-frustum",
+        "--culling-proof",
+        "true",
+        "--screenshot",
+        "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/offscreen-no-frustum/capture.png"
+      ],
+      "started_utc": "2026-12-03T20:03:26.724081+00:00",
+      "exit_code": 0,
+      "device": {
+        "backend": "Metal",
+        "device_type": "IntegratedGpu",
+        "gpu_culling_supported": true,
+        "gpu_mesh_preprocessing": true,
+        "name": "Apple M3 Max"
+      },
+      "capture": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/offscreen-no-frustum/capture.png",
+        "bytes": 57841,
+        "sha256": "27011467ace9f44705c9eb035801e2eaef8933a339ef20f8239853a979599b01",
+        "width": 2400,
+        "height": 1560
+      },
+      "sample": {
+        "camera": "offscreen",
+        "camera_rotation": [
+          -0.3249501585960388,
+          0.7844989895820618,
+          0.4879699647426605,
+          -0.20212377607822418
+        ],
+        "camera_translation": [
+          33.0,
+          -33.0,
+          27.0
+        ],
+        "corner_pixel_raw": [
+          47,
+          44,
+          43,
+          255
+        ],
+        "mode": "no-frustum-culling",
+        "perspective_aspect_ratio": 1.5384615659713745,
+        "perspective_fov_radians": 0.7853981852531433,
+        "pixels_differing_from_corner": 0,
+        "post_cull_draw_count": null,
+        "uniform_frame": true
+      },
+      "physics": [
+        {
+          "tick": 1,
+          "friction_model": "coulomb",
+          "body_count": 4001,
+          "pair_count": 428,
+          "bounds": [
+            [
+              -16.000545501708984,
+              -16.00000762939453,
+              0.0
+            ],
+            [
+              14.40000057220459,
+              14.40000057220459,
+              16.398372650146484
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                0.0,
+                0.0,
+                1.998263955116272
+              ],
+              "rotation": [
+                -0.0666215568780899,
+                -0.08594285696744919,
+                -0.9534144401550293,
+                -0.28138288855552673
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                0.0,
+                0.0,
+                6.798264503479004
+              ],
+              "rotation": [
+                0.12603724002838135,
+                0.050730302929878235,
+                -0.6553436517715454,
+                0.7430112361907959
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.0,
+                0.0,
+                11.598264694213867
+              ],
+              "rotation": [
+                0.5948615670204163,
+                0.7312915325164795,
+                0.17676526308059692,
+                0.28303098678588867
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                0.0,
+                0.0,
+                16.398265838623047
+              ],
+              "rotation": [
+                0.9852774143218994,
+                -0.12063761800527573,
+                -0.10864173620939255,
+                -0.05359030142426491
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 2,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 429,
+          "bounds": [
+            [
+              -16.001012802124023,
+              -16.00000762939453,
+              0.0
+            ],
+            [
+              14.40000057220459,
+              14.40000057220459,
+              16.393951416015625
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                0.0,
+                0.0,
+                1.9937500953674316
+              ],
+              "rotation": [
+                -0.0666215568780899,
+                -0.08594285696744919,
+                -0.9534144401550293,
+                -0.28138288855552673
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                0.0,
+                0.0,
+                6.793750286102295
+              ],
+              "rotation": [
+                0.12603724002838135,
+                0.050730302929878235,
+                -0.6553436517715454,
+                0.7430112361907959
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.0,
+                0.0,
+                11.593751907348633
+              ],
+              "rotation": [
+                0.5948615670204163,
+                0.7312915325164795,
+                0.17676526308059692,
+                0.28303098678588867
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                0.0,
+                0.0,
+                16.393753051757812
+              ],
+              "rotation": [
+                0.9852774143218994,
+                -0.12063761800527573,
+                -0.10864173620939255,
+                -0.05359030142426491
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 60,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 3427,
+          "bounds": [
+            [
+              -16.362302780151367,
+              -16.512409210205078,
+              0.0
+            ],
+            [
+              15.121662139892578,
+              15.295924186706543,
+              11.379956245422363
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                -0.12738037109375,
+                -0.10188435018062592,
+                0.9327812194824219
+              ],
+              "rotation": [
+                -0.0014506629668176174,
+                -0.007266737055033445,
+                -0.9617875218391418,
+                -0.2736966013908386
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                -0.17078113555908203,
+                0.06309346854686737,
+                3.270233631134033
+              ],
+              "rotation": [
+                0.6181945204734802,
+                -0.34074509143829346,
+                -0.387122243642807,
+                0.5931817889213562
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.0,
+                0.0,
+                6.579169750213623
+              ],
+              "rotation": [
+                0.5948615670204163,
+                0.7312915325164795,
+                0.17676526308059692,
+                0.28303098678588867
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                0.0,
+                0.0,
+                11.379182815551758
+              ],
+              "rotation": [
+                0.9852774143218994,
+                -0.12063761800527573,
+                -0.10864173620939255,
+                -0.05359030142426491
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 240,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 15784,
+          "bounds": [
+            [
+              -24.131065368652344,
+              -25.918291091918945,
+              0.0
+            ],
+            [
+              24.4882755279541,
+              22.331247329711914,
+              8.427135467529297
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                -0.13998685777187347,
+                -0.10258255898952484,
+                0.9274088740348816
+              ],
+              "rotation": [
+                -3.384204683243297e-05,
+                -0.00014523793652188033,
+                -0.9554930925369263,
+                -0.29501327872276306
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                -0.3830583393573761,
+                0.13092918694019318,
+                3.187877655029297
+              ],
+              "rotation": [
+                0.5838257670402527,
+                -0.42006272077560425,
+                -0.4250592291355133,
+                0.5495629906654358
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.9545555710792542,
+                -0.10258302837610245,
+                4.119557857513428
+              ],
+              "rotation": [
+                0.6726459264755249,
+                0.7362834215164185,
+                -0.06615334749221802,
+                -0.03252388909459114
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                1.4055993556976318,
+                -1.0189224481582642,
+                4.179987907409668
+              ],
+              "rotation": [
+                -0.052786678075790405,
+                -0.028547003865242004,
+                -0.6668955683708191,
+                -0.7427306771278381
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 600,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 16435,
+          "bounds": [
+            [
+              -25.416671752929688,
+              -29.307571411132812,
+              0.0
+            ],
+            [
+              24.4882755279541,
+              27.2308406829834,
+              8.20486831665039
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                -0.14029179513454437,
+                -0.10258165746927261,
+                0.9273868203163147
+              ],
+              "rotation": [
+                6.26738037681207e-05,
+                -0.00010382120672147721,
+                -0.9554785490036011,
+                -0.2950606048107147
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                -0.37255534529685974,
+                0.12131379544734955,
+                3.1882400512695312
+              ],
+              "rotation": [
+                0.5843191146850586,
+                -0.4175647497177124,
+                -0.426717072725296,
+                0.5496575236320496
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.9628093242645264,
+                -0.09152933955192566,
+                4.118795394897461
+              ],
+              "rotation": [
+                0.6797212958335876,
+                0.7292399406433105,
+                -0.07314492762088776,
+                -0.028948243707418442
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                1.4035358428955078,
+                -1.0183017253875732,
+                4.180558204650879
+              ],
+              "rotation": [
+                -0.05355815961956978,
+                -0.02812016010284424,
+                -0.6666950583457947,
+                -0.7428717613220215
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        }
+      ],
+      "passed": true,
+      "elapsed_seconds": 3.206714,
+      "finished_utc": "2026-12-03T20:03:29.930829+00:00",
+      "stdout": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/offscreen-no-frustum/stdout.log",
+        "bytes": 20477,
+        "sha256": "b4d9f099c317f21736405b9bc237a9763010cda875b5b843b17992fed7c8b353"
+      },
+      "stderr": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/offscreen-no-frustum/stderr.log",
+        "bytes": 773,
+        "sha256": "438f3d77b2c71cbc65eb6f72e52bf8c130ee6ab9c5acd66a601e87ad022bc84f"
+      }
+    },
+    "offscreen-no-cpu": {
+      "camera": "offscreen",
+      "culling": "no-cpu",
+      "command": [
+        "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/box-pile",
+        "--bench",
+        "presented",
+        "--gpu-sampling",
+        "false",
+        "--probe-ticks",
+        "1,2,60,240,600",
+        "--fixed-per-frame",
+        "4",
+        "--deterministic",
+        "true",
+        "--camera",
+        "offscreen",
+        "--culling",
+        "no-cpu",
+        "--culling-proof",
+        "true",
+        "--screenshot",
+        "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/offscreen-no-cpu/capture.png"
+      ],
+      "started_utc": "2026-12-03T20:03:31.436299+00:00",
+      "exit_code": 0,
+      "device": {
+        "backend": "Metal",
+        "device_type": "IntegratedGpu",
+        "gpu_culling_supported": true,
+        "gpu_mesh_preprocessing": true,
+        "name": "Apple M3 Max"
+      },
+      "capture": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/offscreen-no-cpu/capture.png",
+        "bytes": 57841,
+        "sha256": "27011467ace9f44705c9eb035801e2eaef8933a339ef20f8239853a979599b01",
+        "width": 2400,
+        "height": 1560
+      },
+      "sample": {
+        "camera": "offscreen",
+        "camera_rotation": [
+          -0.3249501585960388,
+          0.7844989895820618,
+          0.4879699647426605,
+          -0.20212377607822418
+        ],
+        "camera_translation": [
+          33.0,
+          -33.0,
+          27.0
+        ],
+        "corner_pixel_raw": [
+          47,
+          44,
+          43,
+          255
+        ],
+        "mode": "no-cpu-culling",
+        "perspective_aspect_ratio": 1.5384615659713745,
+        "perspective_fov_radians": 0.7853981852531433,
+        "pixels_differing_from_corner": 0,
+        "post_cull_draw_count": null,
+        "uniform_frame": true
+      },
+      "physics": [
+        {
+          "tick": 1,
+          "friction_model": "coulomb",
+          "body_count": 4001,
+          "pair_count": 428,
+          "bounds": [
+            [
+              -16.000545501708984,
+              -16.00000762939453,
+              0.0
+            ],
+            [
+              14.40000057220459,
+              14.40000057220459,
+              16.398372650146484
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                0.0,
+                0.0,
+                1.998263955116272
+              ],
+              "rotation": [
+                -0.0666215568780899,
+                -0.08594285696744919,
+                -0.9534144401550293,
+                -0.28138288855552673
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                0.0,
+                0.0,
+                6.798264503479004
+              ],
+              "rotation": [
+                0.12603724002838135,
+                0.050730302929878235,
+                -0.6553436517715454,
+                0.7430112361907959
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.0,
+                0.0,
+                11.598264694213867
+              ],
+              "rotation": [
+                0.5948615670204163,
+                0.7312915325164795,
+                0.17676526308059692,
+                0.28303098678588867
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                0.0,
+                0.0,
+                16.398265838623047
+              ],
+              "rotation": [
+                0.9852774143218994,
+                -0.12063761800527573,
+                -0.10864173620939255,
+                -0.05359030142426491
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 2,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 429,
+          "bounds": [
+            [
+              -16.001012802124023,
+              -16.00000762939453,
+              0.0
+            ],
+            [
+              14.40000057220459,
+              14.40000057220459,
+              16.393951416015625
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                0.0,
+                0.0,
+                1.9937500953674316
+              ],
+              "rotation": [
+                -0.0666215568780899,
+                -0.08594285696744919,
+                -0.9534144401550293,
+                -0.28138288855552673
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                0.0,
+                0.0,
+                6.793750286102295
+              ],
+              "rotation": [
+                0.12603724002838135,
+                0.050730302929878235,
+                -0.6553436517715454,
+                0.7430112361907959
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.0,
+                0.0,
+                11.593751907348633
+              ],
+              "rotation": [
+                0.5948615670204163,
+                0.7312915325164795,
+                0.17676526308059692,
+                0.28303098678588867
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                0.0,
+                0.0,
+                16.393753051757812
+              ],
+              "rotation": [
+                0.9852774143218994,
+                -0.12063761800527573,
+                -0.10864173620939255,
+                -0.05359030142426491
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 60,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 3427,
+          "bounds": [
+            [
+              -16.362302780151367,
+              -16.512409210205078,
+              0.0
+            ],
+            [
+              15.121662139892578,
+              15.295924186706543,
+              11.379956245422363
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                -0.12738037109375,
+                -0.10188435018062592,
+                0.9327812194824219
+              ],
+              "rotation": [
+                -0.0014506629668176174,
+                -0.007266737055033445,
+                -0.9617875218391418,
+                -0.2736966013908386
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                -0.17078113555908203,
+                0.06309346854686737,
+                3.270233631134033
+              ],
+              "rotation": [
+                0.6181945204734802,
+                -0.34074509143829346,
+                -0.387122243642807,
+                0.5931817889213562
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.0,
+                0.0,
+                6.579169750213623
+              ],
+              "rotation": [
+                0.5948615670204163,
+                0.7312915325164795,
+                0.17676526308059692,
+                0.28303098678588867
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                0.0,
+                0.0,
+                11.379182815551758
+              ],
+              "rotation": [
+                0.9852774143218994,
+                -0.12063761800527573,
+                -0.10864173620939255,
+                -0.05359030142426491
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 240,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 15784,
+          "bounds": [
+            [
+              -24.131065368652344,
+              -25.918291091918945,
+              0.0
+            ],
+            [
+              24.4882755279541,
+              22.331247329711914,
+              8.427135467529297
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                -0.13998685777187347,
+                -0.10258255898952484,
+                0.9274088740348816
+              ],
+              "rotation": [
+                -3.384204683243297e-05,
+                -0.00014523793652188033,
+                -0.9554930925369263,
+                -0.29501327872276306
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                -0.3830583393573761,
+                0.13092918694019318,
+                3.187877655029297
+              ],
+              "rotation": [
+                0.5838257670402527,
+                -0.42006272077560425,
+                -0.4250592291355133,
+                0.5495629906654358
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.9545555710792542,
+                -0.10258302837610245,
+                4.119557857513428
+              ],
+              "rotation": [
+                0.6726459264755249,
+                0.7362834215164185,
+                -0.06615334749221802,
+                -0.03252388909459114
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                1.4055993556976318,
+                -1.0189224481582642,
+                4.179987907409668
+              ],
+              "rotation": [
+                -0.052786678075790405,
+                -0.028547003865242004,
+                -0.6668955683708191,
+                -0.7427306771278381
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        },
+        {
+          "tick": 600,
+          "friction_model": "simplified",
+          "body_count": 4001,
+          "pair_count": 16435,
+          "bounds": [
+            [
+              -25.416671752929688,
+              -29.307571411132812,
+              0.0
+            ],
+            [
+              24.4882755279541,
+              27.2308406829834,
+              8.20486831665039
+            ]
+          ],
+          "poses": [
+            {
+              "authoring_identity": "211",
+              "reported_identity": "4294966798",
+              "translation": [
+                -0.14029179513454437,
+                -0.10258165746927261,
+                0.9273868203163147
+              ],
+              "rotation": [
+                6.26738037681207e-05,
+                -0.00010382120672147721,
+                -0.9554785490036011,
+                -0.2950606048107147
+              ]
+            },
+            {
+              "authoring_identity": "1411",
+              "reported_identity": "4294965598",
+              "translation": [
+                -0.37255534529685974,
+                0.12131379544734955,
+                3.1882400512695312
+              ],
+              "rotation": [
+                0.5843191146850586,
+                -0.4175647497177124,
+                -0.426717072725296,
+                0.5496575236320496
+              ]
+            },
+            {
+              "authoring_identity": "2611",
+              "reported_identity": "4294964398",
+              "translation": [
+                0.9628093242645264,
+                -0.09152933955192566,
+                4.118795394897461
+              ],
+              "rotation": [
+                0.6797212958335876,
+                0.7292399406433105,
+                -0.07314492762088776,
+                -0.028948243707418442
+              ]
+            },
+            {
+              "authoring_identity": "3811",
+              "reported_identity": "4294963198",
+              "translation": [
+                1.4035358428955078,
+                -1.0183017253875732,
+                4.180558204650879
+              ],
+              "rotation": [
+                -0.05355815961956978,
+                -0.02812016010284424,
+                -0.6666950583457947,
+                -0.7428717613220215
+              ]
+            }
+          ],
+          "checkpoint_readback_bytes": 188
+        }
+      ],
+      "passed": true,
+      "elapsed_seconds": 3.210637,
+      "finished_utc": "2026-12-03T20:03:34.646972+00:00",
+      "stdout": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/offscreen-no-cpu/stdout.log",
+        "bytes": 20462,
+        "sha256": "5d47eddb74fa76893b80723b7a070feb41854aa47759a3b66b3a977670f06623"
+      },
+      "stderr": {
+        "path": "/private/tmp/nexus-bevy-integration-audit-2026-12-03/culling-proof-de50/offscreen-no-cpu/stderr.log",
+        "bytes": 773,
+        "sha256": "aff0d8388e17bbecd9040f7b83967fdd9335245fd7ca36c307f3e569e1e4f570"
+      }
+    }
+  },
+  "interpretation": "Framebuffer visibility evidence. No post-cull draw counts or performance conclusions."
+}

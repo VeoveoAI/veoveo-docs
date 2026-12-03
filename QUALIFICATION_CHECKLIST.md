@@ -441,9 +441,9 @@ resulting interval in the run evidence. Distances use the authored world units
 
 - [x] Reproduced the corrected 3D GPU mesh ordering, split 2D viewport rendering, elapsed tick time and lifecycle/constraint contracts. [Regression evidence](records/2026-12-03-nexus-bevy-hardening.md#sparse-gpu-mesh-overwrite)
 - [x] Requalified the six examples. Correcting first-tick friction closed the controlled pile discrepancy. Native and Chrome each retained four late default-mode misses under the historical tolerances. [Pile evidence](records/2026-12-03-nexus-bevy-hardening.md#why-the-4000-box-pile-diverged-in-chrome)
-- [ ] Compare direct, physics-only, rendered and instrumented execution on native and Chrome, including supported culling and native threading.
+- [x] Compared direct Nexus, Bevy physics only, standard meshes and full telemetry on native and Chrome. Recorded supported culling, native threading and paused GPU timing limits. [54 benchmark executions](records/2026-12-03-nexus-bevy-hardening.md#repeated-measurements)
 - [x] Qualified planar Dynamic insertion and 3D Compound through the public API on native and Chrome. Independent Git consumers exercised planar slot reuse and three rotated collider children on native GPU. [Downstream measurements](records/2026-12-03-nexus-bevy-hardening.md#independent-public-api-consumers)
-- [ ] Record the deterministic and platform evidence before independent final review. [Qualification protocol](records/2026-12-03-nexus-bevy-hardening-protocol.md)
+- [x] Recorded deterministic and platform evidence, then completed the independent final review. [Review and scope](records/2026-12-03-nexus-bevy-hardening.md#final-evidence-review) · [Qualification protocol](records/2026-12-03-nexus-bevy-hardening-protocol.md)
 
 ## G. Model-driven acceptance (last)
 

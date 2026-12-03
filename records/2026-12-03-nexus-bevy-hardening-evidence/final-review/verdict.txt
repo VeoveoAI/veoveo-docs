@@ -1,0 +1,33 @@
+# Engineering evidence review — Bevy 0.20.1 / Nexus hardening milestone
+
+**Scope/method.** Read-only (`shell`, `read`) against `/Users/rozgo/VeoveoAI/nexus` and `…/2026-12-03-nexus-bevy-hardening-evidence`. I recomputed figures from per-case JSON receipts and hashed inputs; no simulation, network, or settings changes. Two of my probe commands self-corrected (a trial-ID lookup error; a `exit` vs `exit_code` field misread) — each re-run clean. Distinct from my earlier acceptance and gallery reviews.
+
+## Verified evidence (measured)
+
+**Source/builds.** `final-build/source.json`: head `58b56223`, tree `8521070f…` — `git rev-parse 58b56223^{tree}` matches; `final-build/summary.json` 13 steps, **all exit 0**. Current HEAD `9625ac31` differs from the qualified commit only in two README install lines (Rust/Cargo sources identical).
+
+**Correctness fixes (all reproduce as claimed).**
+- *Sparse overwrite*: failing control (audit-evidence `sparse-recovery/summary.json`, product `02dbc27`) shows phase-1 frame end `(1234, 0, 2)` vs solver pose `(0, 0, 1.986458420753479)` with 2 sparse jobs; corrected `sparse-corrected/summary.json` (isolated binary `c0633944…`, 114,064,432 B, 4 probe markers, run 2.049 s, exit 0) holds the solver pose on all 6 reads (288 B), incl. zero-job recovery.
+- *Fixed clock*: `fixed-input.rs:587` asserts sealed durations `[20, 10, 10] ms`; `fixed-time-7aa/summary.json` exits 0/0 (2D + 3D).
+- *Viewport*: control `water_inside [566183, 0]`, `passes:false`; fix `viewport-4cb1` `[187408, 187408]`, `water_outside 0`, capture 58,618 B.
+- *Constraints/slot reuse/offset children*: `downstream/planar-run.json` — `created_ticks [1,1,7]`, retired `4294966831` missing, `moved_slots 1`, `mapped_bytes 144`, tags 0/1/2 both worlds; `downstream/compound-run.json` — balls settle at 1.049930/2.049929/3.049930 vs expected 1.05/2.05/3.05 (≤ 0.00008 m), drift ≤ 1.03e-06 m, 4 bodies/6 colliders/3 pairs.
+
+**4k pile physics.** Friction root cause is causally isolated: Simplified-tick-1 direct ≡ prior Bevy **exactly** (all deltas 0.0, incl. pairs) at ticks 1/2/60/240/600, twice; corrected Bevy ≡ original direct exactly (34 binary32 words/tick with per-tick hashes; pairs 428/429/3,429/15,554/16,275). Deterministic mode: exact. **Default mode unchanged**: `default-reference-control.json` keeps `predeclared_margin_m: 1.0`, and 12/12 archived direct Dimforge runs miss ≥1 late extremum (47/144 misses, worst +5.134050 m). Bevy misses preserved in scorecard (native 4/42 — max-Y@240 27.830166 vs 24.557045; Chrome 4/42 — min-X@600 −26.432003 vs −28.871365). This is reference final-state variability, **not** an adapter regression.
+
+**New scenes.** Counts exact to protocol (53/53/103/20,003/20,003; 10,005/30,005 at all five ticks); worst free-flight deltas 7.63e-07 m and 1.50e-05 m vs 0.001 m tolerance; `failed: []` both platforms.
+
+**Performance.** `performance/full/measurements.json`: 54/54 trials, `errors: []`; 50 direct-control comparisons all `passes/exact_components: true`. `repeat-ranges.json` medians reproduce the table (direct 2.237–2.294; physics-only 2.564–2.647; meshes 2.607–2.624; telemetry 2.601–2.620 ms/tick; multithread rows 2.774–2.842 / 2.812–2.821 / 2.833–2.867).
+
+## Findings by severity
+
+**Blockers: none.** No discrepancy between report and receipts.
+
+**Moderate — measurement/correctness limits (correctly disclosed):**
+1. GPU mesh timestamp anomaly unresolved: `matrix-audit.json` classifies 81 samples (52 qualified, 22 Chrome below-resolution, 4 contested repeated labels, 3 zero); the fresh-query strict retry (`strict-retry/gpu-timestamp-audit.json`, raw log hashed) returns 2 positive intervals (6,083 / 5,250 ns, paused frames only) and 14 zero clock pairs across 11 live + 5 paused. Report correctly limits attribution.
+2. Default-pile final-state variability is inherent to the current solver; deterministic agreement does not license default-mode bounds claims.
+
+**Minor — evidence gaps:** `fixed-time-7aa/summary.json` records exits only (numeric 20/10/10 lives in the source test, not the receipt); culling `proof.json` has no post-culling draw counts; no Chrome GPU-culling comparison (feature absent); Chrome lacks a per-pass GPU timing distribution; scene coverage is 8 of 69 upstream entries; throughput tables are single-workload, single-host medians.
+
+## Bounded verdict: **PASS within declared scope**
+
+The four targeted fixes are proven by matched failing/passing controls; multi-step fixed timing, lifecycle/constraint validation, planar slot reuse and compound offset-child contact are measured to stated tolerances; deterministic 4k parity is exact per backend; the historical tolerance is unchanged with reference-side variability documented; 54 trials are internally consistent. Rely on: qualified primitive, live-insertion and compound APIs, bounded observations, matched per-backend reproducibility. Do **not** rely on: any cross-platform or unqualified speed ranking (matching stride ≈ host clock quantization; Deltas 0.021–0.035 ms are within overlap), GPU mesh per-frame timing, default-mode pile bounds, or broader scene families without their own capability checks.

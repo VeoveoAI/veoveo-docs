@@ -1,0 +1,1868 @@
+{
+  "method": "Range of each per-execution quantile; milliseconds. Each process is a separate measurement.",
+  "groups": [
+    {
+      "platform": "chrome",
+      "threading": "direct",
+      "profile": "direct",
+      "camera": null,
+      "culling": null,
+      "trial_ids": [
+        "chrome-r1-direct",
+        "chrome-r2-direct"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.3999989999999998,
+            2.3999989999999998
+          ],
+          "p95_ms": [
+            2.6,
+            2.6
+          ]
+        },
+        "apply_minus_solver_per_tick": null,
+        "main_frame_schedule": null,
+        "main_frame_start_interval": null,
+        "render_extract_commands_to_post_cleanup": null,
+        "mesh_pose_preparation_and_encoding": null,
+        "group_encode_submit": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            9.400001,
+            9.5
+          ],
+          "p95_ms": [
+            9.9,
+            9.900001
+          ]
+        },
+        "group_post_submit_completion_wait": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            28.399998999999998,
+            28.399998999999998
+          ],
+          "p95_ms": [
+            33.700001,
+            34.299999
+          ]
+        }
+      }
+    },
+    {
+      "platform": "chrome",
+      "threading": "wasm",
+      "profile": "full",
+      "camera": "onscreen",
+      "culling": "no-frustum-culling",
+      "trial_ids": [
+        "chrome-r1-wasm-full",
+        "chrome-r2-wasm-full"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.5,
+            2.5
+          ],
+          "p95_ms": [
+            2.600001,
+            2.7
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0,
+            0
+          ],
+          "p95_ms": [
+            0.10000000000000009,
+            0.10000000000000009
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.700001,
+            0.799999
+          ],
+          "p95_ms": [
+            0.9000009999999999,
+            0.9000009999999999
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            32.7000005,
+            33.2000005
+          ],
+          "p95_ms": [
+            36.599999000000004,
+            37.5
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            11.400001,
+            11.400001
+          ],
+          "p95_ms": [
+            11.799999999999999,
+            11.900001
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0,
+            0
+          ],
+          "p95_ms": [
+            0,
+            0.1
+          ]
+        },
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "chrome",
+      "threading": "wasm",
+      "profile": "physics-only",
+      "camera": "onscreen",
+      "culling": "no-frustum-culling",
+      "trial_ids": [
+        "chrome-r1-wasm-physics-only",
+        "chrome-r2-wasm-physics-only"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.4,
+            2.5
+          ],
+          "p95_ms": [
+            2.6,
+            2.7
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0,
+            0
+          ],
+          "p95_ms": [
+            0.10000000000000009,
+            0.10000000000000009
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.4,
+            0.4
+          ],
+          "p95_ms": [
+            0.5,
+            0.5
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            32.599999999999994,
+            33
+          ],
+          "p95_ms": [
+            38.3,
+            38.5
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            11,
+            11.1
+          ],
+          "p95_ms": [
+            11.6,
+            11.700000000000001
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": null,
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "chrome",
+      "threading": "wasm",
+      "profile": "presented",
+      "camera": "offscreen",
+      "culling": "no-cpu-culling",
+      "trial_ids": [
+        "chrome-r1-wasm-nocpu-offscreen",
+        "chrome-r2-wasm-nocpu-offscreen"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.5,
+            2.5
+          ],
+          "p95_ms": [
+            2.7,
+            2.700001
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0,
+            0
+          ],
+          "p95_ms": [
+            0.10000000000000009,
+            0.10000099999999978
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.5,
+            0.5
+          ],
+          "p95_ms": [
+            0.6,
+            0.6
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            33.3,
+            33.400000500000004
+          ],
+          "p95_ms": [
+            36.400001,
+            37.199999
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            11.299999999999999,
+            11.5
+          ],
+          "p95_ms": [
+            11.700001,
+            11.900001
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0,
+            0
+          ],
+          "p95_ms": [
+            0.099999,
+            0.1
+          ]
+        },
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "chrome",
+      "threading": "wasm",
+      "profile": "presented",
+      "camera": "offscreen",
+      "culling": "no-frustum-culling",
+      "trial_ids": [
+        "chrome-r1-wasm-nofrustum-offscreen",
+        "chrome-r2-wasm-nofrustum-offscreen"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.400001,
+            2.5
+          ],
+          "p95_ms": [
+            2.600001,
+            2.7
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0,
+            0
+          ],
+          "p95_ms": [
+            0.10000000000000009,
+            0.10000000000000009
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.5,
+            0.5
+          ],
+          "p95_ms": [
+            0.600001,
+            0.600001
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            32.6,
+            33
+          ],
+          "p95_ms": [
+            36.900000000000006,
+            37.1
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            11.1999995,
+            11.35
+          ],
+          "p95_ms": [
+            11.700000000000001,
+            11.9
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0,
+            0
+          ],
+          "p95_ms": [
+            0.099999,
+            0.1
+          ]
+        },
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "chrome",
+      "threading": "wasm",
+      "profile": "presented",
+      "camera": "onscreen",
+      "culling": "no-cpu-culling",
+      "trial_ids": [
+        "chrome-r1-wasm-nocpu-onscreen",
+        "chrome-r2-wasm-nocpu-onscreen"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.5,
+            2.5
+          ],
+          "p95_ms": [
+            2.7,
+            2.7
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0,
+            0
+          ],
+          "p95_ms": [
+            0.10000000000000009,
+            0.10000000000000009
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.5,
+            0.5
+          ],
+          "p95_ms": [
+            0.6,
+            0.600001
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            32.7000005,
+            33.2999995
+          ],
+          "p95_ms": [
+            37.199999999999996,
+            37.299999
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            11.299999499999998,
+            11.300001
+          ],
+          "p95_ms": [
+            11.700000000000001,
+            11.700001
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0,
+            0
+          ],
+          "p95_ms": [
+            0.099999,
+            0.10000099999999999
+          ]
+        },
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "chrome",
+      "threading": "wasm",
+      "profile": "presented",
+      "camera": "onscreen",
+      "culling": "no-frustum-culling",
+      "trial_ids": [
+        "chrome-r1-wasm-presented",
+        "chrome-r2-wasm-presented"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.5,
+            2.5
+          ],
+          "p95_ms": [
+            2.7,
+            2.7
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0,
+            0
+          ],
+          "p95_ms": [
+            0.10000000000000009,
+            0.10000099999999978
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.5,
+            0.5
+          ],
+          "p95_ms": [
+            0.600001,
+            0.600001
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            32,
+            33.449999500000004
+          ],
+          "p95_ms": [
+            36.899999,
+            37
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            11.299999499999998,
+            11.35
+          ],
+          "p95_ms": [
+            11.799999999999999,
+            11.9
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0,
+            0
+          ],
+          "p95_ms": [
+            0,
+            0.099999
+          ]
+        },
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "native",
+      "threading": "direct",
+      "profile": "direct",
+      "camera": null,
+      "culling": null,
+      "trial_ids": [
+        "native-r1-direct",
+        "native-r2-direct"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.237396,
+            2.2939585
+          ],
+          "p95_ms": [
+            2.704084,
+            2.808125
+          ]
+        },
+        "apply_minus_solver_per_tick": null,
+        "main_frame_schedule": null,
+        "main_frame_start_interval": null,
+        "render_extract_commands_to_post_cleanup": null,
+        "mesh_pose_preparation_and_encoding": null,
+        "group_encode_submit": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            8.908583,
+            9.197041500000001
+          ],
+          "p95_ms": [
+            10.550375,
+            10.844292
+          ]
+        },
+        "group_post_submit_completion_wait": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            8.5881665,
+            9.1821875
+          ],
+          "p95_ms": [
+            9.353792,
+            9.637458
+          ]
+        }
+      }
+    },
+    {
+      "platform": "native",
+      "threading": "multi",
+      "profile": "full",
+      "camera": "onscreen",
+      "culling": "no-frustum-culling",
+      "trial_ids": [
+        "native-r1-multi-full",
+        "native-r2-multi-full"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.8325205,
+            2.866542
+          ],
+          "p95_ms": [
+            3.422625,
+            3.439917
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0.023395999999999972,
+            0.025083999999999884
+          ],
+          "p95_ms": [
+            0.044332999999999956,
+            0.050624
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.8487290000000001,
+            0.8784164999999999
+          ],
+          "p95_ms": [
+            1.451625,
+            1.631791
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.593458500000004,
+            16.7497495
+          ],
+          "p95_ms": [
+            24.63175,
+            24.921458
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.240603999999998,
+            16.477416500000004
+          ],
+          "p95_ms": [
+            24.605874999999997,
+            24.680833
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.0033545,
+            0.0034165000000000003
+          ],
+          "p95_ms": [
+            0.008124999999999999,
+            0.008333
+          ]
+        },
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "native",
+      "threading": "multi",
+      "profile": "physics-only",
+      "camera": "onscreen",
+      "culling": "no-frustum-culling",
+      "trial_ids": [
+        "native-r1-multi-physics-only",
+        "native-r2-multi-physics-only"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.7739580000000004,
+            2.8425
+          ],
+          "p95_ms": [
+            3.345417,
+            3.42075
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0.02458400000000016,
+            0.02460450000000014
+          ],
+          "p95_ms": [
+            0.047083999999999904,
+            0.05029199999999978
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.6732084999999999,
+            0.69675
+          ],
+          "p95_ms": [
+            1.1432499999999999,
+            1.194625
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.6214375,
+            16.633916499999998
+          ],
+          "p95_ms": [
+            24.159582999999998,
+            24.873833
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.320291500000003,
+            16.3413125
+          ],
+          "p95_ms": [
+            23.379333,
+            24.565
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": null,
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "native",
+      "threading": "multi",
+      "profile": "presented",
+      "camera": "offscreen",
+      "culling": "no-cpu-culling",
+      "trial_ids": [
+        "native-r1-multi-nocpu-offscreen",
+        "native-r2-multi-nocpu-offscreen"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.8237500000000004,
+            2.838958
+          ],
+          "p95_ms": [
+            3.369416,
+            3.437375
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0.024500500000000258,
+            0.0247084999999998
+          ],
+          "p95_ms": [
+            0.04791599999999985,
+            0.050250999999999824
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.7667285,
+            0.7668955000000001
+          ],
+          "p95_ms": [
+            1.335167,
+            1.363209
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.6322915,
+            16.715187
+          ],
+          "p95_ms": [
+            24.550042,
+            25.407791999999997
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.276937,
+            16.383875500000002
+          ],
+          "p95_ms": [
+            24.330333,
+            25.05
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.0035205,
+            0.003521
+          ],
+          "p95_ms": [
+            0.007375,
+            0.0095
+          ]
+        },
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "native",
+      "threading": "multi",
+      "profile": "presented",
+      "camera": "offscreen",
+      "culling": "no-frustum-culling",
+      "trial_ids": [
+        "native-r1-multi-nofrustum-offscreen",
+        "native-r2-multi-nofrustum-offscreen"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.809521,
+            2.8255205
+          ],
+          "p95_ms": [
+            3.351791,
+            3.491708
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0.024146500000000293,
+            0.025416500000000175
+          ],
+          "p95_ms": [
+            0.04745800000000022,
+            0.0532490000000001
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.759083,
+            0.7953335
+          ],
+          "p95_ms": [
+            1.352917,
+            1.63025
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.5518335,
+            16.764021
+          ],
+          "p95_ms": [
+            24.212958999999998,
+            24.753708
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.303646,
+            16.450583
+          ],
+          "p95_ms": [
+            23.791125,
+            24.37525
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.0032500000000000003,
+            0.003354
+          ],
+          "p95_ms": [
+            0.007583,
+            0.00825
+          ]
+        },
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "native",
+      "threading": "multi",
+      "profile": "presented",
+      "camera": "onscreen",
+      "culling": "no-cpu-culling",
+      "trial_ids": [
+        "native-r1-multi-nocpu-onscreen",
+        "native-r2-multi-nocpu-onscreen"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.774021,
+            2.864375
+          ],
+          "p95_ms": [
+            3.330417,
+            3.458834
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0.024395500000000236,
+            0.026291500000000134
+          ],
+          "p95_ms": [
+            0.04562600000000039,
+            0.051582999999999934
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.676542,
+            0.7764165000000001
+          ],
+          "p95_ms": [
+            1.2732080000000001,
+            1.702833
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.766979,
+            16.8114585
+          ],
+          "p95_ms": [
+            24.672667,
+            25.298583999999998
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            118,
+            120
+          ],
+          "median_ms": [
+            16.4813755,
+            16.5
+          ],
+          "p95_ms": [
+            24.327,
+            24.995459
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": [
+            118,
+            120
+          ],
+          "median_ms": [
+            0.003,
+            0.0035205
+          ],
+          "p95_ms": [
+            0.006458,
+            0.007500000000000001
+          ]
+        },
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "native",
+      "threading": "multi",
+      "profile": "presented",
+      "camera": "onscreen",
+      "culling": "no-frustum-culling",
+      "trial_ids": [
+        "native-r1-multi-presented",
+        "native-r2-multi-presented"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.8119164999999997,
+            2.8214375
+          ],
+          "p95_ms": [
+            3.3170830000000002,
+            3.346333
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0.023791499999999965,
+            0.024229499999999682
+          ],
+          "p95_ms": [
+            0.04483400000000026,
+            0.04791699999999999
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.7773125000000001,
+            0.8068540000000001
+          ],
+          "p95_ms": [
+            1.19975,
+            1.5175
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.8136455,
+            16.849854
+          ],
+          "p95_ms": [
+            24.785791000000003,
+            25.160625
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.459166500000002,
+            16.4900415
+          ],
+          "p95_ms": [
+            24.482083000000003,
+            24.865000000000002
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.003167,
+            0.003458
+          ],
+          "p95_ms": [
+            0.007542,
+            0.008
+          ]
+        },
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "native",
+      "threading": "single",
+      "profile": "full",
+      "camera": "onscreen",
+      "culling": "no-frustum-culling",
+      "trial_ids": [
+        "native-r1-single-full",
+        "native-r2-single-full"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.6008955,
+            2.6196875000000004
+          ],
+          "p95_ms": [
+            2.949125,
+            2.9785
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0.02029100000000028,
+            0.020792000000000144
+          ],
+          "p95_ms": [
+            0.0337919999999996,
+            0.03608400000000023
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.31420800000000004,
+            0.31737499999999996
+          ],
+          "p95_ms": [
+            0.391,
+            0.402709
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.6748545,
+            16.677187500000002
+          ],
+          "p95_ms": [
+            18.765458,
+            19.532791
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.078229,
+            16.112728999999998
+          ],
+          "p95_ms": [
+            18.421583,
+            18.956958
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.002209,
+            0.002229
+          ],
+          "p95_ms": [
+            0.002792,
+            0.002959
+          ]
+        },
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "native",
+      "threading": "single",
+      "profile": "physics-only",
+      "camera": "onscreen",
+      "culling": "no-frustum-culling",
+      "trial_ids": [
+        "native-r1-single-physics-only",
+        "native-r2-single-physics-only"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.563521,
+            2.6470005
+          ],
+          "p95_ms": [
+            2.918459,
+            2.9819999999999998
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0.02070850000000024,
+            0.021270999999999818
+          ],
+          "p95_ms": [
+            0.034667000000000225,
+            0.03575000000000017
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.208875,
+            0.2088755
+          ],
+          "p95_ms": [
+            0.23762499999999998,
+            0.244667
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.6082915,
+            16.6765835
+          ],
+          "p95_ms": [
+            21.202583,
+            22.774583
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.1839375,
+            16.254938000000003
+          ],
+          "p95_ms": [
+            20.754459,
+            22.391833
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": null,
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "native",
+      "threading": "single",
+      "profile": "presented",
+      "camera": "offscreen",
+      "culling": "no-cpu-culling",
+      "trial_ids": [
+        "native-r1-single-nocpu-offscreen",
+        "native-r2-single-nocpu-offscreen"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.63025,
+            2.6592295
+          ],
+          "p95_ms": [
+            2.9693330000000002,
+            2.986208
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0.020771000000000095,
+            0.021311999999999998
+          ],
+          "p95_ms": [
+            0.038374999999999826,
+            0.03925000000000001
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.235229,
+            0.23781249999999998
+          ],
+          "p95_ms": [
+            0.26475,
+            0.276375
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.604895999999997,
+            16.639042
+          ],
+          "p95_ms": [
+            19.470375,
+            21.520042
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.141417,
+            16.142416500000003
+          ],
+          "p95_ms": [
+            19.002667000000002,
+            21.079708
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.002166,
+            0.002208
+          ],
+          "p95_ms": [
+            0.00275,
+            0.002875
+          ]
+        },
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "native",
+      "threading": "single",
+      "profile": "presented",
+      "camera": "offscreen",
+      "culling": "no-frustum-culling",
+      "trial_ids": [
+        "native-r1-single-nofrustum-offscreen",
+        "native-r2-single-nofrustum-offscreen"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.4593749999999996,
+            2.6387085
+          ],
+          "p95_ms": [
+            2.8101670000000003,
+            2.981417
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0.020750000000000046,
+            0.02210449999999997
+          ],
+          "p95_ms": [
+            0.033333999999999975,
+            0.037291000000000185
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.2761045,
+            0.278208
+          ],
+          "p95_ms": [
+            0.312375,
+            0.313875
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.659042,
+            16.670249499999997
+          ],
+          "p95_ms": [
+            18.381791,
+            18.440792000000002
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.1213335,
+            16.1425215
+          ],
+          "p95_ms": [
+            17.873667,
+            17.941
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.002209,
+            0.002333
+          ],
+          "p95_ms": [
+            0.00275,
+            0.002875
+          ]
+        },
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "native",
+      "threading": "single",
+      "profile": "presented",
+      "camera": "onscreen",
+      "culling": "no-cpu-culling",
+      "trial_ids": [
+        "native-r1-single-nocpu-onscreen",
+        "native-r2-single-nocpu-onscreen"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.5702290000000003,
+            2.6180835
+          ],
+          "p95_ms": [
+            2.944083,
+            2.968375
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0.020791000000000004,
+            0.02231350000000032
+          ],
+          "p95_ms": [
+            0.03554200000000041,
+            0.036292000000000435
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.233625,
+            0.2338545
+          ],
+          "p95_ms": [
+            0.272792,
+            0.274625
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.6409795,
+            16.700041499999998
+          ],
+          "p95_ms": [
+            20.954541,
+            23.570667
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.1499375,
+            16.1916455
+          ],
+          "p95_ms": [
+            20.450458,
+            23.004167
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.002209,
+            0.0022500000000000003
+          ],
+          "p95_ms": [
+            0.002833,
+            0.004208
+          ]
+        },
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    },
+    {
+      "platform": "native",
+      "threading": "single",
+      "profile": "presented",
+      "camera": "onscreen",
+      "culling": "no-frustum-culling",
+      "trial_ids": [
+        "native-r1-single-presented",
+        "native-r2-single-presented"
+      ],
+      "quantile_ranges": {
+        "solver_step_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            2.606771,
+            2.624104
+          ],
+          "p95_ms": [
+            2.971708,
+            2.9788750000000004
+          ]
+        },
+        "apply_minus_solver_per_tick": {
+          "samples": [
+            480,
+            480
+          ],
+          "median_ms": [
+            0.020770500000000025,
+            0.020792000000000144
+          ],
+          "p95_ms": [
+            0.037000000000000366,
+            0.03870800000000019
+          ]
+        },
+        "main_frame_schedule": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.279854,
+            0.29164599999999996
+          ],
+          "p95_ms": [
+            0.321833,
+            0.332083
+          ]
+        },
+        "main_frame_start_interval": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.610875,
+            16.6936875
+          ],
+          "p95_ms": [
+            19.044041,
+            24.610959
+          ]
+        },
+        "render_extract_commands_to_post_cleanup": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            16.0916455,
+            16.1611665
+          ],
+          "p95_ms": [
+            17.951083,
+            23.988708000000003
+          ]
+        },
+        "mesh_pose_preparation_and_encoding": {
+          "samples": [
+            120,
+            120
+          ],
+          "median_ms": [
+            0.002167,
+            0.002291
+          ],
+          "p95_ms": [
+            0.002833,
+            0.002875
+          ]
+        },
+        "group_encode_submit": null,
+        "group_post_submit_completion_wait": null
+      }
+    }
+  ]
+}
