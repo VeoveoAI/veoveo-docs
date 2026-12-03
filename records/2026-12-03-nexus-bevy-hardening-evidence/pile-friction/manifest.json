@@ -1,0 +1,56 @@
+{
+  "upstream_base": "c94e14bd1a8a20408a1fb159364b57a5347c0198",
+  "browser_portability_patch_sha256": "75f91e1604924117454321e6ce2bb411333fe18ef50fe1dd9cdabb45ce32f360",
+  "reference_source_sha256": "6e9a60485f004338ced9a495a792d287a77bc029e4a118371461ab2931dfc001",
+  "controls": "deterministic=true, same authored box_pile_4k scene, capacity4001, pair130000, 63 colors, gravity -10Z, four solver substeps; Simplified friction set before tick 1; WebGPU direct Nexus pipeline",
+  "build_command": [
+    "cargo",
+    "build",
+    "--locked",
+    "--release",
+    "--target",
+    "wasm32-unknown-unknown",
+    "-p",
+    "nexus_examples_3d",
+    "--features",
+    "box-browser-reference",
+    "--bin",
+    "box_browser_reference"
+  ],
+  "build_exit_code": 0,
+  "build_elapsed_seconds": 2.997,
+  "build_log": "/tmp/nexus-bevy-integration-audit-2026-12-03/direct-friction-simplified-first/wasm-build.log",
+  "wasm_bytes": 16252492,
+  "wasm_sha256": "3db393b8efe8de6494e38b2d3a4053b45f75c2e15339a167204fbf036c4da3a0",
+  "wasm_bindgen_command": [
+    "/tmp/nexus-bevy-baselines-2026-12-02/tools/wasm-bindgen-cli-0.2.130/bin/wasm-bindgen",
+    "--target",
+    "web",
+    "--no-typescript",
+    "--out-name",
+    "box_browser_reference",
+    "--out-dir",
+    "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/box-browser-reference-simplified-first",
+    "/tmp/nexus-bevy-baselines-2026-12-02/upstream-box-browser-target/wasm32-unknown-unknown/release/box_browser_reference.wasm"
+  ],
+  "wasm_bindgen_version": "0.2.130",
+  "wasm_bindgen_exit_code": 0,
+  "site_root": "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/box-browser-reference-simplified-first",
+  "site_files": [
+    {
+      "path": "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/box-browser-reference-simplified-first/box_browser_reference.js",
+      "bytes": 103445,
+      "sha256": "02152d323a0e0470305b599904a9246bca4cb0eef2c6f237b8309c2b1be32331"
+    },
+    {
+      "path": "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/box-browser-reference-simplified-first/box_browser_reference_bg.wasm",
+      "bytes": 14467497,
+      "sha256": "383c8eec3a459c4b0860115899f8215cfaf9d327aa0c4a34350e3056e1eefc06"
+    },
+    {
+      "path": "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/box-browser-reference-simplified-first/index.html",
+      "bytes": 1669,
+      "sha256": "7e40d6faa58559b06b6802288912d2c06b774de8b9b4c97ed0a9c81168956862"
+    }
+  ]
+}

@@ -1,0 +1,1501 @@
+{
+  "artifacts": {
+    "bridge": {
+      "bytes": 77422979,
+      "filename": "nexus_gallery_bg.wasm",
+      "matches": 148,
+      "sha256": "52ecc3905b0064eed0dbc036ddf61d6417551eab8ca078d55871540f5a608e9e"
+    },
+    "direct": {
+      "bytes": 14467216,
+      "filename": "box_browser_reference_bg.wasm",
+      "matches": 148,
+      "sha256": "bd3356b85fe09093b45b08b331b0153cb10182b63c86564e10bdf25e8398d814"
+    }
+  },
+  "identical_entries_in_both": 148,
+  "scenario": "Historical deterministic 4000-box Chrome comparison. Locate each exact archived direct-build SPIR-V entry in both executed WASM modules; offsets are file bytes. This does not compare the browser-translated WGSL or backend machine code.",
+  "shaders": {
+    "broad_phase-brute_force-gpu_bf_compute_aabbs.spv": {
+      "bridge_offsets": [
+        32414916
+      ],
+      "bytes": 27752,
+      "direct_offsets": [
+        7188195
+      ],
+      "sha256": "7a6d0265d669352da6a9a2fcad91c2c450789e2067d185eca944a0c14542fffc"
+    },
+    "broad_phase-brute_force-gpu_bf_find_pairs.spv": {
+      "bridge_offsets": [
+        32442713
+      ],
+      "bytes": 6568,
+      "direct_offsets": [
+        7215992
+      ],
+      "sha256": "2c23e013e5014e28bf2134a1e509920852f4aca46915017a6d88445f2a1af426"
+    },
+    "broad_phase-brute_force-gpu_bf_find_pairs_serial.spv": {
+      "bridge_offsets": [
+        32449333
+      ],
+      "bytes": 6932,
+      "direct_offsets": [
+        7222612
+      ],
+      "sha256": "a8d822a96e3e1885cc690fad3151d8d98b39d0b35c050ecd9d21881c0bfe4ffc"
+    },
+    "broad_phase-lbvh-gpu_flat_list_dispatch.spv": {
+      "bridge_offsets": [
+        32456308
+      ],
+      "bytes": 2988,
+      "direct_offsets": [
+        7229587
+      ],
+      "sha256": "9f9196f261f82930edf86db2519dda6606eecfd8811598dec7b1d0db14e3cdfb"
+    },
+    "broad_phase-lbvh-gpu_lbvh_build.spv": {
+      "bridge_offsets": [
+        32459331
+      ],
+      "bytes": 12472,
+      "direct_offsets": [
+        7232610
+      ],
+      "sha256": "19395fc406af7a97a82410ee92f5f77b5a819f46d82bf1d5f38ce7d6ba8902e5"
+    },
+    "broad_phase-lbvh-gpu_lbvh_compute_domain.spv": {
+      "bridge_offsets": [
+        32471847
+      ],
+      "bytes": 10092,
+      "direct_offsets": [
+        7245126
+      ],
+      "sha256": "5a1559807f7d830d6071bfda4394b354da794bc7b5c6264b33d01644d4296a0a"
+    },
+    "broad_phase-lbvh-gpu_lbvh_compute_morton.spv": {
+      "bridge_offsets": [
+        32481983
+      ],
+      "bytes": 4864,
+      "direct_offsets": [
+        7255262
+      ],
+      "sha256": "14725c8d9a5f61591da49094826ac33146fe08bbd70405ca24a9f50d3100b871"
+    },
+    "broad_phase-lbvh-gpu_lbvh_domain_merge.spv": {
+      "bridge_offsets": [
+        32486889
+      ],
+      "bytes": 6264,
+      "direct_offsets": [
+        7260168
+      ],
+      "sha256": "cd1aa6435dde1b4687d3d7c774e91fbe138104ca4d428c934bd6ef4d3992c851"
+    },
+    "broad_phase-lbvh-gpu_lbvh_escapes.spv": {
+      "bridge_offsets": [
+        32493190
+      ],
+      "bytes": 4076,
+      "direct_offsets": [
+        7266469
+      ],
+      "sha256": "61359d6283b48e10941a3d22445b51cf5f535fa3f8d58c37e7e1d823fc23c474"
+    },
+    "broad_phase-lbvh-gpu_lbvh_find_collision_pairs.spv": {
+      "bridge_offsets": [
+        32497316
+      ],
+      "bytes": 11868,
+      "direct_offsets": [
+        7270595
+      ],
+      "sha256": "883c939ef819a1b298a1bce35aad047c5e87d0e9ea0eb5d2234dbd4101cef37b"
+    },
+    "broad_phase-lbvh-gpu_lbvh_refit_chunks.spv": {
+      "bridge_offsets": [
+        32509226
+      ],
+      "bytes": 5984,
+      "direct_offsets": [
+        7282505
+      ],
+      "sha256": "97eba4520d40ac879eed2bda0a1f7032c12670189aa7a300f46d069b8c777ebc"
+    },
+    "broad_phase-lbvh-gpu_lbvh_refit_frontier.spv": {
+      "bridge_offsets": [
+        32515254
+      ],
+      "bytes": 5812,
+      "direct_offsets": [
+        7288533
+      ],
+      "sha256": "b75b014e64b08134ff5ff7c7e288153f2be8563e85028e296ff3231f838f59e8"
+    },
+    "broad_phase-lbvh-gpu_lbvh_refit_leaves.spv": {
+      "bridge_offsets": [
+        32521108
+      ],
+      "bytes": 29652,
+      "direct_offsets": [
+        7294387
+      ],
+      "sha256": "0d7bf41f0791a7ec2583e7967f5549afea69f827f46c7b1de59742c63609b36b"
+    },
+    "broad_phase-lbvh-gpu_lbvh_refit_plan.spv": {
+      "bridge_offsets": [
+        32550800
+      ],
+      "bytes": 2444,
+      "direct_offsets": [
+        7324079
+      ],
+      "sha256": "a5bbb65781e1eb91ea6d96a80f477a59bbb9b139ff434cdb19bc8d39198d9c92"
+    },
+    "broad_phase-lbvh-gpu_lbvh_reset_collision_pairs.spv": {
+      "bridge_offsets": [
+        32553295
+      ],
+      "bytes": 660,
+      "direct_offsets": [
+        7326574
+      ],
+      "sha256": "19a0435dce31ab40ea37246084bd1af2f5738b28f55057c172d90118fb68c087"
+    },
+    "broad_phase-narrow_phase-gpu_contact_plan.spv": {
+      "bridge_offsets": [
+        32554000
+      ],
+      "bytes": 3056,
+      "direct_offsets": [
+        7327279
+      ],
+      "sha256": "bba58ee1cce29f6bd6b0a485f3c5ae65e7d788f34e8d142d32b461e6c629a140"
+    },
+    "broad_phase-narrow_phase-gpu_narrow_phase_pfm_pfm.spv": {
+      "bridge_offsets": [
+        32557109
+      ],
+      "bytes": 612440,
+      "direct_offsets": [
+        7330388
+      ],
+      "sha256": "c9b334f6fd4ba08f2aff76f8b9a7315503288b8c02b45ca0093b87a52d30ff4a"
+    },
+    "broad_phase-narrow_phase-gpu_narrow_phase_shape_shape.spv": {
+      "bridge_offsets": [
+        33169606
+      ],
+      "bytes": 203528,
+      "direct_offsets": [
+        7942885
+      ],
+      "sha256": "34f300fa08b8170430f8509c2b2e1e6c35717b5637186f297733a2ce2080c2a0"
+    },
+    "broad_phase-narrow_phase-gpu_narrow_phase_shape_shape_deferred.spv": {
+      "bridge_offsets": [
+        33373200
+      ],
+      "bytes": 154404,
+      "direct_offsets": [
+        8146479
+      ],
+      "sha256": "2396caca6250a4511a677c5cb2856fca39946f8edaa9ae914996677053b48d7a"
+    },
+    "broad_phase-narrow_phase-gpu_pfm_pair_sort_keys_permuted.spv": {
+      "bridge_offsets": [
+        33527664
+      ],
+      "bytes": 2456,
+      "direct_offsets": [
+        8300943
+      ],
+      "sha256": "7d8cef537c573c2b4315810f50cf16df5e54fb5bdae61a902a8c7c258b1f3985"
+    },
+    "broad_phase-narrow_phase-gpu_pfm_sort_keys.spv": {
+      "bridge_offsets": [
+        33530166
+      ],
+      "bytes": 2340,
+      "direct_offsets": [
+        8303445
+      ],
+      "sha256": "10c191c13acba0daf6c376eaae646e104e4971590d02902634524cf29b629b74"
+    },
+    "broad_phase-narrow_phase-gpu_pfm_sub_shape_sort_keys.spv": {
+      "bridge_offsets": [
+        33532562
+      ],
+      "bytes": 2348,
+      "direct_offsets": [
+        8305841
+      ],
+      "sha256": "5f9f148f7f0d00260c6b5cedf9389ddf95fe561a607e873ff0f06f731a0bf7fc"
+    },
+    "broad_phase-narrow_phase-gpu_reduce_contacts.spv": {
+      "bridge_offsets": [
+        33534958
+      ],
+      "bytes": 46000,
+      "direct_offsets": [
+        8308237
+      ],
+      "sha256": "2a448d7783407873c17e99b30cc8b3400385072bd4361b5640f0bf72693dd990"
+    },
+    "broad_phase-narrow_phase-gpu_reset_narrow_phase.spv": {
+      "bridge_offsets": [
+        33581009
+      ],
+      "bytes": 660,
+      "direct_offsets": [
+        8354288
+      ],
+      "sha256": "8a954a21bf3ce5c898bb4e0208510d168b73a73f3a77595aa83dc569c77c3f05"
+    },
+    "dynamics-canonical_order-gpu_contact_sort_keys.spv": {
+      "bridge_offsets": [
+        33581719
+      ],
+      "bytes": 4472,
+      "direct_offsets": [
+        8354998
+      ],
+      "sha256": "0d4d32a570232356bccc5aa7d75936b8f36d4b68b78f4166d5c0d586e49a8d4e"
+    },
+    "dynamics-canonical_order-gpu_permute_contacts.spv": {
+      "bridge_offsets": [
+        33586240
+      ],
+      "bytes": 2632,
+      "direct_offsets": [
+        8359519
+      ],
+      "sha256": "539b1336e21f626a8f9bf681ec0fd458ac47a5d4a6742262bd06dfa4f9273f71"
+    },
+    "dynamics-canonical_order-gpu_stabilize_body_constraint_ids.spv": {
+      "bridge_offsets": [
+        33588934
+      ],
+      "bytes": 4452,
+      "direct_offsets": [
+        8362213
+      ],
+      "sha256": "db57f7513231883419dd99535a8d3b9a699c4ef151b1b7e39b1249ebafe466d0"
+    },
+    "dynamics-canonical_order-gpu_stabilize_mb_contact_index.spv": {
+      "bridge_offsets": [
+        33593445
+      ],
+      "bytes": 4756,
+      "direct_offsets": [
+        8366724
+      ],
+      "sha256": "2e9d35e7a993476fb12742af4bc6da108c17b8ca61d34b6978b350848260b484"
+    },
+    "dynamics-color_buckets-gpu_color_buckets_count.spv": {
+      "bridge_offsets": [
+        33598251
+      ],
+      "bytes": 6508,
+      "direct_offsets": [
+        8371530
+      ],
+      "sha256": "9b86b89e17bf6ff4e8dacc215cc73bf2ad650e6784b87d084139ae49c72fc143"
+    },
+    "dynamics-color_buckets-gpu_color_buckets_reset.spv": {
+      "bridge_offsets": [
+        33604809
+      ],
+      "bytes": 660,
+      "direct_offsets": [
+        8378088
+      ],
+      "sha256": "c030e61fbce3ec1bca5addbb6e65ea36fada3c6d3f06ff9a990c3cf37e7f8006"
+    },
+    "dynamics-color_buckets-gpu_color_buckets_scatter.spv": {
+      "bridge_offsets": [
+        33605521
+      ],
+      "bytes": 6556,
+      "direct_offsets": [
+        8378800
+      ],
+      "sha256": "c39d5bcf73202b79adcbfa7f186038f4081ddd152a0265b277990633ed31e858"
+    },
+    "dynamics-color_buckets-gpu_color_dispatch_grid.spv": {
+      "bridge_offsets": [
+        33612127
+      ],
+      "bytes": 5460,
+      "direct_offsets": [
+        8385406
+      ],
+      "sha256": "d7c54c5f1b45c03db3c6acacacaa3fe111f42bd5c84dd6d3974ce916de02a94c"
+    },
+    "dynamics-coloring-gpu_clear_completion_flag_topo_gc.spv": {
+      "bridge_offsets": [
+        33617642
+      ],
+      "bytes": 956,
+      "direct_offsets": [
+        8390921
+      ],
+      "sha256": "c056d7ed10af04fdc5805ffb6a9d3e0a680bd092b0db037731fd320b8d205ccd"
+    },
+    "dynamics-coloring-gpu_fix_conflicts_topo_gc.spv": {
+      "bridge_offsets": [
+        33618645
+      ],
+      "bytes": 7824,
+      "direct_offsets": [
+        8391924
+      ],
+      "sha256": "5ceca917c6259a7624e90b21970c05a230f4352fd6c325feec65a5766bef6972"
+    },
+    "dynamics-coloring-gpu_reset_completion_flag_topo_gc.spv": {
+      "bridge_offsets": [
+        33626524
+      ],
+      "bytes": 1128,
+      "direct_offsets": [
+        8399803
+      ],
+      "sha256": "c1060e701cc1f5478a61037c806ef40a8abc1a30d03ce70382a77c2bbf5a7c87"
+    },
+    "dynamics-coloring-gpu_reset_luby.spv": {
+      "bridge_offsets": [
+        33627688
+      ],
+      "bytes": 1864,
+      "direct_offsets": [
+        8400967
+      ],
+      "sha256": "d75c49d41c2a49c42faa2c451fa184e559c883b05fbcff58f87a367030c44302"
+    },
+    "dynamics-coloring-gpu_reset_topo_gc.spv": {
+      "bridge_offsets": [
+        33629591
+      ],
+      "bytes": 1960,
+      "direct_offsets": [
+        8402870
+      ],
+      "sha256": "013e5d41571d03be1bf0909a543b08003172b3b31f7610eec6c1e20ec3ca121c"
+    },
+    "dynamics-coloring-gpu_step_graph_coloring_luby.spv": {
+      "bridge_offsets": [
+        33631601
+      ],
+      "bytes": 6388,
+      "direct_offsets": [
+        8404880
+      ],
+      "sha256": "9ea773898c35e0d31b9fac00b3b5cc4349fe25374dcf2e8d118f0548cf0b6966"
+    },
+    "dynamics-coloring-gpu_step_graph_coloring_topo_gc.spv": {
+      "bridge_offsets": [
+        33638042
+      ],
+      "bytes": 10652,
+      "direct_offsets": [
+        8411321
+      ],
+      "sha256": "a249e1135d596351bc3bf344db9787feea0ced7f24e00af7c3b776b4e8f0cb90"
+    },
+    "dynamics-contact_links-gpu_init_contact_links.spv": {
+      "bridge_offsets": [
+        33648743
+      ],
+      "bytes": 2716,
+      "direct_offsets": [
+        8422022
+      ],
+      "sha256": "a955f58caaf4cab0955b20b08aea5664d1abdeae90026d662dd7eab3d00b0638"
+    },
+    "dynamics-contact_links-gpu_match_contact_links.spv": {
+      "bridge_offsets": [
+        33651509
+      ],
+      "bytes": 14172,
+      "direct_offsets": [
+        8424788
+      ],
+      "sha256": "636e581cc9616d0027e503b4b1f13cd5c6a1c531be57b4d5d3d40b1d7c1e7faf"
+    },
+    "dynamics-contact_links-gpu_seed_colors_from_warmstart.spv": {
+      "bridge_offsets": [
+        33665738
+      ],
+      "bytes": 2144,
+      "direct_offsets": [
+        8439017
+      ],
+      "sha256": "2e781121f9e8b0863624872fc54325b690155918532539b634af0cacc69b5503"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_gather_warmstart_velocities.spv": {
+      "bridge_offsets": [
+        33667948
+      ],
+      "bytes": 5112,
+      "direct_offsets": [
+        8441227
+      ],
+      "sha256": "8f3d638786ea21cde7569bb4cede552db93245795e43c057c1fb9f5becfa4c41"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_hub_warmstart_constraints.spv": {
+      "bridge_offsets": [
+        33673124
+      ],
+      "bytes": 12072,
+      "direct_offsets": [
+        8446403
+      ],
+      "sha256": "d67b2ffee65b56f7514c3e913c1d75ae7113178b7667f14ead3c8676d9283c20"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_prepare_constraints.spv": {
+      "bridge_offsets": [
+        33685254
+      ],
+      "bytes": 50932,
+      "direct_offsets": [
+        8458533
+      ],
+      "sha256": "b833916d2a66bcb185bba3f98707f2006da898f91d297c501ba8d4ad08d79eac"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_scale_constraint_impulses.spv": {
+      "bridge_offsets": [
+        33736250
+      ],
+      "bytes": 24512,
+      "direct_offsets": [
+        8509529
+      ],
+      "sha256": "0fa80858b677107f7f88a4176890ba6b8e025ae04faabdc556b414e302775294"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_solve_constraints.spv": {
+      "bridge_offsets": [
+        33760818
+      ],
+      "bytes": 63732,
+      "direct_offsets": [
+        8534097
+      ],
+      "sha256": "229663a8bb55fd2f79173658bfef35bd7ecbab52486c07c45033015f45f1bce3"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_solve_constraints_biased.spv": {
+      "bridge_offsets": [
+        33824613
+      ],
+      "bytes": 38440,
+      "direct_offsets": [
+        8597892
+      ],
+      "sha256": "0a5a1ca0a206cd19f9d2c427157148c3dab8b205500fa35becb2b8e1c9a523bb"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_solve_constraints_fused.spv": {
+      "bridge_offsets": [
+        33863115
+      ],
+      "bytes": 63660,
+      "direct_offsets": [
+        8636394
+      ],
+      "sha256": "9cc7c2f16b9bdaba6fbffe9d93cce8de7af9c637e38fc5572abbbd0f4e69fc60"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_solve_constraints_fused_cached.spv": {
+      "bridge_offsets": [
+        33926844
+      ],
+      "bytes": 71856,
+      "direct_offsets": [
+        8700123
+      ],
+      "sha256": "7c1a10cc458e9050c039afc318df0438ac5c7615570618539e2520e66a3a762e"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_solve_constraints_tail.spv": {
+      "bridge_offsets": [
+        33998761
+      ],
+      "bytes": 63788,
+      "direct_offsets": [
+        8772040
+      ],
+      "sha256": "7f516c4acb09143cc032030c8e1cfdcb6626521fe9da556c1af414e53da8da3d"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_solve_constraints_tail_biased.spv": {
+      "bridge_offsets": [
+        34062617
+      ],
+      "bytes": 38492,
+      "direct_offsets": [
+        8835896
+      ],
+      "sha256": "1c665c6f7ee47be53e8ebd37d173fe7d7d1ea457fecacb8dfb9d7a01bb6050e7"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_solve_constraints_tail_unbiased.spv": {
+      "bridge_offsets": [
+        34101179
+      ],
+      "bytes": 58604,
+      "direct_offsets": [
+        8874458
+      ],
+      "sha256": "f001b4c7789c3fe8af22d62c56d043fdc5aaf93e000f7acaca24bada0c5dc099"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_solve_constraints_tail_unbiased_cached.spv": {
+      "bridge_offsets": [
+        34159860
+      ],
+      "bytes": 66544,
+      "direct_offsets": [
+        8933139
+      ],
+      "sha256": "e786f65b81d057edaa7d5e9ebd61bf448b8e19d1f2992e6168184ce80af93cd0"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_solve_constraints_unbiased.spv": {
+      "bridge_offsets": [
+        34226469
+      ],
+      "bytes": 58552,
+      "direct_offsets": [
+        8999748
+      ],
+      "sha256": "7f9eeb84670fe542d7c45972b433b02d62660563a2afe4f50376ec30acb6a8f7"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_solve_constraints_unbiased_cached.spv": {
+      "bridge_offsets": [
+        34285093
+      ],
+      "bytes": 66488,
+      "direct_offsets": [
+        9058372
+      ],
+      "sha256": "91cdafe54078bbac760cb32117a0c93a82bee6049543e460ffd84e89538656f6"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_warmstart_constraints.spv": {
+      "bridge_offsets": [
+        34351641
+      ],
+      "bytes": 13520,
+      "direct_offsets": [
+        9124920
+      ],
+      "sha256": "00282b261fb0822638120c127aa98d2e711a559b4d11651e106b9892e1012f8c"
+    },
+    "dynamics-coulomb_tiles-kernels-gpu_warmstart_constraints_fused.spv": {
+      "bridge_offsets": [
+        34365227
+      ],
+      "bytes": 14420,
+      "direct_offsets": [
+        9138506
+      ],
+      "sha256": "e56c8d5bfa09acfcac4467bd82da3df0fbdb818648cc3fb2d3534eafe71e6ab5"
+    },
+    "dynamics-joint_constraint-gpu_init_joint_constraints.spv": {
+      "bridge_offsets": [
+        34379703
+      ],
+      "bytes": 5992,
+      "direct_offsets": [
+        9152982
+      ],
+      "sha256": "345329d63746c6d41de14c7dbbb7c79d2cb013d07b66aa1513491b1904f3b7b6"
+    },
+    "dynamics-joint_constraint-gpu_solve_joint_constraints.spv": {
+      "bridge_offsets": [
+        34385752
+      ],
+      "bytes": 8588,
+      "direct_offsets": [
+        9159031
+      ],
+      "sha256": "74dcf5233d0c73b7301fdc93a29bef1fc26854a13fd7b8cdb4648decfff24ccc"
+    },
+    "dynamics-joint_constraint-gpu_update_joint_constraints.spv": {
+      "bridge_offsets": [
+        34394398
+      ],
+      "bytes": 67260,
+      "direct_offsets": [
+        9167677
+      ],
+      "sha256": "27f2eeb95d13d10d84f23ad917c76bb1b452a906a1f5b4ef6a6f8e8be4b37248"
+    },
+    "dynamics-mass_splitting-gpu_hub_assign.spv": {
+      "bridge_offsets": [
+        34461700
+      ],
+      "bytes": 4872,
+      "direct_offsets": [
+        9234979
+      ],
+      "sha256": "e177754fa93a8a2e118f0fc22e901ad0f436a094b560678b5e8054c9dddfcc8c"
+    },
+    "dynamics-mass_splitting-gpu_hub_average.spv": {
+      "bridge_offsets": [
+        34466615
+      ],
+      "bytes": 5764,
+      "direct_offsets": [
+        9239894
+      ],
+      "sha256": "813ea3497d7e8af96606f8e394a94c2d2324ae217e00f25f6314249c5298ed4e"
+    },
+    "dynamics-mass_splitting-gpu_hub_dispatch.spv": {
+      "bridge_offsets": [
+        34472423
+      ],
+      "bytes": 1400,
+      "direct_offsets": [
+        9245702
+      ],
+      "sha256": "60cc8af0e38b85ca5a931892d71d758623cda4b92cfc7aa0dd9bc14d6955c8c7"
+    },
+    "dynamics-mass_splitting-gpu_hub_scatter.spv": {
+      "bridge_offsets": [
+        34473866
+      ],
+      "bytes": 1472,
+      "direct_offsets": [
+        9247145
+      ],
+      "sha256": "8ec16763990139504cfb21656f67a13ace8bd4f62967363928e273420387d413"
+    },
+    "dynamics-mass_splitting-gpu_hub_split_constraints.spv": {
+      "bridge_offsets": [
+        34475391
+      ],
+      "bytes": 4284,
+      "direct_offsets": [
+        9248670
+      ],
+      "sha256": "eeb0f96fe56b20e5fd72ac42a1945131136576c82540e19edae661b425acde23"
+    },
+    "dynamics-mprops_update-gpu_sync_collider_poses.spv": {
+      "bridge_offsets": [
+        34479725
+      ],
+      "bytes": 4556,
+      "direct_offsets": [
+        9253004
+      ],
+      "sha256": "945813ee2f06daada3e20dd3af6d5d9d5344d7d5e0b5172256e351a5ef00d2ea"
+    },
+    "dynamics-mprops_update-gpu_update_mprops.spv": {
+      "bridge_offsets": [
+        34484325
+      ],
+      "bytes": 6920,
+      "direct_offsets": [
+        9257604
+      ],
+      "sha256": "551899d953fa3da94a0424f2184ca90fad2e48926716c1f9675898e8a70152fd"
+    },
+    "dynamics-multibody-compute_dynamics_pre-gpu_mb_compute_dynamics_parallel.spv": {
+      "bridge_offsets": [
+        34491321
+      ],
+      "bytes": 85540,
+      "direct_offsets": [
+        9264600
+      ],
+      "sha256": "d4810a09a7699d48f44146bb2d315df0808e82a16181d6a727c195f86cb51104"
+    },
+    "dynamics-multibody-compute_dynamics_pre-gpu_mb_compute_dynamics_pre.spv": {
+      "bridge_offsets": [
+        34576932
+      ],
+      "bytes": 120964,
+      "direct_offsets": [
+        9350211
+      ],
+      "sha256": "71ea05896c54bef339f574e91ba4aac6803bee03c247e270a2f0c886adcef499"
+    },
+    "dynamics-multibody-compute_dynamics_pre-gpu_mb_kinematics_serial.spv": {
+      "bridge_offsets": [
+        34697964
+      ],
+      "bytes": 38504,
+      "direct_offsets": [
+        9471243
+      ],
+      "sha256": "8e50bc6319768735138eee304f7ac092c9f00682b670e715661ed78d82188ccf"
+    },
+    "dynamics-multibody-contact_constraints-gpu_mb_apply_contact_restitution.spv": {
+      "bridge_offsets": [
+        34736543
+      ],
+      "bytes": 10624,
+      "direct_offsets": [
+        9509822
+      ],
+      "sha256": "20f5e0b6fca6cb8e0a7e25ce76787d5d37190b4757ea638a57c226331dafde3b"
+    },
+    "dynamics-multibody-contact_constraints-gpu_mb_cons_offsets_scan.spv": {
+      "bridge_offsets": [
+        34747234
+      ],
+      "bytes": 6440,
+      "direct_offsets": [
+        9520513
+      ],
+      "sha256": "71f441b49e1028379ca608a4a88bd86012321aef0bf38f20a15ca3e1b13ef507"
+    },
+    "dynamics-multibody-contact_constraints-gpu_mb_count_contact_constraints.spv": {
+      "bridge_offsets": [
+        34753749
+      ],
+      "bytes": 7160,
+      "direct_offsets": [
+        9527028
+      ],
+      "sha256": "134c6b8c3073c12b3ef5fe894e35a728ca6b3929267408018e97ce576d2e1990"
+    },
+    "dynamics-multibody-contact_constraints-gpu_mb_finalize_contact_constraints.spv": {
+      "bridge_offsets": [
+        34760987
+      ],
+      "bytes": 17396,
+      "direct_offsets": [
+        9534266
+      ],
+      "sha256": "7594e69402e603f5150b361b63c190a088abea2fe073484a7d27667f8b023947"
+    },
+    "dynamics-multibody-contact_constraints-gpu_mb_init_contact_constraints.spv": {
+      "bridge_offsets": [
+        34778457
+      ],
+      "bytes": 25784,
+      "direct_offsets": [
+        9551736
+      ],
+      "sha256": "fdf87d4023a2bd6bd33f6096808b5ac873bad51f1212b62f7ec20caf79ff3757"
+    },
+    "dynamics-multibody-contact_constraints-gpu_mb_save_prev_cons_bounds.spv": {
+      "bridge_offsets": [
+        34804312
+      ],
+      "bytes": 2356,
+      "direct_offsets": [
+        9577591
+      ],
+      "sha256": "b1bf0553fd5651cd82ce06d36727284ef70d293ecd3cc9e4f8767061acfe67ab"
+    },
+    "dynamics-multibody-contact_constraints-gpu_mb_scatter_contact_index.spv": {
+      "bridge_offsets": [
+        34806739
+      ],
+      "bytes": 7500,
+      "direct_offsets": [
+        9580018
+      ],
+      "sha256": "3506fd8f5d78326619cbd4aa28043373e5ee5509e1beabbdfdf85ca78984692c"
+    },
+    "dynamics-multibody-contact_constraints-gpu_mb_seed_contact_restitution.spv": {
+      "bridge_offsets": [
+        34814313
+      ],
+      "bytes": 6864,
+      "direct_offsets": [
+        9587592
+      ],
+      "sha256": "0497ad28df3ed04a46f62200b4c8acc50d9ecdea095e9240f13e38d217b9a85e"
+    },
+    "dynamics-multibody-contact_constraints-gpu_mb_snapshot_contact_warmstart.spv": {
+      "bridge_offsets": [
+        34821253
+      ],
+      "bytes": 2568,
+      "direct_offsets": [
+        9594532
+      ],
+      "sha256": "7016dfc36fdac0bf3e84bedecd99a4c3851962692f81ecf2ed6ab56ac7c72863"
+    },
+    "dynamics-multibody-contact_constraints-gpu_mb_transfer_contact_warmstart.spv": {
+      "bridge_offsets": [
+        34823897
+      ],
+      "bytes": 9024,
+      "direct_offsets": [
+        9597176
+      ],
+      "sha256": "f7fe554a5d990118cd60e26f28230a9a2e387dacb999013abd61bae4e7cf3515"
+    },
+    "dynamics-multibody-contact_constraints-gpu_mb_warmstart_contact_constraints.spv": {
+      "bridge_offsets": [
+        34833000
+      ],
+      "bytes": 7636,
+      "direct_offsets": [
+        9606279
+      ],
+      "sha256": "ded22c774840579629e6723c2d46f3c56e4f1b52fe553a88367f8d02c3361cd9"
+    },
+    "dynamics-multibody-contact_sensor-gpu_mb_sense_contact_impulses.spv": {
+      "bridge_offsets": [
+        34840703
+      ],
+      "bytes": 5628,
+      "direct_offsets": [
+        9613982
+      ],
+      "sha256": "7c7a795da58a4bee2501e890439b3ff28da2ef9c27e7af5a561f70a7ef453f64"
+    },
+    "dynamics-multibody-env_reset-gpu_env_reset_bodies.spv": {
+      "bridge_offsets": [
+        34846384
+      ],
+      "bytes": 3136,
+      "direct_offsets": [
+        9619663
+      ],
+      "sha256": "6320894d50c4acfe782387e4884294004590afa285d7d02f4f37cdb0e8112f53"
+    },
+    "dynamics-multibody-env_reset-gpu_mb_env_reset.spv": {
+      "bridge_offsets": [
+        34849569
+      ],
+      "bytes": 2940,
+      "direct_offsets": [
+        9622848
+      ],
+      "sha256": "8ff0a626421ed1d96ea27a16b790443ec61dc6087683b32a2f0e1e071fb9fce5"
+    },
+    "dynamics-multibody-env_reset-gpu_mb_env_reset_batch.spv": {
+      "bridge_offsets": [
+        34852564
+      ],
+      "bytes": 3276,
+      "direct_offsets": [
+        9625843
+      ],
+      "sha256": "15c5bff8cd45906b830ef517dccc84a36d25369bf75bebc3450b86c160450e3e"
+    },
+    "dynamics-multibody-env_reset-gpu_mb_env_reset_batch_dofs.spv": {
+      "bridge_offsets": [
+        34855900
+      ],
+      "bytes": 2876,
+      "direct_offsets": [
+        9629179
+      ],
+      "sha256": "2e4491fb0f40d6826093cdbea69d355a74db37950cbc27983e7cabafae101754"
+    },
+    "dynamics-multibody-gravity_and_lu-gpu_mb_gravity_and_lu.spv": {
+      "bridge_offsets": [
+        34858835
+      ],
+      "bytes": 38688,
+      "direct_offsets": [
+        9632114
+      ],
+      "sha256": "3b08b97dd9a7d2dd4943fafa0b565a6b67c2199561cd80395dc3f5b350fc4363"
+    },
+    "dynamics-multibody-gravity_and_lu-gpu_mb_gravity_and_lu_t1.spv": {
+      "bridge_offsets": [
+        34897585
+      ],
+      "bytes": 35440,
+      "direct_offsets": [
+        9670864
+      ],
+      "sha256": "625791cdb688b984de84e81aa657f18a7f21064e7a86a5d3c3fc2274410de3ac"
+    },
+    "dynamics-multibody-gravity_and_lu-gpu_mb_gravity_and_lu_t16.spv": {
+      "bridge_offsets": [
+        34933088
+      ],
+      "bytes": 41484,
+      "direct_offsets": [
+        9706367
+      ],
+      "sha256": "5c917d1a52ed531037e0dccc6d0c80c8e18243c87af016c18847bab7085aae2f"
+    },
+    "dynamics-multibody-gravity_and_lu-gpu_mb_gravity_and_lu_t32.spv": {
+      "bridge_offsets": [
+        34974635
+      ],
+      "bytes": 41500,
+      "direct_offsets": [
+        9747914
+      ],
+      "sha256": "aabb3b86fd749778111d30ec6925c3d95a99e7f6340e16235608792f68a98627"
+    },
+    "dynamics-multibody-gravity_and_lu-gpu_mb_gravity_and_lu_t8.spv": {
+      "bridge_offsets": [
+        35016197
+      ],
+      "bytes": 41468,
+      "direct_offsets": [
+        9789476
+      ],
+      "sha256": "bf2150b82d61da85f1e78a1edfc6c1a3400cc34f89ca1cd5aa9541a428226711"
+    },
+    "dynamics-multibody-impulse_joint_constraints-kernels-gpu_mb_finalize_impulse_joint_constraints.spv": {
+      "bridge_offsets": [
+        35057763
+      ],
+      "bytes": 22708,
+      "direct_offsets": [
+        9831042
+      ],
+      "sha256": "ea59a6e7f33de5e65b0a0743e78fdf0508a937136f9e60b46105537ccde1b739"
+    },
+    "dynamics-multibody-impulse_joint_constraints-kernels-gpu_mb_remove_impulse_joint_constraint_bias.spv": {
+      "bridge_offsets": [
+        35080571
+      ],
+      "bytes": 5528,
+      "direct_offsets": [
+        9853850
+      ],
+      "sha256": "c888a9475317c0aa701d78cdc74c4f6683051ca1966a7403d15b03d9bbd429a4"
+    },
+    "dynamics-multibody-impulse_joint_constraints-kernels-gpu_mb_solve_impulse_joint_constraints.spv": {
+      "bridge_offsets": [
+        35086194
+      ],
+      "bytes": 17384,
+      "direct_offsets": [
+        9859473
+      ],
+      "sha256": "09f25e35e1867f7dd4a6629fd7c5cd6fe939bd100bc02c6813d96fa1a9da189b"
+    },
+    "dynamics-multibody-impulse_joint_constraints-kernels-gpu_mb_update_impulse_joint_constraints.spv": {
+      "bridge_offsets": [
+        35103674
+      ],
+      "bytes": 109912,
+      "direct_offsets": [
+        9876953
+      ],
+      "sha256": "ee47adbb5f89ddaced9ff4636da896a33cc3bf27c86560426e8826177ab75127"
+    },
+    "dynamics-multibody-integrate-gpu_mb_integrate.spv": {
+      "bridge_offsets": [
+        35213635
+      ],
+      "bytes": 11544,
+      "direct_offsets": [
+        9986914
+      ],
+      "sha256": "3932ca2fe16e5435039c4b765c3f002b16e55e32efc548807040986b484b2738"
+    },
+    "dynamics-multibody-integrate-gpu_mb_integrate_velocities.spv": {
+      "bridge_offsets": [
+        35225239
+      ],
+      "bytes": 3696,
+      "direct_offsets": [
+        9998518
+      ],
+      "sha256": "491727ecc269ea7729aecbc5e71d8030cafcf78c81d4c578c3b0360e37857c33"
+    },
+    "dynamics-multibody-joint_columns_simd-gpu_mb_finalize_joint_simd.spv": {
+      "bridge_offsets": [
+        35229003
+      ],
+      "bytes": 160092,
+      "direct_offsets": [
+        10002282
+      ],
+      "sha256": "80a636b0bfabd86800f9aa8c0697c7a4a4c9fe0fa111b3fe292bc2e45dc2cc63"
+    },
+    "dynamics-multibody-joint_constraints-gpu_mb_finalize_joint_constraints.spv": {
+      "bridge_offsets": [
+        35389169
+      ],
+      "bytes": 11576,
+      "direct_offsets": [
+        10162448
+      ],
+      "sha256": "b35e4dda8a48413c6de62514cbc0186512fa670acfd5e2cc7230850a823a12f5"
+    },
+    "dynamics-multibody-joint_constraints-gpu_mb_init_joint_constraints.spv": {
+      "bridge_offsets": [
+        35400815
+      ],
+      "bytes": 37688,
+      "direct_offsets": [
+        10174094
+      ],
+      "sha256": "8072bd538fa015dc7cdf0f423ce3058f192daa6ef8c971a1d73fffad982d0969"
+    },
+    "dynamics-multibody-joint_constraints-gpu_mb_refresh_joint_constraints.spv": {
+      "bridge_offsets": [
+        35438576
+      ],
+      "bytes": 15720,
+      "direct_offsets": [
+        10211855
+      ],
+      "sha256": "1f2e5a4749b3e4634fb52d0b61f711260ce01c1a567d1b882def4eedfaf8736c"
+    },
+    "dynamics-multibody-lu_simd-gpu_mb_factor_solve_simd.spv": {
+      "bridge_offsets": [
+        35454351
+      ],
+      "bytes": 532948,
+      "direct_offsets": [
+        10227630
+      ],
+      "sha256": "9a4c71cef432bf7a344807e9432c3cc2f498b788441b310a8af9734d5e364fec"
+    },
+    "dynamics-multibody-recursive_forces-gpu_mb_recursive_forces.spv": {
+      "bridge_offsets": [
+        35987362
+      ],
+      "bytes": 24488,
+      "direct_offsets": [
+        10760641
+      ],
+      "sha256": "de24676db5ae37ebec43744ac88a7f4478d03f9452c49c808d9823f92c5a792e"
+    },
+    "dynamics-multibody-scatter_motor-gpu_mb_delay_state_update.spv": {
+      "bridge_offsets": [
+        36011912
+      ],
+      "bytes": 1844,
+      "direct_offsets": [
+        10785191
+      ],
+      "sha256": "cb1728d443c1acc867152ee56821c9cfe2e65ad1f7999659c9e03b33d20e9723"
+    },
+    "dynamics-multibody-scatter_motor-gpu_mb_delay_tick.spv": {
+      "bridge_offsets": [
+        36013810
+      ],
+      "bytes": 1008,
+      "direct_offsets": [
+        10787089
+      ],
+      "sha256": "e3f4f62c8839babb8e33662375c536c8e39c23ab48acbc2c1416349f85b39a75"
+    },
+    "dynamics-multibody-scatter_motor-gpu_scatter_motor_targets.spv": {
+      "bridge_offsets": [
+        36014880
+      ],
+      "bytes": 4184,
+      "direct_offsets": [
+        10788159
+      ],
+      "sha256": "5fa0fd21bcf842e92250555e9cf2dfce39c00bed20571008ac37e56f01c6ed0f"
+    },
+    "dynamics-multibody-solve_constraints-gpu_mb_compute_solve_bounds.spv": {
+      "bridge_offsets": [
+        36019132
+      ],
+      "bytes": 3960,
+      "direct_offsets": [
+        10792411
+      ],
+      "sha256": "3a207ff21845228085ee22467b36335acfadf8dda6f25ab92f878e4200c44cfc"
+    },
+    "dynamics-multibody-solve_constraints-gpu_mb_solve_constraints.spv": {
+      "bridge_offsets": [
+        36023157
+      ],
+      "bytes": 20020,
+      "direct_offsets": [
+        10796436
+      ],
+      "sha256": "6bc1fbfadbd9b73ac39fc132b0ee041c2fb5a24a9b597c2b2e1900004f70ba5e"
+    },
+    "dynamics-multibody-solve_constraints-gpu_mb_solve_constraints_32.spv": {
+      "bridge_offsets": [
+        36043245
+      ],
+      "bytes": 20068,
+      "direct_offsets": [
+        10816524
+      ],
+      "sha256": "cc280581544d64bc2208520ecab246f096a60de3173af76c99dc904ca8fe13b9"
+    },
+    "dynamics-multibody-solve_constraints-gpu_mb_solve_constraints_simd.spv": {
+      "bridge_offsets": [
+        36063383
+      ],
+      "bytes": 32480,
+      "direct_offsets": [
+        10836662
+      ],
+      "sha256": "5e968e36f7514376a8920e4d2fd19beec43ca3188f4d4eb7836eb2762a2fc695"
+    },
+    "dynamics-multibody-solve_simd-gpu_mb_solve_constraints_packed.spv": {
+      "bridge_offsets": [
+        36095928
+      ],
+      "bytes": 39100,
+      "direct_offsets": [
+        10869207
+      ],
+      "sha256": "901ece9383e7dd2abce6d4290bdeb8773b97b3862bcd433967cfba07c6c44ef5"
+    },
+    "dynamics-multibody-solve_simd-gpu_mb_solve_constraints_packed_bias.spv": {
+      "bridge_offsets": [
+        36135098
+      ],
+      "bytes": 38580,
+      "direct_offsets": [
+        10908377
+      ],
+      "sha256": "5b70613481c5b72c7cd20de9ab8d9ff6d4f835981b6a7a676d26823acba66980"
+    },
+    "dynamics-multibody-substeps_simd-gpu_mb_substeps_packed.spv": {
+      "bridge_offsets": [
+        36173737
+      ],
+      "bytes": 92560,
+      "direct_offsets": [
+        10947016
+      ],
+      "sha256": "bdf8919eb59d3678be7b330c6f194f11b87c2397140c58ac94001e1a2cc8625b"
+    },
+    "dynamics-prep_render-gpu_rbd_prep_render.spv": {
+      "bridge_offsets": [
+        36266341
+      ],
+      "bytes": 5364,
+      "direct_offsets": [
+        11039620
+      ],
+      "sha256": "ab3796872755d47a8c6bcb0cb61a8dee655756d47f484fea282b63cddf3bf949"
+    },
+    "dynamics-solver-gpu_apply_solver_vels_inc.spv": {
+      "bridge_offsets": [
+        36271750
+      ],
+      "bytes": 2380,
+      "direct_offsets": [
+        11045029
+      ],
+      "sha256": "0383385e64ef6c1eb9984d98679772a27ea9213f249b46de6adc95d7d87113da"
+    },
+    "dynamics-solver-gpu_init_solver_bodies.spv": {
+      "bridge_offsets": [
+        36274172
+      ],
+      "bytes": 3140,
+      "direct_offsets": [
+        11047451
+      ],
+      "sha256": "c7f87cef1c2c973dcabfadc7c60a92334b37471b0af697b1306b1bbfd809c38b"
+    },
+    "dynamics-solver-gpu_init_solver_vels_inc.spv": {
+      "bridge_offsets": [
+        36277356
+      ],
+      "bytes": 3864,
+      "direct_offsets": [
+        11050635
+      ],
+      "sha256": "f201cf8b65c175b3dcd2c4d8678182a4dee3f1d67b68fa8391c64c85ca1ce4db"
+    },
+    "dynamics-solver-gpu_integrate_linearized.spv": {
+      "bridge_offsets": [
+        36281264
+      ],
+      "bytes": 5744,
+      "direct_offsets": [
+        11054543
+      ],
+      "sha256": "a5249eba265d289793e07b6e2e3404f07b460ab7bce835c8a97f8233d0f13b9a"
+    },
+    "dynamics-solver-gpu_solver_cleanup.spv": {
+      "bridge_offsets": [
+        36287046
+      ],
+      "bytes": 4564,
+      "direct_offsets": [
+        11060325
+      ],
+      "sha256": "18653a5033c41c181d91f84d0212c788d70321756399a392da51ffdfa3145024"
+    },
+    "dynamics-solver-gpu_solver_count_constraints.spv": {
+      "bridge_offsets": [
+        36291658
+      ],
+      "bytes": 4808,
+      "direct_offsets": [
+        11064937
+      ],
+      "sha256": "4dff11abee754e085dd47b9014c57d03980750c741cbecc6bd88cd634cb38446"
+    },
+    "dynamics-solver-gpu_solver_finalize.spv": {
+      "bridge_offsets": [
+        36296505
+      ],
+      "bytes": 3676,
+      "direct_offsets": [
+        11069784
+      ],
+      "sha256": "3a0078db4f7052a55735c2d3588a85a07f56ac4cf62a2b09cb3cec008be500ac"
+    },
+    "dynamics-solver-gpu_solver_sort_constraints.spv": {
+      "bridge_offsets": [
+        36300228
+      ],
+      "bytes": 4944,
+      "direct_offsets": [
+        11073507
+      ],
+      "sha256": "d2ed5463635a12b672fcc764d1bccfa5de9bdd69f64ec59a4b0d6abfe6cfd573"
+    },
+    "dynamics-twist_tiles-kernels-gpu_gather_warmstart_velocities.spv": {
+      "bridge_offsets": [
+        36305236
+      ],
+      "bytes": 5260,
+      "direct_offsets": [
+        11078515
+      ],
+      "sha256": "0992ea2e3a04cfd27fcf157d0fcfff3215b23bf8002b22e6d82d5d430fb3fd86"
+    },
+    "dynamics-twist_tiles-kernels-gpu_hub_warmstart_constraints.spv": {
+      "bridge_offsets": [
+        36310558
+      ],
+      "bytes": 12512,
+      "direct_offsets": [
+        11083837
+      ],
+      "sha256": "d67723b47f5030e963a467bc6cea3a7f696c9aaa1fedc16270a2cd5d991564a4"
+    },
+    "dynamics-twist_tiles-kernels-gpu_prepare_constraints.spv": {
+      "bridge_offsets": [
+        36323126
+      ],
+      "bytes": 55272,
+      "direct_offsets": [
+        11096405
+      ],
+      "sha256": "18016c5b2db2bb02125b8072cffe736cb883edd30d86d4ebd2f43be7b0db4a0b"
+    },
+    "dynamics-twist_tiles-kernels-gpu_scale_constraint_impulses.spv": {
+      "bridge_offsets": [
+        36378460
+      ],
+      "bytes": 20872,
+      "direct_offsets": [
+        11151739
+      ],
+      "sha256": "609fcd9eb42a36c790cf36a3ef43b405acd624e280d5348701b3e1b22fc32efa"
+    },
+    "dynamics-twist_tiles-kernels-gpu_solve_constraints.spv": {
+      "bridge_offsets": [
+        36399386
+      ],
+      "bytes": 50036,
+      "direct_offsets": [
+        11172665
+      ],
+      "sha256": "0608a51a08b2191c9d48c94a370ff6dd93b779a77ea57c59f209b7266932b586"
+    },
+    "dynamics-twist_tiles-kernels-gpu_solve_constraints_biased.spv": {
+      "bridge_offsets": [
+        36449483
+      ],
+      "bytes": 33628,
+      "direct_offsets": [
+        11222762
+      ],
+      "sha256": "a025e597046adee2d1a3e2b6c2770c6f8e6c74dd3ab85dda4e99fd3233ea0319"
+    },
+    "dynamics-twist_tiles-kernels-gpu_solve_constraints_fused.spv": {
+      "bridge_offsets": [
+        36483171
+      ],
+      "bytes": 49960,
+      "direct_offsets": [
+        11256450
+      ],
+      "sha256": "f2e4b8af4e03b6d1204e1de34655f339fc0b7cc9dd96c4b51b883b4b9541a9bf"
+    },
+    "dynamics-twist_tiles-kernels-gpu_solve_constraints_fused_cached.spv": {
+      "bridge_offsets": [
+        36533198
+      ],
+      "bytes": 58400,
+      "direct_offsets": [
+        11306477
+      ],
+      "sha256": "197c17458830e6af609a7372d3f10ed75ae7be447bb3da5bc38acec6ff5d58aa"
+    },
+    "dynamics-twist_tiles-kernels-gpu_solve_constraints_tail.spv": {
+      "bridge_offsets": [
+        36591657
+      ],
+      "bytes": 50088,
+      "direct_offsets": [
+        11364936
+      ],
+      "sha256": "c46f66c57b13377f2549e1f7f07f642edc203554a957bbeb00d42b6d427efbc3"
+    },
+    "dynamics-twist_tiles-kernels-gpu_solve_constraints_tail_biased.spv": {
+      "bridge_offsets": [
+        36641811
+      ],
+      "bytes": 33680,
+      "direct_offsets": [
+        11415090
+      ],
+      "sha256": "4d1442903e565d883fb6fbe31319ed72b7170f05c2d78b654e124dceb9e1566f"
+    },
+    "dynamics-twist_tiles-kernels-gpu_solve_constraints_tail_unbiased.spv": {
+      "bridge_offsets": [
+        36675559
+      ],
+      "bytes": 39576,
+      "direct_offsets": [
+        11448838
+      ],
+      "sha256": "eccb9347e0ed8e33fbcbc2b7413e2400ff912af1c09b2f44db66385881aa8e02"
+    },
+    "dynamics-twist_tiles-kernels-gpu_solve_constraints_tail_unbiased_cached.spv": {
+      "bridge_offsets": [
+        36715210
+      ],
+      "bytes": 48040,
+      "direct_offsets": [
+        11488489
+      ],
+      "sha256": "df2bf70a818d6a59b1f46c8a4c2b3a9c1bcbea2f28bbf25e2c28b9cfbe66a360"
+    },
+    "dynamics-twist_tiles-kernels-gpu_solve_constraints_unbiased.spv": {
+      "bridge_offsets": [
+        36763313
+      ],
+      "bytes": 39524,
+      "direct_offsets": [
+        11536592
+      ],
+      "sha256": "825b13827e8fc2439a4ffa6ba2b6a558485271b7f8afb179296ccaaf6e2e8fc4"
+    },
+    "dynamics-twist_tiles-kernels-gpu_solve_constraints_unbiased_cached.spv": {
+      "bridge_offsets": [
+        36802907
+      ],
+      "bytes": 47988,
+      "direct_offsets": [
+        11576186
+      ],
+      "sha256": "9b907b8e37f5d2f37597314cae5f4a9c70b8e3446e230921a7a123e3cdc38497"
+    },
+    "dynamics-twist_tiles-kernels-gpu_warmstart_constraints.spv": {
+      "bridge_offsets": [
+        36850953
+      ],
+      "bytes": 14296,
+      "direct_offsets": [
+        11624232
+      ],
+      "sha256": "2cf126a55557e91570463966a44a861ac04a82f2f0abe6fe6cd13fe5b6dabc4d"
+    },
+    "dynamics-twist_tiles-kernels-gpu_warmstart_constraints_fused.spv": {
+      "bridge_offsets": [
+        36865313
+      ],
+      "bytes": 15192,
+      "direct_offsets": [
+        11638592
+      ],
+      "sha256": "8e8d7db252d5e1b72331c72333a7e58942e23e40e967c3592f154fce3ef0fd8b"
+    },
+    "utils-prefix_sum-gpu_add_data_grp.spv": {
+      "bridge_offsets": [
+        36937425
+      ],
+      "bytes": 1308,
+      "direct_offsets": [
+        11708484
+      ],
+      "sha256": "bc8b2fec80d0fac1e0751acf2b287a0bd05316237d0c48c0ac6a5d15467342f1"
+    },
+    "utils-prefix_sum-gpu_prefix_sum_sweep.spv": {
+      "bridge_offsets": [
+        36938774
+      ],
+      "bytes": 4036,
+      "direct_offsets": [
+        11709833
+      ],
+      "sha256": "57ded9ea03c500295aa163dbb429a8b55c164e6848199464f14664172211a489"
+    },
+    "utils-radix_sort-init_batch_ids-gpu_init_sort_batched.spv": {
+      "bridge_offsets": [
+        36942867
+      ],
+      "bytes": 1816,
+      "direct_offsets": [
+        11713926
+      ],
+      "sha256": "fd99937841adddf67ad1bb1f9ae23314cef502b16b05448f79c84f1b507f2aff"
+    },
+    "utils-radix_sort-init_indirect_dispatches-gpu_init_sort_dispatch.spv": {
+      "bridge_offsets": [
+        36944751
+      ],
+      "bytes": 2336,
+      "direct_offsets": [
+        11715810
+      ],
+      "sha256": "ed1c940b7cfa0dffb50dd39ab9c0232f3c3a9d4b4e29b6fcb918d37d6bcf4242"
+    },
+    "utils-radix_sort-sort_count-gpu_sort_count.spv": {
+      "bridge_offsets": [
+        36947133
+      ],
+      "bytes": 3336,
+      "direct_offsets": [
+        11718192
+      ],
+      "sha256": "b09c64794e3b593824f0e85c605d62acc3ab3e3592329e0e508eb9b37885ff8e"
+    },
+    "utils-radix_sort-sort_reduce-gpu_sort_reduce.spv": {
+      "bridge_offsets": [
+        36950517
+      ],
+      "bytes": 4200,
+      "direct_offsets": [
+        11721576
+      ],
+      "sha256": "22a83a8753797d3254ff3cfe066cdd68abf00247e906d654d53808e4d3fbb5ec"
+    },
+    "utils-radix_sort-sort_scan-gpu_sort_scan.spv": {
+      "bridge_offsets": [
+        36954761
+      ],
+      "bytes": 5416,
+      "direct_offsets": [
+        11725820
+      ],
+      "sha256": "65de6075bd550fef1d9d7c81d91fc5ba7b08c0ed16795db4962f8b1658b4255e"
+    },
+    "utils-radix_sort-sort_scan_add-gpu_sort_scan_add.spv": {
+      "bridge_offsets": [
+        36960229
+      ],
+      "bytes": 7380,
+      "direct_offsets": [
+        11731288
+      ],
+      "sha256": "92bed3c64cab07636b7886bc38530a5981606d1d0e904c057dbde28bdb7b1005"
+    },
+    "utils-radix_sort-sort_scatter-gpu_sort_scatter.spv": {
+      "bridge_offsets": [
+        36967659
+      ],
+      "bytes": 8892,
+      "direct_offsets": [
+        11738718
+      ],
+      "sha256": "77927523d9c1c8bfc246c2b686f2e1fbff2d0dfcdd9e58300d357e3f3f21d11b"
+    }
+  },
+  "total_reference_rbd_entry_points": 148
+}

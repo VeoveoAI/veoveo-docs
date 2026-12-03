@@ -1,0 +1,72 @@
+{
+  "base_source_commit": "98335e7f6f8f155e28ff063e8a47a81906163c7c",
+  "scratch_fixture_commit": "b5083c2da4d11f3e989c4ebea9061718472375cf",
+  "build_command": [
+    "cargo",
+    "build",
+    "--locked",
+    "--release",
+    "-p",
+    "bevy_nexus2d",
+    "--features",
+    "gallery",
+    "--example",
+    "dam-break"
+  ],
+  "build_exit_code": 0,
+  "build_elapsed_seconds": 37.948,
+  "build_log": "/tmp/nexus-bevy-integration-audit-2026-12-03/viewport-98335-control/build.log",
+  "binary": "/tmp/nexus-bevy-integration-audit-2026-12-03/viewport-98335-control/dam-break-viewport-control",
+  "binary_bytes": 95081200,
+  "binary_sha256": "aca8cfe489539bd626b99113e21e4929c79e9b7820af1db61d72fcdf0240f212",
+  "run_command": [
+    "/tmp/nexus-bevy-integration-audit-2026-12-03/viewport-98335-control/dam-break-viewport-control",
+    "--probe-ticks",
+    "1",
+    "--screenshot",
+    "/tmp/nexus-bevy-integration-audit-2026-12-03/viewport-98335-control/capture.png"
+  ],
+  "run_env": {
+    "NEXUS_VIEWPORT_PROBE": "1"
+  },
+  "run_exit_code": 1,
+  "run_elapsed_seconds": 4.851,
+  "stdout": "/tmp/nexus-bevy-integration-audit-2026-12-03/viewport-98335-control/run.stdout.log",
+  "stderr": "/tmp/nexus-bevy-integration-audit-2026-12-03/viewport-98335-control/run.stderr.log",
+  "probe": {
+    "passes": false,
+    "pixel_extent": [
+      2400,
+      1560
+    ],
+    "viewports": [
+      [
+        [
+          240,
+          390
+        ],
+        [
+          800,
+          780
+        ]
+      ],
+      [
+        [
+          1440,
+          390
+        ],
+        [
+          800,
+          780
+        ]
+      ]
+    ],
+    "water_inside": [
+      566183,
+      0
+    ],
+    "water_outside": 0
+  },
+  "capture_bytes": 58290,
+  "capture_sha256": "8d886e0741480f30ecf176e20dd360896a12ef57489abbbaf566530a522a85dc"
+}

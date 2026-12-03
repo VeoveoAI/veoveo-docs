@@ -1,0 +1,578 @@
+{
+  "scene": "dam-break",
+  "platform": "native",
+  "reference_inputs": [
+    {
+      "name": "combined.log",
+      "bytes": 1945,
+      "sha256": "0b7477bcfcaaab8b81bdffe4b34f5d45f0d2e7fef93cd23ff78eda7830a5495e"
+    },
+    {
+      "name": "combined.log",
+      "bytes": 1941,
+      "sha256": "e9125c0a2b07a46ee057e673eff49561ed98e1c52da3c95a0da2ff3342bd39bc"
+    }
+  ],
+  "port_input": {
+    "name": "summary.json",
+    "bytes": 27238,
+    "sha256": "4b53fcea9699370d770463c3055fccb5be345dc15535d3854cbf515434f58606"
+  },
+  "checked_scalars": 30,
+  "out_of_tolerance": 0,
+  "mapped_readback_bytes": 70928,
+  "checkpoints": [
+    {
+      "tick": 1,
+      "physics_readback_bytes": 6448,
+      "upstream_logical_readback_bytes": [
+        640000,
+        640000
+      ],
+      "quantities": [
+        {
+          "quantity": "particles",
+          "upstream": [
+            80000,
+            80000
+          ],
+          "upstream_range": [
+            80000,
+            80000
+          ],
+          "bevy": 80000,
+          "margin": 0,
+          "accepted": [
+            80000,
+            80000
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 5,
+          "bevy": 5,
+          "passed": true
+        },
+        {
+          "quantity": "authored.particles",
+          "expected": 80000,
+          "bevy": 80000,
+          "passed": true
+        },
+        {
+          "quantity": "histogram_particles",
+          "upstream": [
+            80000,
+            80000
+          ],
+          "upstream_range": [
+            80000,
+            80000
+          ],
+          "bevy": 80000,
+          "margin": 0,
+          "accepted": [
+            80000,
+            80000
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "surge.x_p99_m",
+          "bevy_interval": [
+            2.1500015258789062,
+            2.200000762939453
+          ],
+          "upstream": [
+            2.1499996,
+            2.1499996
+          ],
+          "upstream_range": [
+            2.1499996,
+            2.1499996
+          ],
+          "margin": 0.2,
+          "accepted": [
+            1.9499996000000002,
+            2.3499996000000003
+          ],
+          "interval_distance_m": 1.9258789061282755e-06,
+          "passed": true
+        },
+        {
+          "quantity": "surge.maximum_x_m",
+          "upstream": [
+            2.4500008,
+            2.4500008
+          ],
+          "upstream_range": [
+            2.4500008,
+            2.4500008
+          ],
+          "bevy": 2.450000762939453
+        }
+      ]
+    },
+    {
+      "tick": 60,
+      "physics_readback_bytes": 6448,
+      "upstream_logical_readback_bytes": [
+        640000,
+        640000
+      ],
+      "quantities": [
+        {
+          "quantity": "particles",
+          "upstream": [
+            80000,
+            80000
+          ],
+          "upstream_range": [
+            80000,
+            80000
+          ],
+          "bevy": 80000,
+          "margin": 0,
+          "accepted": [
+            80000,
+            80000
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 5,
+          "bevy": 5,
+          "passed": true
+        },
+        {
+          "quantity": "authored.particles",
+          "expected": 80000,
+          "bevy": 80000,
+          "passed": true
+        },
+        {
+          "quantity": "histogram_particles",
+          "upstream": [
+            80000,
+            80000
+          ],
+          "upstream_range": [
+            80000,
+            80000
+          ],
+          "bevy": 80000,
+          "margin": 0,
+          "accepted": [
+            80000,
+            80000
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "surge.x_p99_m",
+          "bevy_interval": [
+            6.900001525878906,
+            6.950000762939453
+          ],
+          "upstream": [
+            6.922644,
+            6.9226375
+          ],
+          "upstream_range": [
+            6.9226375,
+            6.922644
+          ],
+          "margin": 0.2,
+          "accepted": [
+            6.7226375,
+            7.122644
+          ],
+          "interval_distance_m": 0.0,
+          "passed": true
+        },
+        {
+          "quantity": "surge.maximum_x_m",
+          "upstream": [
+            11.000256,
+            11.000259
+          ],
+          "upstream_range": [
+            11.000256,
+            11.000259
+          ],
+          "bevy": 11.000242233276367
+        }
+      ]
+    },
+    {
+      "tick": 120,
+      "physics_readback_bytes": 6448,
+      "upstream_logical_readback_bytes": [
+        640000,
+        640000
+      ],
+      "quantities": [
+        {
+          "quantity": "particles",
+          "upstream": [
+            80000,
+            80000
+          ],
+          "upstream_range": [
+            80000,
+            80000
+          ],
+          "bevy": 80000,
+          "margin": 0,
+          "accepted": [
+            80000,
+            80000
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 5,
+          "bevy": 5,
+          "passed": true
+        },
+        {
+          "quantity": "authored.particles",
+          "expected": 80000,
+          "bevy": 80000,
+          "passed": true
+        },
+        {
+          "quantity": "histogram_particles",
+          "upstream": [
+            80000,
+            80000
+          ],
+          "upstream_range": [
+            80000,
+            80000
+          ],
+          "bevy": 80000,
+          "margin": 0,
+          "accepted": [
+            80000,
+            80000
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "surge.x_p99_m",
+          "bevy_interval": [
+            28.25,
+            28.300003051757812
+          ],
+          "upstream": [
+            28.23605,
+            28.246931
+          ],
+          "upstream_range": [
+            28.23605,
+            28.246931
+          ],
+          "margin": 0.2,
+          "accepted": [
+            28.03605,
+            28.446931
+          ],
+          "interval_distance_m": 0.0030689999999999884,
+          "passed": true
+        },
+        {
+          "quantity": "surge.maximum_x_m",
+          "upstream": [
+            30.010118,
+            30.010015
+          ],
+          "upstream_range": [
+            30.010015,
+            30.010118
+          ],
+          "bevy": 30.00115394592285
+        }
+      ]
+    },
+    {
+      "tick": 240,
+      "physics_readback_bytes": 6448,
+      "upstream_logical_readback_bytes": [
+        640000,
+        640000
+      ],
+      "quantities": [
+        {
+          "quantity": "particles",
+          "upstream": [
+            80000,
+            80000
+          ],
+          "upstream_range": [
+            80000,
+            80000
+          ],
+          "bevy": 80000,
+          "margin": 0,
+          "accepted": [
+            80000,
+            80000
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 5,
+          "bevy": 5,
+          "passed": true
+        },
+        {
+          "quantity": "authored.particles",
+          "expected": 80000,
+          "bevy": 80000,
+          "passed": true
+        },
+        {
+          "quantity": "histogram_particles",
+          "upstream": [
+            80000,
+            80000
+          ],
+          "upstream_range": [
+            80000,
+            80000
+          ],
+          "bevy": 80000,
+          "margin": 0,
+          "accepted": [
+            80000,
+            80000
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "surge.x_p99_m",
+          "bevy_interval": [
+            29.75,
+            29.800003051757812
+          ],
+          "upstream": [
+            29.786465,
+            29.769245
+          ],
+          "upstream_range": [
+            29.769245,
+            29.786465
+          ],
+          "margin": 0.2,
+          "accepted": [
+            29.569245000000002,
+            29.986465
+          ],
+          "interval_distance_m": 0.0,
+          "passed": true
+        },
+        {
+          "quantity": "surge.maximum_x_m",
+          "upstream": [
+            30.010204,
+            30.010096
+          ],
+          "upstream_range": [
+            30.010096,
+            30.010204
+          ],
+          "bevy": 30.010066986083984
+        }
+      ]
+    },
+    {
+      "tick": 300,
+      "physics_readback_bytes": 6448,
+      "upstream_logical_readback_bytes": [
+        640000,
+        640000
+      ],
+      "quantities": [
+        {
+          "quantity": "particles",
+          "upstream": [
+            80000,
+            80000
+          ],
+          "upstream_range": [
+            80000,
+            80000
+          ],
+          "bevy": 80000,
+          "margin": 0,
+          "accepted": [
+            80000,
+            80000
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 5,
+          "bevy": 5,
+          "passed": true
+        },
+        {
+          "quantity": "authored.particles",
+          "expected": 80000,
+          "bevy": 80000,
+          "passed": true
+        },
+        {
+          "quantity": "histogram_particles",
+          "upstream": [
+            80000,
+            80000
+          ],
+          "upstream_range": [
+            80000,
+            80000
+          ],
+          "bevy": 80000,
+          "margin": 0,
+          "accepted": [
+            80000,
+            80000
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "surge.x_p99_m",
+          "bevy_interval": [
+            29.75,
+            29.800003051757812
+          ],
+          "upstream": [
+            29.779839,
+            29.767988
+          ],
+          "upstream_range": [
+            29.767988,
+            29.779839
+          ],
+          "margin": 0.2,
+          "accepted": [
+            29.567988,
+            29.979839
+          ],
+          "interval_distance_m": 0.0,
+          "passed": true
+        },
+        {
+          "quantity": "surge.maximum_x_m",
+          "upstream": [
+            30.010204,
+            30.010096
+          ],
+          "upstream_range": [
+            30.010096,
+            30.010204
+          ],
+          "bevy": 30.010066986083984
+        }
+      ]
+    },
+    {
+      "tick": 600,
+      "physics_readback_bytes": 6448,
+      "upstream_logical_readback_bytes": [
+        640000,
+        640000
+      ],
+      "quantities": [
+        {
+          "quantity": "particles",
+          "upstream": [
+            80000,
+            80000
+          ],
+          "upstream_range": [
+            80000,
+            80000
+          ],
+          "bevy": 80000,
+          "margin": 0,
+          "accepted": [
+            80000,
+            80000
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 5,
+          "bevy": 5,
+          "passed": true
+        },
+        {
+          "quantity": "authored.particles",
+          "expected": 80000,
+          "bevy": 80000,
+          "passed": true
+        },
+        {
+          "quantity": "histogram_particles",
+          "upstream": [
+            80000,
+            80000
+          ],
+          "upstream_range": [
+            80000,
+            80000
+          ],
+          "bevy": 80000,
+          "margin": 0,
+          "accepted": [
+            80000,
+            80000
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "surge.x_p99_m",
+          "bevy_interval": [
+            29.5,
+            29.550003051757812
+          ],
+          "upstream": [
+            29.483429,
+            29.420013
+          ],
+          "upstream_range": [
+            29.420013,
+            29.483429
+          ],
+          "margin": 0.2,
+          "accepted": [
+            29.220013,
+            29.683429
+          ],
+          "interval_distance_m": 0.016570999999999003,
+          "passed": true
+        },
+        {
+          "quantity": "surge.maximum_x_m",
+          "upstream": [
+            30.010204,
+            30.010096
+          ],
+          "upstream_range": [
+            30.010096,
+            30.010204
+          ],
+          "bevy": 30.010066986083984
+        }
+      ]
+    }
+  ]
+}

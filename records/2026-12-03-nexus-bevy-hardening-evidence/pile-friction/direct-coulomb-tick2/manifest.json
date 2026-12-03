@@ -1,0 +1,52 @@
+{
+  "source_upstream": "c94e14bd1a8a20408a1fb159364b57a5347c0198",
+  "source_bundle": "e38d58a5890075002ebb0c4b5d675ad49c9b0a301a9784c07b45b2edd276bc3d",
+  "probe_source_sha256": "545e4abfc08ba93ccaf6c467a36280beccfd99541d8e33b5abfe2c59e69ed27c",
+  "checkpoint_ticks": [
+    1,
+    2,
+    60,
+    240,
+    600
+  ],
+  "friction": "Coulomb tick1 then Simplified tick2",
+  "build_command": [
+    "cargo",
+    "build",
+    "--locked",
+    "--release",
+    "--target",
+    "wasm32-unknown-unknown",
+    "-p",
+    "nexus_examples_3d",
+    "--features",
+    "box-browser-reference",
+    "--bin",
+    "box_browser_reference"
+  ],
+  "build_exit_code": 0,
+  "build_elapsed_seconds": 3.437,
+  "build_log": "/tmp/nexus-bevy-integration-audit-2026-12-03/direct-coulomb-tick2/wasm-build.log",
+  "wasm_sha256": "913bad5c71f2ce0589cf1227716b586e93e7da06d3bdef8b8242599af94e605b",
+  "wasm_bytes": 16252202,
+  "wasm_bindgen_version": "0.2.130",
+  "bindgen_exit_code": 0,
+  "site_root": "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/box-browser-reference-coulomb-tick2",
+  "files": [
+    {
+      "name": "box_browser_reference.js",
+      "bytes": 103445,
+      "sha256": "02152d323a0e0470305b599904a9246bca4cb0eef2c6f237b8309c2b1be32331"
+    },
+    {
+      "name": "box_browser_reference_bg.wasm",
+      "bytes": 14467222,
+      "sha256": "5a6452522d33c48775a096f560dff9133953eac60f14f922ac5f03bf0dbe10b5"
+    },
+    {
+      "name": "index.html",
+      "bytes": 1685,
+      "sha256": "d09c33c3178e030296feb896c8c8eda4eb060113db252fcf662ce684f04e654b"
+    }
+  ]
+}

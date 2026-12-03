@@ -1,0 +1,76 @@
+{
+  "source_commit": "02dbc27b108a7a04e83906fcec4ba84dd1e0862b",
+  "scratch_commit": "fa12019aab3b15ad65f88abb5db0a2e7de8f81de",
+  "build_command": [
+    "cargo",
+    "build",
+    "--locked",
+    "--release",
+    "-p",
+    "bevy_nexus2d",
+    "--features",
+    "gallery",
+    "--example",
+    "dam-break"
+  ],
+  "build_exit_code": 0,
+  "build_elapsed_seconds": 36.487,
+  "build_log": "/tmp/nexus-bevy-integration-audit-2026-12-03/viewport-4cb1/build.log",
+  "binary": "/tmp/nexus-bevy-integration-audit-2026-12-03/viewport-4cb1/dam-break-viewport-probe",
+  "binary_bytes": 95100048,
+  "binary_sha256": "cb993b361bc4d8f864615aef38eefb376243f412a8b065fe4b0f8d8adea1668f",
+  "run_command": [
+    "/tmp/nexus-bevy-integration-audit-2026-12-03/viewport-4cb1/dam-break-viewport-probe",
+    "--probe-ticks",
+    "1",
+    "--screenshot",
+    "/tmp/nexus-bevy-integration-audit-2026-12-03/viewport-4cb1/capture.png"
+  ],
+  "run_env": {
+    "NEXUS_VIEWPORT_PROBE": "1"
+  },
+  "run_exit_code": 0,
+  "run_elapsed_seconds": 5.019,
+  "stdout": "/tmp/nexus-bevy-integration-audit-2026-12-03/viewport-4cb1/run.stdout.log",
+  "stderr": "/tmp/nexus-bevy-integration-audit-2026-12-03/viewport-4cb1/run.stderr.log",
+  "probe": {
+    "passes": true,
+    "pixel_extent": [
+      2400,
+      1560
+    ],
+    "viewports": [
+      [
+        [
+          240,
+          390
+        ],
+        [
+          800,
+          780
+        ]
+      ],
+      [
+        [
+          1440,
+          390
+        ],
+        [
+          800,
+          780
+        ]
+      ]
+    ],
+    "water_inside": [
+      187408,
+      187408
+    ],
+    "water_outside": 0
+  },
+  "capture_bytes": 58618,
+  "capture_sha256": "c59abab96a77d1bb2f183888c18d493333ac5f9ffab14fbe1f6ba45fc3a0de63",
+  "source_files": {
+    "/tmp/nexus-bevy-integration-audit-2026-12-03/viewport-fixture-4cb1f17/crates/bevy_nexus2d/examples/dam_break.rs": "92b9ca8af27defa4bc579c48cdbc7d25124e8d051db5c42c8c371b6f265f52a4",
+    "/tmp/nexus-bevy-integration-audit-2026-12-03/viewport-fixture-4cb1f17/crates/bevy_nexus2d/examples/common/mod.rs": "911462539651fe10397ae7a9e765ef8564cf48c2dae8a12c11a13a5db29ec9a9"
+  }
+}

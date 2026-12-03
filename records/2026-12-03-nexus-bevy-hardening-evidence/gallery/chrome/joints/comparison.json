@@ -1,0 +1,750 @@
+{
+  "scene": "joints",
+  "platform": "chrome",
+  "reference_inputs": [
+    {
+      "name": "combined.log",
+      "bytes": 4151,
+      "sha256": "9d8117c806499a0b36222b0f34194e87d21dcfbce31f1f45bdd6b57043084354"
+    },
+    {
+      "name": "combined.log",
+      "bytes": 4155,
+      "sha256": "047fcf2741d9134d7e7d9fdff953015520a537dc897555d7be2cec37f5ba066e"
+    }
+  ],
+  "port_input": {
+    "name": "summary.json",
+    "bytes": 32418,
+    "sha256": "2d4f599fd61921d1723a7f7d2a54da3a44e4218ae0a608a87f3c07b952a0acd7"
+  },
+  "checked_scalars": 40,
+  "out_of_tolerance": 0,
+  "mapped_readback_bytes": 1092,
+  "checkpoints": [
+    {
+      "tick": 1,
+      "physics_readback_bytes": 156,
+      "upstream_logical_readback_bytes": [
+        7072,
+        7072
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            221,
+            221
+          ],
+          "upstream_range": [
+            221,
+            221
+          ],
+          "bevy": 221,
+          "margin": 0,
+          "accepted": [
+            221,
+            221
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "impulse_joints",
+          "upstream": [
+            162,
+            162
+          ],
+          "upstream_range": [
+            162,
+            162
+          ],
+          "bevy": 162,
+          "margin": 0,
+          "accepted": [
+            162,
+            162
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "multibodies",
+          "upstream": [
+            26,
+            26
+          ],
+          "upstream_range": [
+            26,
+            26
+          ],
+          "bevy": 26,
+          "margin": 0,
+          "accepted": [
+            26,
+            26
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "multibody_dofs",
+          "upstream": [
+            411,
+            411
+          ],
+          "upstream_range": [
+            411,
+            411
+          ],
+          "bevy": 411,
+          "margin": 0,
+          "accepted": [
+            411,
+            411
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 221,
+          "bevy": 221,
+          "passed": true
+        },
+        {
+          "quantity": "authored.impulse_joints",
+          "expected": 162,
+          "bevy": 162,
+          "passed": true
+        },
+        {
+          "quantity": "authored.multibody_joints",
+          "expected": 193,
+          "bevy": 193,
+          "passed": true
+        },
+        {
+          "quantity": "prismatic.travel_m",
+          "upstream": [
+            0.0033467968,
+            0.0033467968
+          ],
+          "upstream_range": [
+            0.0033467968,
+            0.0033467968
+          ],
+          "bevy": 0.0033467969465530737,
+          "margin": 0.02,
+          "accepted": [
+            -0.0166532032,
+            0.0233467968
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "prismatic.perpendicular_m",
+          "upstream": [
+            6.7434956e-07,
+            6.7434956e-07
+          ],
+          "upstream_range": [
+            6.7434956e-07,
+            6.7434956e-07
+          ],
+          "bevy": 6.743495761743046e-07,
+          "margin": 0.02,
+          "accepted": [
+            -0.01999932565044,
+            0.020000674349560002
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "spherical.anchor_separation_m",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 1.5220476890653078e-07,
+          "margin": 0.02,
+          "accepted": [
+            -0.02,
+            0.02
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "spherical.relative_rotation_xyzw",
+          "bevy": [
+            0.00015927165602880628,
+            0.0,
+            0.0,
+            0.9999999873162696
+          ],
+          "upstream": [
+            [
+              0.00015927166,
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.00015927166,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "distance_to_each_reference_rad": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 60,
+      "physics_readback_bytes": 156,
+      "upstream_logical_readback_bytes": [
+        7072,
+        7072
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            221,
+            221
+          ],
+          "upstream_range": [
+            221,
+            221
+          ],
+          "bevy": 221,
+          "margin": 0,
+          "accepted": [
+            221,
+            221
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "impulse_joints",
+          "upstream": [
+            162,
+            162
+          ],
+          "upstream_range": [
+            162,
+            162
+          ],
+          "bevy": 162,
+          "margin": 0,
+          "accepted": [
+            162,
+            162
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "multibodies",
+          "upstream": [
+            26,
+            26
+          ],
+          "upstream_range": [
+            26,
+            26
+          ],
+          "bevy": 26,
+          "margin": 0,
+          "accepted": [
+            26,
+            26
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "multibody_dofs",
+          "upstream": [
+            411,
+            411
+          ],
+          "upstream_range": [
+            411,
+            411
+          ],
+          "bevy": 411,
+          "margin": 0,
+          "accepted": [
+            411,
+            411
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 221,
+          "bevy": 221,
+          "passed": true
+        },
+        {
+          "quantity": "authored.impulse_joints",
+          "expected": 162,
+          "bevy": 162,
+          "passed": true
+        },
+        {
+          "quantity": "authored.multibody_joints",
+          "expected": 193,
+          "bevy": 193,
+          "passed": true
+        },
+        {
+          "quantity": "prismatic.travel_m",
+          "upstream": [
+            1.9084227,
+            1.9084227
+          ],
+          "upstream_range": [
+            1.9084227,
+            1.9084227
+          ],
+          "bevy": 1.9084227875648054,
+          "margin": 0.02,
+          "accepted": [
+            1.8884227,
+            1.9284227
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "prismatic.perpendicular_m",
+          "upstream": [
+            1.6858739e-07,
+            1.6858739e-07
+          ],
+          "upstream_range": [
+            1.6858739e-07,
+            1.6858739e-07
+          ],
+          "bevy": 3.1401849173675503e-16,
+          "margin": 0.02,
+          "accepted": [
+            -0.01999983141261,
+            0.02000016858739
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "spherical.anchor_separation_m",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 1.849474982656582e-07,
+          "margin": 0.02,
+          "accepted": [
+            -0.02,
+            0.02
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "spherical.relative_rotation_xyzw",
+          "bevy": [
+            0.5574472558965003,
+            0.0,
+            0.0,
+            0.8302123565049256
+          ],
+          "upstream": [
+            [
+              0.55744725,
+              0.0,
+              0.0,
+              0.83021235
+            ],
+            [
+              0.55744725,
+              0.0,
+              0.0,
+              0.83021235
+            ]
+          ],
+          "distance_to_each_reference_rad": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 120,
+      "physics_readback_bytes": 156,
+      "upstream_logical_readback_bytes": [
+        7072,
+        7072
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            221,
+            221
+          ],
+          "upstream_range": [
+            221,
+            221
+          ],
+          "bevy": 221,
+          "margin": 0,
+          "accepted": [
+            221,
+            221
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "impulse_joints",
+          "upstream": [
+            162,
+            162
+          ],
+          "upstream_range": [
+            162,
+            162
+          ],
+          "bevy": 162,
+          "margin": 0,
+          "accepted": [
+            162,
+            162
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "multibodies",
+          "upstream": [
+            26,
+            26
+          ],
+          "upstream_range": [
+            26,
+            26
+          ],
+          "bevy": 26,
+          "margin": 0,
+          "accepted": [
+            26,
+            26
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "multibody_dofs",
+          "upstream": [
+            411,
+            411
+          ],
+          "upstream_range": [
+            411,
+            411
+          ],
+          "bevy": 411,
+          "margin": 0,
+          "accepted": [
+            411,
+            411
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 221,
+          "bevy": 221,
+          "passed": true
+        },
+        {
+          "quantity": "authored.impulse_joints",
+          "expected": 162,
+          "bevy": 162,
+          "passed": true
+        },
+        {
+          "quantity": "authored.multibody_joints",
+          "expected": 193,
+          "bevy": 193,
+          "passed": true
+        },
+        {
+          "quantity": "prismatic.travel_m",
+          "upstream": [
+            3.8832204,
+            3.8832204
+          ],
+          "upstream_range": [
+            3.8832204,
+            3.8832204
+          ],
+          "bevy": 3.883220455213295,
+          "margin": 0.02,
+          "accepted": [
+            3.8632204,
+            3.9032204
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "prismatic.perpendicular_m",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 6.280369834735101e-16,
+          "margin": 0.02,
+          "accepted": [
+            -0.02,
+            0.02
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "spherical.anchor_separation_m",
+          "upstream": [
+            3.3717478e-07,
+            3.3717478e-07
+          ],
+          "upstream_range": [
+            3.3717478e-07,
+            3.3717478e-07
+          ],
+          "bevy": 3.3826879624474503e-07,
+          "margin": 0.02,
+          "accepted": [
+            -0.01999966282522,
+            0.02000033717478
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "spherical.relative_rotation_xyzw",
+          "bevy": [
+            0.963619599123561,
+            0.0,
+            0.0,
+            0.2672775115585813
+          ],
+          "upstream": [
+            [
+              0.9636196,
+              0.0,
+              0.0,
+              0.2672775
+            ],
+            [
+              0.9636196,
+              0.0,
+              0.0,
+              0.2672775
+            ]
+          ],
+          "distance_to_each_reference_rad": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 300,
+      "physics_readback_bytes": 156,
+      "upstream_logical_readback_bytes": [
+        7072,
+        7072
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            221,
+            221
+          ],
+          "upstream_range": [
+            221,
+            221
+          ],
+          "bevy": 221,
+          "margin": 0,
+          "accepted": [
+            221,
+            221
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "impulse_joints",
+          "upstream": [
+            162,
+            162
+          ],
+          "upstream_range": [
+            162,
+            162
+          ],
+          "bevy": 162,
+          "margin": 0,
+          "accepted": [
+            162,
+            162
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "multibodies",
+          "upstream": [
+            26,
+            26
+          ],
+          "upstream_range": [
+            26,
+            26
+          ],
+          "bevy": 26,
+          "margin": 0,
+          "accepted": [
+            26,
+            26
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "multibody_dofs",
+          "upstream": [
+            411,
+            411
+          ],
+          "upstream_range": [
+            411,
+            411
+          ],
+          "bevy": 411,
+          "margin": 0,
+          "accepted": [
+            411,
+            411
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 221,
+          "bevy": 221,
+          "passed": true
+        },
+        {
+          "quantity": "authored.impulse_joints",
+          "expected": 162,
+          "bevy": 162,
+          "passed": true
+        },
+        {
+          "quantity": "authored.multibody_joints",
+          "expected": 193,
+          "bevy": 193,
+          "passed": true
+        },
+        {
+          "quantity": "prismatic.travel_m",
+          "upstream": [
+            4.9998946,
+            4.9998946
+          ],
+          "upstream_range": [
+            4.9998946,
+            4.9998946
+          ],
+          "bevy": 4.999894800188459,
+          "margin": 0.02,
+          "accepted": [
+            4.979894600000001,
+            5.0198946
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "prismatic.perpendicular_m",
+          "upstream": [
+            3.3717478e-07,
+            3.3717478e-07
+          ],
+          "upstream_range": [
+            3.3717478e-07,
+            3.3717478e-07
+          ],
+          "bevy": 6.280369834735101e-16,
+          "margin": 0.02,
+          "accepted": [
+            -0.01999966282522,
+            0.02000033717478
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "spherical.anchor_separation_m",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 3.937549081009318e-07,
+          "margin": 0.02,
+          "accepted": [
+            -0.02,
+            0.02
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "spherical.relative_rotation_xyzw",
+          "bevy": [
+            0.0591296408409134,
+            0.0,
+            0.0,
+            0.998250312083109
+          ],
+          "upstream": [
+            [
+              0.059129573,
+              0.0,
+              0.0,
+              0.9982503
+            ],
+            [
+              0.059129573,
+              0.0,
+              0.0,
+              0.9982503
+            ]
+          ],
+          "distance_to_each_reference_rad": [
+            1.3328003749250115e-07,
+            1.3328003749250115e-07
+          ]
+        }
+      ]
+    }
+  ]
+}

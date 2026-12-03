@@ -1,0 +1,63 @@
+{
+  "direct": "/tmp/nexus-bevy-integration-audit-2026-12-03/direct-coulomb-tick2/chrome-run.json",
+  "bevy": "/tmp/nexus-bevy-integration-audit-2026-12-03/friction-dec015/chrome-run.json",
+  "same_chrome": true,
+  "deterministic": true,
+  "comparison": [
+    {
+      "tick": 1,
+      "direct_friction": "FrictionModel(0)",
+      "bevy_friction": "coulomb",
+      "direct_pairs": 428,
+      "bevy_pairs": 428,
+      "max_pose_component_delta": 0,
+      "max_global_bound_component_delta": 0.0,
+      "all_pose_components_exact": true,
+      "bounds_exact": true
+    },
+    {
+      "tick": 2,
+      "direct_friction": "FrictionModel(1)",
+      "bevy_friction": "simplified",
+      "direct_pairs": 429,
+      "bevy_pairs": 429,
+      "max_pose_component_delta": 0,
+      "max_global_bound_component_delta": 0.0,
+      "all_pose_components_exact": true,
+      "bounds_exact": true
+    },
+    {
+      "tick": 60,
+      "direct_friction": "FrictionModel(1)",
+      "bevy_friction": "simplified",
+      "direct_pairs": 3429,
+      "bevy_pairs": 3429,
+      "max_pose_component_delta": 0.0,
+      "max_global_bound_component_delta": 0.0,
+      "all_pose_components_exact": true,
+      "bounds_exact": true
+    },
+    {
+      "tick": 240,
+      "direct_friction": "FrictionModel(1)",
+      "bevy_friction": "simplified",
+      "direct_pairs": 15554,
+      "bevy_pairs": 15554,
+      "max_pose_component_delta": 0.0,
+      "max_global_bound_component_delta": 0.0,
+      "all_pose_components_exact": true,
+      "bounds_exact": true
+    },
+    {
+      "tick": 600,
+      "direct_friction": "FrictionModel(1)",
+      "bevy_friction": "simplified",
+      "direct_pairs": 16275,
+      "bevy_pairs": 16275,
+      "max_pose_component_delta": 0.0,
+      "max_global_bound_component_delta": 0.0,
+      "all_pose_components_exact": true,
+      "bounds_exact": true
+    }
+  ]
+}
