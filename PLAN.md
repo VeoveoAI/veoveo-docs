@@ -2795,7 +2795,7 @@ cases covering a pile of 4,000 boxes and a 64 × 64 welded lattice.
 - [x] Make two upstream reference runs for every authored configuration and repeat the 4k pile to measure the spread of its outer bounds.
 - [x] Implement all six against the public Bevy 0.20.1 crate interfaces. Build and run independent Git consumers in 2D and 3D. [External applications and actual GPU receipts](records/2026-12-02-nexus-bevy-external-consumers.md)
 - [x] Compare every scene in native Bevy and the owner’s Chrome through its final tick. Retain the default pile’s late bound misses and measure the controlled deterministic case separately. [Physics comparison](records/2026-12-02-nexus-bevy-gallery-default-parity.md)
-- [ ] Record the measurements and complete the final qualification in section O.1 of the [checklist](QUALIFICATION_CHECKLIST.md#o1-six-upstream-nexus-examples).
+- [x] Complete the independent final review. The six examples run on native and Chrome. Five meet all declared physics comparisons. The default pile misses several late bounds and the matched deterministic browser builds reproduce different pile extents. [Qualification and evidence](records/2026-12-02-nexus-bevy-gallery-qualification.md)
 
 The selected milestone covers MPM and standard-material rigid meshes. Imported robots, Axionomy integration, shadow qualification and large-scene culling remain outside these six examples.
 

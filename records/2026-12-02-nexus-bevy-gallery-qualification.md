@@ -181,3 +181,26 @@ offline check covered the occupied port, pending request and established
 request path with an ephemeral listener and a simulated WebSocket. The
 existing owner-approved process continued to carry all real Chrome checks.
 [Offline guard verification](2026-12-02-nexus-bevy-gallery-evidence/reference-regression/relay-offline-test.json)
+
+## Independent final review
+
+The workspace’s final reviewer, Xiaomi’s MiMo-V2.6-Pro through OpenCode, read
+the completed measurements after the native and browser runs. MiMo has no
+runtime role in the crates. The review reused its previous session and took
+101.525 s. The coordinator audited 14 completed read-only tool calls, including
+12 shell commands with exit code zero. The session export confirmed the exact
+provider and model for all nine assistant messages in this invocation. The CLI
+returned 83,425 bytes of JSON events with SHA-256
+`4bf928ae58c488d178ce4777c47c9fc08a674443283654cf28c4a4060205cd37`.
+
+The reviewer verified the build tree, screenshot hashes, limited hinge angle,
+sand readback, same-browser comparison inputs, reference tick 600 and negative
+exit. It accepted the six runnable examples and retained the pile mismatch.
+It spot-checked the numerical analysis. Its final text calls the two PNG hash
+checks “binary/screenshot” checks. Both were screenshots, and the separate
+source-tree hash identified the code. The coordinator’s first local export
+command omitted the `session` subcommand and exited 1. The corrected export
+succeeded without a second model invocation. [Actual tool calls and outcomes](2026-12-02-nexus-bevy-gallery-evidence/final-review/audit.json)
+· [reviewer’s complete text](2026-12-02-nexus-bevy-gallery-evidence/final-review/verdict.txt)
+· [invocation timing and output identity](2026-12-02-nexus-bevy-gallery-evidence/final-review/receipt.json)
+· [export result](2026-12-02-nexus-bevy-gallery-evidence/final-review/export-receipt.json)

@@ -1,0 +1,20 @@
+# Six-example gallery milestone — read-only review
+
+**Model:** OpenCode `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro`. Tools: `read`, `shell`, `glob`, `grep` (read-only; no browser, no builds, no writes). No failed commands this session.
+
+**Identity.** Branch `bevy-0.20.1`, HEAD `79da862ac51f0eaf609423784fb4fbaa88957b08` matches the published head in `2026-12-02-nexus-bevy-gallery-qualification.md`. Build receipts pin `9473b4fb…`; `git rev-parse 9473b4fb^{tree}` = `c37dd264cf6b5f5f5ad219caae558f7e7b151aef`, equal to `source_tree` in `full-native/build-receipts.json` (source-hash test: **pass**).
+
+**Recomputed values** (evidence dir `…/2026-12-02-nexus-bevy-gallery-evidence/`):
+- `parity/native/joints-revolute.json`: 28 scalars, 0 out of tolerance; tick-300 `second_joint.signed_local_z_rad` upstream −0.19999862, Bevy −0.19999870 (±0.02, pass) — physics receipt **verified**.
+- `full-native/sand-emitter/summary.json`: `readback_bytes: 60` per checkpoint (health + two particles) — bounded GPU observation **verified**; joints receipt: 124 bytes/checkpoint, dam histogram 6,448.
+- `pile-variation/controlled/same-browser-comparison.json` (same-browser control **verified**): its two input hashes match on-disk bytes (`eee45f81…`, `361e1655…`); tick 1 exact (0.0), tick 60 3.81e-06 m, 240 1.622 m, 600 6.619 m bounds; translations 0.590 m at 600.
+- Binary/screenshot hashes **verified**: `reference-regression/native-jointed-stack-current3cb.png` = `8efa5ec1…` and `chrome-jointed-600-htmlfix.png` = `7b220542…`, both matching their receipts.
+- `reference-regression/native-probes-current3cb-summary.json`: submitted=observed=drawn 600, exit 0, frames saved. `negative-screenshot-exit.json`: returncode 1, no file, 10.439 s — negative case preserved.
+
+**Overclaim check.** The 1 m outer-bound tolerance is stated as declared and exceeded ("leave the original failures intact": 4/42 native, 3/42 Chrome pile misses; 6/12 fresh self-comparisons also miss). No near-zero/GPU-readback-cost claim found; only byte counts. Ordinary interactive runs are separated from exact checkpoint runs (`…-in-chrome.md` vs `…-chrome-checkpoints.md`); measured observations are receipted builder probes, this review is model inspection only.
+
+**Acknowledged:** published branch, `bevy_nexus2d`/`bevy_nexus3d` dimensional crates, deferred/immutable ECS authoring sealed in `FixedPostUpdate`, tagged fixed-step timing, entity-authored joints, shared-device rendering, bounded selected reads.
+
+**Misses preserved:** default pile exceeds 1 m on both platforms; same-browser pair-count divergence (3,429/3,428 at tick 60, 16,275/16,075 at 600) explicitly unresolved; original upstream deterministic 2,129-entry overflow noted; first Chrome reference run load-time bug superseded.
+
+**Verdict — PASS with measured limitations.** A working six-example portfolio is demonstrated (all six checkpoints, native + Chrome). Physical parity is genuinely measured: five examples meet predeclared thresholds; the 4k pile is a preserved measured miss, and cross-build divergence is reported, not papered over. Unsupported items: none declared-threshold weakening; the pile's "varia(bility)" framing rests only partly on my spot checks (full per-run recomputation not attempted per scan budget).

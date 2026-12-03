@@ -1,0 +1,274 @@
+{
+  "requested_model": "deepinfra/XiaomiMiMo/MiMo-V2.6-Pro",
+  "session": "ses_f9886b549c5f4284904d6c302b1af1a7",
+  "reused": true,
+  "seconds": 101.52499679103494,
+  "events": 33,
+  "event_types": {
+    "step_start": 9,
+    "tool_use": 14,
+    "step_finish": 8,
+    "text": 2
+  },
+  "export_verified_models": [
+    {
+      "id": "msg_239a7ffa1001ytXI0vitddZcp4",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_239a83365001MUjbruFhcS1Fax",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_239a843f5001kAG6tjokWwSY0t",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_239a84b9b001kG9RevzZ4vzS1x",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_239a895b1001ToabxnCRJ1JiBp",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_239a8b075001aclywa639TO5vA",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_239a8e20f001vnTA5JpfAj3suB",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_239a91623001FHe4tS2OzU2p13",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_239a938ef001CSRAQ27f2rPLIm",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    }
+  ],
+  "events_sha256": "4bf928ae58c488d178ce4777c47c9fc08a674443283654cf28c4a4060205cd37",
+  "tool_count": 14,
+  "tools": [
+    {
+      "tool": "glob",
+      "status": "completed",
+      "input": {
+        "pattern": "**/2026-12-02-nexus-bevy-gallery*",
+        "path": "/Users/rozgo/VeoveoAI/veoveo-docs"
+      },
+      "exit_code": null,
+      "duration_ms": 973,
+      "output_bytes": 702,
+      "output_sha256": "78727fc97458fda2cb4bef9188cbf34da74f71df94a533cc4907e15bfd0bdb29",
+      "output_excerpt": "/Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-qualification.md\n/Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-first-native.md\n/Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-default-parity.md\n/Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-in-chrome.md\n/Users/rozgo/VeoveoAI/veoveo-docs/records/2026-1",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "git -C /Users/rozgo/VeoveoAI/nexus status -sb | head -3 && git -C /Users/rozgo/VeoveoAI/nexus log -1 --format='%H %ci'"
+      },
+      "exit_code": 0,
+      "duration_ms": 715,
+      "output_bytes": 103,
+      "output_sha256": "fc576c2ae505f397ff0830ccc3e59ffe473c60b702b953fcd4939dc694c35b42",
+      "output_excerpt": "## bevy-0.20.1...origin/bevy-0.20.1\n79da862ac51f0eaf609423784fb4fbaa88957b08 2026-12-02 19:58:45 -0600\n",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "wc -l /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-qualification.md"
+      },
+      "exit_code": 0,
+      "duration_ms": 294,
+      "output_bytes": 98,
+      "output_sha256": "5d4f48023b5c157d9eb600c37e4534ac27449202fa05340aa96b52ee97e41f6b",
+      "output_excerpt": "     183 /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-qualification.md\n",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "ls -d /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-evidence 2>/dev/null && ls /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-evidence | head -40"
+      },
+      "exit_code": 0,
+      "duration_ms": 823,
+      "output_bytes": 267,
+      "output_sha256": "cc3fe4bde679c65db61ebd5c1ff0bec984fb332b7d29b414e2e1915b5837d07b",
+      "output_excerpt": "/Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-evidence\nanalysis\nchrome-interactive\nconsumers\nfirst-chrome\nfirst-native\nfull-chrome\nfull-native\nparity\npile-variation\nplanar-shader\nreference-regression\nupstream-match\nupstream-runs\nupstream-v2\n",
+      "truncated": false
+    },
+    {
+      "tool": "read",
+      "status": "completed",
+      "input": {
+        "path": "/Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-qualification.md"
+      },
+      "exit_code": null,
+      "duration_ms": 159,
+      "output_bytes": 15023,
+      "output_sha256": "d4524c4a6b31ef678a1658dd590a7c7d4f1f0177ed729736bf0fd4f669a6089c",
+      "output_excerpt": "Read file /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-qualification.md, lines 1-183\n1: # Six upstream Nexus examples in Bevy 0.20.1\n2: \n3: An application can install the 2D or 3D adapter from the fork, spawn physical\n4: objects as Bevy entities, drive them in fixed time, connect entities with joints,\n5: and draw thousands of simulated objects on Bevy's GPU. Six standalo",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-evidence\nls parity/native parity/chrome pile-variation/controlled reference-regression 2>/dev/null | head -50\nls full-native full-chrome analysis 2>/dev/null | head -30"
+      },
+      "exit_code": 0,
+      "duration_ms": 1695,
+      "output_bytes": 1584,
+      "output_sha256": "5fc9d0f653608d3c9fa35f65e4361f9db9b472b18f752e9e72af149b1e498d7f",
+      "output_excerpt": "parity/chrome:\nbox-pile.json\ndam-break.json\ndynamic-insertion.json\njoint-lattice.json\njoints-revolute.json\njoints.json\nsand-emitter.json\n\nparity/native:\nbox-pile.json\ndam-break.json\ndynamic-insertion.json\njoint-lattice.json\njoints-revolute.json\njoints.json\nsand-emitter.json\n\npile-variation/controlled:\nbrowser-solver\ndefault-capacities-deterministic\ndefault-dynamic\ndeterministic-comparison-chrome.j",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-evidence\npython3 -c \"\nimport json\nd=json.load(open('parity/native/joints-revolute.json'))\nprint('keys:', list(d.keys())[:15])\nprint(json.dumps(d)[:600])\n\""
+      },
+      "exit_code": 0,
+      "duration_ms": 914,
+      "output_bytes": 742,
+      "output_sha256": "11d09b551c67e44284df0a65550e4df28bfb5fee85cfb06815fdc48c6710d1eb",
+      "output_excerpt": "keys: ['scene', 'platform', 'reference_inputs', 'port_input', 'checked_scalars', 'out_of_tolerance', 'mapped_readback_bytes', 'checkpoints']\n{\"scene\": \"joints-revolute\", \"platform\": \"native\", \"reference_inputs\": [{\"name\": \"combined.log\", \"bytes\": 8390, \"sha256\": \"d24ba77368be9527060adc4531b6e128e0fbb0159dab1a7cd84ed8691bf2c70f\"}, {\"name\": \"combined.log\", \"bytes\": 8392, \"sha256\": \"2f509e207cf664414",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-evidence\npython3 -c \"\nimport json\nd=json.load(open('parity/native/joints-revolute.json'))\ncp=d['checkpoints']\nprint('checkpoints:',len(cp))\nfor c in cp:\n    keys=[k for k in c.keys() if 'hinge' in k.lower() or 'angle' in k.lower()]\n    print('tick',c['tick'],'readback_bytes',c.get('physics_readback_bytes'), keys[:6])\nc300=[c for c in cp if c['tick']==300][0]\nprint(json.dumps(c300)[:700])\n\""
+      },
+      "exit_code": 0,
+      "duration_ms": 2332,
+      "output_bytes": 837,
+      "output_sha256": "cfd824cb22c6ba9ee09256e4a4a837952f398efc8a9de280439cd807e23e9e9b",
+      "output_excerpt": "checkpoints: 4\ntick 1 readback_bytes 124 []\ntick 60 readback_bytes 124 []\ntick 120 readback_bytes 124 []\ntick 300 readback_bytes 124 []\n{\"tick\": 300, \"physics_readback_bytes\": 124, \"upstream_logical_readback_bytes\": [null, null], \"quantities\": [{\"quantity\": \"authored.active_bodies\", \"expected\": 221, \"bevy\": 221, \"passed\": true}, {\"quantity\": \"authored.impulse_joints\", \"expected\": 162, \"bevy\": 162,",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-evidence\npython3 -c \"\nimport json\nd=json.load(open('pile-variation/controlled/same-browser-comparison.json'))\nprint('keys:', list(d.keys()))\nprint(json.dumps(d)[:800])\n\"\necho '--- negative exit ---'\npython3 -c \"\nimport json\nd=json.load(open('reference-regression/negative-screenshot-exit.json'))\nprint(json.dumps(d)[:500])\n\""
+      },
+      "exit_code": 0,
+      "duration_ms": 814,
+      "output_bytes": 1382,
+      "output_sha256": "43b0835d2542446d8e0122e48ed00e6c7a3ba95faedcf7a5dbb6dde975900261",
+      "output_excerpt": "keys: ['basis', 'inputs', 'subject_order', 'checkpoints']\n{\"basis\": \"Chrome WebGPU on the same host. Same authored subjects and deterministic reservations. Upstream compute-only build includes the documented shader portability changes.\", \"inputs\": [{\"path\": \"pile-variation/controlled/browser-solver/status.json\", \"bytes\": 9782, \"sha256\": \"eee45f813dc47a569d2c1874dcecb110ee23e0cff0f0aba4af2efc35b86a",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records\ngrep -in \"readback\" 2026-12-02-nexus-bevy-gallery-default-parity.md | head -8\ngrep -rin \"negligible\\|near-zero\\|zero cost\\|free\\b\\|1 m\\b\\|one metre\\|one meter\" 2026-12-02-nexus-bevy-gallery-qualification.md 2026-12-02-nexus-bevy-gallery-default-parity.md | head -12"
+      },
+      "exit_code": 0,
+      "duration_ms": 732,
+      "output_bytes": 2994,
+      "output_sha256": "6d827b23bbd99f3e42ab8e7eb5e20d6c29fbe70397478050273d43bc6ae6d7be",
+      "output_excerpt": "2026-12-02-nexus-bevy-gallery-qualification.md:9:comparisons on both platforms. The sixth, the 4k pile, exceeded the 1 m\n2026-12-02-nexus-bevy-gallery-qualification.md:20:| 3D Box pile | Simulated 4,000 seeded, rotated boxes and the ground. Four named free-flight poses agreed with upstream. Late extrema varied | 600 | 4.032 / 8.024 s |\n2026-12-02-nexus-bevy-gallery-qualification.md:64:Live free-bo",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-evidence\npython3 -c \"\nimport json\nd=json.load(open('parity/native/joints-revolute.json'))\nc=[x for x in d['checkpoints'] if x['tick']==300][0]\nfor q in c['quantities']:\n    if 'second' in q['quantity']: print(json.dumps(q)[:300])\ns=json.load(open('pile-variation/controlled/same-browser-comparison.json'))\nfor c in s['checkpoints']:\n    print('tick',c['tick'],'max_bound_abs_m',c.get('max_bound_abs_m'),'max_translation_abs_m',c.get('max_translation_abs_m'), 'pairs', c.get('pair_counts') or c.get('candidate_counts'))\n\"\nsha256sum pile-variation/controlled/browser-solver/status.json full-chrome/box-pile-deterministic/summary.json 2>/dev/null || shasum -a 256 pile-variation/controlled/browser-solver/status.json full-chrome/box-pile-deterministic/summary.json"
+      },
+      "exit_code": 0,
+      "duration_ms": 2079,
+      "output_bytes": 1067,
+      "output_sha256": "5b167b6e8437f3eb1a537a328a7514a37bbbf89bdf2955b3a1f82d2aad676ead",
+      "output_excerpt": "{\"quantity\": \"second_joint.signed_local_z_rad\", \"upstream\": [-0.19999862, -0.19999862], \"upstream_range\": [-0.19999862, -0.19999862], \"bevy\": -0.19999870339443193, \"margin\": 0.02, \"accepted\": [-0.21999861999999998, -0.17999862], \"passed\": true}\n{\"quantity\": \"second_joint.anchor_separation_m\", \"upstream\": [4.784306e-07, 4.784306e-07], \"upstream_range\": [4.784306e-07, 4.784306e-07], \"bevy\": 8.336196",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-evidence\nshasum -a 256 reference-regression/chrome-jointed-600-htmlfix.png reference-regression/native-jointed-stack-current3cb.png\ngrep -o '\"chrome-jointed-600-htmlfix.png\"[^}]*' reference-regression/*.json 2>/dev/null | head -2\npython3 -c \"\nimport json\nd=json.load(open('reference-regression/chrome-reference-3cb-htmlfix.json'))\ns=json.dumps(d)\nimport re\nfor m in re.finditer(r'\\\"[a-z_]*png[^,}]*', s): print(m.group()[:160])\n\" | head -6"
+      },
+      "exit_code": 0,
+      "duration_ms": 1513,
+      "output_bytes": 241,
+      "output_sha256": "a0b2df4e542cde0cc11c95be8778c5e6959f54e9791c92c43f0f72fbcbd26425",
+      "output_excerpt": "7b22054250c8c7032b8a245105d11ee9de25d08de6e0fef1812928ac9bea7be6  reference-regression/chrome-jointed-600-htmlfix.png\n8efa5ec18e37b9fc6b54b0ce3b913810c101d00fc06e1ac87242b7186003cd21  reference-regression/native-jointed-stack-current3cb.png\n",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-evidence\npython3 -c \"\nimport json\nd=json.load(open('full-native/build-receipts.json'))\nprint(type(d), list(d.keys())[:12] if isinstance(d,dict) else len(d))\nprint(json.dumps(d)[:700])\n\"\npython3 -c \"\nimport json,glob\nfor f in glob.glob('full-native/sand-emitter/*.json'):\n    d=json.load(open(f))\n    s=json.dumps(d)\n    if 'physics_readback_bytes' in s or 'readback' in s:\n        print(f, [l for l in s.split(',') if 'readback' in l][:4])\n\""
+      },
+      "exit_code": 0,
+      "duration_ms": 3198,
+      "output_bytes": 949,
+      "output_sha256": "ed6c10838ef7c28a237b7d1b57fb7094405aa842a57a660cce8301b425ab7d6e",
+      "output_excerpt": "<class 'dict'> ['source_head', 'source_tree', 'lock_sha256', 'target_dir', 'jobs', 'steps', 'completed_utc']\n{\"source_head\": \"9473b4fb2ef1754e596801ea28612d21ca6e90f7\", \"source_tree\": \"c37dd264cf6b5f5f5ad219caae558f7e7b151aef\", \"lock_sha256\": \"b0814037445516d302dfeb8080254d6008faaaf1b91933cb30a6fa2816ee8a55\", \"target_dir\": \"/Users/rozgo/VeoveoAI/nexus/target\", \"jobs\": 4, \"steps\": [{\"name\": \"shared",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-02-nexus-bevy-gallery-evidence\npython3 -c \"\nimport json,re\ns=open('reference-regression/native-probes-current3cb-summary.json').read()\nfor m in re.finditer(r'\\\"(screenshot[a-z_]*|sha256|submitted_tick|observed_tick|last_draw_tick|returncode|exit_code)\\\"\\s*:\\s*(\\\"?[0-9a-fx\\\"]{1,70})', s):\n    print(m.group(1), '=', m.group(2))\n\" | sort | uniq -c | sort -rn | head -14\necho '--- chrome receipt png hash ---'\npython3 -c \"\nimport json,re\ns=open('reference-regression/chrome-reference-3cb-htmlfix.json').read()\nfor m in re.finditer(r'\\\"sha256\\\"\\s*:\\s*\\\"([0-9a-f]{64})\\\"', s): print(m.group(1))\n\" | head -6\ngit -C /Users/rozgo/VeoveoAI/nexus rev-parse 9473b4fb^{tree} 9473b4fb 2>/dev/null"
+      },
+      "exit_code": 0,
+      "duration_ms": 1992,
+      "output_bytes": 632,
+      "output_sha256": "2b077ab9ca8dfc4f775f1510092d4ba36fc091f42b6d88ff3d6f5e979aa2c71b",
+      "output_excerpt": "   4 submitted_tick = 600\n   4 observed_tick = 600\n   4 last_draw_tick = 600\n   2 exit_code = 0\n   1 sha256 = \"8efa5ec18e37b9fc6b54b0ce3b913810c101d00fc06e1ac87242b7186003cd21\"\n   1 sha256 = \"7d1baba3852655c295aa9394677aaa0cb981eb9d6fb92daa7a777c04e0e00b29\"\n--- chrome receipt png hash ---\nf47de007a17606f45bba43b52c91cfe1d381a4e4b55e428f2ac85e441f09ab5a\n7b22054250c8c7032b8a245105d11ee9de25d08de6e0f",
+      "truncated": false
+    }
+  ]
+}

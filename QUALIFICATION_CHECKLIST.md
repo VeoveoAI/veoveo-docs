@@ -432,7 +432,7 @@ resulting interval in the run evidence. Distances use the authored world units
 - [x] Review each consumer's lifecycle, scheduling and rendering against the tagged Bevy 0.20.1 examples and the 0.20 migration guide. Resolve deprecated adapter or example APIs reported by the scoped lint.
 - [x] Run clean Git consumer installs, locked native and WASM builds, scoped linting, and both original native and Chrome references to tick 600. Verify actual failure exit for a missing screenshot directory.
 - [x] Verify shared-device drawing, bounded CPU observations and visible output on both platforms for all six examples.
-- [ ] Complete final model-driven acceptance after implementation and platform probes pass.
+- [x] Complete the final read-only review after implementation and platform probes. The measured late pile differences remain open. [Final qualification and tool audit](records/2026-12-02-nexus-bevy-gallery-qualification.md#independent-final-review)
 
 ## G. Model-driven acceptance (last)
 
