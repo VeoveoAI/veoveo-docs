@@ -1,0 +1,712 @@
+{
+  "scene": "sand-emitter",
+  "platform": "native",
+  "reference_inputs": [
+    {
+      "name": "combined.log",
+      "bytes": 1804,
+      "sha256": "650c99d2eeea6fd16bb577fecbd1dec84d4b5dba5dc01b7b07d1dfc1485ee85d"
+    },
+    {
+      "name": "combined.log",
+      "bytes": 1805,
+      "sha256": "dae383e220f4ba687c6de8622248290151c157f6ebca6464bbcd62cf974d8625"
+    }
+  ],
+  "port_input": {
+    "name": "summary.json",
+    "bytes": 10367,
+    "sha256": "9220cfce7078713df7881a59f415867632d201a279ed4288435d977e22c1919c"
+  },
+  "checked_scalars": 36,
+  "out_of_tolerance": 0,
+  "mapped_readback_bytes": 1680,
+  "checkpoints": [
+    {
+      "tick": 1,
+      "physics_readback_bytes": 60,
+      "upstream_logical_readback_bytes": [
+        21600,
+        21600
+      ],
+      "quantities": [
+        {
+          "quantity": "particles",
+          "upstream": [
+            1800,
+            1800
+          ],
+          "upstream_range": [
+            1800,
+            1800
+          ],
+          "bevy": 1800,
+          "margin": 0,
+          "accepted": [
+            1800,
+            1800
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 5,
+          "bevy": 5,
+          "passed": true
+        },
+        {
+          "quantity": "authored.particles",
+          "expected": 1800,
+          "bevy": 1800,
+          "passed": true
+        },
+        {
+          "quantity": "particle[0].x_m",
+          "upstream": [
+            2.5,
+            2.5
+          ],
+          "upstream_range": [
+            2.5,
+            2.5
+          ],
+          "bevy": 2.5,
+          "margin": 0.001,
+          "accepted": [
+            2.499,
+            2.501
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[0].y_m",
+          "upstream": [
+            39.365166,
+            39.365166
+          ],
+          "upstream_range": [
+            39.365166,
+            39.365166
+          ],
+          "bevy": 39.36516571044922,
+          "margin": 0.001,
+          "accepted": [
+            39.364166000000004,
+            39.366166
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[0].z_m",
+          "upstream": [
+            -7.5,
+            -7.5
+          ],
+          "upstream_range": [
+            -7.5,
+            -7.5
+          ],
+          "bevy": -7.5,
+          "margin": 0.001,
+          "accepted": [
+            -7.501,
+            -7.499
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[1799].x_m",
+          "upstream": [
+            17.0,
+            17.0
+          ],
+          "upstream_range": [
+            17.0,
+            17.0
+          ],
+          "bevy": 17.0,
+          "margin": 0.001,
+          "accepted": [
+            16.999,
+            17.001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[1799].y_m",
+          "upstream": [
+            39.865166,
+            39.865166
+          ],
+          "upstream_range": [
+            39.865166,
+            39.865166
+          ],
+          "bevy": 39.86516571044922,
+          "margin": 0.001,
+          "accepted": [
+            39.864166000000004,
+            39.866166
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[1799].z_m",
+          "upstream": [
+            7.0,
+            7.0
+          ],
+          "upstream_range": [
+            7.0,
+            7.0
+          ],
+          "bevy": 7.0,
+          "margin": 0.001,
+          "accepted": [
+            6.999,
+            7.001
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tick": 11,
+      "physics_readback_bytes": 60,
+      "upstream_logical_readback_bytes": [
+        43200,
+        43200
+      ],
+      "quantities": [
+        {
+          "quantity": "particles",
+          "upstream": [
+            3600,
+            3600
+          ],
+          "upstream_range": [
+            3600,
+            3600
+          ],
+          "bevy": 3600,
+          "margin": 0,
+          "accepted": [
+            3600,
+            3600
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 5,
+          "bevy": 5,
+          "passed": true
+        },
+        {
+          "quantity": "authored.particles",
+          "expected": 3600,
+          "bevy": 3600,
+          "passed": true
+        },
+        {
+          "quantity": "particle[0].x_m",
+          "upstream": [
+            2.499952,
+            2.4999535
+          ],
+          "upstream_range": [
+            2.499952,
+            2.4999535
+          ],
+          "bevy": 2.499953031539917,
+          "margin": 0.001,
+          "accepted": [
+            2.498952,
+            2.5009535
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[0].y_m",
+          "upstream": [
+            37.86645,
+            37.86645
+          ],
+          "upstream_range": [
+            37.86645,
+            37.86645
+          ],
+          "bevy": 37.866451263427734,
+          "margin": 0.001,
+          "accepted": [
+            37.86545,
+            37.86745
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[0].z_m",
+          "upstream": [
+            -7.5,
+            -7.5
+          ],
+          "upstream_range": [
+            -7.5,
+            -7.5
+          ],
+          "bevy": -7.5,
+          "margin": 0.001,
+          "accepted": [
+            -7.501,
+            -7.499
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[3599].x_m",
+          "upstream": [
+            16.689125,
+            16.689125
+          ],
+          "upstream_range": [
+            16.689125,
+            16.689125
+          ],
+          "bevy": 16.689125061035156,
+          "margin": 0.001,
+          "accepted": [
+            16.688125,
+            16.690125000000002
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[3599].y_m",
+          "upstream": [
+            39.8657,
+            39.8657
+          ],
+          "upstream_range": [
+            39.8657,
+            39.8657
+          ],
+          "bevy": 39.865699768066406,
+          "margin": 0.001,
+          "accepted": [
+            39.8647,
+            39.866699999999994
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[3599].z_m",
+          "upstream": [
+            9.474039,
+            9.474039
+          ],
+          "upstream_range": [
+            9.474039,
+            9.474039
+          ],
+          "bevy": 9.474039077758789,
+          "margin": 0.001,
+          "accepted": [
+            9.473039,
+            9.475038999999999
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tick": 21,
+      "physics_readback_bytes": 60,
+      "upstream_logical_readback_bytes": [
+        64800,
+        64800
+      ],
+      "quantities": [
+        {
+          "quantity": "particles",
+          "upstream": [
+            5400,
+            5400
+          ],
+          "upstream_range": [
+            5400,
+            5400
+          ],
+          "bevy": 5400,
+          "margin": 0,
+          "accepted": [
+            5400,
+            5400
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 5,
+          "bevy": 5,
+          "passed": true
+        },
+        {
+          "quantity": "authored.particles",
+          "expected": 5400,
+          "bevy": 5400,
+          "passed": true
+        },
+        {
+          "quantity": "particle[0].x_m",
+          "upstream": [
+            2.4998653,
+            2.4998686
+          ],
+          "upstream_range": [
+            2.4998653,
+            2.4998686
+          ],
+          "bevy": 2.4998652935028076,
+          "margin": 0.001,
+          "accepted": [
+            2.4988653000000003,
+            2.5008686
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[0].y_m",
+          "upstream": [
+            36.073105,
+            36.073105
+          ],
+          "upstream_range": [
+            36.073105,
+            36.073105
+          ],
+          "bevy": 36.07310485839844,
+          "margin": 0.001,
+          "accepted": [
+            36.072105,
+            36.074104999999996
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[0].z_m",
+          "upstream": [
+            -7.4999795,
+            -7.4999795
+          ],
+          "upstream_range": [
+            -7.4999795,
+            -7.4999795
+          ],
+          "bevy": -7.4999775886535645,
+          "margin": 0.001,
+          "accepted": [
+            -7.500979500000001,
+            -7.4989795
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[5399].x_m",
+          "upstream": [
+            15.775825,
+            15.775825
+          ],
+          "upstream_range": [
+            15.775825,
+            15.775825
+          ],
+          "bevy": 15.775824546813965,
+          "margin": 0.001,
+          "accepted": [
+            15.774825,
+            15.776824999999999
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[5399].y_m",
+          "upstream": [
+            39.865597,
+            39.865597
+          ],
+          "upstream_range": [
+            39.865597,
+            39.865597
+          ],
+          "bevy": 39.865596771240234,
+          "margin": 0.001,
+          "accepted": [
+            39.864597,
+            39.866597
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[5399].z_m",
+          "upstream": [
+            11.794256,
+            11.794256
+          ],
+          "upstream_range": [
+            11.794256,
+            11.794256
+          ],
+          "bevy": 11.794256210327148,
+          "margin": 0.001,
+          "accepted": [
+            11.793256000000001,
+            11.795256
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tick": 1381,
+      "physics_readback_bytes": 60,
+      "upstream_logical_readback_bytes": [
+        3002400,
+        3002400
+      ],
+      "quantities": [
+        {
+          "quantity": "particles",
+          "upstream": [
+            250200,
+            250200
+          ],
+          "upstream_range": [
+            250200,
+            250200
+          ],
+          "bevy": 250200,
+          "margin": 0,
+          "accepted": [
+            250200,
+            250200
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 5,
+          "bevy": 5,
+          "passed": true
+        },
+        {
+          "quantity": "authored.particles",
+          "expected": 250200,
+          "bevy": 250200,
+          "passed": true
+        },
+        {
+          "quantity": "particle[0].x_m",
+          "upstream": [
+            -0.8833892,
+            -0.88332987
+          ],
+          "upstream_range": [
+            -0.8833892,
+            -0.88332987
+          ],
+          "bevy": -0.8831862211227417
+        },
+        {
+          "quantity": "particle[0].y_m",
+          "upstream": [
+            0.19037205,
+            0.19034855
+          ],
+          "upstream_range": [
+            0.19034855,
+            0.19037205
+          ],
+          "bevy": 0.1904570758342743
+        },
+        {
+          "quantity": "particle[0].z_m",
+          "upstream": [
+            -11.577851,
+            -11.578038
+          ],
+          "upstream_range": [
+            -11.578038,
+            -11.577851
+          ],
+          "bevy": -11.57776927947998
+        },
+        {
+          "quantity": "particle[250199].x_m",
+          "upstream": [
+            -2.9833088,
+            -2.9833088
+          ],
+          "upstream_range": [
+            -2.9833088,
+            -2.9833088
+          ],
+          "bevy": -2.983308792114258,
+          "margin": 0.001,
+          "accepted": [
+            -2.9843088,
+            -2.9823088
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[250199].y_m",
+          "upstream": [
+            39.862206,
+            39.862206
+          ],
+          "upstream_range": [
+            39.862206,
+            39.862206
+          ],
+          "bevy": 39.862205505371094,
+          "margin": 0.001,
+          "accepted": [
+            39.861206,
+            39.863206
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "particle[250199].z_m",
+          "upstream": [
+            7.577542,
+            7.5775414
+          ],
+          "upstream_range": [
+            7.5775414,
+            7.577542
+          ],
+          "bevy": 7.577542304992676,
+          "margin": 0.001,
+          "accepted": [
+            7.5765414,
+            7.5785420000000006
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tick": 1391,
+      "physics_readback_bytes": 60,
+      "upstream_logical_readback_bytes": [
+        3002400,
+        3002400
+      ],
+      "quantities": [
+        {
+          "quantity": "particles",
+          "upstream": [
+            250200,
+            250200
+          ],
+          "upstream_range": [
+            250200,
+            250200
+          ],
+          "bevy": 250200,
+          "margin": 0,
+          "accepted": [
+            250200,
+            250200
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 5,
+          "bevy": 5,
+          "passed": true
+        },
+        {
+          "quantity": "authored.particles",
+          "expected": 250200,
+          "bevy": 250200,
+          "passed": true
+        },
+        {
+          "quantity": "particle[0].x_m",
+          "upstream": [
+            -0.88328594,
+            -0.88322663
+          ],
+          "upstream_range": [
+            -0.88328594,
+            -0.88322663
+          ],
+          "bevy": -0.8830828070640564
+        },
+        {
+          "quantity": "particle[0].y_m",
+          "upstream": [
+            0.19037384,
+            0.1903505
+          ],
+          "upstream_range": [
+            0.1903505,
+            0.19037384
+          ],
+          "bevy": 0.19045880436897278
+        },
+        {
+          "quantity": "particle[0].z_m",
+          "upstream": [
+            -11.577881,
+            -11.578068
+          ],
+          "upstream_range": [
+            -11.578068,
+            -11.577881
+          ],
+          "bevy": -11.577798843383789
+        },
+        {
+          "quantity": "particle[250199].x_m",
+          "upstream": [
+            -2.983316,
+            -2.9833174
+          ],
+          "upstream_range": [
+            -2.9833174,
+            -2.983316
+          ],
+          "bevy": -2.983316659927368
+        },
+        {
+          "quantity": "particle[250199].y_m",
+          "upstream": [
+            38.34255,
+            38.34255
+          ],
+          "upstream_range": [
+            38.34255,
+            38.34255
+          ],
+          "bevy": 38.34254837036133
+        },
+        {
+          "quantity": "particle[250199].z_m",
+          "upstream": [
+            7.577594,
+            7.577593
+          ],
+          "upstream_range": [
+            7.577593,
+            7.577594
+          ],
+          "bevy": 7.577593803405762
+        }
+      ]
+    }
+  ]
+}

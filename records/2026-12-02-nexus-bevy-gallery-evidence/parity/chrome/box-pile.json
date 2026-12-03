@@ -1,0 +1,1278 @@
+{
+  "scene": "box-pile",
+  "platform": "chrome",
+  "reference_inputs": [
+    {
+      "name": "combined.log",
+      "bytes": 3919,
+      "sha256": "167aa858ca2b58e159d0185bdefccb8dc206d4eec494a8681f3e256a0b176551"
+    },
+    {
+      "name": "combined.log",
+      "bytes": 3932,
+      "sha256": "1f6df064cc4f4439a018a7733c21cd170fd7cf523599e5a1551451f652476feb"
+    }
+  ],
+  "port_input": {
+    "name": "summary.json",
+    "bytes": 19747,
+    "sha256": "c6d7ab87233f88b86b181ddd65a18d094fe51f8393f204ee800f6d1b7540de6a"
+  },
+  "checked_scalars": 42,
+  "out_of_tolerance": 3,
+  "mapped_readback_bytes": 2256,
+  "checkpoints": [
+    {
+      "tick": 1,
+      "physics_readback_bytes": 188,
+      "upstream_logical_readback_bytes": [
+        128032,
+        128032
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            4001,
+            4001
+          ],
+          "upstream_range": [
+            4001,
+            4001
+          ],
+          "bevy": 4001,
+          "margin": 0,
+          "accepted": [
+            4001,
+            4001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "impulse_joints",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 0,
+          "margin": 0,
+          "accepted": [
+            0,
+            0
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 4001,
+          "bevy": 4001,
+          "passed": true
+        },
+        {
+          "quantity": "211.x_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0,
+          "margin": 0.001,
+          "accepted": [
+            -0.001,
+            0.001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "211.y_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0,
+          "margin": 0.001,
+          "accepted": [
+            -0.001,
+            0.001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "211.z_m",
+          "upstream": [
+            1.998264,
+            1.998264
+          ],
+          "upstream_range": [
+            1.998264,
+            1.998264
+          ],
+          "bevy": 1.998263955116272,
+          "margin": 0.001,
+          "accepted": [
+            1.9972640000000002,
+            1.999264
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "1411.x_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0,
+          "margin": 0.001,
+          "accepted": [
+            -0.001,
+            0.001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "1411.y_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0,
+          "margin": 0.001,
+          "accepted": [
+            -0.001,
+            0.001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "1411.z_m",
+          "upstream": [
+            6.7982645,
+            6.7982645
+          ],
+          "upstream_range": [
+            6.7982645,
+            6.7982645
+          ],
+          "bevy": 6.798264503479004,
+          "margin": 0.001,
+          "accepted": [
+            6.7972645,
+            6.7992645000000005
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "2611.x_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0,
+          "margin": 0.001,
+          "accepted": [
+            -0.001,
+            0.001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "2611.y_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0,
+          "margin": 0.001,
+          "accepted": [
+            -0.001,
+            0.001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "2611.z_m",
+          "upstream": [
+            11.598265,
+            11.598265
+          ],
+          "upstream_range": [
+            11.598265,
+            11.598265
+          ],
+          "bevy": 11.598264694213867,
+          "margin": 0.001,
+          "accepted": [
+            11.597265,
+            11.599264999999999
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "3811.x_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0,
+          "margin": 0.001,
+          "accepted": [
+            -0.001,
+            0.001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "3811.y_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0,
+          "margin": 0.001,
+          "accepted": [
+            -0.001,
+            0.001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "3811.z_m",
+          "upstream": [
+            16.398266,
+            16.398266
+          ],
+          "upstream_range": [
+            16.398266,
+            16.398266
+          ],
+          "bevy": 16.398265838623047,
+          "margin": 0.001,
+          "accepted": [
+            16.397266,
+            16.399266
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "minimum.x_m",
+          "upstream": [
+            -16.000546,
+            -16.000546
+          ],
+          "upstream_range": [
+            -16.000546,
+            -16.000546
+          ],
+          "bevy": -16.000545501708984
+        },
+        {
+          "quantity": "minimum.y_m",
+          "upstream": [
+            -16.000008,
+            -16.000008
+          ],
+          "upstream_range": [
+            -16.000008,
+            -16.000008
+          ],
+          "bevy": -16.00000762939453
+        },
+        {
+          "quantity": "minimum.z_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0
+        },
+        {
+          "quantity": "maximum.x_m",
+          "upstream": [
+            14.400001,
+            14.400001
+          ],
+          "upstream_range": [
+            14.400001,
+            14.400001
+          ],
+          "bevy": 14.40000057220459
+        },
+        {
+          "quantity": "maximum.y_m",
+          "upstream": [
+            14.400001,
+            14.400001
+          ],
+          "upstream_range": [
+            14.400001,
+            14.400001
+          ],
+          "bevy": 14.40000057220459
+        },
+        {
+          "quantity": "maximum.z_m",
+          "upstream": [
+            16.398373,
+            16.398373
+          ],
+          "upstream_range": [
+            16.398373,
+            16.398373
+          ],
+          "bevy": 16.398372650146484
+        }
+      ]
+    },
+    {
+      "tick": 60,
+      "physics_readback_bytes": 188,
+      "upstream_logical_readback_bytes": [
+        128032,
+        128032
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            4001,
+            4001
+          ],
+          "upstream_range": [
+            4001,
+            4001
+          ],
+          "bevy": 4001,
+          "margin": 0,
+          "accepted": [
+            4001,
+            4001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "impulse_joints",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 0,
+          "margin": 0,
+          "accepted": [
+            0,
+            0
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 4001,
+          "bevy": 4001,
+          "passed": true
+        },
+        {
+          "quantity": "211.x_m",
+          "upstream": [
+            -0.12794223,
+            -0.12794222
+          ],
+          "upstream_range": [
+            -0.12794223,
+            -0.12794222
+          ],
+          "bevy": -0.12794266641139984
+        },
+        {
+          "quantity": "211.y_m",
+          "upstream": [
+            -0.10285715,
+            -0.10285714
+          ],
+          "upstream_range": [
+            -0.10285715,
+            -0.10285714
+          ],
+          "bevy": -0.10285849124193192
+        },
+        {
+          "quantity": "211.z_m",
+          "upstream": [
+            0.93226653,
+            0.93226653
+          ],
+          "upstream_range": [
+            0.93226653,
+            0.93226653
+          ],
+          "bevy": 0.932265043258667
+        },
+        {
+          "quantity": "1411.x_m",
+          "upstream": [
+            -0.17725986,
+            -0.17725988
+          ],
+          "upstream_range": [
+            -0.17725988,
+            -0.17725986
+          ],
+          "bevy": -0.1772734820842743
+        },
+        {
+          "quantity": "1411.y_m",
+          "upstream": [
+            0.068515405,
+            0.06851541
+          ],
+          "upstream_range": [
+            0.068515405,
+            0.06851541
+          ],
+          "bevy": 0.06852184981107712
+        },
+        {
+          "quantity": "1411.z_m",
+          "upstream": [
+            3.2705834,
+            3.2705834
+          ],
+          "upstream_range": [
+            3.2705834,
+            3.2705834
+          ],
+          "bevy": 3.270589828491211
+        },
+        {
+          "quantity": "2611.x_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0
+        },
+        {
+          "quantity": "2611.y_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0
+        },
+        {
+          "quantity": "2611.z_m",
+          "upstream": [
+            6.5791698,
+            6.5791698
+          ],
+          "upstream_range": [
+            6.5791698,
+            6.5791698
+          ],
+          "bevy": 6.579169750213623
+        },
+        {
+          "quantity": "3811.x_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0
+        },
+        {
+          "quantity": "3811.y_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0
+        },
+        {
+          "quantity": "3811.z_m",
+          "upstream": [
+            11.379183,
+            11.379183
+          ],
+          "upstream_range": [
+            11.379183,
+            11.379183
+          ],
+          "bevy": 11.379182815551758
+        },
+        {
+          "quantity": "minimum.x_m",
+          "upstream": [
+            -16.362473,
+            -16.362473
+          ],
+          "upstream_range": [
+            -16.362473,
+            -16.362473
+          ],
+          "bevy": -16.36248779296875,
+          "margin": 1.0,
+          "accepted": [
+            -17.362473,
+            -15.362473000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "minimum.y_m",
+          "upstream": [
+            -16.502392,
+            -16.502392
+          ],
+          "upstream_range": [
+            -16.502392,
+            -16.502392
+          ],
+          "bevy": -16.502365112304688,
+          "margin": 1.0,
+          "accepted": [
+            -17.502392,
+            -15.502392
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "minimum.z_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0,
+          "margin": 1.0,
+          "accepted": [
+            -1.0,
+            1.0
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "maximum.x_m",
+          "upstream": [
+            15.120628,
+            15.120628
+          ],
+          "upstream_range": [
+            15.120628,
+            15.120628
+          ],
+          "bevy": 15.120560646057129,
+          "margin": 1.0,
+          "accepted": [
+            14.120628,
+            16.120628
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "maximum.y_m",
+          "upstream": [
+            15.25441,
+            15.25441
+          ],
+          "upstream_range": [
+            15.25441,
+            15.25441
+          ],
+          "bevy": 15.254137992858887,
+          "margin": 1.0,
+          "accepted": [
+            14.25441,
+            16.25441
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "maximum.z_m",
+          "upstream": [
+            11.379958,
+            11.379958
+          ],
+          "upstream_range": [
+            11.379958,
+            11.379958
+          ],
+          "bevy": 11.379959106445312,
+          "margin": 1.0,
+          "accepted": [
+            10.379958,
+            12.379958
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tick": 240,
+      "physics_readback_bytes": 188,
+      "upstream_logical_readback_bytes": [
+        128032,
+        128032
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            4001,
+            4001
+          ],
+          "upstream_range": [
+            4001,
+            4001
+          ],
+          "bevy": 4001,
+          "margin": 0,
+          "accepted": [
+            4001,
+            4001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "impulse_joints",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 0,
+          "margin": 0,
+          "accepted": [
+            0,
+            0
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 4001,
+          "bevy": 4001,
+          "passed": true
+        },
+        {
+          "quantity": "211.x_m",
+          "upstream": [
+            -0.13196285,
+            -0.12728025
+          ],
+          "upstream_range": [
+            -0.13196285,
+            -0.12728025
+          ],
+          "bevy": -0.2854909300804138
+        },
+        {
+          "quantity": "211.y_m",
+          "upstream": [
+            -0.093184374,
+            -0.098916486
+          ],
+          "upstream_range": [
+            -0.098916486,
+            -0.093184374
+          ],
+          "bevy": -0.07738350331783295
+        },
+        {
+          "quantity": "211.z_m",
+          "upstream": [
+            0.9276674,
+            0.9272261
+          ],
+          "upstream_range": [
+            0.9272261,
+            0.9276674
+          ],
+          "bevy": 1.0359103679656982
+        },
+        {
+          "quantity": "1411.x_m",
+          "upstream": [
+            -0.31664082,
+            -0.41790876
+          ],
+          "upstream_range": [
+            -0.41790876,
+            -0.31664082
+          ],
+          "bevy": -0.5552455186843872
+        },
+        {
+          "quantity": "1411.y_m",
+          "upstream": [
+            0.44390082,
+            0.58773524
+          ],
+          "upstream_range": [
+            0.44390082,
+            0.58773524
+          ],
+          "bevy": 0.8445219993591309
+        },
+        {
+          "quantity": "1411.z_m",
+          "upstream": [
+            3.1787014,
+            3.2531343
+          ],
+          "upstream_range": [
+            3.1787014,
+            3.2531343
+          ],
+          "bevy": 3.158097267150879
+        },
+        {
+          "quantity": "2611.x_m",
+          "upstream": [
+            0.98938495,
+            0.7029562
+          ],
+          "upstream_range": [
+            0.7029562,
+            0.98938495
+          ],
+          "bevy": 1.1164822578430176
+        },
+        {
+          "quantity": "2611.y_m",
+          "upstream": [
+            -0.7082783,
+            -0.5905406
+          ],
+          "upstream_range": [
+            -0.7082783,
+            -0.5905406
+          ],
+          "bevy": -1.5565184354782104
+        },
+        {
+          "quantity": "2611.z_m",
+          "upstream": [
+            3.4258273,
+            3.2979808
+          ],
+          "upstream_range": [
+            3.2979808,
+            3.4258273
+          ],
+          "bevy": 3.6668503284454346
+        },
+        {
+          "quantity": "3811.x_m",
+          "upstream": [
+            0.55097455,
+            0.43744537
+          ],
+          "upstream_range": [
+            0.43744537,
+            0.55097455
+          ],
+          "bevy": 0.9197081327438354
+        },
+        {
+          "quantity": "3811.y_m",
+          "upstream": [
+            -0.24874562,
+            -0.038100325
+          ],
+          "upstream_range": [
+            -0.24874562,
+            -0.038100325
+          ],
+          "bevy": -0.07495451718568802
+        },
+        {
+          "quantity": "3811.z_m",
+          "upstream": [
+            4.1846457,
+            4.0086875
+          ],
+          "upstream_range": [
+            4.0086875,
+            4.1846457
+          ],
+          "bevy": 3.9659461975097656
+        },
+        {
+          "quantity": "minimum.x_m",
+          "upstream": [
+            -22.839088,
+            -23.08829
+          ],
+          "upstream_range": [
+            -23.08829,
+            -22.839088
+          ],
+          "bevy": -25.977476119995117,
+          "margin": 1.0,
+          "accepted": [
+            -24.08829,
+            -21.839088
+          ],
+          "passed": false
+        },
+        {
+          "quantity": "minimum.y_m",
+          "upstream": [
+            -24.10617,
+            -23.279902
+          ],
+          "upstream_range": [
+            -24.10617,
+            -23.279902
+          ],
+          "bevy": -25.516618728637695,
+          "margin": 1.0,
+          "accepted": [
+            -25.10617,
+            -22.279902
+          ],
+          "passed": false
+        },
+        {
+          "quantity": "minimum.z_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0,
+          "margin": 1.0,
+          "accepted": [
+            -1.0,
+            1.0
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "maximum.x_m",
+          "upstream": [
+            24.816608,
+            24.786846
+          ],
+          "upstream_range": [
+            24.786846,
+            24.816608
+          ],
+          "bevy": 25.530067443847656,
+          "margin": 1.0,
+          "accepted": [
+            23.786846,
+            25.816608
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "maximum.y_m",
+          "upstream": [
+            23.557045,
+            21.813221
+          ],
+          "upstream_range": [
+            21.813221,
+            23.557045
+          ],
+          "bevy": 24.288393020629883,
+          "margin": 1.0,
+          "accepted": [
+            20.813221,
+            24.557045
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "maximum.z_m",
+          "upstream": [
+            8.321022,
+            8.339947
+          ],
+          "upstream_range": [
+            8.321022,
+            8.339947
+          ],
+          "bevy": 8.482464790344238,
+          "margin": 1.0,
+          "accepted": [
+            7.321021999999999,
+            9.339947
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tick": 600,
+      "physics_readback_bytes": 188,
+      "upstream_logical_readback_bytes": [
+        128032,
+        128032
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            4001,
+            4001
+          ],
+          "upstream_range": [
+            4001,
+            4001
+          ],
+          "bevy": 4001,
+          "margin": 0,
+          "accepted": [
+            4001,
+            4001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "impulse_joints",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 0,
+          "margin": 0,
+          "accepted": [
+            0,
+            0
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 4001,
+          "bevy": 4001,
+          "passed": true
+        },
+        {
+          "quantity": "211.x_m",
+          "upstream": [
+            -0.13237843,
+            -0.12837604
+          ],
+          "upstream_range": [
+            -0.13237843,
+            -0.12837604
+          ],
+          "bevy": -0.28555676341056824
+        },
+        {
+          "quantity": "211.y_m",
+          "upstream": [
+            -0.0935362,
+            -0.09884969
+          ],
+          "upstream_range": [
+            -0.09884969,
+            -0.0935362
+          ],
+          "bevy": -0.07746174931526184
+        },
+        {
+          "quantity": "211.z_m",
+          "upstream": [
+            0.92752355,
+            0.9271619
+          ],
+          "upstream_range": [
+            0.9271619,
+            0.92752355
+          ],
+          "bevy": 1.0359848737716675
+        },
+        {
+          "quantity": "1411.x_m",
+          "upstream": [
+            -0.30768886,
+            -0.42542526
+          ],
+          "upstream_range": [
+            -0.42542526,
+            -0.30768886
+          ],
+          "bevy": -0.5549800395965576
+        },
+        {
+          "quantity": "1411.y_m",
+          "upstream": [
+            0.42475334,
+            0.5862708
+          ],
+          "upstream_range": [
+            0.42475334,
+            0.5862708
+          ],
+          "bevy": 0.8443119525909424
+        },
+        {
+          "quantity": "1411.z_m",
+          "upstream": [
+            3.1809177,
+            3.253531
+          ],
+          "upstream_range": [
+            3.1809177,
+            3.253531
+          ],
+          "bevy": 3.157953977584839
+        },
+        {
+          "quantity": "2611.x_m",
+          "upstream": [
+            0.99226487,
+            0.6981601
+          ],
+          "upstream_range": [
+            0.6981601,
+            0.99226487
+          ],
+          "bevy": 1.1160269975662231
+        },
+        {
+          "quantity": "2611.y_m",
+          "upstream": [
+            -0.74806577,
+            -0.5871429
+          ],
+          "upstream_range": [
+            -0.74806577,
+            -0.5871429
+          ],
+          "bevy": -1.5478003025054932
+        },
+        {
+          "quantity": "2611.z_m",
+          "upstream": [
+            3.4069731,
+            3.2933235
+          ],
+          "upstream_range": [
+            3.2933235,
+            3.4069731
+          ],
+          "bevy": 3.6643896102905273
+        },
+        {
+          "quantity": "3811.x_m",
+          "upstream": [
+            0.5935487,
+            0.41342244
+          ],
+          "upstream_range": [
+            0.41342244,
+            0.5935487
+          ],
+          "bevy": 0.9181478023529053
+        },
+        {
+          "quantity": "3811.y_m",
+          "upstream": [
+            -0.2433131,
+            -0.04116955
+          ],
+          "upstream_range": [
+            -0.2433131,
+            -0.04116955
+          ],
+          "bevy": -0.0718139261007309
+        },
+        {
+          "quantity": "3811.z_m",
+          "upstream": [
+            4.154994,
+            4.000801
+          ],
+          "upstream_range": [
+            4.000801,
+            4.154994
+          ],
+          "bevy": 3.964261293411255
+        },
+        {
+          "quantity": "minimum.x_m",
+          "upstream": [
+            -31.015938,
+            -29.871365
+          ],
+          "upstream_range": [
+            -31.015938,
+            -29.871365
+          ],
+          "bevy": -31.60770606994629,
+          "margin": 1.0,
+          "accepted": [
+            -32.015938,
+            -28.871365
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "minimum.y_m",
+          "upstream": [
+            -29.236177,
+            -26.093102
+          ],
+          "upstream_range": [
+            -29.236177,
+            -26.093102
+          ],
+          "bevy": -27.733135223388672,
+          "margin": 1.0,
+          "accepted": [
+            -30.236177,
+            -25.093102
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "minimum.z_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0,
+          "margin": 1.0,
+          "accepted": [
+            -1.0,
+            1.0
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "maximum.x_m",
+          "upstream": [
+            24.819065,
+            25.10816
+          ],
+          "upstream_range": [
+            24.819065,
+            25.10816
+          ],
+          "bevy": 25.530067443847656,
+          "margin": 1.0,
+          "accepted": [
+            23.819065,
+            26.10816
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "maximum.y_m",
+          "upstream": [
+            24.048618,
+            24.60032
+          ],
+          "upstream_range": [
+            24.048618,
+            24.60032
+          ],
+          "bevy": 26.230018615722656,
+          "margin": 1.0,
+          "accepted": [
+            23.048618,
+            25.60032
+          ],
+          "passed": false
+        },
+        {
+          "quantity": "maximum.z_m",
+          "upstream": [
+            8.092195,
+            8.177591
+          ],
+          "upstream_range": [
+            8.092195,
+            8.177591
+          ],
+          "bevy": 7.589024066925049,
+          "margin": 1.0,
+          "accepted": [
+            7.092195,
+            9.177591
+          ],
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

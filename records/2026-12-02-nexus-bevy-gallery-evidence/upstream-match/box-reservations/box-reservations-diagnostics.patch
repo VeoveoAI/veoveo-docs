@@ -1,0 +1,177 @@
+--- a/crates/examples3d/stress_scenes/builder.rs
++++ b/crates/examples3d/stress_scenes/builder.rs
+@@ -7,6 +7,7 @@
+ use khal::backend::GpuTimestamps;
+ use nexus_viewer3d::NexusViewer;
+ use nexus3d::prelude::{NexusCapacities, NexusPipeline, NexusState, RbdCoupling};
++use nexus3d::rbd::pipeline::RbdResizePolicy;
+ use rapier3d::glamx::IVec3;
+ use rapier3d::prelude::*;
+ 
+@@ -342,7 +343,7 @@
+ }
+ 
+ /// Builds `scene` into a fresh [`NexusState`], returning the render shape of each body.
+-pub fn build_state(scene: &Scene) -> (NexusState, Vec<RenderShape>) {
++fn build_state(scene: &Scene, box_reservations: Option<bool>) -> (NexusState, Vec<RenderShape>) {
+     let n = scene.bodies.len();
+     // The buffers grow from lagging readbacks: start them with room for the scene's initial
+     // contacts (twice, for the debris of an impact) instead of letting early steps overflow.
+@@ -352,6 +353,24 @@
+         .rbd_collisions((2 * pairs as u32).max(4096));
+     // A body's constraints all need distinct colors.
+     capacities.rbd.solver_colors = (max_degree as u32 + 8).max(capacities.rbd.solver_colors);
++    if let Some(matched) = box_reservations {
++        if matched {
++            assert_eq!(n, 4001, "matched reservations require the exact Box pile fixture");
++            capacities.rbd.body_capacity = 4001;
++            capacities.rbd.collisions_capacity = 130_000;
++            capacities.rbd.solver_colors = 63;
++            capacities.rbd.collisions_resize_policy = RbdResizePolicy::Fixed;
++            capacities.rbd.solver_colors_resize_policy = RbdResizePolicy::Fixed;
++        }
++        eprintln!(
++            r#"NEXUS_BOX_SETUP {{"matched_reservations":{matched},"initial_aabb_pair_estimate":{pairs},"initial_aabb_max_degree":{max_degree},"requested_body_capacity":{},"requested_pair_capacity":{},"requested_color_budget":{},"initial_pair_resize_policy":{:?},"initial_color_resize_policy":{:?}}}"#,
++            capacities.rbd.body_capacity,
++            capacities.rbd.collisions_capacity,
++            capacities.rbd.solver_colors,
++            format!("{:?}", capacities.rbd.collisions_resize_policy),
++            format!("{:?}", capacities.rbd.solver_colors_resize_policy),
++        );
++    }
+     let mut state = NexusState::new(capacities);
+     let groups = collision_groups(scene);
+ 
+@@ -410,7 +429,10 @@
+     scene: Scene,
+     scenario: &str,
+ ) -> anyhow::Result<NexusState> {
+-    let (mut state, shapes) = build_state(&scene);
++    let box_reservations = (scenario == "Box pile (4k)").then(|| {
++        std::env::var("NEXUS_BOX_PILE_MATCH_RESERVATIONS").as_deref() == Ok("1")
++    });
++    let (mut state, shapes) = build_state(&scene, box_reservations);
+     let dynamic_ids: Vec<usize> = scene.bodies.iter().enumerate().filter_map(|(i,b)| (b.density > 0.0).then_some(i)).collect();
+     let body_count = scene.bodies.len();
+     let joint_count = scene.joints.len();
+@@ -430,7 +452,7 @@
+     viewer.set_up_axis(Vector::Z);
+     viewer.set_camera(scene.camera.eye(), scene.camera.target);
+ 
+-    let result = simulate(viewer, pipeline, &mut state, &mut timestamps, &dynamic_ids, body_count, joint_count, &shapes, scenario).await;
++    let result = simulate(viewer, pipeline, &mut state, &mut timestamps, &dynamic_ids, body_count, joint_count, &shapes, scenario, box_reservations).await;
+     // The other demos are Y-up.
+     viewer.set_up_axis(Vector::Y);
+     result.map(|_| state)
+@@ -446,6 +468,7 @@
+     joint_count: usize,
+     shapes: &[RenderShape],
+     scenario: &str,
++    box_reservations: Option<bool>,
+ ) -> anyhow::Result<()> {
+     state.finalize(viewer.backend()).await?;
+     let started = std::time::Instant::now();
+@@ -454,12 +477,16 @@
+ 
+     while viewer.render_frame().await {
+         if viewer.simulating() {
++            let probe = box_reservations
++                .filter(|_| [1, 60, 240, 600].contains(&(baseline_tick + 1)))
++                .map(|matched| crate::upstream_probe::BoxStep::before(state, matched));
+             pipeline
+                 .simulate(viewer.backend(), state, Some(timestamps))
+                 .await?;
+             baseline_tick += 1;
+-            if scenario == "Box pile (4k)" && [1, 60, 240, 600].contains(&baseline_tick) {
++            if let Some(probe) = probe {
+                 crate::upstream_probe::sample_scene3(viewer, state, scenario, baseline_tick, body_count, joint_count, dynamic_ids, shapes).await;
++                probe.report(viewer, state, baseline_tick).await?;
+                 eprintln!("NEXUS_BASELINE scenario={} tick={} total_bodies={} dynamic_bodies={} authored_impulse_joints={} elapsed_since_finalize_s={:.6}", scenario, baseline_tick, body_count, dynamic_ids.len(), joint_count, started.elapsed().as_secs_f64());
+             }
+         }
+--- a/src_rbd/pipeline/rbd_state.rs
++++ b/src_rbd/pipeline/rbd_state.rs
+@@ -724,6 +724,12 @@
+         &self.collision_pairs_len
+     }
+ 
++    /// Latest GPU Topo-GC convergence flag. Nonzero means a round confirmed
++    /// convergence. It is only defined when rigid-body contacts are active.
++    pub fn coloring_converged_gpu(&self) -> &Tensor<u32> {
++        &self.uncolored
++    }
++
+     /// The max number a collision pairs the state can currently store.
+     pub fn collision_pairs_capacity(&self) -> u32 {
+         self.collision_pairs.capacity() as u32
+--- a/crates/examples3d/upstream_probe.rs
++++ b/crates/examples3d/upstream_probe.rs
+@@ -175,3 +175,68 @@
+         high.to_array(),
+     );
+ }
++
++/// CPU-side capacities and settings before a sampled Box pile tick. The
++/// automatic resize decision may already have changed capacities by readback.
++pub struct BoxStep {
++    matched_reservations: bool,
++    pair_capacity_before: u32,
++    color_budget_before: u32,
++    deterministic: bool,
++    friction_model: String,
++}
++
++impl BoxStep {
++    pub fn before(state: &NexusState, matched_reservations: bool) -> Self {
++        let rbd = state.rbd.as_ref().expect("Box pile must have rigid bodies");
++        Self {
++            matched_reservations,
++            pair_capacity_before: rbd.collision_pairs_capacity(),
++            color_budget_before: rbd.max_colors(),
++            deterministic: rbd.deterministic(),
++            friction_model: format!("{:?}", rbd.friction_model()),
++        }
++    }
++
++    pub async fn report(
++        self,
++        viewer: &NexusViewer,
++        state: &NexusState,
++        tick: u64,
++    ) -> anyhow::Result<()> {
++        let rbd = state.rbd.as_ref().expect("Box pile must have rigid bodies");
++        // Auto-resizing can replace the pair and color bucket buffers. The
++        // candidate counter and convergence scalar survive those reallocations.
++        let candidates = viewer
++            .backend()
++            .slow_read_vec::<u32>(rbd.collision_pairs_len_gpu().buffer())
++            .await?;
++        anyhow::ensure!(candidates.len() == 1, "expected one broad-phase counter");
++        let candidates = candidates[0];
++        let coloring = if rbd.rb_contacts_inert() {
++            "null"
++        } else {
++            let flag = viewer
++                .backend()
++                .slow_read_vec::<u32>(rbd.coloring_converged_gpu().buffer())
++                .await?;
++            anyhow::ensure!(flag.len() == 1, "expected one coloring flag");
++            if flag[0] != 0 { "true" } else { "false" }
++        };
++        eprintln!(
++            r#"NEXUS_BOX_DIAGNOSTICS {{"scenario":"Box pile (4k)","tick":{tick},"matched_reservations":{},"deterministic":{},"friction_model":{:?},"rbd_steps_per_frame":{},"solver_substeps":{},"body_pose_slots":{},"pair_capacity_before":{},"pair_capacity_after":{},"pair_candidates":{candidates},"pair_overflow":{},"color_budget_before":{},"color_budget_after":{},"coloring_converged":{coloring}}}"#,
++            self.matched_reservations,
++            self.deterministic,
++            self.friction_model,
++            state.rbd_steps_per_frame(),
++            state.rbd_substeps(),
++            rbd.body_poses().len(),
++            self.pair_capacity_before,
++            rbd.collision_pairs_capacity(),
++            candidates.saturating_sub(self.pair_capacity_before),
++            self.color_budget_before,
++            rbd.max_colors(),
++        );
++        Ok(())
++    }
++}

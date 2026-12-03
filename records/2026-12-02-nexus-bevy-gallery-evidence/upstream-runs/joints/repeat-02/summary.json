@@ -1,0 +1,426 @@
+{
+  "scenario": "joints-multibody",
+  "repeat": 2,
+  "upstream_commit": "c94e14bd1a8a20408a1fb159364b57a5347c0198",
+  "instrumentation_manifest_sha256": "1ed66a257be831c44f15efe048774365ecb0900f24c22d63041da981633537c5",
+  "binary_sha256": "ed71c06ae46c2388b73e311c596bcc9b2eea8aee1260a5d1b146e330457c750a",
+  "command": [
+    "/tmp/nexus-bevy-baselines-2026-12-02/upstream-match-bundle-c94/bin/all_examples3",
+    "--example",
+    "jointsMultibody",
+    "--headless",
+    "--run",
+    "--snapshot",
+    "302",
+    "/tmp/nexus-bevy-baselines-2026-12-02/upstream-matched-runs/joints-multibody/repeat-02/capture.png"
+  ],
+  "expected_ticks": [
+    1,
+    60,
+    120,
+    300
+  ],
+  "snapshot_frame": 302,
+  "started_utc": "2026-12-03T01:02:20.709797+00:00",
+  "finished_utc": "2026-12-03T01:02:26.318876+00:00",
+  "elapsed_seconds": 5.609,
+  "process_exit_code": 0,
+  "timed_out": false,
+  "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/upstream-matched-runs/joints-multibody/repeat-02/combined.log",
+  "log_bytes": 4155,
+  "log_sha256": "047fcf2741d9134d7e7d9fdff953015520a537dc897555d7be2cec37f5ba066e",
+  "records": [
+    {
+      "scenario": "joints-multibody",
+      "tick": 1,
+      "active_bodies": 221,
+      "impulse_joints": 162,
+      "multibodies": 26,
+      "multibody_dofs": 411,
+      "logical_readback_bytes": 7072,
+      "readback_ms": 50.252542,
+      "slider": {
+        "axial_m": 0.0033467968,
+        "perpendicular_m": 6.7434956e-07,
+        "axis_world": [
+          0.70710677,
+          0.70710677,
+          0.0
+        ]
+      },
+      "spherical": {
+        "anchor_error_m": 0,
+        "anchor_delta_local": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relative_rotation": [
+          0.00015927166,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "poses": [
+        {
+          "identity": "actuated prismatic base",
+          "gpu_slot": 5,
+          "translation": [
+            25.0,
+            5.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "identity": "actuated prismatic first link",
+          "gpu_slot": 6,
+          "translation": [
+            25.002367,
+            5.002366,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            1.2278084e-08,
+            1.0
+          ]
+        },
+        {
+          "identity": "limited spherical base",
+          "gpu_slot": 218,
+          "translation": [
+            -5.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "identity": "limited spherical first link",
+          "gpu_slot": 219,
+          "translation": [
+            -5.0,
+            -0.00095563,
+            3.0
+          ],
+          "rotation": [
+            0.00015927166,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "joints-multibody",
+      "tick": 60,
+      "active_bodies": 221,
+      "impulse_joints": 162,
+      "multibodies": 26,
+      "multibody_dofs": 411,
+      "logical_readback_bytes": 7072,
+      "readback_ms": 14.091584000000001,
+      "slider": {
+        "axial_m": 1.9084227,
+        "perpendicular_m": 1.6858739e-07,
+        "axis_world": [
+          0.70710677,
+          0.70710677,
+          0.0
+        ]
+      },
+      "spherical": {
+        "anchor_error_m": 0,
+        "anchor_delta_local": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relative_rotation": [
+          0.55744725,
+          0.0,
+          0.0,
+          0.83021235
+        ]
+      },
+      "poses": [
+        {
+          "identity": "actuated prismatic base",
+          "gpu_slot": 5,
+          "translation": [
+            25.0,
+            5.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "identity": "actuated prismatic first link",
+          "gpu_slot": 6,
+          "translation": [
+            26.349459,
+            6.3494587,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            1.2278084e-08,
+            1.0
+          ]
+        },
+        {
+          "identity": "limited spherical base",
+          "gpu_slot": 218,
+          "translation": [
+            -5.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "identity": "limited spherical first link",
+          "gpu_slot": 219,
+          "translation": [
+            -5.0,
+            -2.7767978,
+            1.1355153
+          ],
+          "rotation": [
+            0.55744725,
+            0.0,
+            0.0,
+            0.83021235
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "joints-multibody",
+      "tick": 120,
+      "active_bodies": 221,
+      "impulse_joints": 162,
+      "multibodies": 26,
+      "multibody_dofs": 411,
+      "logical_readback_bytes": 7072,
+      "readback_ms": 14.501666,
+      "slider": {
+        "axial_m": 3.8832204,
+        "perpendicular_m": 0,
+        "axis_world": [
+          0.70710677,
+          0.70710677,
+          0.0
+        ]
+      },
+      "spherical": {
+        "anchor_error_m": 3.3717478e-07,
+        "anchor_delta_local": [
+          0.0,
+          -2.3841858e-07,
+          -2.3841858e-07
+        ],
+        "relative_rotation": [
+          0.9636196,
+          0.0,
+          0.0,
+          0.2672775
+        ]
+      },
+      "poses": [
+        {
+          "identity": "actuated prismatic base",
+          "gpu_slot": 5,
+          "translation": [
+            25.0,
+            5.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "identity": "actuated prismatic first link",
+          "gpu_slot": 6,
+          "translation": [
+            27.745852,
+            7.7458515,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            1.2278084e-08,
+            1.0
+          ]
+        },
+        {
+          "identity": "limited spherical base",
+          "gpu_slot": 218,
+          "translation": [
+            -5.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "identity": "limited spherical first link",
+          "gpu_slot": 219,
+          "translation": [
+            -5.0,
+            -1.5453233,
+            -2.5713766
+          ],
+          "rotation": [
+            0.9636196,
+            0.0,
+            0.0,
+            0.2672775
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "joints-multibody",
+      "tick": 300,
+      "active_bodies": 221,
+      "impulse_joints": 162,
+      "multibodies": 26,
+      "multibody_dofs": 411,
+      "logical_readback_bytes": 7072,
+      "readback_ms": 14.591791,
+      "slider": {
+        "axial_m": 4.9998946,
+        "perpendicular_m": 3.3717478e-07,
+        "axis_world": [
+          0.70710677,
+          0.70710677,
+          0.0
+        ]
+      },
+      "spherical": {
+        "anchor_error_m": 0,
+        "anchor_delta_local": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relative_rotation": [
+          0.059129573,
+          0.0,
+          0.0,
+          0.9982503
+        ]
+      },
+      "poses": [
+        {
+          "identity": "actuated prismatic base",
+          "gpu_slot": 5,
+          "translation": [
+            25.0,
+            5.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "identity": "actuated prismatic first link",
+          "gpu_slot": 6,
+          "translation": [
+            28.53546,
+            8.5354595,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            1.2278084e-08,
+            1.0
+          ]
+        },
+        {
+          "identity": "limited spherical base",
+          "gpu_slot": 218,
+          "translation": [
+            -5.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "identity": "limited spherical first link",
+          "gpu_slot": 219,
+          "translation": [
+            -5.0,
+            -0.3541567,
+            2.979022
+          ],
+          "rotation": [
+            0.059129573,
+            0.0,
+            0.0,
+            0.9982503
+          ]
+        }
+      ]
+    }
+  ],
+  "screenshot": {
+    "path": "/tmp/nexus-bevy-baselines-2026-12-02/upstream-matched-runs/joints-multibody/repeat-02/capture.png",
+    "exists": true,
+    "bytes": 160184,
+    "sha256": "4368fcb78524c96593c450a079228c34a1066d9d845094f21209a4bb01f89df9",
+    "png": true,
+    "dimensions": [
+      1600,
+      1200
+    ]
+  },
+  "validation_errors": []
+}

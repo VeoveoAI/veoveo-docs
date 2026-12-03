@@ -1,0 +1,524 @@
+{
+  "scene": "joint-lattice",
+  "platform": "chrome",
+  "reference_inputs": [
+    {
+      "name": "combined.log",
+      "bytes": 2829,
+      "sha256": "70bef4520d9d86ff549ffc237cad48e5f10f57d471dfea927094f0fff6206f26"
+    },
+    {
+      "name": "combined.log",
+      "bytes": 2828,
+      "sha256": "0fdea7cb70d4f036781d28a6cad184b0f2fc1045018d084516ee8694c88cc9ba"
+    }
+  ],
+  "port_input": {
+    "name": "summary.json",
+    "bytes": 8888,
+    "sha256": "53d1f26b7007c55d51fecb5d181ea591e44e24c1795a75a3d94c7379ae3720b9"
+  },
+  "checked_scalars": 30,
+  "out_of_tolerance": 0,
+  "mapped_readback_bytes": 240,
+  "checkpoints": [
+    {
+      "tick": 1,
+      "physics_readback_bytes": 80,
+      "upstream_logical_readback_bytes": [
+        65536,
+        65536
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            4096,
+            4096
+          ],
+          "upstream_range": [
+            4096,
+            4096
+          ],
+          "bevy": 4096,
+          "margin": 0,
+          "accepted": [
+            4096,
+            4096
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "impulse_joints",
+          "upstream": [
+            8064,
+            8064
+          ],
+          "upstream_range": [
+            8064,
+            8064
+          ],
+          "bevy": 8064,
+          "margin": 0,
+          "accepted": [
+            8064,
+            8064
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "gpu_rigid_impulse_joints",
+          "upstream": [
+            8064,
+            8064
+          ],
+          "upstream_range": [
+            8064,
+            8064
+          ],
+          "bevy": 8064,
+          "margin": 0,
+          "accepted": [
+            8064,
+            8064
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 4096,
+          "bevy": 4096,
+          "passed": true
+        },
+        {
+          "quantity": "authored.gpu_rigid_impulse_joints",
+          "expected": 8064,
+          "bevy": 8064,
+          "passed": true
+        },
+        {
+          "quantity": "left pin.x_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0,
+          "margin": 0.0001,
+          "accepted": [
+            -0.0001,
+            0.0001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "left pin.y_m",
+          "upstream": [
+            63.0,
+            63.0
+          ],
+          "upstream_range": [
+            63.0,
+            63.0
+          ],
+          "bevy": 63,
+          "margin": 0.0001,
+          "accepted": [
+            62.9999,
+            63.0001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "right pin.x_m",
+          "upstream": [
+            63.0,
+            63.0
+          ],
+          "upstream_range": [
+            63.0,
+            63.0
+          ],
+          "bevy": 63,
+          "margin": 0.0001,
+          "accepted": [
+            62.9999,
+            63.0001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "right pin.y_m",
+          "upstream": [
+            63.0,
+            63.0
+          ],
+          "upstream_range": [
+            63.0,
+            63.0
+          ],
+          "bevy": 63,
+          "margin": 0.0001,
+          "accepted": [
+            62.9999,
+            63.0001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "center.weld_separation_m",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 0.0,
+          "margin": 0.02,
+          "accepted": [
+            -0.02,
+            0.02
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tick": 60,
+      "physics_readback_bytes": 80,
+      "upstream_logical_readback_bytes": [
+        65536,
+        65536
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            4096,
+            4096
+          ],
+          "upstream_range": [
+            4096,
+            4096
+          ],
+          "bevy": 4096,
+          "margin": 0,
+          "accepted": [
+            4096,
+            4096
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "impulse_joints",
+          "upstream": [
+            8064,
+            8064
+          ],
+          "upstream_range": [
+            8064,
+            8064
+          ],
+          "bevy": 8064,
+          "margin": 0,
+          "accepted": [
+            8064,
+            8064
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "gpu_rigid_impulse_joints",
+          "upstream": [
+            8064,
+            8064
+          ],
+          "upstream_range": [
+            8064,
+            8064
+          ],
+          "bevy": 8064,
+          "margin": 0,
+          "accepted": [
+            8064,
+            8064
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 4096,
+          "bevy": 4096,
+          "passed": true
+        },
+        {
+          "quantity": "authored.gpu_rigid_impulse_joints",
+          "expected": 8064,
+          "bevy": 8064,
+          "passed": true
+        },
+        {
+          "quantity": "left pin.x_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0,
+          "margin": 0.0001,
+          "accepted": [
+            -0.0001,
+            0.0001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "left pin.y_m",
+          "upstream": [
+            63.0,
+            63.0
+          ],
+          "upstream_range": [
+            63.0,
+            63.0
+          ],
+          "bevy": 63,
+          "margin": 0.0001,
+          "accepted": [
+            62.9999,
+            63.0001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "right pin.x_m",
+          "upstream": [
+            63.0,
+            63.0
+          ],
+          "upstream_range": [
+            63.0,
+            63.0
+          ],
+          "bevy": 63,
+          "margin": 0.0001,
+          "accepted": [
+            62.9999,
+            63.0001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "right pin.y_m",
+          "upstream": [
+            63.0,
+            63.0
+          ],
+          "upstream_range": [
+            63.0,
+            63.0
+          ],
+          "bevy": 63,
+          "margin": 0.0001,
+          "accepted": [
+            62.9999,
+            63.0001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "center.weld_separation_m",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 1.1121067799990692e-07,
+          "margin": 0.02,
+          "accepted": [
+            -0.02,
+            0.02
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tick": 120,
+      "physics_readback_bytes": 80,
+      "upstream_logical_readback_bytes": [
+        65536,
+        65536
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            4096,
+            4096
+          ],
+          "upstream_range": [
+            4096,
+            4096
+          ],
+          "bevy": 4096,
+          "margin": 0,
+          "accepted": [
+            4096,
+            4096
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "impulse_joints",
+          "upstream": [
+            8064,
+            8064
+          ],
+          "upstream_range": [
+            8064,
+            8064
+          ],
+          "bevy": 8064,
+          "margin": 0,
+          "accepted": [
+            8064,
+            8064
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "gpu_rigid_impulse_joints",
+          "upstream": [
+            8064,
+            8064
+          ],
+          "upstream_range": [
+            8064,
+            8064
+          ],
+          "bevy": 8064,
+          "margin": 0,
+          "accepted": [
+            8064,
+            8064
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 4096,
+          "bevy": 4096,
+          "passed": true
+        },
+        {
+          "quantity": "authored.gpu_rigid_impulse_joints",
+          "expected": 8064,
+          "bevy": 8064,
+          "passed": true
+        },
+        {
+          "quantity": "left pin.x_m",
+          "upstream": [
+            0.0,
+            0.0
+          ],
+          "upstream_range": [
+            0.0,
+            0.0
+          ],
+          "bevy": 0,
+          "margin": 0.0001,
+          "accepted": [
+            -0.0001,
+            0.0001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "left pin.y_m",
+          "upstream": [
+            63.0,
+            63.0
+          ],
+          "upstream_range": [
+            63.0,
+            63.0
+          ],
+          "bevy": 63,
+          "margin": 0.0001,
+          "accepted": [
+            62.9999,
+            63.0001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "right pin.x_m",
+          "upstream": [
+            63.0,
+            63.0
+          ],
+          "upstream_range": [
+            63.0,
+            63.0
+          ],
+          "bevy": 63,
+          "margin": 0.0001,
+          "accepted": [
+            62.9999,
+            63.0001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "right pin.y_m",
+          "upstream": [
+            63.0,
+            63.0
+          ],
+          "upstream_range": [
+            63.0,
+            63.0
+          ],
+          "bevy": 63,
+          "margin": 0.0001,
+          "accepted": [
+            62.9999,
+            63.0001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "center.weld_separation_m",
+          "upstream": [
+            0,
+            0
+          ],
+          "upstream_range": [
+            0,
+            0
+          ],
+          "bevy": 4.0805397816257917e-07,
+          "margin": 0.02,
+          "accepted": [
+            -0.02,
+            0.02
+          ],
+          "passed": true
+        }
+      ]
+    }
+  ]
+}
