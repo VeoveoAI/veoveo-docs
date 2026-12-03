@@ -2781,11 +2781,10 @@ Qualification is section O of the [checklist](QUALIFICATION_CHECKLIST.md#o-nexus
 
 ### Six upstream examples through the public Bevy API
 
-Active. The [adapter design](https://github.com/VeoveoAI/nexus/blob/bevy-0.20.1/crates/bevy_nexus3d/DESIGN.md#next-milestone-for-the-bevy-api)
-selects two examples from each upstream gallery category. Implementation starts
-with 3D Dynamic insertion, followed by the 4k Box pile using the same components.
-The other selected scenes exercise multibody joints, water, a live sand emitter
-and a 2D lattice of fixed impulse joints.
+The [adapter design](https://github.com/VeoveoAI/nexus/blob/bevy-0.20.1/crates/bevy_nexus3d/DESIGN.md#next-milestone-for-the-bevy-api)
+selects two examples per upstream category. The gallery includes 3D dynamic
+insertion and multibody joints, 2D water and a 3D sand emitter, and two stress
+cases covering a pile of 4,000 boxes and a 64 × 64 welded lattice.
 
 - [x] Select six exact upstream sources and specify the observable behaviors.
 - [x] Introduce ECS body/collider authoring and preserve deferred body edits per fixed tick. Seven library tests, scoped Clippy and the WASM reference check pass on `6bfed31`.
@@ -2793,12 +2792,12 @@ and a 2D lattice of fixed impulse joints.
 - [x] Add the multibody, sand, dam and lattice consumers, including the planar crate and a bounded exact-tick observation API. All six have source as of `b5568a4`.
 - [x] Draw the first two rigid-body scenes with Bevy standard materials on the Mac GPU. Dynamic insertion returned 105, 105 and 205 bodies at ticks 1, 2 and 3. The 4k pile returned four selected poses and its bounds at tick 60. [Dynamic insertion](records/2026-12-02-nexus-bevy-gallery-evidence/first-native/dynamic-short/summary.json) and [Box pile](records/2026-12-02-nexus-bevy-gallery-evidence/first-native/box-pile-tick60/summary.json)
 - [x] Complete the six full native runs and save their GPU captures. [Native evidence](records/2026-12-02-nexus-bevy-gallery-native.md)
-- [ ] Make upstream reference measurements for the six authored configurations.
-- [ ] Implement all six examples against the public Bevy 0.20.1 interface and exercise the installation from a clean application.
-- [ ] Compare each scene on native WebGPU and in the owner's Chrome, including deterministic lifecycle and fixed-update checks.
+- [x] Make two upstream reference runs for every authored configuration and repeat the 4k pile to measure the spread of its outer bounds.
+- [x] Implement all six against the public Bevy 0.20.1 crate interfaces. Build and run independent Git consumers in 2D and 3D. [External applications and actual GPU receipts](records/2026-12-02-nexus-bevy-external-consumers.md)
+- [x] Compare every scene in native Bevy and the owner’s Chrome through its final tick. Retain the default pile’s late bound misses and measure the controlled deterministic case separately. [Physics comparison](records/2026-12-02-nexus-bevy-gallery-default-parity.md)
 - [ ] Record the measurements and complete the final qualification in section O.1 of the [checklist](QUALIFICATION_CHECKLIST.md#o1-six-upstream-nexus-examples).
-MPM, imported robots, Axionomy integration, standard-material PBR/shadows and
-large-scene culling follow the first interoperability gate.
+
+The selected milestone covers MPM and standard-material rigid meshes. Imported robots, Axionomy integration, shadow qualification and large-scene culling remain outside these six examples.
 
 ## Later
 

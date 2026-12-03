@@ -390,7 +390,7 @@ it does not qualify a binary.
 
 ### O.1 Six upstream Nexus examples
 
-[Full native cases and frame captures](records/2026-12-02-nexus-bevy-gallery-native.md) · [upstream measurement method](records/2026-12-02-nexus-bevy-upstream-instrumentation.md) · [initial Chrome runs](records/2026-12-02-nexus-bevy-gallery-first-chrome.md)
+[Full native cases and frames](records/2026-12-02-nexus-bevy-gallery-native.md) · [full Chrome cases and frames](records/2026-12-02-nexus-bevy-gallery-chrome-checkpoints.md) · [upstream comparison](records/2026-12-02-nexus-bevy-gallery-default-parity.md) · [downstream installation and lifecycle](records/2026-12-02-nexus-bevy-external-consumers.md)
 
 Use Bevy `=0.20.1` and the six configurations in the
 [adapter design](https://github.com/VeoveoAI/nexus/blob/bevy-0.20.1/crates/bevy_nexus3d/DESIGN.md#next-milestone-for-the-bevy-api).
@@ -421,17 +421,17 @@ resulting interval in the run evidence. Distances use the authored world units
 
 | Example | Measurement | Upstream reference | Bevy native | Bevy Chrome |
 |---|---|---|---|---|
-| 3D Dynamic insertion | Exact insertion ticks and counts through 50,000 additions, selected falling and contacting body poses, live state retained across batches | Two full measurements | Tick 1000, 50,005 bodies | Ticks 1, 2 and 3 rendered |
-| 3D Box pile (4k) | Authored seed, 4,000 dynamic bodies and ground, sampled physical poses, aggregate bounds and draw/readback cost | Two initial runs plus repeatability study | Tick 600, four of 42 scalar checks outside initial bounds | Ticks 1 and 60 rendered |
-| 3D Joints (multibody) | Assemblies, joint kinds, motor motion, anchor errors and active limits for articulated bodies | Slider and spherical measurements collected | Tick 300, 221 bodies and 26 multibodies | Pending |
-| 2D Dam break | Authored water column and tank, particle count, 25 substeps, surge-front position | Two runs through tick 600 | Tick 600, 80,000 particles, p99 x in [29.40, 29.45] m | Pending |
-| 3D Sand emitter | Emission ticks, particle counts through first skipped emission, representative particle trajectory | First counted run reached 250,200, matched repeats pending | Tick 1391, first skipped batch and 250,200 particles | Pending |
-| 2D Joint lattice 64x64 | 4,096 bodies, 8,064 fixed joints, pinned corners, collision groups and sampled joint-anchor error | Two runs with pins and transformed center anchors | Tick 120, 4,096 bodies and 8,064 active welds | Pending |
+| 3D Dynamic insertion | Insertion cadence, count and named free-flight trajectories | Two runs through tick 1000 | 50,005 at 999 and 1000, 46/46 checks | 50,005 at 999 and 1000, 46/46 checks |
+| 3D Box pile (4k) | Four early poses and ground-inclusive body-origin bounds | Two default runs, 12 further defaults and controlled solver modes | 38/42 default checks, four late bounds outside 1 m margin | 39/42 default checks, three late bounds outside 1 m margin |
+| 3D Joints (multibody) | Topology, slider, spherical assembly and both relative revolute angles | Two runs per set through tick 300 | 40/40 default and 28/28 revolute checks | 40/40 default and 28/28 revolute checks |
+| 2D Dam break | 80,000 water particles, 25 substeps, 99th percentile surge front | Two runs through tick 600 | All six front samples within one cell plus bin width, 30/30 checks | All six front samples within one cell plus bin width, 30/30 checks |
+| 3D Sand emitter | Emission cadence, populations, named early trajectories and first skipped emission | Two runs through tick 1391 | 250,200 at 1381 and 1391, 36/36 checks | 250,200 at 1381 and 1391, 36/36 checks |
+| 2D Joint lattice 64x64 | Two fixed pins, transformed center weld, 4,096 bodies and 8,064 active joints | Two runs through tick 120 | 30/30 checks | 30/30 checks |
 
 - [x] Prove deferred entity changes, multiple fixed updates in one render frame, survivor mappings and app-owned fixed rate with deterministic checks.
 - [x] Review each consumer's lifecycle, scheduling and rendering against the tagged Bevy 0.20.1 examples and the 0.20 migration guide. Resolve deprecated adapter or example APIs reported by the scoped lint.
-- [ ] Run the clean public dependency installation, locked native and WASM builds, scoped linting and the original reference regression.
-- [ ] Verify shared-device drawing, bounded CPU observations and actual visible output for the selected examples.
+- [x] Run clean Git consumer installs, locked native and WASM builds, scoped linting, and both original native and Chrome references to tick 600. Verify actual failure exit for a missing screenshot directory.
+- [x] Verify shared-device drawing, bounded CPU observations and visible output on both platforms for all six examples.
 - [ ] Complete final model-driven acceptance after implementation and platform probes pass.
 
 ## G. Model-driven acceptance (last)
