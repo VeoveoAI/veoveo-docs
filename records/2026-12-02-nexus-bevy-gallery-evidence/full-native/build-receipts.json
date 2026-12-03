@@ -1,0 +1,322 @@
+{
+  "source_head": "9473b4fb2ef1754e596801ea28612d21ca6e90f7",
+  "source_tree": "c37dd264cf6b5f5f5ad219caae558f7e7b151aef",
+  "lock_sha256": "b0814037445516d302dfeb8080254d6008faaaf1b91933cb30a6fa2816ee8a55",
+  "target_dir": "/Users/rozgo/VeoveoAI/nexus/target",
+  "jobs": 4,
+  "steps": [
+    {
+      "name": "shared_tests",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus_shared"
+      ],
+      "start_utc": "2026-12-03T00:46:48.371951+00:00",
+      "elapsed_seconds": 0.613,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/validate-9473/shared_tests.log",
+      "log_bytes": 2476,
+      "log_sha256": "eac79648458d111d4c3e999bf65060e3603127ea3b6ee1fe9950f59a7614a147"
+    },
+    {
+      "name": "2d_lib_tests",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--lib"
+      ],
+      "start_utc": "2026-12-03T00:46:48.985931+00:00",
+      "elapsed_seconds": 40.329,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/validate-9473/2d_lib_tests.log",
+      "log_bytes": 2900,
+      "log_sha256": "31bf732f689d85e7d332fd95e9db306d32e9ffa226aad20b37f2472a8257f44c"
+    },
+    {
+      "name": "3d_lib_tests",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--lib"
+      ],
+      "start_utc": "2026-12-03T00:47:29.315785+00:00",
+      "elapsed_seconds": 64.327,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/validate-9473/3d_lib_tests.log",
+      "log_bytes": 3657,
+      "log_sha256": "c7db134b446c1e5b927dab86832ed83ccf0349ffcf658451eb86c9f26b96ac1f"
+    },
+    {
+      "name": "joint_lattice_test",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--example",
+        "joint-lattice"
+      ],
+      "start_utc": "2026-12-03T00:48:33.643676+00:00",
+      "elapsed_seconds": 5.39,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/validate-9473/joint_lattice_test.log",
+      "log_bytes": 2312,
+      "log_sha256": "114d1dcc8a55dbc82ec0af12ee30fcb22d1b899c5c1887a9049af587e3f70c7c"
+    },
+    {
+      "name": "2d_clippy",
+      "argv": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--all-targets",
+        "--no-deps",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "start_utc": "2026-12-03T00:48:39.033830+00:00",
+      "elapsed_seconds": 10.092,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/validate-9473/2d_clippy.log",
+      "log_bytes": 2663,
+      "log_sha256": "8ae23919ac0470bdca1a863167c7ce593b83563723123c73fb6ba9fd37071315"
+    },
+    {
+      "name": "3d_clippy",
+      "argv": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--all-targets",
+        "--no-deps",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "start_utc": "2026-12-03T00:48:49.126174+00:00",
+      "elapsed_seconds": 10.857,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/validate-9473/3d_clippy.log",
+      "log_bytes": 2543,
+      "log_sha256": "1ec97dd2db8a55837a4d3184adef7341289667d8a1e722972ad6b0415cc74a7a"
+    },
+    {
+      "name": "2d_native_check",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--all-targets"
+      ],
+      "start_utc": "2026-12-03T00:48:59.983625+00:00",
+      "elapsed_seconds": 9.071,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/validate-9473/2d_native_check.log",
+      "log_bytes": 2663,
+      "log_sha256": "a8fa247d1bd6fd5edfce8bf90fa4e67d070edb139b3cb8c908aad761afd60c96"
+    },
+    {
+      "name": "3d_native_check",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--all-targets"
+      ],
+      "start_utc": "2026-12-03T00:49:09.054500+00:00",
+      "elapsed_seconds": 10.574,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/validate-9473/3d_native_check.log",
+      "log_bytes": 2543,
+      "log_sha256": "270c71a9616ccdd30773e5d03ad0d6fe299bf318fa9a476ac8d89f09ff64c1c3"
+    },
+    {
+      "name": "2d_wasm_check",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--examples",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "start_utc": "2026-12-03T00:49:19.629152+00:00",
+      "elapsed_seconds": 36.26,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/validate-9473/2d_wasm_check.log",
+      "log_bytes": 2664,
+      "log_sha256": "50a37bd4186c7f13dc2e9fcf946da8d4ad12684ce8434cf9d0cc839691c4cad7"
+    },
+    {
+      "name": "3d_wasm_check",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--examples",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "start_utc": "2026-12-03T00:49:55.889073+00:00",
+      "elapsed_seconds": 59.82,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/validate-9473/3d_wasm_check.log",
+      "log_bytes": 2543,
+      "log_sha256": "36d2d023e2de980a1886cb00e614c938169afb605c841e038209cc023fcd1cfc"
+    },
+    {
+      "name": "2d_native_release",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--examples"
+      ],
+      "start_utc": "2026-12-03T00:50:55.709661+00:00",
+      "elapsed_seconds": 130.184,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/validate-9473/2d_native_release.log",
+      "log_bytes": 4015,
+      "log_sha256": "78efb980ab05730b0565c8c42a209c991a7fed11431d154544f1ecd7d38597d2",
+      "artifacts": {
+        "/Users/rozgo/VeoveoAI/nexus/target/release/examples/dam-break": {
+          "bytes": 73425520,
+          "sha256": "c69a010022d83213463c01fb2792acb712871a3cb5f32f855e78ffee10234ec0"
+        },
+        "/Users/rozgo/VeoveoAI/nexus/target/release/examples/joint-lattice": {
+          "bytes": 73434688,
+          "sha256": "7306250be8bfdb9c53baaed7fff27b70ac158d601cefc4f406a5271798eba155"
+        }
+      }
+    },
+    {
+      "name": "3d_native_release",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--examples"
+      ],
+      "start_utc": "2026-12-03T00:53:05.967870+00:00",
+      "elapsed_seconds": 62.771,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/validate-9473/3d_native_release.log",
+      "log_bytes": 2533,
+      "log_sha256": "dd8b07284a813c18c795c770d460785a6ea22d359f92c973255f7f385c2e44c9",
+      "artifacts": {
+        "/Users/rozgo/VeoveoAI/nexus/target/release/examples/dynamic-insertion": {
+          "bytes": 85086176,
+          "sha256": "a0f73c8cceb4fc7024d053139fc78fa3742032de36f1490f48237d8e94a5a3d3"
+        },
+        "/Users/rozgo/VeoveoAI/nexus/target/release/examples/box-pile": {
+          "bytes": 84960528,
+          "sha256": "64e151dbff40860a4a70a52da7f4dda99274219fc4d867dd6669e233ca00d17d"
+        },
+        "/Users/rozgo/VeoveoAI/nexus/target/release/examples/joints": {
+          "bytes": 85052336,
+          "sha256": "1cf91555312bbcb9366f3beff5c259c83cf4cf2862c489a54e39aefab0eda3af"
+        },
+        "/Users/rozgo/VeoveoAI/nexus/target/release/examples/sand-emitter": {
+          "bytes": 84992592,
+          "sha256": "db57c975f2973862b137edbea1df7e1dbcf9e0ee5776d7a0c0d31ade12694fa0"
+        }
+      }
+    },
+    {
+      "name": "2d_wasm_release",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--examples",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "start_utc": "2026-12-03T00:54:08.920771+00:00",
+      "elapsed_seconds": 109.908,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/validate-9473/2d_wasm_release.log",
+      "log_bytes": 4132,
+      "log_sha256": "e37cfdc273ad9a8a2d03372b619be90974a4fa6051f0162a48225a661cf29693"
+    },
+    {
+      "name": "3d_wasm_release",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--examples",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "start_utc": "2026-12-03T00:55:58.828664+00:00",
+      "elapsed_seconds": 62.468,
+      "exit_code": 0,
+      "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/validate-9473/3d_wasm_release.log",
+      "log_bytes": 2533,
+      "log_sha256": "dd8b07284a813c18c795c770d460785a6ea22d359f92c973255f7f385c2e44c9"
+    }
+  ],
+  "completed_utc": "2026-12-03T00:57:01.297276+00:00"
+}
