@@ -1,0 +1,62 @@
+{
+  "source_snapshot_manifest_sha256": "60c88c1d269d62bfb84f8e20aae16e83dd3dc6c8d60d51ba554701ad59551f85",
+  "source_commit": "c94e14bd1a8a20408a1fb159364b57a5347c0198",
+  "source_tree": "5544b2f829e31fe680f042ed7aaf07bf8c8beacf",
+  "source_file_sha256": {
+    "tracked-instrumentation.patch": "746b8be2bc05b6250a5f8652651d9d7f9b1a31920520bc3e83b93efd348f5996",
+    "Cargo.lock": "b65a95f52b2263504713f2bacedc49f6b1206f39eea1e413a4ca39ff30b198a4",
+    "upstream_probe_2d.rs": "b9639658fd088949c2c042cd61b7e9cd3841f9a4e59acfa788c0a7a0ef5bb3c9",
+    "upstream_probe_3d.rs": "e26b5fdd85fd34ef7044b774bb6db5a11dd3f0cecf57ec2f67ab90037b1bb422"
+  },
+  "command": [
+    "cargo",
+    "build",
+    "--locked",
+    "--offline",
+    "--release",
+    "-p",
+    "nexus_examples_3d",
+    "--bin",
+    "all_examples3",
+    "-p",
+    "nexus_examples_2d",
+    "--bin",
+    "all_examples2"
+  ],
+  "started_utc": "2026-12-03T00:38:46.755740+00:00",
+  "finished_utc": "2026-12-03T00:40:10.891738+00:00",
+  "elapsed_seconds": 84.136,
+  "exit_code": 101,
+  "log_bytes": 5689,
+  "log_sha256": "9e82f07c5a3da224db1e676f33d79477bf26904d958c3befda246cd12e716b01",
+  "cargo_target_dir": "/tmp/nexus-bevy-baselines-2026-12-02/upstream-target",
+  "cargo_build_jobs": 4,
+  "artifacts": {
+    "all_examples2": {
+      "path": "/tmp/nexus-bevy-baselines-2026-12-02/upstream-target/release/all_examples2",
+      "bytes": 31264576,
+      "sha256": "bf785272f1b81140d620db092e0e7cf0b765321638721f71a75c9029d3193b58"
+    },
+    "all_examples3": {
+      "path": "/tmp/nexus-bevy-baselines-2026-12-02/upstream-target/release/all_examples3",
+      "bytes": 41470240,
+      "sha256": "c950eb09d1434d86a57edf0400a2e2c7ed5e8df335bedebb4876849f5bbf54fd"
+    }
+  },
+  "post_build_worktree_status": [
+    " M crates/examples2d/all_examples2.rs",
+    " M crates/examples2d/mpm_dam_break2.rs",
+    " M crates/examples2d/stress_scenes/builder.rs",
+    " M crates/examples2d/stress_scenes/mod.rs",
+    " M crates/examples2d/stress_scenes/registry.rs",
+    " M crates/examples3d/all_examples3.rs",
+    " M crates/examples3d/mpm_emitter3.rs",
+    " M crates/examples3d/rbd_dynamic3.rs",
+    " M crates/examples3d/rbd_joints3.rs",
+    " M crates/examples3d/stress_scenes/builder.rs",
+    " M crates/examples3d/stress_scenes/mod.rs",
+    " M crates/examples3d/stress_scenes/registry.rs",
+    "?? crates/examples2d/upstream_probe.rs",
+    "?? crates/examples3d/upstream_probe.rs"
+  ]
+}

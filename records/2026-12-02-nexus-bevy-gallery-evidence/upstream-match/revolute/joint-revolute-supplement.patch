@@ -1,0 +1,106 @@
+--- a/crates/examples3d/rbd_joints3.rs
++++ b/crates/examples3d/rbd_joints3.rs
+@@ -207,7 +207,7 @@
+     viewer: &mut NexusViewer,
+     origin: Vector,
+     use_articulations: bool,
+-) {
++) -> [RigidBodyHandle; 3] {
+     let origin_v = origin;
+     let ground = add_body(
+         state,
+@@ -290,6 +290,7 @@
+             .build(),
+         ColliderBuilder::cuboid(0.6, 0.6, 0.6).friction(1.0).build(),
+     );
++    [ground, platform1, platform2]
+ }
+ 
+ fn create_fixed_joints(
+@@ -641,7 +642,7 @@
+         3,
+         use_articulations,
+     );
+-    create_revolute_joints_with_limits(
++    let limited_revolute = create_revolute_joints_with_limits(
+         &mut state,
+         viewer,
+         Vector::new(34.0, 0.0, 0.0),
+@@ -693,8 +694,12 @@
+             baseline_tick += 1;
+             if [1, 60, 120, 300].contains(&baseline_tick) {
+                 crate::upstream_probe::sample_joint3(
+-                    viewer, &state, baseline_tick, actuated_prismatic_root, actuated_prismatic_children[0],
+-                    limited_spherical_base, limited_spherical_link,
++                    viewer,
++                    &state,
++                    baseline_tick,
++                    [actuated_prismatic_root, actuated_prismatic_children[0]],
++                    [limited_spherical_base, limited_spherical_link],
++                    limited_revolute,
+                 ).await;
+                 eprintln!("NEXUS_BASELINE scenario=joints-multibody tick={} elapsed_since_finalize_s={:.6}", baseline_tick, started.elapsed().as_secs_f64());
+             }
+--- a/crates/examples3d/upstream_probe.rs
++++ b/crates/examples3d/upstream_probe.rs
+@@ -58,10 +58,9 @@
+     viewer: &NexusViewer,
+     state: &NexusState,
+     tick: u64,
+-    slider_base: RigidBodyHandle,
+-    slider_link: RigidBodyHandle,
+-    spherical_base: RigidBodyHandle,
+-    spherical_link: RigidBodyHandle,
++    [slider_base, slider_link]: [RigidBodyHandle; 2],
++    [spherical_base, spherical_link]: [RigidBodyHandle; 2],
++    limited_revolute: [RigidBodyHandle; 3],
+ ) {
+     let start = Instant::now();
+     let poses = state.read_rigid_body_poses(viewer.backend()).await;
+@@ -99,6 +98,46 @@
+         spherical_frame_error.to_array(),
+         relative.to_array(),
+     );
++    sample_revolute_limits(state, &poses, tick, limited_revolute);
++}
++
++fn sample_revolute_limits(
++    state: &NexusState,
++    poses: &[Pose],
++    tick: u64,
++    handles: [RigidBodyHandle; 3],
++) {
++    let [
++        (base_slot, base),
++        (first_slot, first),
++        (second_slot, second),
++    ] = handles.map(|handle| pose_at(state, poses, handle));
++    let measurements = |parent: &Pose, child: &Pose, local_parent: Vector, local_child: Vector| {
++        let parent_anchor = parent.translation + parent.rotation * local_parent;
++        let child_anchor = child.translation + child.rotation * local_child;
++        let q = (parent.rotation.conjugate() * child.rotation).normalize();
++        let angle = (2.0 * q.z.atan2(q.w) + std::f32::consts::PI).rem_euclid(std::f32::consts::TAU)
++            - std::f32::consts::PI;
++        assert!(angle.is_finite(), "nonfinite revolute angle");
++        format!(
++            r#"{{"signed_local_z_rad":{angle},"limits_rad":[-0.2,0.2],"anchor_parent_local":{:?},"anchor_child_local":{:?},"anchor_separation_m":{},"relative_rotation":{:?}}}"#,
++            local_parent.to_array(),
++            local_child.to_array(),
++            (parent_anchor - child_anchor).length(),
++            q.to_array(),
++        )
++    };
++    let first_joint = measurements(base, first, Vector::Z * 6.0, Vector::ZERO);
++    let second_joint = measurements(first, second, Vector::ZERO, Vector::Z * -6.0);
++    let samples = [
++        pose_json("limited revolute base", base_slot, base),
++        pose_json("limited revolute first platform", first_slot, first),
++        pose_json("limited revolute second platform", second_slot, second),
++    ]
++    .join(",");
++    eprintln!(
++        r#"NEXUS_MATCH {{"scenario":"joints-revolute-limit","tick":{tick},"readback_shared_with":"joints-multibody","first_joint":{first_joint},"second_joint":{second_joint},"poses":[{samples}]}}"#,
++    );
+ }
+ 
+ pub async fn sample_mpm3(

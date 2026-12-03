@@ -1,0 +1,78 @@
+{
+  "source_head": "c94e14bd1a8a20408a1fb159364b57a5347c0198",
+  "source_tree": "5544b2f829e31fe680f042ed7aaf07bf8c8beacf",
+  "lock_sha256": "b65a95f52b2263504713f2bacedc49f6b1206f39eea1e413a4ca39ff30b198a4",
+  "bundle_manifest_sha256": "1ed66a257be831c44f15efe048774365ecb0900f24c22d63041da981633537c5",
+  "bundle_manifest_scenarios": {
+    "dynamic-insertion": [
+      1,
+      2,
+      3,
+      999,
+      1000
+    ],
+    "Box pile (4k)": [
+      1,
+      60,
+      240,
+      600
+    ],
+    "joints-multibody": [
+      1,
+      60,
+      120,
+      300
+    ],
+    "dam-break-2d": [
+      1,
+      60,
+      120,
+      240,
+      300,
+      600
+    ],
+    "sand-emitter": [
+      1,
+      11,
+      21,
+      1381,
+      1391
+    ],
+    "Joint lattice 64x64 (4k)": [
+      1,
+      60,
+      120
+    ]
+  },
+  "command": [
+    "cargo",
+    "build",
+    "--locked",
+    "--release",
+    "-p",
+    "nexus_examples_2d",
+    "-p",
+    "nexus_examples_3d",
+    "--bins"
+  ],
+  "target_dir": "/tmp/nexus-bevy-baselines-2026-12-02/upstream-target",
+  "started_utc": "2026-12-03T00:50:23.012023+00:00",
+  "elapsed_seconds": 98.377,
+  "exit_code": 0,
+  "log_path": "/tmp/nexus-bevy-baselines-2026-12-02/upstream-c94-matched-build/build.log",
+  "log_bytes": 4002,
+  "log_sha256": "e52c9a77cce3d02d6d021096055a2abd82233269d88ac2657c6d4a07094704bb",
+  "artifacts": [
+    {
+      "path": "/tmp/nexus-bevy-baselines-2026-12-02/upstream-target/release/all_examples2",
+      "bytes": 31285936,
+      "sha256": "43c6efd8ef02c0c2a2b68fd1fdb98fe612abdc4efaff172454a5af4877de85de"
+    },
+    {
+      "path": "/tmp/nexus-bevy-baselines-2026-12-02/upstream-target/release/all_examples3",
+      "bytes": 41446768,
+      "sha256": "ed71c06ae46c2388b73e311c596bcc9b2eea8aee1260a5d1b146e330457c750a"
+    }
+  ],
+  "finished_utc": "2026-12-03T00:52:01.386284+00:00"
+}

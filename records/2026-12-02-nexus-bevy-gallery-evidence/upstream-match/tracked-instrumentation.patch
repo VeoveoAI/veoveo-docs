@@ -1,0 +1,328 @@
+diff --git a/crates/examples2d/all_examples2.rs b/crates/examples2d/all_examples2.rs
+index f21ae97..67acddf 100644
+--- a/crates/examples2d/all_examples2.rs
++++ b/crates/examples2d/all_examples2.rs
+@@ -1,4 +1,5 @@
+ use inflector::Inflector;
++mod upstream_probe;
+ use nexus_viewer2d::{BackendType, DemoKind, NexusViewer};
+ use nexus2d::prelude::{NexusPipeline, NexusPipelineMask};
+ 
+diff --git a/crates/examples2d/mpm_dam_break2.rs b/crates/examples2d/mpm_dam_break2.rs
+index 7401918..97101d8 100644
+--- a/crates/examples2d/mpm_dam_break2.rs
++++ b/crates/examples2d/mpm_dam_break2.rs
+@@ -125,11 +125,18 @@ pub async fn run(
+     let mut timestamps = GpuTimestamps::new(viewer.backend(), 2048);
+     state.finalize(viewer.backend()).await?;
+ 
++    let started = std::time::Instant::now();
++    let mut baseline_tick = 0u64;
+     while viewer.render_frame().await {
+         if viewer.simulating() {
+             pipeline
+                 .simulate(viewer.backend(), &mut state, Some(&mut timestamps))
+                 .await?;
++            baseline_tick += 1;
++            if [1, 60, 120, 240, 300, 600].contains(&baseline_tick) {
++                crate::upstream_probe::sample_mpm2(viewer, &state, "dam-break-2d", baseline_tick).await;
++                eprintln!("NEXUS_BASELINE scenario=dam-break-2d tick={} mpm_substeps=25 elapsed_since_finalize_s={:.6}", baseline_tick, started.elapsed().as_secs_f64());
++            }
+         }
+         viewer.sync(&mut state, Some(&mut timestamps)).await?;
+     }
+diff --git a/crates/examples2d/stress_scenes/builder.rs b/crates/examples2d/stress_scenes/builder.rs
+index a793cf3..96c8877 100644
+--- a/crates/examples2d/stress_scenes/builder.rs
++++ b/crates/examples2d/stress_scenes/builder.rs
+@@ -331,8 +331,12 @@ pub async fn run(
+     viewer: &mut NexusViewer,
+     pipeline: &mut NexusPipeline,
+     scene: Scene,
++    scenario: &str,
+ ) -> anyhow::Result<NexusState> {
+     let (mut state, shapes) = build_state(&scene);
++    let dynamic_ids: Vec<usize> = scene.bodies.iter().enumerate().filter_map(|(i,b)| (b.density > 0.0).then_some(i)).collect();
++    let body_count = scene.bodies.len();
++    let joint_count = scene.joints.len();
+     for (handle, shape) in &shapes {
+         viewer.insert_shape(*handle, shape, Pose::IDENTITY);
+     }
+@@ -341,12 +345,19 @@ pub async fn run(
+     viewer.set_camera_2d(scene.camera.center, scene.camera.zoom);
+     state.finalize(viewer.backend()).await?;
+     state.set_rbd_gravity(viewer.backend(), GRAVITY);
++    let started = std::time::Instant::now();
++    let mut baseline_tick = 0u64;
+ 
+     while viewer.render_frame().await {
+         if viewer.simulating() {
+             pipeline
+                 .simulate(viewer.backend(), &mut state, Some(&mut timestamps))
+                 .await?;
++            baseline_tick += 1;
++            if scenario == "Joint lattice 64x64 (4k)" && [1, 60, 120].contains(&baseline_tick) {
++                crate::upstream_probe::sample_scene2(viewer, &state, scenario, baseline_tick, &scene, &shapes, &dynamic_ids).await;
++                eprintln!("NEXUS_BASELINE scenario={} tick={} total_bodies={} dynamic_bodies={} authored_joints={} elapsed_since_finalize_s={:.6}", scenario, baseline_tick, body_count, dynamic_ids.len(), joint_count, started.elapsed().as_secs_f64());
++            }
+         }
+         viewer.sync(&mut state, Some(&mut timestamps)).await?;
+     }
+diff --git a/crates/examples2d/stress_scenes/mod.rs b/crates/examples2d/stress_scenes/mod.rs
+index 5a81821..394397d 100644
+--- a/crates/examples2d/stress_scenes/mod.rs
++++ b/crates/examples2d/stress_scenes/mod.rs
+@@ -9,3 +9,4 @@ mod registry;
+ mod wrecking_ball;
+ 
+ pub use registry::{demo_list, run};
++pub use builder::Scene;
+diff --git a/crates/examples2d/stress_scenes/registry.rs b/crates/examples2d/stress_scenes/registry.rs
+index d5915d5..811b2f4 100644
+--- a/crates/examples2d/stress_scenes/registry.rs
++++ b/crates/examples2d/stress_scenes/registry.rs
+@@ -50,5 +50,5 @@ pub async fn run(
+     pipeline: &mut NexusPipeline,
+ ) -> Option<anyhow::Result<()>> {
+     let (_, build) = SCENES.iter().find(|(scene, _)| *scene == name)?;
+-    Some(builder::run(viewer, pipeline, build()).await.map(|_| ()))
++    Some(builder::run(viewer, pipeline, build(), name).await.map(|_| ()))
+ }
+diff --git a/crates/examples3d/all_examples3.rs b/crates/examples3d/all_examples3.rs
+index 641e936..d7834bd 100644
+--- a/crates/examples3d/all_examples3.rs
++++ b/crates/examples3d/all_examples3.rs
+@@ -1,4 +1,5 @@
+ use inflector::Inflector;
++mod upstream_probe;
+ use nexus_viewer3d::{BackendType, DemoKind, NexusViewer};
+ use nexus3d::prelude::{NexusPipeline, NexusPipelineMask};
+ 
+diff --git a/crates/examples3d/mpm_emitter3.rs b/crates/examples3d/mpm_emitter3.rs
+index 6c16455..de31ccf 100644
+--- a/crates/examples3d/mpm_emitter3.rs
++++ b/crates/examples3d/mpm_emitter3.rs
+@@ -87,6 +87,7 @@ pub async fn run(
+     let mut total_particles: usize = 0;
+     let mut t: f32 = 0.0;
+     let mut step: u64 = 0;
++    let started = std::time::Instant::now();
+ 
+     while viewer.render_frame().await {
+         if viewer.simulating() {
+@@ -126,6 +127,10 @@ pub async fn run(
+                 .await?;
+             t += dt;
+             step += 1;
++            if [1, 11, 21, 1381, 1391].contains(&step) {
++                crate::upstream_probe::sample_mpm3(viewer, &state, "sand-emitter", step, total_particles).await;
++                eprintln!("NEXUS_BASELINE scenario=sand-emitter tick={} particles={} elapsed_since_finalize_s={:.6}", step, total_particles, started.elapsed().as_secs_f64());
++            }
+         }
+         viewer.sync(&mut state, Some(&mut timestamps)).await?;
+     }
+diff --git a/crates/examples3d/rbd_dynamic3.rs b/crates/examples3d/rbd_dynamic3.rs
+index 7f6ea69..a0e37f7 100644
+--- a/crates/examples3d/rbd_dynamic3.rs
++++ b/crates/examples3d/rbd_dynamic3.rs
+@@ -78,6 +78,8 @@ pub async fn run(
+ 
+     let mut frame: u32 = 0;
+     let mut added = 0usize;
++    let mut first_emitted = Vec::new();
++    let started = std::time::Instant::now();
+ 
+     while viewer.render_frame().await {
+         if viewer.simulating() {
+@@ -110,6 +112,9 @@ pub async fn run(
+                 }
+ 
+                 let handles = state.add_rigid_bodies(viewer.backend(), batch)?;
++                if first_emitted.is_empty() {
++                    first_emitted.extend(handles.iter().take(4).copied());
++                }
+                 for (handle, shape) in handles.iter().zip(shapes.iter()) {
+                     viewer.insert_shape(*handle, shape, Pose::IDENTITY);
+                 }
+@@ -120,6 +125,10 @@ pub async fn run(
+                 .simulate(viewer.backend(), &mut state, Some(&mut timestamps))
+                 .await?;
+             frame += 1;
++            if [1, 2, 3, 999, 1000].contains(&frame) {
++                crate::upstream_probe::sample_dynamic(viewer, &state, u64::from(frame), added + 5, &first_emitted).await;
++                eprintln!("NEXUS_BASELINE scenario=dynamic-insertion tick={} active_added={} elapsed_since_finalize_s={:.6}", frame, added, started.elapsed().as_secs_f64());
++            }
+         }
+         viewer.sync(&mut state, Some(&mut timestamps)).await?;
+     }
+diff --git a/crates/examples3d/rbd_joints3.rs b/crates/examples3d/rbd_joints3.rs
+index 303aa48..ab78528 100644
+--- a/crates/examples3d/rbd_joints3.rs
++++ b/crates/examples3d/rbd_joints3.rs
+@@ -70,7 +70,7 @@ fn create_actuated_prismatic_joints(
+     origin: Vector,
+     num: usize,
+     use_articulations: bool,
+-) {
++) -> (RigidBodyHandle, Vec<RigidBodyHandle>) {
+     let rad = 0.4;
+     let shift = 2.0;
+ 
+@@ -80,7 +80,9 @@ fn create_actuated_prismatic_joints(
+         RigidBodyBuilder::fixed().translation(origin).build(),
+         ColliderBuilder::cuboid(rad, rad, rad).build(),
+     );
++    let root_body = curr_parent;
+ 
++    let mut children = Vec::with_capacity(num);
+     for i in 0..num {
+         let z = origin.z + (i + 1) as f32 * shift;
+         let curr_child = add_body(
+@@ -91,6 +93,7 @@ fn create_actuated_prismatic_joints(
+                 .build(),
+             ColliderBuilder::cuboid(rad, rad, rad).build(),
+         );
++        children.push(curr_child);
+ 
+         let axis = if i % 2 == 0 {
+             Vector::new(1.0, 1.0, 0.0).normalize()
+@@ -131,6 +134,7 @@ fn create_actuated_prismatic_joints(
+ 
+         curr_parent = curr_child;
+     }
++    (root_body, children)
+ }
+ 
+ fn create_revolute_joints(
+@@ -416,7 +420,7 @@ fn create_spherical_joints_with_limits(
+     viewer: &mut NexusViewer,
+     origin: Vector,
+     use_articulations: bool,
+-) {
++) -> (RigidBodyHandle, RigidBodyHandle) {
+     let shift = Vector::new(0.0, 0.0, 3.0);
+     let origin_v = origin;
+ 
+@@ -463,6 +467,7 @@ fn create_spherical_joints_with_limits(
+         state.insert_impulse_joint(ground, ball1, joint1);
+         state.insert_impulse_joint(ball1, ball2, joint2);
+     }
++    (ground, ball1)
+ }
+ 
+ fn create_actuated_revolute_joints(
+@@ -622,7 +627,7 @@ pub async fn run(
+         4,
+         use_articulations,
+     );
+-    create_actuated_prismatic_joints(
++    let (actuated_prismatic_root, actuated_prismatic_children) = create_actuated_prismatic_joints(
+         &mut state,
+         viewer,
+         Vector::new(25.0, 5.0, 0.0),
+@@ -665,7 +670,7 @@ pub async fn run(
+     );
+ 
+     create_spherical_joints(&mut state, viewer, 9, use_articulations);
+-    create_spherical_joints_with_limits(
++    let (limited_spherical_base, limited_spherical_link) = create_spherical_joints_with_limits(
+         &mut state,
+         viewer,
+         Vector::new(-5.0, 0.0, 0.0),
+@@ -677,12 +682,22 @@ pub async fn run(
+         .scene3d_mut()
+         .add_directional_light(glamx::Vec3::new(1.0, -2.0, 3.0));
+     state.finalize(viewer.backend()).await?;
++    let started = std::time::Instant::now();
++    let mut baseline_tick = 0u64;
+ 
+     while viewer.render_frame().await {
+         if viewer.simulating() {
+             pipeline
+                 .simulate(viewer.backend(), &mut state, Some(&mut timestamps))
+                 .await?;
++            baseline_tick += 1;
++            if [1, 60, 120, 300].contains(&baseline_tick) {
++                crate::upstream_probe::sample_joint3(
++                    viewer, &state, baseline_tick, actuated_prismatic_root, actuated_prismatic_children[0],
++                    limited_spherical_base, limited_spherical_link,
++                ).await;
++                eprintln!("NEXUS_BASELINE scenario=joints-multibody tick={} elapsed_since_finalize_s={:.6}", baseline_tick, started.elapsed().as_secs_f64());
++            }
+         }
+         viewer.sync(&mut state, Some(&mut timestamps)).await?;
+     }
+diff --git a/crates/examples3d/stress_scenes/builder.rs b/crates/examples3d/stress_scenes/builder.rs
+index b63c692..e840ba0 100644
+--- a/crates/examples3d/stress_scenes/builder.rs
++++ b/crates/examples3d/stress_scenes/builder.rs
+@@ -408,8 +408,12 @@ pub async fn run(
+     viewer: &mut NexusViewer,
+     pipeline: &mut NexusPipeline,
+     scene: Scene,
++    scenario: &str,
+ ) -> anyhow::Result<NexusState> {
+     let (mut state, shapes) = build_state(&scene);
++    let dynamic_ids: Vec<usize> = scene.bodies.iter().enumerate().filter_map(|(i,b)| (b.density > 0.0).then_some(i)).collect();
++    let body_count = scene.bodies.len();
++    let joint_count = scene.joints.len();
+     for s in &shapes {
+         match s.color {
+             Some(color) => {
+@@ -426,7 +430,7 @@ pub async fn run(
+     viewer.set_up_axis(Vector::Z);
+     viewer.set_camera(scene.camera.eye(), scene.camera.target);
+ 
+-    let result = simulate(viewer, pipeline, &mut state, &mut timestamps).await;
++    let result = simulate(viewer, pipeline, &mut state, &mut timestamps, &dynamic_ids, body_count, joint_count, &shapes, scenario).await;
+     // The other demos are Y-up.
+     viewer.set_up_axis(Vector::Y);
+     result.map(|_| state)
+@@ -437,8 +441,15 @@ async fn simulate(
+     pipeline: &mut NexusPipeline,
+     state: &mut NexusState,
+     timestamps: &mut GpuTimestamps,
++    dynamic_ids: &[usize],
++    body_count: usize,
++    joint_count: usize,
++    shapes: &[RenderShape],
++    scenario: &str,
+ ) -> anyhow::Result<()> {
+     state.finalize(viewer.backend()).await?;
++    let started = std::time::Instant::now();
++    let mut baseline_tick = 0u64;
+     state.set_rbd_gravity(viewer.backend(), GRAVITY);
+ 
+     while viewer.render_frame().await {
+@@ -446,6 +457,11 @@ async fn simulate(
+             pipeline
+                 .simulate(viewer.backend(), state, Some(timestamps))
+                 .await?;
++            baseline_tick += 1;
++            if scenario == "Box pile (4k)" && [1, 60, 240, 600].contains(&baseline_tick) {
++                crate::upstream_probe::sample_scene3(viewer, state, scenario, baseline_tick, body_count, joint_count, dynamic_ids, shapes).await;
++                eprintln!("NEXUS_BASELINE scenario={} tick={} total_bodies={} dynamic_bodies={} authored_impulse_joints={} elapsed_since_finalize_s={:.6}", scenario, baseline_tick, body_count, dynamic_ids.len(), joint_count, started.elapsed().as_secs_f64());
++            }
+         }
+         viewer.sync(state, Some(timestamps)).await?;
+     }
+diff --git a/crates/examples3d/stress_scenes/mod.rs b/crates/examples3d/stress_scenes/mod.rs
+index 6f00ea7..208b4ac 100644
+--- a/crates/examples3d/stress_scenes/mod.rs
++++ b/crates/examples3d/stress_scenes/mod.rs
+@@ -12,3 +12,4 @@ mod ragdolls_on_cloth;
+ mod registry;
+ 
+ pub use registry::{demo_list, run};
++pub use builder::{RenderShape, Scene};
+diff --git a/crates/examples3d/stress_scenes/registry.rs b/crates/examples3d/stress_scenes/registry.rs
+index d420928..167a2e0 100644
+--- a/crates/examples3d/stress_scenes/registry.rs
++++ b/crates/examples3d/stress_scenes/registry.rs
+@@ -36,5 +36,5 @@ pub async fn run(
+     pipeline: &mut NexusPipeline,
+ ) -> Option<anyhow::Result<()>> {
+     let (_, build) = SCENES.iter().find(|(scene, _)| *scene == name)?;
+-    Some(builder::run(viewer, pipeline, build()).await.map(|_| ()))
++    Some(builder::run(viewer, pipeline, build(), name).await.map(|_| ()))
+ }
