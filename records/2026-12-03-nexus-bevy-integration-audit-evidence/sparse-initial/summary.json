@@ -1,0 +1,178 @@
+{
+  "source_commit": "02dbc27b108a7a04e83906fcec4ba84dd1e0862b",
+  "scratch_probe_commit": "4234a59616ded11e938d6d6985b0f0112db29ae1",
+  "scratch_source_files": {
+    "/tmp/nexus-gallery-diagnostics-2026-12-03/sparse-ordering-fixture-02dbc27/crates/bevy_nexus3d/examples/box_pile.rs": {
+      "bytes": 3955,
+      "sha256": "4e66e0286904d95af748c26342b982a2d84aa6d5d1e924a3de38470b751d267d"
+    },
+    "/tmp/nexus-gallery-diagnostics-2026-12-03/sparse-ordering-fixture-02dbc27/crates/bevy_nexus3d/examples/sparse_input_probe/mod.rs": {
+      "bytes": 12248,
+      "sha256": "81e26b7534c1fb66e4d76b2532dc09451bce1d018f8ab31618fb0534509d8141"
+    }
+  },
+  "build_command": [
+    "cargo",
+    "build",
+    "--locked",
+    "--release",
+    "-p",
+    "bevy_nexus3d",
+    "--features",
+    "gallery",
+    "--example",
+    "box-pile"
+  ],
+  "build_exit_code": 0,
+  "build_elapsed_seconds": 2.512,
+  "build_log": "/tmp/nexus-bevy-integration-audit-2026-12-03/sparse-ordering-fixed/build.log",
+  "binary": "/tmp/nexus-bevy-integration-audit-2026-12-03/sparse-ordering-fixed/box-pile-sparse-probe",
+  "binary_bytes": 113948864,
+  "binary_sha256": "79cac9e5bc8abc140f41fa7f90efcc6816b23b4b8edcec2d7623a4195220542d",
+  "binary_contains_probe_markers": true,
+  "run_environment": {
+    "NEXUS_SPARSE_ORDER_PROBE": "1"
+  },
+  "run_exit_code": 1,
+  "run_elapsed_seconds": 5.906,
+  "run_error": null,
+  "stdout_log": "/tmp/nexus-bevy-integration-audit-2026-12-03/sparse-ordering-fixed/stdout.log",
+  "stderr_log": "/tmp/nexus-bevy-integration-audit-2026-12-03/sparse-ordering-fixed/stderr.log",
+  "probe": {
+    "entity": 4294966797,
+    "mutation_frame_preserves_pose": false,
+    "overwrite_observed": true,
+    "probe_bytes": 288,
+    "samples": [
+      {
+        "matrix_rows": [
+          -0.9520949721336365,
+          -0.32546207308769226,
+          0.15014612674713135,
+          0.0,
+          0.626521110534668,
+          -0.512507438659668,
+          0.10818810760974884,
+          0.0,
+          0.0899425595998764,
+          0.12481202930212021,
+          0.8357694149017334,
+          1.986458420753479
+        ],
+        "phase": 0,
+        "point": "after",
+        "sparse_jobs": null,
+        "uniform_index": 211
+      },
+      {
+        "matrix_rows": [
+          -0.9520949721336365,
+          -0.32546207308769226,
+          0.15014612674713135,
+          0.0,
+          0.626521110534668,
+          -0.512507438659668,
+          0.10818810760974884,
+          0.0,
+          0.0899425595998764,
+          0.12481202930212021,
+          0.8357694149017334,
+          1.986458420753479
+        ],
+        "phase": 0,
+        "point": "before",
+        "sparse_jobs": 0,
+        "uniform_index": 211
+      },
+      {
+        "matrix_rows": [
+          -0.9520947933197021,
+          -0.32546207308769226,
+          0.15014614164829254,
+          1234.0,
+          0.626521110534668,
+          -0.512507438659668,
+          0.10818810015916824,
+          0.0,
+          0.0899425595998764,
+          0.12481202185153961,
+          0.8357693552970886,
+          2.0
+        ],
+        "phase": 1,
+        "point": "after",
+        "sparse_jobs": null,
+        "uniform_index": 211
+      },
+      {
+        "matrix_rows": [
+          -0.9520949721336365,
+          -0.32546207308769226,
+          0.15014612674713135,
+          0.0,
+          0.626521110534668,
+          -0.512507438659668,
+          0.10818810760974884,
+          0.0,
+          0.0899425595998764,
+          0.12481202930212021,
+          0.8357694149017334,
+          1.986458420753479
+        ],
+        "phase": 1,
+        "point": "before",
+        "sparse_jobs": 2,
+        "uniform_index": 211
+      },
+      {
+        "matrix_rows": [
+          -0.9520947933197021,
+          -0.32546207308769226,
+          0.15014614164829254,
+          1234.0,
+          0.626521110534668,
+          -0.512507438659668,
+          0.10818810015916824,
+          0.0,
+          0.0899425595998764,
+          0.12481202185153961,
+          0.8357693552970886,
+          2.0
+        ],
+        "phase": 2,
+        "point": "after",
+        "sparse_jobs": null,
+        "uniform_index": 211
+      },
+      {
+        "matrix_rows": [
+          -0.9520949721336365,
+          -0.32546207308769226,
+          0.15014612674713135,
+          0.0,
+          0.626521110534668,
+          -0.512507438659668,
+          0.10818810760974884,
+          0.0,
+          0.0899425595998764,
+          0.12481202930212021,
+          0.8357694149017334,
+          1.986458420753479
+        ],
+        "phase": 2,
+        "point": "before",
+        "sparse_jobs": 2,
+        "uniform_index": 211
+      }
+    ],
+    "sentinel_x": 1234.0,
+    "shared_device": true,
+    "solver_position": [
+      0.0,
+      0.0,
+      1.986458420753479
+    ],
+    "tick": 3,
+    "valid_controls": false
+  }
+}

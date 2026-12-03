@@ -1,0 +1,146 @@
+{
+  "build": "release cargo test; native-only CPU schedule; no RenderApp, NexusPhysicsPlugin, NexusState, solver submission, or GPU",
+  "population_measurements": [
+    {
+      "first_full_capture": {
+        "captured_bodies_each": 1000,
+        "durations_ms": [
+          0.20983300000000002,
+          0.073458,
+          0.071583
+        ],
+        "median_ms": 0.073458,
+        "p95_ms": 0.20983300000000002,
+        "samples": 3
+      },
+      "idle_tick_sealing": {
+        "max_ms": 0.013583,
+        "median_ms": 0.000542,
+        "min_ms": 0.000458,
+        "p95_ms": 0.0006670000000000001,
+        "samples": 1500
+      },
+      "repeat_count": 3,
+      "repeat_end_population": [
+        1100,
+        1200,
+        1300
+      ],
+      "single_body_incremental_insert": {
+        "base_population_range": [
+          1000,
+          1299
+        ],
+        "captured_bodies_each": 1,
+        "durations": {
+          "max_ms": 0.003083,
+          "median_ms": 0.00075,
+          "min_ms": 0.0006659999999999999,
+          "p95_ms": 0.000875,
+          "samples": 300
+        },
+        "samples": 300
+      },
+      "starting_bodies_per_repeat": 1000
+    },
+    {
+      "first_full_capture": {
+        "captured_bodies_each": 4000,
+        "durations_ms": [
+          0.30866699999999997,
+          0.197084,
+          0.105083
+        ],
+        "median_ms": 0.197084,
+        "p95_ms": 0.30866699999999997,
+        "samples": 3
+      },
+      "idle_tick_sealing": {
+        "max_ms": 0.00075,
+        "median_ms": 0.00033299999999999996,
+        "min_ms": 0.00020800000000000001,
+        "p95_ms": 0.000583,
+        "samples": 1500
+      },
+      "repeat_count": 3,
+      "repeat_end_population": [
+        4100,
+        4200,
+        4300
+      ],
+      "single_body_incremental_insert": {
+        "base_population_range": [
+          4000,
+          4299
+        ],
+        "captured_bodies_each": 1,
+        "durations": {
+          "max_ms": 0.004125,
+          "median_ms": 0.000625,
+          "min_ms": 0.000458,
+          "p95_ms": 0.000959,
+          "samples": 300
+        },
+        "samples": 300
+      },
+      "starting_bodies_per_repeat": 4000
+    },
+    {
+      "first_full_capture": {
+        "captured_bodies_each": 50000,
+        "durations_ms": [
+          1.847,
+          2.0415,
+          1.772625
+        ],
+        "median_ms": 1.847,
+        "p95_ms": 2.0415,
+        "samples": 3
+      },
+      "idle_tick_sealing": {
+        "max_ms": 0.00045900000000000004,
+        "median_ms": 0.00025,
+        "min_ms": 0.00020800000000000001,
+        "p95_ms": 0.000334,
+        "samples": 1500
+      },
+      "repeat_count": 3,
+      "repeat_end_population": [
+        50100,
+        50200,
+        50300
+      ],
+      "single_body_incremental_insert": {
+        "base_population_range": [
+          50000,
+          50299
+        ],
+        "captured_bodies_each": 1,
+        "durations": {
+          "max_ms": 0.002042,
+          "median_ms": 0.001042,
+          "min_ms": 0.000875,
+          "p95_ms": 0.001375,
+          "samples": 300
+        },
+        "samples": 300
+      },
+      "starting_bodies_per_repeat": 50000
+    }
+  ],
+  "probe": "bevy_nexus3d fixed-input seal_tick in FixedPostUpdate",
+  "retiming": {
+    "expected_consumed_delta_ns": 16666667,
+    "first_packet_duration_matches_consumed_delta": false,
+    "fixed_delta_in_first_fixed_update_ns": 16666667,
+    "sealed_packet_durations_ns": [
+      8333333
+    ],
+    "sealed_packet_ticks": [
+      1
+    ],
+    "timestep_after_ns": 8333333,
+    "timestep_before_ns": 16666667
+  },
+  "source_commit": "02dbc27b108a7a04e83906fcec4ba84dd1e0862b"
+}
