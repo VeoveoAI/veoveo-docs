@@ -2825,6 +2825,8 @@ Published all 17 registered upstream MPM scenes with Bevy 0.20.1. The fork track
 
 All 29 examples have previews from the Linux RTX 4090 captures. The gallery supports visual search, category and dimension filters. Players let visitors switch examples and return to their selected card. [Release and screenshots](records/2026-12-04-nexus-bevy-navigator.md)
 
+The fork now opens on the Bevy branch, and GitHub Pages serves the qualified gallery. [Public gallery](https://veoveoai.github.io/nexus/) · [Release and deployment](records/2026-12-04-nexus-bevy-pages.md)
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.

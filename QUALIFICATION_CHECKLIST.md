@@ -473,6 +473,7 @@ resulting interval in the run evidence. Distances use the authored world units
 ### O.7 Visual examples navigator
 
 - [x] Publish all 29 previews and exercise catalog search, scene switching and returning to the selected example in Chrome. [Browser traces and screenshots](records/2026-12-04-nexus-bevy-navigator.md)
+- [x] Set the fork default to `bevy-0.20.1` and publish the qualified shared package through GitHub Pages. [Deployment and external probes](records/2026-12-04-nexus-bevy-pages.md)
 
 ## G. Model-driven acceptance (last)
 
