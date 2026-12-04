@@ -470,6 +470,10 @@ resulting interval in the run evidence. Distances use the authored world units
 - [x] Compare all nine planar and eight spatial MPM scenes to the upstream GPU reference at matched fixed ticks. The scorecards preserve ordinary contact deviations and deterministic controls. [Protocol](records/2026-12-04-nexus-bevy-mpm-protocol.md) · [Measured results](records/2026-12-04-nexus-bevy-mpm.md)
 - [x] Exercise Metal, NVIDIA Vulkan and Chrome WebGPU, an independent Cargo consumer, shared and standalone packaging, the published gallery and its existing scenes. [Qualification evidence](records/2026-12-04-nexus-bevy-mpm.md)
 
+### O.7 Visual examples navigator
+
+- [x] Publish all 29 previews and exercise catalog search, scene switching and returning to the selected example in Chrome. [Browser traces and screenshots](records/2026-12-04-nexus-bevy-navigator.md)
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in

@@ -1,0 +1,174 @@
+{
+  "requested_model": "deepinfra/XiaomiMiMo/MiMo-V2.6-Pro",
+  "session": "ses_f9886b549c5f4284904d6c302b1af1a7",
+  "reused": true,
+  "seconds": 261.66595608275384,
+  "events": 23,
+  "event_types": {
+    "step_start": 8,
+    "tool_use": 7,
+    "step_finish": 7,
+    "text": 1
+  },
+  "export_verified_models": [
+    {
+      "id": "msg_242d25634001k3X3dZVzOF5UK4",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_242d2b167001jodGnZ7Ka7HG56",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_242d2fe88001dvcHDxd553O3nH",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_242d35cc4001A66Y0A63tJa5iB",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_242d3e366001Eve15jQDOvYJGP",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_242d45ef9001tT11fucyj8DIhx",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_242d53446001ZyuTLC6CXfa63L",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_242d5e812001j2O6hjMXeMohG3",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    }
+  ],
+  "events_sha256": "363e020b67f078dae01c46e739e421b3473ab8980caae37fd8eaa200f0a28d1f",
+  "tool_count": 7,
+  "tools": [
+    {
+      "tool": "read",
+      "status": "completed",
+      "input": {
+        "path": "/Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-04-nexus-bevy-navigator.md"
+      },
+      "exit_code": null,
+      "duration_ms": 290,
+      "output_bytes": 9205,
+      "output_sha256": "f077ccc7f3ccf1f6737333d49cd6ee1f9165062a830d44fe535838326cb46361",
+      "output_excerpt": "Read file /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-04-nexus-bevy-navigator.md, lines 1-123\n1: # Bevy examples navigator and simulation previews\n2: \n3: The published gallery previously served a two-column list of 29 text links.\n4: Scene pages opened directly into a simulation, offered controls and diagnostics,\n5: and had no link back to the catalog. The physics qualification already retain",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-04-nexus-bevy-navigator-evidence && ls | head -30\npython3 - <<'EOF'\nimport json\np=json.load(open('preview-provenance.json'))\nprint('type:', type(p), 'n:', len(p))\nrows=p if isinstance(p,list) else p.get('previews') or p.get('entries')\nr=rows[0]\nprint('entry keys:', list(r.keys()))\nprint(json.dumps(r)[:420])\nsel=[e for e in rows if 'sand-2d' in json.dumps(e).lower()][:1]\nprint('planar-sand entry:', json.dumps(sel[0])[:380] if sel else 'n/a')\nEOF"
+      },
+      "exit_code": 0,
+      "duration_ms": 1689,
+      "output_bytes": 1594,
+      "output_sha256": "502e8e55d3b903a7d43556a66b592929bf2eeefb5dd5fd266b5b3a7b8097b484",
+      "output_excerpt": "candidate-preview-decode.json\ncatalog-interactions.json\ndecoded-layout.json\ndirect-probe.json\nfiltered-player-return.json\ngallery-cards.png\ngallery-desktop.png\ngallery-mobile.png\njelly-drop-player.png\nlayout.json\nlive-controls.json\nnonzero-scroll-return.json\nordinary-scene-switch.json\npackage-fixture.log\npicker-keyboard-history.json\npreview-decode.json\npreview-provenance.json\nprevious-index.png\npr",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs\npython3 - <<'EOF'\nimport json,hashlib,os\np=json.load(open('records/2026-12-04-nexus-bevy-navigator-evidence/preview-provenance.json'))\ne=[x for x in p if x['slug']=='sand-2d'][0]\nsrc=os.path.join('/Users/rozgo/VeoveoAI', e['source'])\nh=hashlib.sha256(open(src,'rb').read()).hexdigest()\nprint('original PNG:', os.path.basename(src), os.path.getsize(src), 'hash match:', h==e['source_sha256'])\nprint('preview record:', e.get('preview'), e.get('preview_bytes'), e.get('preview_dimensions'), e.get('preview_sha256')[:16], e.get('device'), e.get('backend'))\nsp=json.load(open('records/2026-12-04-nexus-bevy-navigator-evidence/stable-promotion.json'))\nprint('stable keys:', list(sp.keys()))\nflat={k:sp[k] for k in sp if isinstance(sp[k],(int,bool,str))}\nprint(flat)\nfiles=sp.get('files') or sp.get('checks') or []\nif isinstance(files,list) and files:\n    hit=[f for f in files if isinstance(f,dict) and (f.get('sha256')==e['preview_sha256'] or e['preview_sha256'][:16] in json.dumps(f).lower())]\n    print('release preview hash found in stable files:', bool(hit), json.dumps(hit[0])[:180] if hit else '')\n    print('n files listed:', len(files), 'sample:', json.dumps(files[0])[:160])\nEOF"
+      },
+      "exit_code": 0,
+      "duration_ms": 6939,
+      "output_bytes": 681,
+      "output_sha256": "1b09abb274f2d7f30fcc808652ec8933b8cd5b9116db16a45d0a4c1d7152dc2e",
+      "output_excerpt": "original PNG: capture.png 1031031 hash match: True\npreview record: sand-2d.webp 102472 1280x832 5b469589353d1be4 NVIDIA GeForce RTX 4090 Vulkan\nstable keys: ['previous', 'current', 'candidate', 'source_revision', 'target', 'files', 'bytes', 'preflight_seconds', 'stable_verify_seconds', 'http_200', 'all_hashes_verified', 'utc', 'manifest']\n{'previous': 'gallery-c46fd55-mpm', 'current': 'gallery-620",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-04-nexus-bevy-navigator-evidence\npython3 - <<'EOF'\nimport json\nsp=json.load(open('stable-promotion.json'))\nmf=sp['manifest']\nprint('manifest type:', type(mf), len(mf))\nrows=mf if isinstance(mf,list) else mf.get('files')\nhit=[f for f in rows if isinstance(f,dict) and str(f.get('sha256','')).startswith('5b469589')]\nprint('release preview hash entry:', json.dumps(hit[0]) if hit else 'NOT FOUND')\nr=json.load(open('release-staging.json'))\nprint('staging keys:', list(r.keys())[:12])\ns=json.dumps(r)\nimport re\nprint([m.group() for m in re.finditer(r'\"(players?|previews?|scenes?|catalog|files?|count[a-z_]*|module[a-z_]*)\"\\s*:\\s*(true|false|[0-9]{1,4})', s)][:14])\nEOF\ngit -C /Users/rozgo/VeoveoAI/nexus log --oneline -2 620aa5ff03163db926e442607fff2ba1a1e28144 2>&1 | head -3\nls /Users/rozgo/VeoveoAI/nexus/crates/bevy_nexus3d/web | head -20"
+      },
+      "exit_code": 0,
+      "duration_ms": 5229,
+      "output_bytes": 569,
+      "output_sha256": "45f819b128fc2f10d5d11728c397a4592b12118c5008ad8849a14a40db336cd2",
+      "output_excerpt": "manifest type: <class 'list'> 65\nrelease preview hash entry: {\"path\": \"previews/sand-2d.webp\", \"bytes\": 102472, \"sha256\": \"5b469589353d1be4d32c91dc26d2c764ab1318a0819a1bc9aeaaabc4bb080c87\", \"http\": 200}\nstaging keys: ['gallery-e9f5da24-shared', 'gallery-620aa5-shared', 'gallery-e9f5da24-standalone', 'gallery-620aa5-standalone']\n[]\n620aa5f Keep featured preview and catalog in the opening viewport\ne",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-04-nexus-bevy-navigator-evidence\npython3 - <<'EOF'\nimport json,re\nst=json.load(open('release-staging.json'))\nfor alias,info in st.items():\n    if isinstance(info,dict):\n        flat={k:info[k] for k in info if isinstance(info[k],(int,bool,str))}\n        s=json.dumps(info)\n        n_prev=len(re.findall(r'previews/', s)); n_ply=len(re.findall(r'/index\\.html', s))\n        print(alias, flat, 'preview refs:', n_prev)\n        break\nsw=json.load(open('ordinary-scene-switch.json'))\nrows=sw.get('rows') or sw.get('switches') or sw.get('scenes')\nprint('switch rows:', json.dumps([{k:r[k] for k in r if not isinstance(r[k],(list,dict))} for r in (rows or [])])[:520])\nns=json.load(open('nonzero-scroll-return.json'))\nprint('all-examples:', {k:ns[k] for k in ns if isinstance(ns[k],(int,bool,str))}, str(ns.get('final') or ns.get('after') or '')[:160])\nEOF"
+      },
+      "exit_code": 0,
+      "duration_ms": 20796,
+      "output_bytes": 6373,
+      "output_sha256": "67a91b7bb75ea2683fa756477d18e6fb5ce0a6d67a87b6adc9a3c6bacfcd0242",
+      "output_excerpt": "gallery-e9f5da24-shared {'index.html': 'b4c86a64a570f6c9a88492898a871c4fdbdac1df1bb843ad50375d818d3613d1', 'gallery.css': '1b678f8a190521587c854384a680ec26d012363fca7d02338a029c228382ff05', 'gallery-nav.mjs': '2dc2be608787917be7897f4dfc2d6a1587a6ce52059b11330ba6d73c22feac99', 'elastic-cut/index.html': '75048d5e36bcc2eb066fb38374802f1efe2886ee1e48ece13a19d4e3aba2a836', 'elastic-cut-2d/index.html': ",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-04-nexus-bevy-navigator-evidence\npython3 - <<'EOF'\nimport json\nsw=json.load(open('ordinary-scene-switch.json'))\nprint('switch keys:', list(sw.keys()))\ns=json.dumps(sw)\nimport re\nprint([m.group() for m in re.finditer(r'\"(slug|scene|encoded[a-z_]*|http[a-z_]*|transfer[a-z_]*|duration[a-z_]*|first[a-z_]*tick[a-z_]*|submitted_tick|cache[a-z_]*|origin)\"\\s*:\\s*[^,}]{1,40}', s)][:22])\nns=json.load(open('nonzero-scroll-return.json'))\nprint('scroll keys:', list(ns.keys()))\nprint([m.group() for m in re.finditer(r'\"(matches|focus[a-z_]*|offset[a-z_]*|scroll[a-z_]*|link|label|q)\"\\s*:\\s*[^,}]{1,45}', json.dumps(ns))][:12])\nci=json.load(open('catalog-interactions.json'))\nprint('catalog:', [m.group() for m in re.finditer(r'\"(matches|count|empty|reset|shown|results|query|label)\"\\s*:\\s*[^,}]{1,35}', json.dumps(ci))][:16])\npd=json.load(open('preview-decode.json'))\nprint('decode:', {k:pd[k] for k in pd if isinstance(pd[k],(int,bool,str))}, type(pd.get('files') or pd.get('decoded')))\nEOF"
+      },
+      "exit_code": 0,
+      "duration_ms": 4780,
+      "output_bytes": 1211,
+      "output_sha256": "21c1ca87d73253bdf56c28eef83034e69d4611f7a90070832b3b4f495d28d21e",
+      "output_excerpt": "switch keys: ['targetId', 'base', 'start', 'networkEvents', 'phases', 'sameDimensionWasmWasTransferredAgain', 'initialWasmBytes', 'repeatWasmEvents', 'crossDimensionWasmBytes']\n['\"scene\": \"sand-emitter-2d\"', '\"submitted_tick\": 13', '\"duration\": 0', '\"duration\": 0', '\"duration\": 21.799999237060547', '\"duration\": 360.6000003814697', '\"scene\": \"elasticity\"', '\"submitted_tick\": 7', '\"duration\": 0', '\"",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "grep -o 'All examples\\|href=\"[^\"]*index.html\"\\|href=\"/gallery/[^\"]*\"' /Users/rozgo/VeoveoAI/nexus/crates/bevy_nexus3d/web/gallery.html /Users/rozgo/VeoveoAI/nexus/crates/bevy_nexus3d/web/gallery-index.html 2>/dev/null | sort | uniq -c | head -8\ncd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-04-nexus-bevy-navigator-evidence\npython3 - <<'EOF'\nimport json\nns=json.load(open('nonzero-scroll-return.json'))\nprint('before:', {k:ns['before'][k] for k in ns['before'] if not isinstance(ns['before'][k],(list,dict))} if isinstance(ns.get('before'),dict) else ns.get('before'))\nprint('returned:', json.dumps(ns.get('returned'))[:180], 'card:', ns.get('card'), 'player scene:', ns.get('player') if not isinstance(ns.get('player'),dict) else ns['player'].get('scene') or ns['player'].get('url'))\nsw=json.load(open('ordinary-scene-switch.json'))\nprint('sameDimReTransferred:', sw['sameDimensionWasmWasTransferredAgain'], 'initialWasmBytes:', sw['initialWasmBytes'], 'crossDimWasmBytes:', sw['crossDimensionWasmBytes'], 'repeat events:', len(sw['repeatWasmEvents']))\nEOF"
+      },
+      "exit_code": 0,
+      "duration_ms": 2756,
+      "output_bytes": 863,
+      "output_sha256": "e3a8bdbfd0a0384c91807fe95baec89c9c7636c3c0562b740bd624f957d3d99e",
+      "output_excerpt": "   1 /Users/rozgo/VeoveoAI/nexus/crates/bevy_nexus3d/web/gallery-index.html:All examples\n   1 /Users/rozgo/VeoveoAI/nexus/crates/bevy_nexus3d/web/gallery.html:All examples\nbefore: {'scrollY': 330, 'url': 'http://127.0.0.1:8791/gallery-620aa5-shared/?category=mpm&dimension=3d'}\nreturned: {\"url\": \"http://127.0.0.1:8791/gallery-620aa5-shared/?category=mpm&dimension=3d#examples\", \"count\": \"8 examples\"",
+      "truncated": false
+    }
+  ]
+}

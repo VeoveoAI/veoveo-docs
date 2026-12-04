@@ -2821,6 +2821,10 @@ Published the fourteen-entry Bevy 0.20.1 gallery from `e7480ac`. The Box Pile su
 
 Published all 17 registered upstream MPM scenes with Bevy 0.20.1. The fork tracks Dimforge `523fe68`. The 29-entry gallery shares two WASM modules. Native Metal, Linux NVIDIA and Chrome exercised the full-sized scenes. The independent Erosion application reproduced a wet/dry difference. Late-contact tolerances and device-specific results are recorded per scene. [Engineering record](records/2026-12-04-nexus-bevy-mpm.md)
 
+### Visual Bevy examples navigator
+
+All 29 examples have previews from the Linux RTX 4090 captures. The gallery supports visual search, category and dimension filters. Players let visitors switch examples and return to their selected card. [Release and screenshots](records/2026-12-04-nexus-bevy-navigator.md)
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.

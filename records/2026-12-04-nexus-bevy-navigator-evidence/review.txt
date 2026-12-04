@@ -1,0 +1,28 @@
+# Verdict — gallery navigator & preview milestone
+
+**Scope/method.** Read-only: report, 6 short batched reads over `2026-12-04-nexus-bevy-navigator-evidence`, and the repo `crates/bevy_nexus3d/web` tree. No browser, services, builds or network.
+
+## Verified
+
+**Sample preview hash chain (original ↔ release).** Provenance entry `sand-2d`: the recorded original `…/linux-native-c46/remote-runs/runs/sand-2d/on/capture.png` re-hashed on disk = `a6e4d205…`, 1,031,031 B, 2400×1560, `NVIDIA GeForce RTX 4090 / Vulkan`, `runtime_source c46fd55` — a real physical capture from the prior Linux probe. Output `previews/sand-2d.webp` 102,472 B @ **1280×832** (frame aspect retained; Planar Sand is indeed the 1,280-px preview) with hash `5b469589…`, which appears identically in the release table (`http: 200`) and the served alias manifest. Chain is complete end to end.
+
+**Catalog ↔ scene parity.** Release staging map contains exactly 29 `previews/*.webp` and 29 player `*/index.html` pages plus catalog `index.html`, `gallery.css`, `gallery-nav.mjs` and the two JS/WASM pairs = **65 files**, matching `stable-promotion.json` (`files: 65`, `bytes: 199,561,735`, `http_200`, `all_hashes_verified`, `source_revision: 620aa5ff`, alias `gallery-c46fd55-mpm → gallery-620aa5-shared`, 20:49 UTC). Grouping 7 + 17 + 5 = 29 ties to the catalog counts. Release commit `620aa5f` ("Keep featured preview and catalog in the opening viewport", on feature commit `e9f5da2`) is present in-repo.
+
+**Direct All-examples link.** Plain "All examples" markup statically present in both `gallery-index.html` and the player template `gallery.html` (so it survives WebGPU-init failure by construction). Measured behavior (`nonzero-scroll-return.json`): from Jelly drop at `scrollY 330` under `?category=mpm&dimension=3d`, the link returned "8 examples", scrollY 330 restored, keyboard focus on `jelly-drop` — exactly as reported.
+
+**Search and switching** (`catalog-interactions.json`): `?q=all` shown 7 → 2D filter 4 → Material points 3 → empty search 0/`empty:true` → reset restores 29. `preview-decode.json`: 29/29 decoded. Keyboard picker + Back/Forward receipts present.
+
+**Cached transfer vs initialization** (`ordinary-scene-switch.json`): `initialWasmBytes [89,554,435]`, `crossDimensionWasmBytes [108,440,848]`, `sameDimensionWasmWasTransferredAgain: false`; resource durations 360.6 / 163.2 / 480.6 ms and first observed ticks 13 / 7 / 14 — matching the table. HTTP bytes slightly exceed module bytes (89,554,435 vs 89,554,241) consistent with the stated "encodedDataLength including headers". The 1,647 ms cache-disabled direct-entry init is correctly kept separate from resource duration.
+
+**Provenance classes, cleanly separated:** previews are re-encodings of *recorded* physical captures (no new physics claimed); navigation/search/switch/controls receipts are real owner-Chrome interactions; `package-fixture.log` is synthetic packaging/path testing and the report explicitly excludes it from runtime claims.
+
+## Discrepancies and boundaries
+
+No material ungrounded claim found. Boundaries to carry:
+1. **Early HTML sizing bug (832-px stretch)** is a real defect — found in review and fixed in the release commit `620aa5f`; it is history, not a current failure.
+2. One cache-disabled probe **cleared the owner's Chrome HTTP cache** — disclosed in-report; a real side effect on the owner's profile, the one non-read-only footprint of the campaign.
+3. Mobile evidence is Chrome **viewport emulation** (390×844), not a handset; network figures are single observations, headers-inclusive, from one Mac host.
+4. Poster-dismissal on positive tick and the switcher UI are backed by receipts showing the resulting states (canvas active, switcher screenshot) rather than per-frame instrumentation; acceptable but state-only.
+5. All physics depicted is inherited from the prior Linux RTX 4090 captures at recorded ticks — the previews illustrate the qualified scenes but add no physical evidence of their own.
+
+**Verdict: PASS (bounded).** The navigator milestone's requirements — preview provenance, served parity, back-navigation, search/filter state restoration, cached shared-module switching, and the verified stable promotion — are each grounded in matching receipts. Claims should remain bounded to single-observer browser behavior and to packaging/navigation, not to physics or sustained performance.
