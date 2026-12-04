@@ -2809,6 +2809,10 @@ The eight-scene gallery runs the hardened fork on native Metal and in the ownerâ
 
 The ten-entry Bevy 0.20.1 gallery includes the full-size 3D Pyramid and planar Compound. The published fork supports planar child colliders, a separate coloring round budget for dense contact graphs, and measured articulated contact-capacity overflow. Metal and Chrome reached tick 600 for Pyramid and 1,800 for Compound. [Qualification and release](records/2026-12-03-nexus-bevy-rigid-expansion.md)
 
+### Pendulum and prismatic gallery qualification
+
+The next two 3D gallery entries are the 20-link reduced-coordinate Pendulum and the 12,000-chain Prismatic Joints scene. Qualify the full scenes on Metal, Chrome WebGPU and the remote Linux RTX 4090 Vulkan adapter. [Qualification protocol](records/2026-12-03-nexus-bevy-joint-expansion-protocol.md)
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.

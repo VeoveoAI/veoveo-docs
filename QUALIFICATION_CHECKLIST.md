@@ -452,6 +452,12 @@ resulting interval in the run evidence. Distances use the authored world units
 - [x] Exercise an undersized and an adequate 3D articulated contact allocation and verify the first failing tick.
 - [x] Qualify the ten-entry gallery, publish the code and record the independent evidence review. [Engineering record](records/2026-12-03-nexus-bevy-rigid-expansion.md)
 
+### O.4 Full-size joint gallery and Linux Vulkan
+
+- [ ] Match both full populations and compare early poses, hinge axes and anchors, and slider travel and error against two direct Nexus runs.
+- [ ] Verify native Metal, Chrome WebGPU and remote Linux NVIDIA Vulkan execution with rendered images and named observations.
+- [ ] Publish the twelve-scene fork and gallery, recheck regressions and record the independent evidence review.
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in
