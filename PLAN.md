@@ -2813,6 +2813,10 @@ The ten-entry Bevy 0.20.1 gallery includes the full-size 3D Pyramid and planar C
 
 The Bevy 0.20.1 gallery now includes the 20-link reduced-coordinate Pendulum and 12,000-chain Prismatic Joints. Both completed 600 steps on native Metal, Chrome WebGPU and the remote RTX 4090 with Vulkan. [Qualification and captures](records/2026-12-03-nexus-bevy-joint-expansion.md)
 
+### Rigid-body grabbing and terrain geometry
+
+Qualify GPU-pose-aware grabbing and release in the 4,000-box pile and the full 3D Trimesh and 2D Polyline ports on native Metal, NVIDIA Vulkan and Chrome WebGPU. [Qualification protocol](records/2026-12-03-nexus-bevy-interaction-terrain-protocol.md)
+
 ## Later
 
 **High-end stress test scenes, not now.** The owner wants these brought in later to stress the USD gallery, thumbnails and viewer, and will choose which then.

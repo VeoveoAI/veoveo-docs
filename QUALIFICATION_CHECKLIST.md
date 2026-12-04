@@ -458,6 +458,12 @@ resulting interval in the run evidence. Distances use the authored world units
 - [x] Verify native Metal, Chrome WebGPU and remote Linux NVIDIA Vulkan execution with rendered images and named observations.
 - [x] Publish the twelve-scene fork and gallery, recheck regressions and record the independent evidence review. [Qualification and captures](records/2026-12-03-nexus-bevy-joint-expansion.md)
 
+### O.5 Grabbing and terrain geometry
+
+- [ ] Verify a real grab, off-center pull, second-body response and release on the running pile. Record timing and observation costs.
+- [ ] Qualify both complete upstream terrain scenes, physical contact and shared geometry storage across the three backends.
+- [ ] Verify existing controls and scenes, publish the fourteen-entry gallery and record its independent review.
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in
