@@ -1,0 +1,276 @@
+{
+  "purpose": "Archived remote Linux/NVIDIA final build, installed shader toolchain evidence, and four qualified native runs.",
+  "host": "rozgo-sim-pc via existing SSH alias and RustDesk localhost forward; no transport configuration changed.",
+  "source": {
+    "revision": "d12b998bc98857c67d90a1f01969d28a54734067",
+    "archive": "../nexus-d12b998.tar",
+    "archive_sha256": "491a8b01f08b4c631e7b551101e401240b9057729c4a52c36d05299ae91ee75a"
+  },
+  "build": {
+    "command": "cargo build --locked --release -p bevy_nexus3d --features gallery --example multibody-pendulum --example prismatic-joints",
+    "exit_code": 0,
+    "elapsed_s": 69.84,
+    "start_utc": "2026-12-04T00:13:01Z",
+    "end_utc": "2026-12-04T00:14:11Z",
+    "artifacts": {
+      "multibody-pendulum": {
+        "sha256": "2a99a393bfd11a63da1a832257920cd513bdf9b0ef77c481e54c6d2deaa0b5b4"
+      },
+      "prismatic-joints": {
+        "sha256": "898f3cf7cba08e8b3fc41702b144f0a743bbdca6d3113332deb524465816a315"
+      }
+    }
+  },
+  "gpu": {
+    "model": "NVIDIA GeForce RTX 4090",
+    "uuid": "GPU-e48180e9-79c0-aa9e-1276-6c5bc9b5eb01",
+    "pci": "0000:09:00.0",
+    "driver": "615.71.09",
+    "vulkan_icd": "/usr/share/vulkan/icd.d/nvidia_icd.json"
+  },
+  "runs": [
+    {
+      "scene": "multibody-pendulum",
+      "phase": "primary",
+      "elapsed_s": 18.416,
+      "returncode": 0,
+      "tick": 600,
+      "bodies": 21,
+      "colliders": 21,
+      "multibody_joints": 20,
+      "impulse_joints": 0,
+      "configured_pair_capacity": 4096,
+      "peak_pairs": 0,
+      "first_invalid_tick": null,
+      "capture": {
+        "path": "/tmp/nexus-bevy-joint-expansion-2026-12-03/linux-runs/d12b998/multibody-pendulum/primary/capture.png",
+        "bytes": 69073,
+        "sha256": "75a98123ec0758a4b4a9af9ecb297f2fb85ff17c7dc97bf64ab8decd6036ccc8",
+        "png": true,
+        "dimensions": [
+          2400,
+          1560
+        ]
+      }
+    },
+    {
+      "scene": "multibody-pendulum",
+      "phase": "tail",
+      "elapsed_s": 4.246,
+      "returncode": 0,
+      "tick": 600,
+      "bodies": 21,
+      "colliders": 21,
+      "multibody_joints": 20,
+      "impulse_joints": 0,
+      "configured_pair_capacity": 4096,
+      "peak_pairs": 0,
+      "first_invalid_tick": null,
+      "capture": {
+        "path": "/tmp/nexus-bevy-joint-expansion-2026-12-03/linux-runs/d12b998/multibody-pendulum/tail/capture.png",
+        "bytes": 69073,
+        "sha256": "75a98123ec0758a4b4a9af9ecb297f2fb85ff17c7dc97bf64ab8decd6036ccc8",
+        "png": true,
+        "dimensions": [
+          2400,
+          1560
+        ]
+      }
+    },
+    {
+      "scene": "prismatic-joints",
+      "phase": "primary",
+      "elapsed_s": 24.931,
+      "returncode": 0,
+      "tick": 600,
+      "bodies": 132000,
+      "colliders": 132000,
+      "multibody_joints": 0,
+      "impulse_joints": 120000,
+      "configured_pair_capacity": 36000,
+      "peak_pairs": 24000,
+      "first_invalid_tick": null,
+      "capture": {
+        "path": "/tmp/nexus-bevy-joint-expansion-2026-12-03/linux-runs/d12b998/prismatic-joints/primary/capture.png",
+        "bytes": 1480932,
+        "sha256": "30068676f3e28931e61e6ba6b7717a4de6e4b7b08f928e117392f8a1a8b9b218",
+        "png": true,
+        "dimensions": [
+          2400,
+          1560
+        ]
+      }
+    },
+    {
+      "scene": "prismatic-joints",
+      "phase": "tail",
+      "elapsed_s": 10.692,
+      "returncode": 0,
+      "tick": 600,
+      "bodies": 132000,
+      "colliders": 132000,
+      "multibody_joints": 0,
+      "impulse_joints": 120000,
+      "configured_pair_capacity": 36000,
+      "peak_pairs": 24000,
+      "first_invalid_tick": null,
+      "capture": {
+        "path": "/tmp/nexus-bevy-joint-expansion-2026-12-03/linux-runs/d12b998/prismatic-joints/tail/capture.png",
+        "bytes": 1480932,
+        "sha256": "30068676f3e28931e61e6ba6b7717a4de6e4b7b08f928e117392f8a1a8b9b218",
+        "png": true,
+        "dimensions": [
+          2400,
+          1560
+        ]
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "build/build.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "build/build.log",
+      "bytes": 2954,
+      "sha256": "e4d3d8fb1284a56f409b54a8eea9be6bf985460f3a4b2de799c40af2493a17a3"
+    },
+    {
+      "path": "build/source-archives.json",
+      "bytes": 490,
+      "sha256": "ac52a415b31630cdabb831f75fdb8c45970f9cbf153427ba948a3e1f0846595c"
+    },
+    {
+      "path": "build/source-tar.sha256",
+      "bytes": 84,
+      "sha256": "ce8f2b6d4b0717c47e460b48bd7fd6e3715b02a6becf584e5995f08e49a043de"
+    },
+    {
+      "path": "build/transfer.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "build/transfer.log",
+      "bytes": 134,
+      "sha256": "3f28b56d7fe7cd9938897c2bd85010f143ef5557291079a475e7092c0e8c58ae"
+    },
+    {
+      "path": "runs/binaries.sha256",
+      "bytes": 278,
+      "sha256": "82a5503bfb62e3305f93d0f34bc05bffd38946a6600e75fc97edb0bf9af45073"
+    },
+    {
+      "path": "runs/multibody-pendulum/primary/capture.png",
+      "bytes": 69073,
+      "sha256": "75a98123ec0758a4b4a9af9ecb297f2fb85ff17c7dc97bf64ab8decd6036ccc8"
+    },
+    {
+      "path": "runs/multibody-pendulum/primary/stderr.log",
+      "bytes": 976,
+      "sha256": "16811a49c42f4cc5b5155ba059e17f8b95f0c764c606500beb055742c1a67c68"
+    },
+    {
+      "path": "runs/multibody-pendulum/primary/stdout.log",
+      "bytes": 38948,
+      "sha256": "fb48981687b275678e75f0a6d25e999d9d68d74be5c6f02db120a5c9291a1e23"
+    },
+    {
+      "path": "runs/multibody-pendulum/primary/summary.json",
+      "bytes": 65760,
+      "sha256": "33aa7bdfbf44d283252d3e4cab3a630c87bba5b13b2e26060fea8c2f008bcd1c"
+    },
+    {
+      "path": "runs/multibody-pendulum/tail/capture.png",
+      "bytes": 69073,
+      "sha256": "75a98123ec0758a4b4a9af9ecb297f2fb85ff17c7dc97bf64ab8decd6036ccc8"
+    },
+    {
+      "path": "runs/multibody-pendulum/tail/stderr.log",
+      "bytes": 976,
+      "sha256": "eeec8dabb5e204e3abd7dbbfcdb79f761c0cb6170dc09784cda0a10afca75c1f"
+    },
+    {
+      "path": "runs/multibody-pendulum/tail/stdout.log",
+      "bytes": 40210,
+      "sha256": "42eb26b85f154e34dec63843c026510287e1814dbde764d87458e50d9f16bd8d"
+    },
+    {
+      "path": "runs/multibody-pendulum/tail/summary.json",
+      "bytes": 67092,
+      "sha256": "db89adabf4ae6d4a8b3ed0cac70501d9061c3851f1ee915b126b21d197385413"
+    },
+    {
+      "path": "runs/prismatic-joints/primary/capture.png",
+      "bytes": 1480932,
+      "sha256": "30068676f3e28931e61e6ba6b7717a4de6e4b7b08f928e117392f8a1a8b9b218"
+    },
+    {
+      "path": "runs/prismatic-joints/primary/stderr.log",
+      "bytes": 981,
+      "sha256": "15eb0bf2f378db595e0c6ef4ce48cf9d19fcd96c2535a6da4c524197cfcc1ad7"
+    },
+    {
+      "path": "runs/prismatic-joints/primary/stdout.log",
+      "bytes": 38362,
+      "sha256": "fc528b0ca6aea4748d2c019dc9cb466791b4084a1bedef05030a10ef617b92b4"
+    },
+    {
+      "path": "runs/prismatic-joints/primary/summary.json",
+      "bytes": 64229,
+      "sha256": "5bc340f272c35ae7dde598abcf32253537031dd31b925780355c8571eaefa908"
+    },
+    {
+      "path": "runs/prismatic-joints/tail/capture.png",
+      "bytes": 1480932,
+      "sha256": "30068676f3e28931e61e6ba6b7717a4de6e4b7b08f928e117392f8a1a8b9b218"
+    },
+    {
+      "path": "runs/prismatic-joints/tail/stderr.log",
+      "bytes": 981,
+      "sha256": "5353ed28f697b798cb098fecd0010f32943009bcb597bb0ac4c75f6cf3f9b818"
+    },
+    {
+      "path": "runs/prismatic-joints/tail/stdout.log",
+      "bytes": 38312,
+      "sha256": "5db3b3944036e775eae54d7ba775c32228848dc31b8f290baf5b5943c890166a"
+    },
+    {
+      "path": "runs/prismatic-joints/tail/summary.json",
+      "bytes": 64225,
+      "sha256": "ffe9f269721b08dcddde2824476c6022f366f14f5f90656ac65eb5cdf32e5016"
+    },
+    {
+      "path": "runs/runner.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "runs/runner.log",
+      "bytes": 5300,
+      "sha256": "5638171b1d585a7828b738af801e76fe21e3462dae88535e709350048e7d03a9"
+    },
+    {
+      "path": "toolchain/cargo-gpu-install.log",
+      "bytes": 15913,
+      "sha256": "8379a35c6836f3b43d300b624bd09e757e7fe3c374c613397309e0e4e1b5fd49"
+    },
+    {
+      "path": "toolchain/gpu-display-preflight.log",
+      "bytes": 3436,
+      "sha256": "42023382134701ed2f214dc403f05636a28b6d8aa3de82193fa51bc59c328911"
+    },
+    {
+      "path": "toolchain/preflight-session.json",
+      "bytes": 640,
+      "sha256": "cdeffb938f5fe4ff0297e58af4e9f0401b4dc5f6b6df531133d9429e6eeff657"
+    },
+    {
+      "path": "toolchain/preflight-session.stdout.log",
+      "bytes": 3055,
+      "sha256": "a07a3b5019911eed01fcbcce564b8403efe7d1295c44d277d909d0f2ed21a47b"
+    }
+  ]
+}

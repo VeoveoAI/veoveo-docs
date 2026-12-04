@@ -1,0 +1,26 @@
+{
+  "alias": "rozgo-sim-pc",
+  "transport": "existing RustDesk local forward localhost:2222",
+  "argv": [
+    "ssh",
+    "-T",
+    "-o",
+    "BatchMode=yes",
+    "-o",
+    "StrictHostKeyChecking=yes",
+    "-o",
+    "ConnectTimeout=10",
+    "rozgo-sim-pc",
+    "bash -s"
+  ],
+  "batch_mode": true,
+  "strict_host_key_checking": true,
+  "exit_code": 0,
+  "elapsed_s": 0.95,
+  "stdout_bytes": 1698,
+  "stdout_sha256": "4465e5d13ef8e0892a53df56dc32e12e89045876d3959e5a8252e0f3214607bd",
+  "stderr_bytes": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "/tmp/nexus-bevy-joint-expansion-2026-12-03/preflight/linux-remote.stdout.log",
+  "stderr": "/tmp/nexus-bevy-joint-expansion-2026-12-03/preflight/linux-remote.stderr.log"
+}

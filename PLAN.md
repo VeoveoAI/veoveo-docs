@@ -2811,7 +2811,7 @@ The ten-entry Bevy 0.20.1 gallery includes the full-size 3D Pyramid and planar C
 
 ### Pendulum and prismatic gallery qualification
 
-The next two 3D gallery entries are the 20-link reduced-coordinate Pendulum and the 12,000-chain Prismatic Joints scene. Qualify the full scenes on Metal, Chrome WebGPU and the remote Linux RTX 4090 Vulkan adapter. [Qualification protocol](records/2026-12-03-nexus-bevy-joint-expansion-protocol.md)
+The Bevy 0.20.1 gallery now includes the 20-link reduced-coordinate Pendulum and 12,000-chain Prismatic Joints. Both completed 600 steps on native Metal, Chrome WebGPU and the remote RTX 4090 with Vulkan. [Qualification and captures](records/2026-12-03-nexus-bevy-joint-expansion.md)
 
 ## Later
 

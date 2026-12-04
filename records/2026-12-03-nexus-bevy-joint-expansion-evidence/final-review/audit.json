@@ -1,0 +1,153 @@
+{
+  "requested_model": "deepinfra/XiaomiMiMo/MiMo-V2.6-Pro",
+  "session": "ses_f9886b549c5f4284904d6c302b1af1a7",
+  "reused": true,
+  "seconds": 267.4880182920024,
+  "events": 21,
+  "event_types": {
+    "step_start": 7,
+    "tool_use": 6,
+    "step_finish": 7,
+    "text": 1
+  },
+  "export_verified_models": [
+    {
+      "id": "msg_23e73cd90001S5oQo3uA3bOA0T",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_23e744420001gWaPo4tDiYzhnq",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_23e74a300001XeJ10SbyHIzAUk",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_23e74f236001TOVuIXw71VO9na",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_23e757b90001GLoqDvza3MwJpP",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_23e75ef38001tAZGFUtf9he5Md",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_23e767f78001B4u54Tohaj0GdR",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    }
+  ],
+  "events_sha256": "7910b8dc01f63d329cd61d7a79e1fb80f96672e8a7e7c6d72843718b439c4f62",
+  "tool_count": 6,
+  "tools": [
+    {
+      "tool": "read",
+      "status": "completed",
+      "input": {
+        "path": "/Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-03-nexus-bevy-joint-expansion.md"
+      },
+      "exit_code": null,
+      "duration_ms": 375,
+      "output_bytes": 21466,
+      "output_sha256": "af284adcf87ce85c7f4c60979fc7074d6ee619676693d8f53580dea769376095",
+      "output_excerpt": "Read file /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-03-nexus-bevy-joint-expansion.md, lines 1-71\n1: # Bevy joint gallery on Metal, WebGPU and Linux NVIDIA Vulkan\n2: \n3: Two full-size upstream scenes now run as Bevy 0.20.1 examples. The same application code completed 600 physics ticks on the owner's Linux RTX 4090, native Apple Metal and Chrome WebGPU. Each backend exercised both ends of e",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-03-nexus-bevy-joint-expansion-evidence\npython3 - <<'EOF'\nimport json\np=json.load(open('analysis/ports.json'))\nrows=p['runs'] if isinstance(p,dict) and 'runs' in p else p\nprint('ports rows:', len(rows))\nfor r in (rows if isinstance(rows,list) else rows)[:12]:\n    keys=[k for k in r if any(t in k for t in ('platform','scene','run','tick','fps','gap','overrun','bytes','pass','ms'))]\n    print({k:r[k] for k in keys if not isinstance(r[k],(list,dict))})\nfor f in ['scorecards/linux-pendulum-tail.json','scorecards/linux-prismatic-tail.json']:\n    d=json.load(open(f))\n    print('==',f, 'keys:', [k for k in d if not isinstance(d[k],(list,dict))][:8])\n    cs=d.get('checks',[])\n    print(' checks:', len(cs))\n    import re\n    s=json.dumps(cs)\n    ms=sorted(set(re.findall(r'\"[a-z_]*(?:gap|overrun|offset|travel|perp)[a-z_]*\":\\s*[0-9.e-]+', s)))\n    print(' metric samples:', ms[:14])\nt=json.load(open('scorecards/pair-timeline.json'))\nprint('pair-timeline:', json.dumps(t)[:700])\nEOF"
+      },
+      "exit_code": 0,
+      "duration_ms": 4776,
+      "output_bytes": 4051,
+      "output_sha256": "8ab7f60ff67ef5153f16c816b1ec2821a43d77afde8f8588c4c980cfbe00949d",
+      "output_excerpt": "ports rows: 12\n{'platform': 'linux', 'scene': 'pendulum', 'last_tick': 600, 'max_allowed_travel_overrun_m': None, 'exact_bytes': 168, 'mapped_bytes': 2688, 'wall_fps': 59.780112534542084, 'gpu_tick': 600, 'gpu_pass_sum_ms': 1.572512, 'gpu_passes': 54}\n{'platform': 'linux', 'scene': 'pendulum', 'last_tick': 600, 'max_allowed_travel_overrun_m': None, 'exact_bytes': 168, 'mapped_bytes': 2688, 'wall_f",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-03-nexus-bevy-joint-expansion-evidence\npython3 - <<'EOF'\nimport json,gzip,re\nfor f in ['scorecards/linux-pendulum-tail.json','scorecards/linux-prismatic-tail.json']:\n    d=json.load(open(f))\n    print('==',f)\n    for k in ('selection','checked_early_coordinates','all_three_binary32_equal','worst_early_distance_outside_reference_m'):\n        print(' ',k,'=',d.get(k))\n    for c in d['checks'][:2]+d['checks'][-1:]:\n        print('  check tick',c.get('tick'),'metrics:',json.dumps(c.get('metrics'))[:260])\ns=json.load(open('linux-runs/d12b998/prismatic-joints/primary/summary.json'))\nr=s.get('report',s)\ndg=r.get('diagnostics',{}).get('device',{})\nprint('device:', json.dumps(dg)[:260])\nprint('shared_device:', r.get('shared_device'), 'submitted:', r.get('submitted_tick'), 'active_bodies/colliders:', r.get('active_bodies'), r.get('active_colliders'))\ngz=gzip.open('preflight/linux-remote.stdout.log.gz','rt',errors='replace').read()\nfor pat in ['RTX 4090','MiB','615.7','NVIDIA','Vulkan','kernel','6.8.0']:\n    m=[l.strip() for l in gz.splitlines() if pat in l][:2]\n    print(pat,'->',m)\nEOF"
+      },
+      "exit_code": 0,
+      "duration_ms": 5332,
+      "output_bytes": 3051,
+      "output_sha256": "858ceb105e23a619a927347c841baebd30d6d75e3301d52b54463753433c8296",
+      "output_excerpt": "== scorecards/linux-pendulum-tail.json\n  selection = tail\n  checked_early_coordinates = 36\n  all_three_binary32_equal = 0\n  worst_early_distance_outside_reference_m = 3.528564452892624e-05\n  check tick 1 metrics: {\"17/orientation_norm_error\": {\"bevy\": 1.370906803965788e-06, \"direct\": [9.999999746046484e-07, 9.999999746046484e-07]}, \"17/out_of_plane_m\": {\"bevy\": 3.8542198126378935e-06, \"direct\": [9",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/nexus\necho '--- original pendulum ---'\ngrep -n \"Vec3::Z\\|rot_axis\\|anchor\\|Group\\|collision\\|2.0\\|1.6\\|for n\\|0..20\\|20 \" crates/examples3d/rbd_multibody_pendulum3.rs | head -14\necho '--- port pendulum ---'\ngrep -n \"ROT_AXIS\\|axis\\|anchor\\|Group\\|collision\\|EXCLUDE\\| 1.6\\|2.0\\|0..20\\|LINKS\\|NexusJointKind\" crates/bevy_nexus3d/examples/multibody_pendulum.rs | head -16\necho '--- original prismatic ---'\ngrep -n \"12000\\|12_000\\|10 \\|0..10\\|axis\\|2.0\\|limits\\|Vec3::Z\\|shift\\|120\\|228\\|116\\|380\" crates/examples3d/rbd_joint_prismatic3.rs | head -14\necho '--- port prismatic ---'\ngrep -n \"12000\\|12_000\\|ROOTS\\|SLID\\|axis\\|limits\\|(-2\\|2.0, 0.0\\|-2.0\\|Z\\b\\|NexusJointKind::Prismatic\\|116\\|380\\|228\" crates/bevy_nexus3d/examples/prismatic_joints.rs | head -18"
+      },
+      "exit_code": 0,
+      "duration_ms": 12418,
+      "output_bytes": 1991,
+      "output_sha256": "b7c2c929c09330c1907133be76319f5a629d5383a2ca17e4af41cfdb5beed531",
+      "output_excerpt": "--- original pendulum ---\n31:     * - A fixed root body is anchored at the origin.\n40:    let link_len = 2.0;\n57:            .collision_groups(InteractionGroups::none())\n63:        // Revolute joint about X: anchor on parent is at its bottom\n64:        // (or at origin for the root), anchor on child is at its top.\n65:        let parent_anchor = if i == 0 {\n66:            Vec3::ZERO\n70:        let ",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/nexus\nsed -n 40,72p crates/examples3d/rbd_multibody_pendulum3.rs | grep -n \"let\\|anchor\\|Z\\|groups\" | head -12\nsed -n 60,92p crates/bevy_nexus3d/examples/multibody_pendulum.rs | grep -n \"ANCHOR\\|parent_anchor\\|axis\\|Rot::\\|Vec3::Z\\|revolute\\|Revolute\\|1.6\\|HALF\" | head -12\ngrep -n \"ANCHOR_OFFSET\\|HALF_WIDTH\\|Vec3::Z\" crates/bevy_nexus3d/examples/multibody_pendulum.rs | head -6\nsed -n 30,60p crates/examples3d/rbd_joint_prismatic3.rs | grep -n \"for \\|num\\|axis\\|one\\|normalize\\|(-1\\|(1.0\" | head -12\ngrep -n \"ROOTS\\|SLIDERS\\|SLIDES\\|const \\|116\\|380\\|228\\|Vec3::new(1.0, 1.0\\|Vec3::new(-1.0\" crates/bevy_nexus3d/examples/prismatic_joints.rs | head -14\npython3 - <<'EOF'\nimport json,re\nd=json.load(open('/Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-03-nexus-bevy-joint-expansion-evidence/scorecards/linux-prismatic-tail.json'))\ns=json.dumps(d['checks'])\nnames=sorted({m.split('\"')[1] for m in re.findall(r'\"[0-9]+/[a-z_]+\"', s)})\nprint('prismatic metric kinds:', sorted({n.split('/')[1] for n in names}))\np=json.load(open('/Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-03-nexus-bevy-joint-expansion-evidence/scorecards/linux-pendulum-tail.json'))\nnames=sorted({m.split('\"')[1].split('/')[1] for m in re.findall(r'\"[0-9]+/[a-z_]+\"', json.dumps(p['checks']))})\nprint('pendulum metric kinds:', names)\nEOF"
+      },
+      "exit_code": 0,
+      "duration_ms": 14675,
+      "output_bytes": 2343,
+      "output_sha256": "dbdbe286b693e22f9f28dfca8c205252018c3dab1362a81af8dc8372d00da731",
+      "output_excerpt": "1:    let link_len = 2.0;\n2:    let num_links = 20;\n5:    let root_body = RigidBodyBuilder::fixed().build();\n6:    let root_collider = ColliderBuilder::cuboid(rad, rad, rad).build();\n7:    let root_shape = root_collider.shared_shape().clone();\n8:    let mut parent_handle = state.insert_rigid_body(root_body, root_collider, no_coupling);\n13:        let x = (i as f32 + 1.0) * link_len;\n14:        let",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-03-nexus-bevy-joint-expansion-evidence\npython3 - <<'EOF'\nimport json,gzip,hashlib,re\npub=json.load(open('publication.json'))\ns=json.dumps(pub)\nprint('publication:', [m.group() for m in re.finditer(r'\"(qualified|published_head|branch|remote_head|fast_forward|match[a-z_]*|clean[a-z_]*)\"\\s*:\\s*[^,}]{1,60}', s)][:8])\nprint('archive:', [m.group() for m in re.finditer(r'\"(bytes|sha256)\"\\s*:\\s*[^,}]{1,70}', s)][:4])\nb=open('linux-runs/d12b998/binaries.sha256').read().strip().splitlines()\nprint('linux binaries:', b[:2])\nst=json.load(open('package/stable-promotion.json'))\nprint('stable:', {k:st[k] for k in st if not isinstance(st[k],(list,dict))})\nsp=json.load(open('scorecards/direct-repeats.json'))\ns2=json.dumps(sp)\nprint('direct-repeats:', [m.group() for m in re.finditer(r'\"[a-z_]*(identical|words|match|equal)[a-z_]*\"\\s*:\\s*[^,}]{1,40}', s2)][:6])\nc=json.load(open('chrome-d12b998-rerun/prismatic-primary/summary.json'))\ns3=json.dumps(c)\nprint('chrome rerun:', [m.group() for m in re.finditer(r'\"(submitted_tick|exit_code|exception|shader|console|artifact|index_status|shared_device|wgpu_backend)\"\\s*:\\s*[^,}]{1,45}', s3)][:10])\nEOF"
+      },
+      "exit_code": 0,
+      "duration_ms": 9158,
+      "output_bytes": 1013,
+      "output_sha256": "165fdf6ceae6561b85f61edd986016dffcb47d75b1f4d0b87fbb0377a5c0b4d6",
+      "output_excerpt": "publication: ['\"published_head\": \"2b3ac4323c13b46bdfd317da4b825316a2f0fa88\"', '\"branch\": \"bevy-0.20.1\"']\narchive: []\nlinux binaries: ['2a99a393bfd11a63da1a832257920cd513bdf9b0ef77c481e54c6d2deaa0b5b4  /home/rozgo/VeoveoAI-reference/target/release/examples/multibody-pendulum', '898f3cf7cba08e8b3fc41702b144f0a743bbdca6d3113332deb524465816a315  /home/rozgo/VeoveoAI-reference/target/release/examples/p",
+      "truncated": false
+    }
+  ]
+}

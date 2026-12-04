@@ -454,9 +454,9 @@ resulting interval in the run evidence. Distances use the authored world units
 
 ### O.4 Full-size joint gallery and Linux Vulkan
 
-- [ ] Match both full populations and compare early poses, hinge axes and anchors, and slider travel and error against two direct Nexus runs.
-- [ ] Verify native Metal, Chrome WebGPU and remote Linux NVIDIA Vulkan execution with rendered images and named observations.
-- [ ] Publish the twelve-scene fork and gallery, recheck regressions and record the independent evidence review.
+- [x] Match both full populations and compare early poses, hinge axes and anchors, and slider travel and error against two direct Nexus runs.
+- [x] Verify native Metal, Chrome WebGPU and remote Linux NVIDIA Vulkan execution with rendered images and named observations.
+- [x] Publish the twelve-scene fork and gallery, recheck regressions and record the independent evidence review. [Qualification and captures](records/2026-12-03-nexus-bevy-joint-expansion.md)
 
 ## G. Model-driven acceptance (last)
 

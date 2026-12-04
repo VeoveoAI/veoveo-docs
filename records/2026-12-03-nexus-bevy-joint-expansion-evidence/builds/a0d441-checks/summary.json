@@ -1,0 +1,72 @@
+{
+  "source": "a0d441d0a3b6b3635fda146b49effbf7a65c8a7c",
+  "target_dir": "/tmp/nexus-bevy-joint-expansion-2026-12-03/nexus-target-def08f5",
+  "commands": [
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--lib"
+      ],
+      "exit": 0,
+      "elapsed_s": 76.775,
+      "log": "/tmp/nexus-bevy-joint-expansion-2026-12-03/builds/a0d441-checks/01.log"
+    },
+    {
+      "argv": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--all-targets",
+        "--no-deps",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exit": 0,
+      "elapsed_s": 15.41,
+      "log": "/tmp/nexus-bevy-joint-expansion-2026-12-03/builds/a0d441-checks/02.log"
+    },
+    {
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--examples"
+      ],
+      "exit": 0,
+      "elapsed_s": 9.767,
+      "log": "/tmp/nexus-bevy-joint-expansion-2026-12-03/builds/a0d441-checks/03.log"
+    },
+    {
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--examples",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "exit": 0,
+      "elapsed_s": 66.841,
+      "log": "/tmp/nexus-bevy-joint-expansion-2026-12-03/builds/a0d441-checks/04.log"
+    }
+  ]
+}

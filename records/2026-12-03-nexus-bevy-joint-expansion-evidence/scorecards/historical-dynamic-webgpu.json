@@ -1,0 +1,1132 @@
+{
+  "scene": "dynamic-insertion",
+  "platform": "chrome",
+  "reference_inputs": [
+    {
+      "name": "combined.log",
+      "bytes": 3839,
+      "sha256": "8bfcab6a1db6bb525e88719067c689c4502b2bf94e6946de33a3555ed49196e5"
+    },
+    {
+      "name": "combined.log",
+      "bytes": 3866,
+      "sha256": "f14fc206d1f8dc37168367f75b32c881548eb09ffce3093ef1668c24cafb4689"
+    }
+  ],
+  "port_input": {
+    "name": "historical-five.json",
+    "bytes": 41218,
+    "sha256": "d7d897355db44a6a92f518db4466b3c128d270e5688ea64bbee8c883b1075c15"
+  },
+  "checked_scalars": 46,
+  "out_of_tolerance": 0,
+  "mapped_readback_bytes": 3432,
+  "checkpoints": [
+    {
+      "tick": 1,
+      "physics_readback_bytes": 156,
+      "upstream_logical_readback_bytes": [
+        1600512,
+        1600512
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            105,
+            105
+          ],
+          "upstream_range": [
+            105,
+            105
+          ],
+          "bevy": 105,
+          "margin": 0,
+          "accepted": [
+            105,
+            105
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 105,
+          "bevy": 105,
+          "passed": true
+        },
+        {
+          "quantity": "emitted-0.x_m",
+          "upstream": [
+            -13.3,
+            -13.3
+          ],
+          "upstream_range": [
+            -13.3,
+            -13.3
+          ],
+          "bevy": -13.300000190734863,
+          "margin": 0.001,
+          "accepted": [
+            -13.301,
+            -13.299000000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-0.y_m",
+          "upstream": [
+            17.998297,
+            17.998297
+          ],
+          "upstream_range": [
+            17.998297,
+            17.998297
+          ],
+          "bevy": 17.9982967376709,
+          "margin": 0.001,
+          "accepted": [
+            17.997297,
+            17.999297000000002
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-0.z_m",
+          "upstream": [
+            -13.3,
+            -13.3
+          ],
+          "upstream_range": [
+            -13.3,
+            -13.3
+          ],
+          "bevy": -13.300000190734863,
+          "margin": 0.001,
+          "accepted": [
+            -13.301,
+            -13.299000000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-1.x_m",
+          "upstream": [
+            -11.9,
+            -11.9
+          ],
+          "upstream_range": [
+            -11.9,
+            -11.9
+          ],
+          "bevy": -11.899999618530273,
+          "margin": 0.001,
+          "accepted": [
+            -11.901,
+            -11.899000000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-1.y_m",
+          "upstream": [
+            17.998297,
+            17.998297
+          ],
+          "upstream_range": [
+            17.998297,
+            17.998297
+          ],
+          "bevy": 17.9982967376709,
+          "margin": 0.001,
+          "accepted": [
+            17.997297,
+            17.999297000000002
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-1.z_m",
+          "upstream": [
+            -13.3,
+            -13.3
+          ],
+          "upstream_range": [
+            -13.3,
+            -13.3
+          ],
+          "bevy": -13.300000190734863,
+          "margin": 0.001,
+          "accepted": [
+            -13.301,
+            -13.299000000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-2.x_m",
+          "upstream": [
+            -10.5,
+            -10.5
+          ],
+          "upstream_range": [
+            -10.5,
+            -10.5
+          ],
+          "bevy": -10.5,
+          "margin": 0.001,
+          "accepted": [
+            -10.501,
+            -10.499
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-2.y_m",
+          "upstream": [
+            17.998297,
+            17.998297
+          ],
+          "upstream_range": [
+            17.998297,
+            17.998297
+          ],
+          "bevy": 17.9982967376709,
+          "margin": 0.001,
+          "accepted": [
+            17.997297,
+            17.999297000000002
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-2.z_m",
+          "upstream": [
+            -13.3,
+            -13.3
+          ],
+          "upstream_range": [
+            -13.3,
+            -13.3
+          ],
+          "bevy": -13.300000190734863,
+          "margin": 0.001,
+          "accepted": [
+            -13.301,
+            -13.299000000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-3.x_m",
+          "upstream": [
+            -9.099999,
+            -9.099999
+          ],
+          "upstream_range": [
+            -9.099999,
+            -9.099999
+          ],
+          "bevy": -9.09999942779541,
+          "margin": 0.001,
+          "accepted": [
+            -9.100999,
+            -9.098999000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-3.y_m",
+          "upstream": [
+            17.998297,
+            17.998297
+          ],
+          "upstream_range": [
+            17.998297,
+            17.998297
+          ],
+          "bevy": 17.9982967376709,
+          "margin": 0.001,
+          "accepted": [
+            17.997297,
+            17.999297000000002
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-3.z_m",
+          "upstream": [
+            -13.3,
+            -13.3
+          ],
+          "upstream_range": [
+            -13.3,
+            -13.3
+          ],
+          "bevy": -13.300000190734863,
+          "margin": 0.001,
+          "accepted": [
+            -13.301,
+            -13.299000000000001
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tick": 2,
+      "physics_readback_bytes": 156,
+      "upstream_logical_readback_bytes": [
+        1600512,
+        1600512
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            105,
+            105
+          ],
+          "upstream_range": [
+            105,
+            105
+          ],
+          "bevy": 105,
+          "margin": 0,
+          "accepted": [
+            105,
+            105
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 105,
+          "bevy": 105,
+          "passed": true
+        },
+        {
+          "quantity": "emitted-0.x_m",
+          "upstream": [
+            -13.3,
+            -13.3
+          ],
+          "upstream_range": [
+            -13.3,
+            -13.3
+          ],
+          "bevy": -13.300000190734863,
+          "margin": 0.001,
+          "accepted": [
+            -13.301,
+            -13.299000000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-0.y_m",
+          "upstream": [
+            17.99387,
+            17.99387
+          ],
+          "upstream_range": [
+            17.99387,
+            17.99387
+          ],
+          "bevy": 17.99386978149414,
+          "margin": 0.001,
+          "accepted": [
+            17.99287,
+            17.994870000000002
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-0.z_m",
+          "upstream": [
+            -13.3,
+            -13.3
+          ],
+          "upstream_range": [
+            -13.3,
+            -13.3
+          ],
+          "bevy": -13.300000190734863,
+          "margin": 0.001,
+          "accepted": [
+            -13.301,
+            -13.299000000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-1.x_m",
+          "upstream": [
+            -11.9,
+            -11.9
+          ],
+          "upstream_range": [
+            -11.9,
+            -11.9
+          ],
+          "bevy": -11.899999618530273,
+          "margin": 0.001,
+          "accepted": [
+            -11.901,
+            -11.899000000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-1.y_m",
+          "upstream": [
+            17.99387,
+            17.99387
+          ],
+          "upstream_range": [
+            17.99387,
+            17.99387
+          ],
+          "bevy": 17.99386978149414,
+          "margin": 0.001,
+          "accepted": [
+            17.99287,
+            17.994870000000002
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-1.z_m",
+          "upstream": [
+            -13.3,
+            -13.3
+          ],
+          "upstream_range": [
+            -13.3,
+            -13.3
+          ],
+          "bevy": -13.300000190734863,
+          "margin": 0.001,
+          "accepted": [
+            -13.301,
+            -13.299000000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-2.x_m",
+          "upstream": [
+            -10.5,
+            -10.5
+          ],
+          "upstream_range": [
+            -10.5,
+            -10.5
+          ],
+          "bevy": -10.5,
+          "margin": 0.001,
+          "accepted": [
+            -10.501,
+            -10.499
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-2.y_m",
+          "upstream": [
+            17.99387,
+            17.99387
+          ],
+          "upstream_range": [
+            17.99387,
+            17.99387
+          ],
+          "bevy": 17.99386978149414,
+          "margin": 0.001,
+          "accepted": [
+            17.99287,
+            17.994870000000002
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-2.z_m",
+          "upstream": [
+            -13.3,
+            -13.3
+          ],
+          "upstream_range": [
+            -13.3,
+            -13.3
+          ],
+          "bevy": -13.300000190734863,
+          "margin": 0.001,
+          "accepted": [
+            -13.301,
+            -13.299000000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-3.x_m",
+          "upstream": [
+            -9.099999,
+            -9.099999
+          ],
+          "upstream_range": [
+            -9.099999,
+            -9.099999
+          ],
+          "bevy": -9.09999942779541,
+          "margin": 0.001,
+          "accepted": [
+            -9.100999,
+            -9.098999000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-3.y_m",
+          "upstream": [
+            17.99387,
+            17.99387
+          ],
+          "upstream_range": [
+            17.99387,
+            17.99387
+          ],
+          "bevy": 17.99386978149414,
+          "margin": 0.001,
+          "accepted": [
+            17.99287,
+            17.994870000000002
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-3.z_m",
+          "upstream": [
+            -13.3,
+            -13.3
+          ],
+          "upstream_range": [
+            -13.3,
+            -13.3
+          ],
+          "bevy": -13.300000190734863,
+          "margin": 0.001,
+          "accepted": [
+            -13.301,
+            -13.299000000000001
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tick": 3,
+      "physics_readback_bytes": 156,
+      "upstream_logical_readback_bytes": [
+        1600512,
+        1600512
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            205,
+            205
+          ],
+          "upstream_range": [
+            205,
+            205
+          ],
+          "bevy": 205,
+          "margin": 0,
+          "accepted": [
+            205,
+            205
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 205,
+          "bevy": 205,
+          "passed": true
+        },
+        {
+          "quantity": "emitted-0.x_m",
+          "upstream": [
+            -13.3,
+            -13.3
+          ],
+          "upstream_range": [
+            -13.3,
+            -13.3
+          ],
+          "bevy": -13.300000190734863,
+          "margin": 0.001,
+          "accepted": [
+            -13.301,
+            -13.299000000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-0.y_m",
+          "upstream": [
+            17.986715,
+            17.986715
+          ],
+          "upstream_range": [
+            17.986715,
+            17.986715
+          ],
+          "bevy": 17.98671531677246,
+          "margin": 0.001,
+          "accepted": [
+            17.985715,
+            17.987715
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-0.z_m",
+          "upstream": [
+            -13.3,
+            -13.3
+          ],
+          "upstream_range": [
+            -13.3,
+            -13.3
+          ],
+          "bevy": -13.300000190734863,
+          "margin": 0.001,
+          "accepted": [
+            -13.301,
+            -13.299000000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-1.x_m",
+          "upstream": [
+            -11.9,
+            -11.9
+          ],
+          "upstream_range": [
+            -11.9,
+            -11.9
+          ],
+          "bevy": -11.899999618530273,
+          "margin": 0.001,
+          "accepted": [
+            -11.901,
+            -11.899000000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-1.y_m",
+          "upstream": [
+            17.986715,
+            17.986715
+          ],
+          "upstream_range": [
+            17.986715,
+            17.986715
+          ],
+          "bevy": 17.98671531677246,
+          "margin": 0.001,
+          "accepted": [
+            17.985715,
+            17.987715
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-1.z_m",
+          "upstream": [
+            -13.3,
+            -13.3
+          ],
+          "upstream_range": [
+            -13.3,
+            -13.3
+          ],
+          "bevy": -13.300000190734863,
+          "margin": 0.001,
+          "accepted": [
+            -13.301,
+            -13.299000000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-2.x_m",
+          "upstream": [
+            -10.5,
+            -10.5
+          ],
+          "upstream_range": [
+            -10.5,
+            -10.5
+          ],
+          "bevy": -10.5,
+          "margin": 0.001,
+          "accepted": [
+            -10.501,
+            -10.499
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-2.y_m",
+          "upstream": [
+            17.986715,
+            17.986715
+          ],
+          "upstream_range": [
+            17.986715,
+            17.986715
+          ],
+          "bevy": 17.98671531677246,
+          "margin": 0.001,
+          "accepted": [
+            17.985715,
+            17.987715
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-2.z_m",
+          "upstream": [
+            -13.3,
+            -13.3
+          ],
+          "upstream_range": [
+            -13.3,
+            -13.3
+          ],
+          "bevy": -13.300000190734863,
+          "margin": 0.001,
+          "accepted": [
+            -13.301,
+            -13.299000000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-3.x_m",
+          "upstream": [
+            -9.099999,
+            -9.099999
+          ],
+          "upstream_range": [
+            -9.099999,
+            -9.099999
+          ],
+          "bevy": -9.09999942779541,
+          "margin": 0.001,
+          "accepted": [
+            -9.100999,
+            -9.098999000000001
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-3.y_m",
+          "upstream": [
+            17.986715,
+            17.986715
+          ],
+          "upstream_range": [
+            17.986715,
+            17.986715
+          ],
+          "bevy": 17.98671531677246,
+          "margin": 0.001,
+          "accepted": [
+            17.985715,
+            17.987715
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "emitted-3.z_m",
+          "upstream": [
+            -13.3,
+            -13.3
+          ],
+          "upstream_range": [
+            -13.3,
+            -13.3
+          ],
+          "bevy": -13.300000190734863,
+          "margin": 0.001,
+          "accepted": [
+            -13.301,
+            -13.299000000000001
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tick": 999,
+      "physics_readback_bytes": 156,
+      "upstream_logical_readback_bytes": [
+        1600512,
+        1600512
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            50005,
+            50005
+          ],
+          "upstream_range": [
+            50005,
+            50005
+          ],
+          "bevy": 50005,
+          "margin": 0,
+          "accepted": [
+            50005,
+            50005
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 50005,
+          "bevy": 50005,
+          "passed": true
+        },
+        {
+          "quantity": "emitted-0.x_m",
+          "upstream": [
+            -21.482939,
+            -20.26194
+          ],
+          "upstream_range": [
+            -21.482939,
+            -20.26194
+          ],
+          "bevy": -23.07537269592285
+        },
+        {
+          "quantity": "emitted-0.y_m",
+          "upstream": [
+            0.4989994,
+            0.49992144
+          ],
+          "upstream_range": [
+            0.4989994,
+            0.49992144
+          ],
+          "bevy": 0.49995672702789307
+        },
+        {
+          "quantity": "emitted-0.z_m",
+          "upstream": [
+            -19.443409,
+            -19.624577
+          ],
+          "upstream_range": [
+            -19.624577,
+            -19.443409
+          ],
+          "bevy": -18.19291877746582
+        },
+        {
+          "quantity": "emitted-1.x_m",
+          "upstream": [
+            -18.147026,
+            -16.16123
+          ],
+          "upstream_range": [
+            -18.147026,
+            -16.16123
+          ],
+          "bevy": -15.788825988769531
+        },
+        {
+          "quantity": "emitted-1.y_m",
+          "upstream": [
+            0.39880726,
+            0.40025368
+          ],
+          "upstream_range": [
+            0.39880726,
+            0.40025368
+          ],
+          "bevy": 0.4004659354686737
+        },
+        {
+          "quantity": "emitted-1.z_m",
+          "upstream": [
+            -21.149046,
+            -21.371178
+          ],
+          "upstream_range": [
+            -21.371178,
+            -21.149046
+          ],
+          "bevy": -20.332935333251953
+        },
+        {
+          "quantity": "emitted-2.x_m",
+          "upstream": [
+            -14.571385,
+            -13.826621
+          ],
+          "upstream_range": [
+            -14.571385,
+            -13.826621
+          ],
+          "bevy": -13.755973815917969
+        },
+        {
+          "quantity": "emitted-2.y_m",
+          "upstream": [
+            0.41019386,
+            0.40203568
+          ],
+          "upstream_range": [
+            0.40203568,
+            0.41019386
+          ],
+          "bevy": 0.39971300959587097
+        },
+        {
+          "quantity": "emitted-2.z_m",
+          "upstream": [
+            -20.735384,
+            -20.853897
+          ],
+          "upstream_range": [
+            -20.853897,
+            -20.735384
+          ],
+          "bevy": -20.43221664428711
+        },
+        {
+          "quantity": "emitted-3.x_m",
+          "upstream": [
+            -10.647999,
+            -10.265768
+          ],
+          "upstream_range": [
+            -10.647999,
+            -10.265768
+          ],
+          "bevy": -12.077336311340332
+        },
+        {
+          "quantity": "emitted-3.y_m",
+          "upstream": [
+            0.49910083,
+            0.5428499
+          ],
+          "upstream_range": [
+            0.49910083,
+            0.5428499
+          ],
+          "bevy": 0.49989110231399536
+        },
+        {
+          "quantity": "emitted-3.z_m",
+          "upstream": [
+            -23.169903,
+            -23.529142
+          ],
+          "upstream_range": [
+            -23.529142,
+            -23.169903
+          ],
+          "bevy": -22.8936710357666
+        }
+      ]
+    },
+    {
+      "tick": 1000,
+      "physics_readback_bytes": 156,
+      "upstream_logical_readback_bytes": [
+        1600512,
+        1600512
+      ],
+      "quantities": [
+        {
+          "quantity": "active_bodies",
+          "upstream": [
+            50005,
+            50005
+          ],
+          "upstream_range": [
+            50005,
+            50005
+          ],
+          "bevy": 50005,
+          "margin": 0,
+          "accepted": [
+            50005,
+            50005
+          ],
+          "passed": true
+        },
+        {
+          "quantity": "authored.active_bodies",
+          "expected": 50005,
+          "bevy": 50005,
+          "passed": true
+        },
+        {
+          "quantity": "emitted-0.x_m",
+          "upstream": [
+            -21.511358,
+            -20.287514
+          ],
+          "upstream_range": [
+            -21.511358,
+            -20.287514
+          ],
+          "bevy": -23.07961082458496
+        },
+        {
+          "quantity": "emitted-0.y_m",
+          "upstream": [
+            0.49899957,
+            0.49991357
+          ],
+          "upstream_range": [
+            0.49899957,
+            0.49991357
+          ],
+          "bevy": 0.49988171458244324
+        },
+        {
+          "quantity": "emitted-0.z_m",
+          "upstream": [
+            -19.474552,
+            -19.647028
+          ],
+          "upstream_range": [
+            -19.647028,
+            -19.474552
+          ],
+          "bevy": -18.19432258605957
+        },
+        {
+          "quantity": "emitted-1.x_m",
+          "upstream": [
+            -18.174265,
+            -16.180151
+          ],
+          "upstream_range": [
+            -18.174265,
+            -16.180151
+          ],
+          "bevy": -15.791238784790039
+        },
+        {
+          "quantity": "emitted-1.y_m",
+          "upstream": [
+            0.39930242,
+            0.4002455
+          ],
+          "upstream_range": [
+            0.39930242,
+            0.4002455
+          ],
+          "bevy": 0.40076276659965515
+        },
+        {
+          "quantity": "emitted-1.z_m",
+          "upstream": [
+            -21.175655,
+            -21.42595
+          ],
+          "upstream_range": [
+            -21.42595,
+            -21.175655
+          ],
+          "bevy": -20.336585998535156
+        },
+        {
+          "quantity": "emitted-2.x_m",
+          "upstream": [
+            -14.592651,
+            -13.844301
+          ],
+          "upstream_range": [
+            -14.592651,
+            -13.844301
+          ],
+          "bevy": -13.756270408630371
+        },
+        {
+          "quantity": "emitted-2.y_m",
+          "upstream": [
+            0.4098141,
+            0.40323773
+          ],
+          "upstream_range": [
+            0.40323773,
+            0.4098141
+          ],
+          "bevy": 0.3998222053050995
+        },
+        {
+          "quantity": "emitted-2.z_m",
+          "upstream": [
+            -20.762459,
+            -20.879745
+          ],
+          "upstream_range": [
+            -20.879745,
+            -20.762459
+          ],
+          "bevy": -20.433475494384766
+        },
+        {
+          "quantity": "emitted-3.x_m",
+          "upstream": [
+            -10.668482,
+            -10.275467
+          ],
+          "upstream_range": [
+            -10.668482,
+            -10.275467
+          ],
+          "bevy": -12.079818725585938
+        },
+        {
+          "quantity": "emitted-3.y_m",
+          "upstream": [
+            0.49918938,
+            0.535781
+          ],
+          "upstream_range": [
+            0.49918938,
+            0.535781
+          ],
+          "bevy": 0.4999886751174927
+        },
+        {
+          "quantity": "emitted-3.z_m",
+          "upstream": [
+            -23.210032,
+            -23.575518
+          ],
+          "upstream_range": [
+            -23.575518,
+            -23.210032
+          ],
+          "bevy": -22.898452758789062
+        }
+      ]
+    }
+  ]
+}

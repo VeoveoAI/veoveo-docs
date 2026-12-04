@@ -1,0 +1,26 @@
+# Technical verdict — Linux NVIDIA & joint gallery milestone
+
+**Method.** Five read-only calls (report, four Python/grep batches over receipts and fork source). Findings below are re-measured from raw JSON/gzip/source, not the author's summary.
+
+## Verified
+
+**Source fidelity (original vs port).** `crates/examples3d/rbd_multibody_pendulum3.rs` and `multibody_pendulum.rs` agree: 20 links × 2.0 m (centers 2n,0,0), **revolute axis Vec3::Z**, parent anchor = root origin for the first and +1.6 m X for the rest (`link_len*0.8` / `ANCHOR_OFFSET`), child anchor −1.6 m, colliders `InteractionGroups::none()` (all groups excluded). The stale "Revolute joint about X" comment exists in upstream exactly as reported — descriptor and executable geometry govern. Prismatic: original loops `for i in 0..num` with alternating `Vec3(±1,1,0).normalize()` axes and `limits([-2,0])`, anchor (0,0,−1); port constants DEPTH 20 × ROWS 20 × COLUMNS 30 = 12,000 chains × (10 sliders + 1 root) = **BODIES 132,000** (120,000 sliders) — the "actual prismatic lattice population" matches.
+
+**Linux receipts.** `linux-runs/.../prismatic-joints/primary/summary.json`: `report.diagnostics.device = {adapter: "NVIDIA GeForce RTX 4090", DiscreteGpu, Vulkan}`, `shared_device: true`, submitted tick 600, 132,000 bodies/colliders. Preflight `linux-remote.stdout.log.gz`: 24,564 MiB, driver 615.71.09, kernel 6.8.0-147-generic. `binaries.sha256` digests start `2a99a393…` / `898f3cf7…` as stated. `analysis/ports.json` has exactly 12 rows reproducing the table (FPS 59.78/59.61 … 23.26/24.24; GPU sums 1.57 … 13.57 ms; exact 168/156 B, mapped 2,688/2,496 B).
+
+**Per-joint metrics.** Pendulum checks carry `hinge_anchor_error_m`, `hinge_axis_error_rad`, `out_of_plane_m` per tick with `{bevy, direct:[run1,run2]}` triples; worst early discrepancy **35.29 μm** (3.5286e-05 m) — cross-backend, hence `all_three_binary32_equal: 0` of 36 (tolerance-graded only). Prismatic: `travel_m`, `outside_travel_m`, `perpendicular_error_m`; 36/36 binary32-equal; tail overrun 44.54 mm (0.0445378 m) matching `ports.json`.
+
+**Pair timeline** (`pair-timeline.json`): tick 84 = 179 pairs, tick 85 = 12,000 above the 4,096 allocation, peak 24,000 at ticks 99/100, allocation 4,096→18,000@86→36,000@100, last 0 @600. The 36,000 reservation (12,000 over measured peak) is the sole config change, well justified.
+
+**Controls/deployment.** `direct-repeats.json`: `bits_identical_between_native_controls: true`. `publication.json`: published head `2b3ac432…` (docs-only pin of `d12b998`). `stable-promotion.json`: atomic switch `gallery-16593 → gallery-d12b998`, **36 verified files** (12 entries × 3) — stable deployment claims check out. Chrome rerun receipt sampled (tick checkpoints through 600).
+
+## Classification of defects vs physical limits
+
+- **Upstream physical limits (not integration defects):** slider travel overrun ~44–45 mm past the −2 m stop and perpendicular rail deviation up to ~178 mm — measured in the unmodified direct runs too (44.93 / 177.77 mm); finite joint compliance. The ~7–11 μm hinge-anchor gaps are numeric noise.
+- **Integration/harness issues, fixed and preserved as misses:** the a0d441d 4,096-slot allocation failure (retained tick-85 guard data), the CLI title-vs-`--list`-identifier misuse, the first checker's CPU=GPU=20 DOF expectation (upstream packs 20 after removing Rapier's 6-DOF root from 26 — representation semantics, not a bug), and the Chrome double-directory artifact-check failure (reruns verified).
+
+## Blockers & bounds
+
+**No blockers.** Unproven by these observations: sustained interactive frame rates (FPS are HUD snapshots with capture overhead), per-slider trajectories beyond the sampled chains, endurance past tick 600, late cross-driver pendulum trajectories, and Chrome hardware identity (adapter withheld; NVIDIA identity rests on native Linux). Per-joint claims apply to the named selections at the ten ticks; topology counts cover the whole scene.
+
+**Verdict: PASS (bounded).** The 600-tick, three-backend execution of both joint scenes, cross-backend agreement within the 2 mm protocol (worst 35.29 μm), the diagnoses of the transient pair overflow, and the twelve-entry stable deployment are all evidenced first-hand. Claims of universal slider fidelity, framerate, or hardware identity beyond the receipts must not be read into this qualification.

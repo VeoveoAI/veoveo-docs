@@ -1,0 +1,76 @@
+{
+  "source": "d12b998bc98857c67d90a1f01969d28a54734067",
+  "target_dir": "/tmp/nexus-bevy-joint-expansion-2026-12-03/nexus-target-def08f5",
+  "commands": [
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--lib"
+      ],
+      "exit": 0,
+      "elapsed_s": 67.042,
+      "log": "/tmp/nexus-bevy-joint-expansion-2026-12-03/builds/d12b998-checks/01.log"
+    },
+    {
+      "argv": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--all-targets",
+        "--no-deps",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exit": 0,
+      "elapsed_s": 11.045,
+      "log": "/tmp/nexus-bevy-joint-expansion-2026-12-03/builds/d12b998-checks/02.log"
+    },
+    {
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--example",
+        "prismatic-joints"
+      ],
+      "exit": 0,
+      "elapsed_s": 15.855,
+      "log": "/tmp/nexus-bevy-joint-expansion-2026-12-03/builds/d12b998-checks/03.log"
+    },
+    {
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--example",
+        "prismatic-joints",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "exit": 0,
+      "elapsed_s": 58.054,
+      "log": "/tmp/nexus-bevy-joint-expansion-2026-12-03/builds/d12b998-checks/04.log"
+    }
+  ]
+}
