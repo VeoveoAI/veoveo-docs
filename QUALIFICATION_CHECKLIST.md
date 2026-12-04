@@ -474,6 +474,7 @@ resulting interval in the run evidence. Distances use the authored world units
 
 - [x] Publish all 29 previews and exercise catalog search, scene switching and returning to the selected example in Chrome. [Browser traces and screenshots](records/2026-12-04-nexus-bevy-navigator.md)
 - [x] Set the fork default to `bevy-0.20.1` and publish the qualified shared package through GitHub Pages. [Deployment and external probes](records/2026-12-04-nexus-bevy-pages.md)
+- [x] Link all 29 cards and players to their Rust scene modules at the published commit. [Source link verification](records/2026-12-04-nexus-gallery-source-links.md)
 
 ## G. Model-driven acceptance (last)
 
