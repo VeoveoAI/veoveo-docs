@@ -1,0 +1,2971 @@
+{
+  "source": {
+    "path": "product-runs/linux-pull-dcc8-03/stdout.log",
+    "bytes": 1546427,
+    "sha256": "b6fc344968026e1696cf86588c46ab80c949d82af139679db7729c72d42b48a6"
+  },
+  "control": {
+    "path": "product-runs/linux-pull-dcc8-03/control/stdout.log",
+    "bytes": 801226,
+    "sha256": "fe6c269d68ea81c99d1378cb3ab5c9ec2c8ac0eded8f0858a15bffe5c391e976"
+  },
+  "selected": 3410,
+  "request_id": 1,
+  "first_applied_tick": 5334,
+  "released_tick": 5382,
+  "pick": {
+    "hit": {
+      "created_tick": 1,
+      "distance": 46.20576477050781,
+      "entity": "4294963596",
+      "local_point": [
+        0.21828484535217285,
+        0.17375582456588745,
+        -0.585447371006012
+      ],
+      "request_id": 1,
+      "world_point": [
+        2.0433640480041504,
+        -2.0433669090270996,
+        5.424159049987793
+      ]
+    },
+    "latency_ms": 64.22251,
+    "outcome": "hit",
+    "request_id": 1,
+    "requested_after_tick": 5325,
+    "sampled_tick": 5325
+  },
+  "pick_readback_bytes": 48,
+  "diagnostic_only_bytes": 29376064,
+  "matched_ticks": 73,
+  "max_selected_pos_difference_m": 1.170806842008604,
+  "max_selected_velocity_difference_mps": 4.248402299580057,
+  "free_motion_distance_m": 0.11074083595735626,
+  "contact_partners": [
+    {
+      "slot": 3050,
+      "contact_ticks": [
+        5361,
+        5362,
+        5363,
+        5364,
+        5365,
+        5366,
+        5367,
+        5368,
+        5369,
+        5371,
+        5373,
+        5374,
+        5375,
+        5376,
+        5377,
+        5378,
+        5379,
+        5380,
+        5381,
+        5382,
+        5383,
+        5384,
+        5385,
+        5386,
+        5387
+      ],
+      "first_observed": [
+        5330,
+        {
+          "pos_delta_m": 0.0,
+          "vel_delta_mps": 0.0,
+          "angle_delta_rad": 2.9802322387695312e-08,
+          "angular_velocity_delta_radps": 0.0,
+          "actual_speed": 6.35079493018009e-06,
+          "control_speed": 6.35079493018009e-06,
+          "contact": false,
+          "control_contact": false
+        }
+      ],
+      "pre_contact_samples": 31,
+      "largest_pos_difference_m": 0.21874541055197308,
+      "largest_velocity_difference_mps": 1.9190070008369395,
+      "position_tick": 5368,
+      "velocity_tick": 5361,
+      "evidence": [
+        [
+          5361,
+          {
+            "pos_delta_m": 0.15197600678289153,
+            "vel_delta_mps": 1.9190070008369395,
+            "angle_delta_rad": 0.3855372419168154,
+            "angular_velocity_delta_radps": 3.65337482882472,
+            "actual_speed": 1.9190020839630164,
+            "control_speed": 8.510927551828732e-06,
+            "contact": true,
+            "control_contact": false
+          }
+        ],
+        [
+          5368,
+          {
+            "pos_delta_m": 0.21874541055197308,
+            "vel_delta_mps": 0.2218428829595157,
+            "angle_delta_rad": 0.5182507926974697,
+            "angular_velocity_delta_radps": 0.5999935853065989,
+            "actual_speed": 0.22183695471886816,
+            "control_speed": 8.736331834859318e-06,
+            "contact": true,
+            "control_contact": false
+          }
+        ],
+        [
+          5387,
+          {
+            "pos_delta_m": 0.20614327068951,
+            "vel_delta_mps": 0.2562893872463954,
+            "angle_delta_rad": 0.44759080720115396,
+            "angular_velocity_delta_radps": 1.3128414057724644,
+            "actual_speed": 0.25629580636676114,
+            "control_speed": 1.0452884128428866e-05,
+            "contact": true,
+            "control_contact": false
+          }
+        ]
+      ]
+    },
+    {
+      "slot": 3852,
+      "contact_ticks": [
+        5334,
+        5335,
+        5336,
+        5337,
+        5338,
+        5339,
+        5340,
+        5341,
+        5342,
+        5343,
+        5344,
+        5345,
+        5346,
+        5347,
+        5348,
+        5349,
+        5350,
+        5351,
+        5352,
+        5353,
+        5354,
+        5355,
+        5356,
+        5357,
+        5358,
+        5359,
+        5360,
+        5361,
+        5362,
+        5363,
+        5364,
+        5365,
+        5366,
+        5367,
+        5368,
+        5371,
+        5372,
+        5373,
+        5374,
+        5375,
+        5376,
+        5377,
+        5378,
+        5379,
+        5380,
+        5381,
+        5382,
+        5383,
+        5384,
+        5385,
+        5386,
+        5387
+      ],
+      "first_observed": [
+        5330,
+        {
+          "pos_delta_m": 0.0,
+          "vel_delta_mps": 0.0,
+          "angle_delta_rad": 0.0,
+          "angular_velocity_delta_radps": 0.0,
+          "actual_speed": 1.4110455945058905e-05,
+          "control_speed": 1.4110455945058905e-05,
+          "contact": true,
+          "control_contact": true
+        }
+      ],
+      "pre_contact_samples": 4,
+      "largest_pos_difference_m": 0.5929111994476103,
+      "largest_velocity_difference_mps": 1.7985275359419517,
+      "position_tick": 5391,
+      "velocity_tick": 5354,
+      "evidence": [
+        [
+          5334,
+          {
+            "pos_delta_m": 0.0,
+            "vel_delta_mps": 2.3785871126725358e-07,
+            "angle_delta_rad": 5.960464477539063e-08,
+            "angular_velocity_delta_radps": 4.316256349071039e-07,
+            "actual_speed": 1.3896586704974465e-05,
+            "control_speed": 1.384142666173699e-05,
+            "contact": true,
+            "control_contact": true
+          }
+        ],
+        [
+          5354,
+          {
+            "pos_delta_m": 0.21202346075369605,
+            "vel_delta_mps": 1.7985275359419517,
+            "angle_delta_rad": 0.5521015260902564,
+            "angular_velocity_delta_radps": 4.676280518802039,
+            "actual_speed": 1.7985321122613405,
+            "control_speed": 1.3466235914964108e-05,
+            "contact": true,
+            "control_contact": true
+          }
+        ],
+        [
+          5387,
+          {
+            "pos_delta_m": 0.5880101971867516,
+            "vel_delta_mps": 0.4009442637694656,
+            "angle_delta_rad": 1.4929579145226926,
+            "angular_velocity_delta_radps": 1.1633093664895158,
+            "actual_speed": 0.40095349084782955,
+            "control_speed": 1.426935285770759e-05,
+            "contact": true,
+            "control_contact": true
+          }
+        ],
+        [
+          5391,
+          {
+            "pos_delta_m": 0.5929111994476103,
+            "vel_delta_mps": 0.16700601100128937,
+            "angle_delta_rad": 1.4983642399584762,
+            "angular_velocity_delta_radps": 0.22786691915546833,
+            "actual_speed": 0.16700345690571766,
+            "control_speed": 1.553029079204982e-05,
+            "contact": true,
+            "control_contact": true
+          }
+        ]
+      ]
+    },
+    {
+      "slot": 1850,
+      "contact_ticks": [
+        5368,
+        5369,
+        5370,
+        5371,
+        5372,
+        5373,
+        5374,
+        5375,
+        5376,
+        5377,
+        5378,
+        5379,
+        5380,
+        5381,
+        5382,
+        5383,
+        5384,
+        5385,
+        5386,
+        5387
+      ],
+      "first_observed": [
+        5356,
+        {
+          "pos_delta_m": 0.01022890156382021,
+          "vel_delta_mps": 0.0963444795376566,
+          "angle_delta_rad": 0.010346791398991136,
+          "angular_velocity_delta_radps": 0.14622151945464196,
+          "actual_speed": 0.09634602374524448,
+          "control_speed": 8.361208138223552e-06,
+          "contact": false,
+          "control_contact": false
+        }
+      ],
+      "pre_contact_samples": 12,
+      "largest_pos_difference_m": 0.17439811849996115,
+      "largest_velocity_difference_mps": 1.1801720828068445,
+      "position_tick": 5382,
+      "velocity_tick": 5370,
+      "evidence": [
+        [
+          5368,
+          {
+            "pos_delta_m": 0.07250862486659962,
+            "vel_delta_mps": 0.9259190726447347,
+            "angle_delta_rad": 0.06725461433941837,
+            "angular_velocity_delta_radps": 1.1152683600677082,
+            "actual_speed": 0.9259264354516069,
+            "control_speed": 8.027409263924648e-06,
+            "contact": true,
+            "control_contact": false
+          }
+        ],
+        [
+          5370,
+          {
+            "pos_delta_m": 0.10041168832612912,
+            "vel_delta_mps": 1.1801720828068445,
+            "angle_delta_rad": 0.0875025477206902,
+            "angular_velocity_delta_radps": 1.8447835365981835,
+            "actual_speed": 1.1801802408776565,
+            "control_speed": 8.705046337793375e-06,
+            "contact": true,
+            "control_contact": false
+          }
+        ],
+        [
+          5382,
+          {
+            "pos_delta_m": 0.17439811849996115,
+            "vel_delta_mps": 0.08819048422710632,
+            "angle_delta_rad": 0.1859927916105609,
+            "angular_velocity_delta_radps": 0.1071288413900772,
+            "actual_speed": 0.08819254116255068,
+            "control_speed": 7.51781535493017e-06,
+            "contact": true,
+            "control_contact": false
+          }
+        ],
+        [
+          5387,
+          {
+            "pos_delta_m": 0.16536698786938833,
+            "vel_delta_mps": 0.21892459874049924,
+            "angle_delta_rad": 0.1732101063229677,
+            "angular_velocity_delta_radps": 0.34899351081826546,
+            "actual_speed": 0.2189189431901652,
+            "control_speed": 7.3177211244154225e-06,
+            "contact": true,
+            "control_contact": false
+          }
+        ]
+      ]
+    },
+    {
+      "slot": 3832,
+      "contact_ticks": [
+        5334,
+        5335,
+        5336,
+        5337,
+        5338,
+        5339,
+        5340,
+        5341,
+        5342,
+        5343,
+        5344,
+        5345,
+        5346,
+        5347,
+        5348,
+        5349,
+        5350,
+        5351,
+        5352,
+        5353
+      ],
+      "first_observed": [
+        5330,
+        {
+          "pos_delta_m": 0.0,
+          "vel_delta_mps": 0.0,
+          "angle_delta_rad": 0.0,
+          "angular_velocity_delta_radps": 0.0,
+          "actual_speed": 1.1301699462616874e-05,
+          "control_speed": 1.1301699462616874e-05,
+          "contact": true,
+          "control_contact": true
+        }
+      ],
+      "pre_contact_samples": 4,
+      "largest_pos_difference_m": 0.12856565208684187,
+      "largest_velocity_difference_mps": 0.9953667316383221,
+      "position_tick": 5361,
+      "velocity_tick": 5361,
+      "evidence": [
+        [
+          5334,
+          {
+            "pos_delta_m": 0.0,
+            "vel_delta_mps": 1.2625243405997417e-07,
+            "angle_delta_rad": 0.0,
+            "angular_velocity_delta_radps": 2.2076855002531085e-07,
+            "actual_speed": 1.0923817592407688e-05,
+            "control_speed": 1.0906683016646922e-05,
+            "contact": true,
+            "control_contact": true
+          }
+        ],
+        [
+          5353,
+          {
+            "pos_delta_m": 0.039141242682670455,
+            "vel_delta_mps": 0.3051981858586869,
+            "angle_delta_rad": 0.0507671500754305,
+            "angular_velocity_delta_radps": 0.4287376851734427,
+            "actual_speed": 0.3052026075621335,
+            "control_speed": 1.1223774568573097e-05,
+            "contact": true,
+            "control_contact": true
+          }
+        ],
+        [
+          5361,
+          {
+            "pos_delta_m": 0.12856565208684187,
+            "vel_delta_mps": 0.9953667316383221,
+            "angle_delta_rad": 0.147637284357167,
+            "angular_velocity_delta_radps": 1.1318137038973577,
+            "actual_speed": 0.9953722871407831,
+            "control_speed": 1.1363554533104395e-05,
+            "contact": false,
+            "control_contact": true
+          }
+        ]
+      ]
+    },
+    {
+      "slot": 3010,
+      "contact_ticks": [
+        5334,
+        5335,
+        5336,
+        5337,
+        5338,
+        5339,
+        5340,
+        5341,
+        5342,
+        5343,
+        5344,
+        5345,
+        5346,
+        5347,
+        5348,
+        5349,
+        5350,
+        5351,
+        5352
+      ],
+      "first_observed": [
+        5330,
+        {
+          "pos_delta_m": 0.0,
+          "vel_delta_mps": 0.0,
+          "angle_delta_rad": 0.0,
+          "angular_velocity_delta_radps": 0.0,
+          "actual_speed": 2.35486412404934e-05,
+          "control_speed": 2.35486412404934e-05,
+          "contact": true,
+          "control_contact": true
+        }
+      ],
+      "pre_contact_samples": 4,
+      "largest_pos_difference_m": 0.010697377488451938,
+      "largest_velocity_difference_mps": 0.1426425537672913,
+      "position_tick": 5360,
+      "velocity_tick": 5354,
+      "evidence": [
+        [
+          5334,
+          {
+            "pos_delta_m": 0.0,
+            "vel_delta_mps": 8.825522702317189e-08,
+            "angle_delta_rad": 0.0,
+            "angular_velocity_delta_radps": 1.268253359890381e-07,
+            "actual_speed": 2.2977300470385664e-05,
+            "control_speed": 2.3048788057311305e-05,
+            "contact": true,
+            "control_contact": true
+          }
+        ],
+        [
+          5352,
+          {
+            "pos_delta_m": 0.010007007931903398,
+            "vel_delta_mps": 0.07956602146155034,
+            "angle_delta_rad": 0.011259190360600751,
+            "angular_velocity_delta_radps": 0.10252395454671556,
+            "actual_speed": 0.07958175244791814,
+            "control_speed": 2.348756428319055e-05,
+            "contact": true,
+            "control_contact": true
+          }
+        ],
+        [
+          5354,
+          {
+            "pos_delta_m": 0.009772474303313508,
+            "vel_delta_mps": 0.1426425537672913,
+            "angle_delta_rad": 0.014270930542514805,
+            "angular_velocity_delta_radps": 0.09936776653645397,
+            "actual_speed": 0.142657349450989,
+            "control_speed": 2.3626679885864835e-05,
+            "contact": false,
+            "control_contact": true
+          }
+        ],
+        [
+          5360,
+          {
+            "pos_delta_m": 0.010697377488451938,
+            "vel_delta_mps": 0.01156201795291807,
+            "angle_delta_rad": 0.012715527406205176,
+            "angular_velocity_delta_radps": 0.03039506952249547,
+            "actual_speed": 0.011569187889515725,
+            "control_speed": 2.4896663196560837e-05,
+            "contact": false,
+            "control_contact": true
+          }
+        ]
+      ]
+    },
+    {
+      "slot": 3811,
+      "contact_ticks": [
+        5334,
+        5335,
+        5336,
+        5337,
+        5338,
+        5339,
+        5340,
+        5341,
+        5342,
+        5343
+      ],
+      "first_observed": [
+        5330,
+        {
+          "pos_delta_m": 0.0,
+          "vel_delta_mps": 0.0,
+          "angle_delta_rad": 0.0,
+          "angular_velocity_delta_radps": 0.0,
+          "actual_speed": 1.104604595872805e-05,
+          "control_speed": 1.104604595872805e-05,
+          "contact": true,
+          "control_contact": true
+        }
+      ],
+      "pre_contact_samples": 4,
+      "largest_pos_difference_m": 0.005871334376802157,
+      "largest_velocity_difference_mps": 0.10571610949283496,
+      "position_tick": 5351,
+      "velocity_tick": 5351,
+      "evidence": [
+        [
+          5334,
+          {
+            "pos_delta_m": 0.0,
+            "vel_delta_mps": 5.1499296965004445e-08,
+            "angle_delta_rad": 0.0,
+            "angular_velocity_delta_radps": 3.67746625230957e-07,
+            "actual_speed": 1.0625589702346722e-05,
+            "control_speed": 1.064375193103869e-05,
+            "contact": true,
+            "control_contact": true
+          }
+        ],
+        [
+          5343,
+          {
+            "pos_delta_m": 0.0016534537397933362,
+            "vel_delta_mps": 0.011362688417494759,
+            "angle_delta_rad": 0.006609305770639651,
+            "angular_velocity_delta_radps": 0.017756233028984464,
+            "actual_speed": 0.011365703738586455,
+            "control_speed": 1.0701587985531696e-05,
+            "contact": true,
+            "control_contact": true
+          }
+        ],
+        [
+          5351,
+          {
+            "pos_delta_m": 0.005871334376802157,
+            "vel_delta_mps": 0.10571610949283496,
+            "angle_delta_rad": 0.021393268874972827,
+            "angular_velocity_delta_radps": 0.2868740708256467,
+            "actual_speed": 0.1057248450564842,
+            "control_speed": 1.044939489317089e-05,
+            "contact": false,
+            "control_contact": true
+          }
+        ]
+      ]
+    },
+    {
+      "slot": 3829,
+      "contact_ticks": [
+        5334,
+        5335,
+        5336,
+        5337,
+        5338,
+        5339,
+        5340,
+        5341,
+        5342,
+        5343
+      ],
+      "first_observed": [
+        5330,
+        {
+          "pos_delta_m": 0.0,
+          "vel_delta_mps": 0.0,
+          "angle_delta_rad": 0.0,
+          "angular_velocity_delta_radps": 0.0,
+          "actual_speed": 4.170998081426443e-06,
+          "control_speed": 4.170998081426443e-06,
+          "contact": true,
+          "control_contact": true
+        }
+      ],
+      "pre_contact_samples": 4,
+      "largest_pos_difference_m": 0.014768069035366158,
+      "largest_velocity_difference_mps": 0.09642037166461569,
+      "position_tick": 5351,
+      "velocity_tick": 5344,
+      "evidence": [
+        [
+          5334,
+          {
+            "pos_delta_m": 0.0,
+            "vel_delta_mps": 1.2149566607021784e-07,
+            "angle_delta_rad": 5.960464477539063e-08,
+            "angular_velocity_delta_radps": 4.1398542204212526e-07,
+            "actual_speed": 2.943446053486206e-06,
+            "control_speed": 3.0076209147106895e-06,
+            "contact": true,
+            "control_contact": true
+          }
+        ],
+        [
+          5343,
+          {
+            "pos_delta_m": 0.002825523165038278,
+            "vel_delta_mps": 0.08295808272185969,
+            "angle_delta_rad": 0.0038504064676416457,
+            "angular_velocity_delta_radps": 0.0874978953797999,
+            "actual_speed": 0.08295946066106931,
+            "control_speed": 2.9648548542795727e-06,
+            "contact": true,
+            "control_contact": true
+          }
+        ],
+        [
+          5344,
+          {
+            "pos_delta_m": 0.0042713084034068675,
+            "vel_delta_mps": 0.09642037166461569,
+            "angle_delta_rad": 0.005616652186477774,
+            "angular_velocity_delta_radps": 0.12185522625290555,
+            "actual_speed": 0.0964218192945026,
+            "control_speed": 3.0282231423017737e-06,
+            "contact": false,
+            "control_contact": true
+          }
+        ],
+        [
+          5351,
+          {
+            "pos_delta_m": 0.014768069035366158,
+            "vel_delta_mps": 0.08983563005335428,
+            "angle_delta_rad": 0.01783198567075338,
+            "angular_velocity_delta_radps": 0.10553635377593219,
+            "actual_speed": 0.08983729257007192,
+            "control_speed": 2.0430931973128162e-06,
+            "contact": false,
+            "control_contact": true
+          }
+        ]
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "tick": 5330,
+      "actor": {
+        "pos_delta_m": 0.0,
+        "vel_delta_mps": 0.0,
+        "angle_delta_rad": 0.0,
+        "angular_velocity_delta_radps": 0.0,
+        "actual_speed": 1.6575172422353447e-05,
+        "control_speed": 1.6575172422353447e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.7612849473953247,
+        -1.4749013185501099,
+        5.290494918823242
+      ],
+      "contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348942924188
+    },
+    {
+      "tick": 5331,
+      "actor": {
+        "pos_delta_m": 0.0,
+        "vel_delta_mps": 0.0,
+        "angle_delta_rad": 0.0,
+        "angular_velocity_delta_radps": 0.0,
+        "actual_speed": 1.6615279932790574e-05,
+        "control_speed": 1.6615279932790574e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.7612849473953247,
+        -1.4749013185501099,
+        5.290494918823242
+      ],
+      "contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348942958291
+    },
+    {
+      "tick": 5332,
+      "actor": {
+        "pos_delta_m": 0.0,
+        "vel_delta_mps": 0.0,
+        "angle_delta_rad": 0.0,
+        "angular_velocity_delta_radps": 0.0,
+        "actual_speed": 1.6200813663403243e-05,
+        "control_speed": 1.6200813663403243e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.7612849473953247,
+        -1.4749013185501099,
+        5.290494918823242
+      ],
+      "contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348942990251
+    },
+    {
+      "tick": 5333,
+      "actor": {
+        "pos_delta_m": 0.0,
+        "vel_delta_mps": 0.0,
+        "angle_delta_rad": 0.0,
+        "angular_velocity_delta_radps": 0.0,
+        "actual_speed": 1.617023497823619e-05,
+        "control_speed": 1.617023497823619e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.7612849473953247,
+        -1.4749013185501099,
+        5.290494918823242
+      ],
+      "contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943018429
+    },
+    {
+      "tick": 5334,
+      "actor": {
+        "pos_delta_m": 0.0,
+        "vel_delta_mps": 2.4783110510385127e-07,
+        "angle_delta_rad": 0.0,
+        "angular_velocity_delta_radps": 1.718071271670505e-07,
+        "actual_speed": 1.6508542469361164e-05,
+        "control_speed": 1.6400026874464716e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.7612849473953247,
+        -1.4749013185501099,
+        5.290494918823242
+      ],
+      "contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943067208
+    },
+    {
+      "tick": 5335,
+      "actor": {
+        "pos_delta_m": 0.0,
+        "vel_delta_mps": 3.2622818912354793e-07,
+        "angle_delta_rad": 2.7797755757238933e-07,
+        "angular_velocity_delta_radps": 1.965400842844686e-07,
+        "actual_speed": 1.7024936330197182e-05,
+        "control_speed": 1.6928044633025995e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.7612849473953247,
+        -1.4749013185501099,
+        5.290494918823242
+      ],
+      "contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943091527
+    },
+    {
+      "tick": 5336,
+      "actor": {
+        "pos_delta_m": 0.0,
+        "vel_delta_mps": 5.644777062606223e-07,
+        "angle_delta_rad": 3.4755181639464544e-07,
+        "angular_velocity_delta_radps": 1.1531144122565853e-06,
+        "actual_speed": 1.742985670544271e-05,
+        "control_speed": 1.7143143805111257e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.7612849473953247,
+        -1.4749013185501099,
+        5.290494918823242
+      ],
+      "contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943112315
+    },
+    {
+      "tick": 5337,
+      "actor": {
+        "pos_delta_m": 0.0,
+        "vel_delta_mps": 5.09592353653302e-07,
+        "angle_delta_rad": 5.95300923449941e-07,
+        "angular_velocity_delta_radps": 1.3148195197210364e-06,
+        "actual_speed": 1.7378638654925123e-05,
+        "control_speed": 1.7050860735808987e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.7612849473953247,
+        -1.4749013185501099,
+        5.290494918823242
+      ],
+      "contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943133825
+    },
+    {
+      "tick": 5338,
+      "actor": {
+        "pos_delta_m": 0.0,
+        "vel_delta_mps": 5.180782264530436e-07,
+        "angle_delta_rad": 9.320077759690303e-07,
+        "angular_velocity_delta_radps": 8.973950666651345e-07,
+        "actual_speed": 1.6785838771580345e-05,
+        "control_speed": 1.667835046577869e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.7612849473953247,
+        -1.4749013185501099,
+        5.290494918823242
+      ],
+      "contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943154795
+    },
+    {
+      "tick": 5339,
+      "actor": {
+        "pos_delta_m": 0.0,
+        "vel_delta_mps": 2.904044085192936e-07,
+        "angle_delta_rad": 1.0246106051010652e-06,
+        "angular_velocity_delta_radps": 4.791726541293779e-07,
+        "actual_speed": 1.6415710525161156e-05,
+        "control_speed": 1.6315076964851212e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.7612849473953247,
+        -1.4749013185501099,
+        5.290494918823242
+      ],
+      "contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943175014
+    },
+    {
+      "tick": 5340,
+      "actor": {
+        "pos_delta_m": 0.0,
+        "vel_delta_mps": 5.369481293421112e-07,
+        "angle_delta_rad": 1.1198696033988107e-06,
+        "angular_velocity_delta_radps": 9.359654566497347e-07,
+        "actual_speed": 1.6298703522345027e-05,
+        "control_speed": 1.649382228990054e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.7612849473953247,
+        -1.4749013185501099,
+        5.290494918823242
+      ],
+      "contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943197614
+    },
+    {
+      "tick": 5341,
+      "actor": {
+        "pos_delta_m": 0.012021623400551915,
+        "vel_delta_mps": 0.5469921466785629,
+        "angle_delta_rad": 0.028823899033738293,
+        "angular_velocity_delta_radps": 1.3594628545666425,
+        "actual_speed": 0.5469771815282386,
+        "control_speed": 1.6348486984841663e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.766577124595642,
+        -1.4716386795043945,
+        5.300784111022949
+      ],
+      "contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943225419
+    },
+    {
+      "tick": 5342,
+      "actor": {
+        "pos_delta_m": 0.02953227237364854,
+        "vel_delta_mps": 0.852837359494052,
+        "angle_delta_rad": 0.06361765241898648,
+        "angular_velocity_delta_radps": 1.7319717017175265,
+        "actual_speed": 0.8528236883813366,
+        "control_speed": 1.631652479496937e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.7753714323043823,
+        -1.4667943716049194,
+        5.315152645111084
+      ],
+      "contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943247241
+    },
+    {
+      "tick": 5343,
+      "actor": {
+        "pos_delta_m": 0.05113849270624013,
+        "vel_delta_mps": 1.14223245752076,
+        "angle_delta_rad": 0.1054361238124565,
+        "angular_velocity_delta_radps": 2.387515355906253,
+        "actual_speed": 1.1422199514865223,
+        "control_speed": 1.6560606538341834e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.7868801355361938,
+        -1.4590593576431274,
+        5.331835746765137
+      ],
+      "contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943268638
+    },
+    {
+      "tick": 5344,
+      "actor": {
+        "pos_delta_m": 0.07607951495092409,
+        "vel_delta_mps": 1.2774849568856965,
+        "angle_delta_rad": 0.14681214024513117,
+        "angular_velocity_delta_radps": 2.1331456617389217,
+        "actual_speed": 1.2774715925604014,
+        "control_speed": 1.6775975401148337e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.8024570941925049,
+        -1.4530918598175049,
+        5.3506388664245605
+      ],
+      "contact_slots": [
+        3010,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943293221
+    },
+    {
+      "tick": 5345,
+      "actor": {
+        "pos_delta_m": 0.10178569062174178,
+        "vel_delta_mps": 1.3437260951106111,
+        "angle_delta_rad": 0.1829933992421359,
+        "angular_velocity_delta_radps": 1.9690287258692625,
+        "actual_speed": 1.3437134493042477,
+        "control_speed": 1.629468495189862e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.8195297718048096,
+        -1.446232795715332,
+        5.36889123916626
+      ],
+      "contact_slots": [
+        3010,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943314852
+    },
+    {
+      "tick": 5346,
+      "actor": {
+        "pos_delta_m": 0.12784836246248873,
+        "vel_delta_mps": 1.3733325676282984,
+        "angle_delta_rad": 0.21747982562411217,
+        "angular_velocity_delta_radps": 2.0062087666002086,
+        "actual_speed": 1.3733202125400863,
+        "control_speed": 1.601950915133722e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.8370124101638794,
+        -1.4388729333877563,
+        5.386996269226074
+      ],
+      "contact_slots": [
+        3010,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943335627
+    },
+    {
+      "tick": 5347,
+      "actor": {
+        "pos_delta_m": 0.15444115891987037,
+        "vel_delta_mps": 1.439732506413248,
+        "angle_delta_rad": 0.2518406699232956,
+        "angular_velocity_delta_radps": 2.077846976724018,
+        "actual_speed": 1.4397211491151545,
+        "control_speed": 1.599150279691941e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.8551853895187378,
+        -1.4301413297653198,
+        5.40464973449707
+      ],
+      "contact_slots": [
+        3010,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943357329
+    },
+    {
+      "tick": 5348,
+      "actor": {
+        "pos_delta_m": 0.18195018584454375,
+        "vel_delta_mps": 1.4788678719634654,
+        "angle_delta_rad": 0.287459564591155,
+        "angular_velocity_delta_radps": 2.0698424893434733,
+        "actual_speed": 1.4788570348949324,
+        "control_speed": 1.606087006983688e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.8749011754989624,
+        -1.421006441116333,
+        5.421996116638184
+      ],
+      "contact_slots": [
+        3010,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943378546
+    },
+    {
+      "tick": 5349,
+      "actor": {
+        "pos_delta_m": 0.20959820186571304,
+        "vel_delta_mps": 1.5068041148699114,
+        "angle_delta_rad": 0.3235946693437637,
+        "angular_velocity_delta_radps": 2.1077289338266554,
+        "actual_speed": 1.5067946256004454,
+        "control_speed": 1.5723696766523278e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.8947750329971313,
+        -1.4091376066207886,
+        5.438098907470703
+      ],
+      "contact_slots": [
+        3010,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943398946
+    },
+    {
+      "tick": 5350,
+      "actor": {
+        "pos_delta_m": 0.2368907175397979,
+        "vel_delta_mps": 1.4865944600402528,
+        "angle_delta_rad": 0.3591389690605223,
+        "angular_velocity_delta_radps": 2.1454507713088637,
+        "actual_speed": 1.486585551355612,
+        "control_speed": 1.584514940049136e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.914920449256897,
+        -1.3970892429351807,
+        5.453155994415283
+      ],
+      "contact_slots": [
+        3010,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943422553
+    },
+    {
+      "tick": 5351,
+      "actor": {
+        "pos_delta_m": 0.26305890559645473,
+        "vel_delta_mps": 1.459168373373165,
+        "angle_delta_rad": 0.39547901621066645,
+        "angular_velocity_delta_radps": 2.3282191572672777,
+        "actual_speed": 1.459159349472016,
+        "control_speed": 1.6391228390596897e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.9342490434646606,
+        -1.384547233581543,
+        5.466902256011963
+      ],
+      "contact_slots": [
+        3010,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943452307
+    },
+    {
+      "tick": 5352,
+      "actor": {
+        "pos_delta_m": 0.2956192419555019,
+        "vel_delta_mps": 2.1343627273845214,
+        "angle_delta_rad": 0.4330606714385245,
+        "angular_velocity_delta_radps": 3.582915734223286,
+        "actual_speed": 2.1343535277636247,
+        "control_speed": 1.6601832699962425e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        1.9687427282333374,
+        -1.3743269443511963,
+        5.475526809692383
+      ],
+      "contact_slots": [
+        3010,
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943491805
+    },
+    {
+      "tick": 5353,
+      "actor": {
+        "pos_delta_m": 0.33604761368977476,
+        "vel_delta_mps": 2.7613689357015048,
+        "angle_delta_rad": 0.47706486921183544,
+        "angular_velocity_delta_radps": 4.656169784933941,
+        "actual_speed": 2.7613597687962628,
+        "control_speed": 1.6434707885639394e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.0167784690856934,
+        -1.3655654191970825,
+        5.479430675506592
+      ],
+      "contact_slots": [
+        3832,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943522029
+    },
+    {
+      "tick": 5354,
+      "actor": {
+        "pos_delta_m": 0.383764359628385,
+        "vel_delta_mps": 3.293956682865693,
+        "angle_delta_rad": 0.5505321230626842,
+        "angular_velocity_delta_radps": 4.680354033963526,
+        "actual_speed": 3.293947230149566,
+        "control_speed": 1.595170664484076e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.0713627338409424,
+        -1.3615412712097168,
+        5.486138343811035
+      ],
+      "contact_slots": [
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943549813
+    },
+    {
+      "tick": 5355,
+      "actor": {
+        "pos_delta_m": 0.43796104344603476,
+        "vel_delta_mps": 3.7241962873102605,
+        "angle_delta_rad": 0.64516425079001,
+        "angular_velocity_delta_radps": 6.0516448214323,
+        "actual_speed": 3.7241886230101695,
+        "control_speed": 1.5594009397272413e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.13264799118042,
+        -1.3531774282455444,
+        5.48818826675415
+      ],
+      "contact_slots": [
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943576881
+    },
+    {
+      "tick": 5356,
+      "actor": {
+        "pos_delta_m": 0.4947950169269166,
+        "vel_delta_mps": 3.7049727232622582,
+        "angle_delta_rad": 0.7321072914438773,
+        "angular_velocity_delta_radps": 5.281645905510041,
+        "actual_speed": 3.704965132711768,
+        "control_speed": 1.5956252229413345e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.1951472759246826,
+        -1.3453211784362793,
+        5.489980697631836
+      ],
+      "contact_slots": [
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943600454
+    },
+    {
+      "tick": 5357,
+      "actor": {
+        "pos_delta_m": 0.5562877711653504,
+        "vel_delta_mps": 4.00053183008415,
+        "angle_delta_rad": 0.826397068594412,
+        "angular_velocity_delta_radps": 5.8662311203031,
+        "actual_speed": 4.000524471818092,
+        "control_speed": 1.647036555423144e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.261136293411255,
+        -1.336029291152954,
+        5.491291522979736
+      ],
+      "contact_slots": [
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943625266
+    },
+    {
+      "tick": 5358,
+      "actor": {
+        "pos_delta_m": 0.6202561762248879,
+        "vel_delta_mps": 4.1426400322271295,
+        "angle_delta_rad": 0.9282409918504869,
+        "angular_velocity_delta_radps": 6.306563438514756,
+        "actual_speed": 4.1426329679784235,
+        "control_speed": 1.6893888840130745e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.3292267322540283,
+        -1.324776530265808,
+        5.489548683166504
+      ],
+      "contact_slots": [
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943649194
+    },
+    {
+      "tick": 5359,
+      "actor": {
+        "pos_delta_m": 0.6866374105606253,
+        "vel_delta_mps": 4.248402299580057,
+        "angle_delta_rad": 1.0288216304466726,
+        "angular_velocity_delta_radps": 6.126101601377438,
+        "actual_speed": 4.248395601224977,
+        "control_speed": 1.710917817580635e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.399000644683838,
+        -1.3130617141723633,
+        5.486957550048828
+      ],
+      "contact_slots": [
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943673391
+    },
+    {
+      "tick": 5360,
+      "actor": {
+        "pos_delta_m": 0.7527228896025936,
+        "vel_delta_mps": 4.103807071270546,
+        "angle_delta_rad": 1.12250916774945,
+        "angular_velocity_delta_radps": 5.570986372777322,
+        "actual_speed": 4.103799368563296,
+        "control_speed": 1.7389812299177804e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.467484712600708,
+        -1.304512619972229,
+        5.487576961517334
+      ],
+      "contact_slots": [
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943698821
+    },
+    {
+      "tick": 5361,
+      "actor": {
+        "pos_delta_m": 0.7987942278540764,
+        "vel_delta_mps": 2.102427515699,
+        "angle_delta_rad": 1.1922966151813896,
+        "angular_velocity_delta_radps": 6.418624076299073,
+        "actual_speed": 2.1024146027297554,
+        "control_speed": 1.7315441076002548e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.513120412826538,
+        -1.3009105920791626,
+        5.496754169464111
+      ],
+      "contact_slots": [
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943723770
+    },
+    {
+      "tick": 5362,
+      "actor": {
+        "pos_delta_m": 0.8238344068642913,
+        "vel_delta_mps": 1.3527978186601863,
+        "angle_delta_rad": 1.2834035137658026,
+        "angular_velocity_delta_radps": 8.540986966952389,
+        "actual_speed": 1.3527878662871782,
+        "control_speed": 1.6874184751123913e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.5331003665924072,
+        -1.2910816669464111,
+        5.512338161468506
+      ],
+      "contact_slots": [
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943749302
+    },
+    {
+      "tick": 5363,
+      "actor": {
+        "pos_delta_m": 0.8477581858193314,
+        "vel_delta_mps": 1.5040232087406826,
+        "angle_delta_rad": 1.365649302056929,
+        "angular_velocity_delta_radps": 7.977537058416558,
+        "actual_speed": 1.504015065776049,
+        "control_speed": 1.6454484433883777e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.551119089126587,
+        -1.2787797451019287,
+        5.527965545654297
+      ],
+      "contact_slots": [
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943775894
+    },
+    {
+      "tick": 5364,
+      "actor": {
+        "pos_delta_m": 0.8737308085443211,
+        "vel_delta_mps": 1.6854523557619374,
+        "angle_delta_rad": 1.4561851777812662,
+        "angular_velocity_delta_radps": 8.034513995291785,
+        "actual_speed": 1.6854462514312245,
+        "control_speed": 1.6227166837398333e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.5697433948516846,
+        -1.2616297006607056,
+        5.544100284576416
+      ],
+      "contact_slots": [
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943800434
+    },
+    {
+      "tick": 5365,
+      "actor": {
+        "pos_delta_m": 0.9014614529852083,
+        "vel_delta_mps": 1.8234285310946674,
+        "angle_delta_rad": 1.547935886429645,
+        "angular_velocity_delta_radps": 7.856260347830332,
+        "actual_speed": 1.82342391528071,
+        "control_speed": 1.6090241537066423e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.588996171951294,
+        -1.2407022714614868,
+        5.560082912445068
+      ],
+      "contact_slots": [
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943824186
+    },
+    {
+      "tick": 5366,
+      "actor": {
+        "pos_delta_m": 0.9306048990293578,
+        "vel_delta_mps": 2.025875895392999,
+        "angle_delta_rad": 1.644220485338866,
+        "angular_velocity_delta_radps": 7.853622515490751,
+        "actual_speed": 2.025872617393661,
+        "control_speed": 1.6147288612161737e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.608110189437866,
+        -1.2152845859527588,
+        5.575997352600098
+      ],
+      "contact_slots": [
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943848023
+    },
+    {
+      "tick": 5367,
+      "actor": {
+        "pos_delta_m": 0.966802123759719,
+        "vel_delta_mps": 2.3211062079819715,
+        "angle_delta_rad": 1.741017735606672,
+        "angular_velocity_delta_radps": 9.261779335826436,
+        "actual_speed": 2.3211035005585074,
+        "control_speed": 1.6090015287483648e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.6379363536834717,
+        -1.1905049085617065,
+        5.582569122314453
+      ],
+      "contact_slots": [
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943880594
+    },
+    {
+      "tick": 5368,
+      "actor": {
+        "pos_delta_m": 0.9948231217486363,
+        "vel_delta_mps": 1.949778473210944,
+        "angle_delta_rad": 1.7562000732968766,
+        "angular_velocity_delta_radps": 4.376231250132799,
+        "actual_speed": 1.9497719481517939,
+        "control_speed": 1.6165028311313907e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.6540534496307373,
+        -1.1682919263839722,
+        5.604546070098877
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943909193
+    },
+    {
+      "tick": 5369,
+      "actor": {
+        "pos_delta_m": 1.0165325962192109,
+        "vel_delta_mps": 1.6509172296288401,
+        "angle_delta_rad": 1.7783402502855647,
+        "angular_velocity_delta_radps": 3.189900890552597,
+        "actual_speed": 1.6509142756837236,
+        "control_speed": 1.6287199300073852e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.6659374237060547,
+        -1.1459152698516846,
+        5.617160797119141
+      ],
+      "contact_slots": [
+        1850,
+        3050
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943936061
+    },
+    {
+      "tick": 5370,
+      "actor": {
+        "pos_delta_m": 1.0378397289990118,
+        "vel_delta_mps": 1.612618420966384,
+        "angle_delta_rad": 1.8067035028509268,
+        "angular_velocity_delta_radps": 2.977924316049053,
+        "actual_speed": 1.6126196868989076,
+        "control_speed": 1.649698346404347e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.679863452911377,
+        -1.1217296123504639,
+        5.620031833648682
+      ],
+      "contact_slots": [
+        1850
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943964147
+    },
+    {
+      "tick": 5371,
+      "actor": {
+        "pos_delta_m": 1.0585197256265326,
+        "vel_delta_mps": 1.3424878728606315,
+        "angle_delta_rad": 1.7842972431677055,
+        "angular_velocity_delta_radps": 2.255938453487652,
+        "actual_speed": 1.3424855834171918,
+        "control_speed": 1.6571805218565576e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.693509340286255,
+        -1.1039444208145142,
+        5.627856254577637
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348943992789
+    },
+    {
+      "tick": 5372,
+      "actor": {
+        "pos_delta_m": 1.077187227890051,
+        "vel_delta_mps": 1.2307003760039588,
+        "angle_delta_rad": 1.7607077282354004,
+        "angular_velocity_delta_radps": 2.2368788821984693,
+        "actual_speed": 1.2307015342422338,
+        "control_speed": 1.696919371099785e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7072455883026123,
+        -1.085742712020874,
+        5.628202438354492
+      ],
+      "contact_slots": [
+        1850,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944025370
+    },
+    {
+      "tick": 5373,
+      "actor": {
+        "pos_delta_m": 1.091860798473903,
+        "vel_delta_mps": 1.075685077479214,
+        "angle_delta_rad": 1.7322234277012163,
+        "angular_velocity_delta_radps": 2.353505721226309,
+        "actual_speed": 1.0756900947985626,
+        "control_speed": 1.699756478891521e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7189559936523438,
+        -1.069736361503601,
+        5.623462677001953
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944056346
+    },
+    {
+      "tick": 5374,
+      "actor": {
+        "pos_delta_m": 1.1031671470299205,
+        "vel_delta_mps": 1.112575108144891,
+        "angle_delta_rad": 1.7057418832685494,
+        "angular_velocity_delta_radps": 2.1269195662932336,
+        "actual_speed": 1.1125833773823226,
+        "control_speed": 1.7240704870235162e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7267448902130127,
+        -1.0528095960617065,
+        5.617149829864502
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944083458
+    },
+    {
+      "tick": 5375,
+      "actor": {
+        "pos_delta_m": 1.1131928696874918,
+        "vel_delta_mps": 1.124684897578127,
+        "angle_delta_rad": 1.6819760077935368,
+        "angular_velocity_delta_radps": 2.0837547305848005,
+        "actual_speed": 1.1246942826343165,
+        "control_speed": 1.6984077462090082e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7336769104003906,
+        -1.0359867811203003,
+        5.608309745788574
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944109344
+    },
+    {
+      "tick": 5376,
+      "actor": {
+        "pos_delta_m": 1.122192905175399,
+        "vel_delta_mps": 1.1358345024986412,
+        "angle_delta_rad": 1.655221138452737,
+        "angular_velocity_delta_radps": 2.157119294815338,
+        "actual_speed": 1.1358449860560047,
+        "control_speed": 1.712826545610837e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.741126537322998,
+        -1.021224021911621,
+        5.596116065979004
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944136394
+    },
+    {
+      "tick": 5377,
+      "actor": {
+        "pos_delta_m": 1.1297022829616556,
+        "vel_delta_mps": 1.1823423189893236,
+        "angle_delta_rad": 1.6285314205743482,
+        "angular_velocity_delta_radps": 2.32836734015139,
+        "actual_speed": 1.1823539160974856,
+        "control_speed": 1.731964437073159e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.747555732727051,
+        -1.0070693492889404,
+        5.5814080238342285
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944165503
+    },
+    {
+      "tick": 5378,
+      "actor": {
+        "pos_delta_m": 1.136977232866162,
+        "vel_delta_mps": 1.3485742431571133,
+        "angle_delta_rad": 1.6027590742557458,
+        "angular_velocity_delta_radps": 2.357092566672912,
+        "actual_speed": 1.348586908499391,
+        "control_speed": 1.769019103017429e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7535955905914307,
+        -0.9918754696846008,
+        5.563849925994873
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944202288
+    },
+    {
+      "tick": 5379,
+      "actor": {
+        "pos_delta_m": 1.1442071892452037,
+        "vel_delta_mps": 1.5127317824223927,
+        "angle_delta_rad": 1.5766287423677177,
+        "angular_velocity_delta_radps": 2.53315116051299,
+        "actual_speed": 1.5127446507019338,
+        "control_speed": 1.774600248528029e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.759268045425415,
+        -0.9756363034248352,
+        5.543426513671875
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944237923
+    },
+    {
+      "tick": 5380,
+      "actor": {
+        "pos_delta_m": 1.1504928643286039,
+        "vel_delta_mps": 0.7321287657912147,
+        "angle_delta_rad": 1.548494561952398,
+        "angular_velocity_delta_radps": 2.0436127482502746,
+        "actual_speed": 0.7321393923859567,
+        "control_speed": 1.788702822535599e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.764958381652832,
+        -0.9661626219749451,
+        5.530200004577637
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944273271
+    },
+    {
+      "tick": 5381,
+      "actor": {
+        "pos_delta_m": 1.1569960614974604,
+        "vel_delta_mps": 0.6238598944824283,
+        "angle_delta_rad": 1.5296994904920245,
+        "angular_velocity_delta_radps": 1.7607498258366139,
+        "actual_speed": 0.6238700439737304,
+        "control_speed": 1.7880905284954186e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7699599266052246,
+        -0.9571260213851929,
+        5.520980358123779
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944301743
+    },
+    {
+      "tick": 5382,
+      "actor": {
+        "pos_delta_m": 1.161860438114111,
+        "vel_delta_mps": 0.6897792491097653,
+        "angle_delta_rad": 1.505103311013446,
+        "angular_velocity_delta_radps": 1.7499544363141346,
+        "actual_speed": 0.689790785703217,
+        "control_speed": 1.782362844973166e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7730188369750977,
+        -0.9492905735969543,
+        5.5142083168029785
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944353609
+    },
+    {
+      "tick": 5383,
+      "actor": {
+        "pos_delta_m": 1.1661720397527446,
+        "vel_delta_mps": 0.7905895193898025,
+        "angle_delta_rad": 1.4798969405461029,
+        "angular_velocity_delta_radps": 1.7248341502426239,
+        "actual_speed": 0.7906018969232277,
+        "control_speed": 1.8250079942519997e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.775954008102417,
+        -0.9415918588638306,
+        5.504936218261719
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944382437
+    },
+    {
+      "tick": 5384,
+      "actor": {
+        "pos_delta_m": 1.1694088257512185,
+        "vel_delta_mps": 0.8818334243708289,
+        "angle_delta_rad": 1.4558876732115955,
+        "angular_velocity_delta_radps": 1.5783737841545504,
+        "actual_speed": 0.8818473845277507,
+        "control_speed": 1.818951412220326e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.777885675430298,
+        -0.9336779117584229,
+        5.493268966674805
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944409855
+    },
+    {
+      "tick": 5385,
+      "actor": {
+        "pos_delta_m": 1.170806842008604,
+        "vel_delta_mps": 0.9409891899116939,
+        "angle_delta_rad": 1.4329619265032405,
+        "angular_velocity_delta_radps": 1.519463770746353,
+        "actual_speed": 0.9410040464306964,
+        "control_speed": 1.784989585192503e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.777766227722168,
+        -0.9256755709648132,
+        5.479982852935791
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944435585
+    },
+    {
+      "tick": 5386,
+      "actor": {
+        "pos_delta_m": 1.1707959174761873,
+        "vel_delta_mps": 0.9157595596826077,
+        "angle_delta_rad": 1.4105153908890038,
+        "angular_velocity_delta_radps": 1.554382336519244,
+        "actual_speed": 0.9157753418487822,
+        "control_speed": 1.7293296572869424e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7758193016052246,
+        -0.9177855253219604,
+        5.466861724853516
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944461145
+    },
+    {
+      "tick": 5387,
+      "actor": {
+        "pos_delta_m": 1.1688291810412046,
+        "vel_delta_mps": 0.795826159032114,
+        "angle_delta_rad": 1.382059415061218,
+        "angular_velocity_delta_radps": 1.956746291462915,
+        "actual_speed": 0.7958424070339939,
+        "control_speed": 1.6913322459665603e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.771857738494873,
+        -0.9112768769264221,
+        5.4555158615112305
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944486926
+    },
+    {
+      "tick": 5388,
+      "actor": {
+        "pos_delta_m": 1.16482070351476,
+        "vel_delta_mps": 0.6255862977260753,
+        "angle_delta_rad": 1.34824781346732,
+        "angular_velocity_delta_radps": 2.0385457813682972,
+        "actual_speed": 0.6256023618569192,
+        "control_speed": 1.710106211139324e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.766766309738159,
+        -0.9076428413391113,
+        5.445518970489502
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944512451
+    },
+    {
+      "tick": 5389,
+      "actor": {
+        "pos_delta_m": 1.1582932844075315,
+        "vel_delta_mps": 0.44047546722965786,
+        "angle_delta_rad": 1.324137173370831,
+        "angular_velocity_delta_radps": 0.6440881096708805,
+        "actual_speed": 0.44048391806471404,
+        "control_speed": 1.701733142635394e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7608962059020996,
+        -0.9088742136955261,
+        5.438933849334717
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944537821
+    },
+    {
+      "tick": 5390,
+      "actor": {
+        "pos_delta_m": 1.152167649871126,
+        "vel_delta_mps": 0.4598420885289656,
+        "angle_delta_rad": 1.3240880503513128,
+        "angular_velocity_delta_radps": 0.3435388284255447,
+        "actual_speed": 0.45984987010961514,
+        "control_speed": 1.7624337882522037e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.756800889968872,
+        -0.9134371280670166,
+        5.436084747314453
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944563711
+    },
+    {
+      "tick": 5391,
+      "actor": {
+        "pos_delta_m": 1.144329754491211,
+        "vel_delta_mps": 0.48316670914000515,
+        "angle_delta_rad": 1.324353321679113,
+        "angular_velocity_delta_radps": 0.27149990728188217,
+        "actual_speed": 0.4831753745303894,
+        "control_speed": 1.8207779618690122e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7501063346862793,
+        -0.9169664978981018,
+        5.43343448638916
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944590521
+    },
+    {
+      "tick": 5392,
+      "actor": {
+        "pos_delta_m": 1.1366575061295512,
+        "vel_delta_mps": 0.43552192082864566,
+        "angle_delta_rad": 1.324394026756267,
+        "angular_velocity_delta_radps": 0.18715838217470188,
+        "actual_speed": 0.4355289441647214,
+        "control_speed": 1.8785526014081058e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7435455322265625,
+        -0.9205506443977356,
+        5.431384563446045
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944616549
+    },
+    {
+      "tick": 5393,
+      "actor": {
+        "pos_delta_m": 1.1299709980837247,
+        "vel_delta_mps": 0.3947957970426402,
+        "angle_delta_rad": 1.323284883056853,
+        "angular_velocity_delta_radps": 0.15123660414263781,
+        "actual_speed": 0.39480076016440063,
+        "control_speed": 1.8649477663870094e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7382330894470215,
+        -0.9244786500930786,
+        5.429928779602051
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944644208
+    },
+    {
+      "tick": 5394,
+      "actor": {
+        "pos_delta_m": 1.1238420118325885,
+        "vel_delta_mps": 0.3640932449108985,
+        "angle_delta_rad": 1.323366580819043,
+        "angular_velocity_delta_radps": 0.05279256160418315,
+        "actual_speed": 0.36409758830122063,
+        "control_speed": 1.813043951538588e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7335829734802246,
+        -0.9284451603889465,
+        5.428492069244385
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944672888
+    },
+    {
+      "tick": 5395,
+      "actor": {
+        "pos_delta_m": 1.1182983337371528,
+        "vel_delta_mps": 0.3339902909788126,
+        "angle_delta_rad": 1.3229833782304843,
+        "angular_velocity_delta_radps": 0.05393614206527383,
+        "actual_speed": 0.3339937744375865,
+        "control_speed": 1.797007082918413e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7295303344726562,
+        -0.9322776794433594,
+        5.427066326141357
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944699798
+    },
+    {
+      "tick": 5396,
+      "actor": {
+        "pos_delta_m": 1.1133794191969186,
+        "vel_delta_mps": 0.29881890890348756,
+        "angle_delta_rad": 1.322634142556256,
+        "angular_velocity_delta_radps": 0.02550030555165259,
+        "actual_speed": 0.29882174614900986,
+        "control_speed": 1.7723363529902693e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.726100444793701,
+        -0.93597412109375,
+        5.42578125
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944728694
+    },
+    {
+      "tick": 5397,
+      "actor": {
+        "pos_delta_m": 1.109076686521809,
+        "vel_delta_mps": 0.26637987752607606,
+        "angle_delta_rad": 1.322589969647302,
+        "angular_velocity_delta_radps": 0.019112288850092415,
+        "actual_speed": 0.2663821895191476,
+        "control_speed": 1.7784449130349354e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.72320818901062,
+        -0.9394145011901855,
+        5.424691677093506
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944763447
+    },
+    {
+      "tick": 5398,
+      "actor": {
+        "pos_delta_m": 1.105255932361408,
+        "vel_delta_mps": 0.2362060598920416,
+        "angle_delta_rad": 1.3224960292560903,
+        "angular_velocity_delta_radps": 0.02006041293135868,
+        "actual_speed": 0.23620867949715973,
+        "control_speed": 1.7978406752109306e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7206547260284424,
+        -0.9424865245819092,
+        5.4236674308776855
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944790908
+    },
+    {
+      "tick": 5399,
+      "actor": {
+        "pos_delta_m": 1.1019209125641143,
+        "vel_delta_mps": 0.20526655608953134,
+        "angle_delta_rad": 1.3224124743401202,
+        "angular_velocity_delta_radps": 0.015332942282596618,
+        "actual_speed": 0.2052689087341398,
+        "control_speed": 1.792189876689735e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7184319496154785,
+        -0.9451695680618286,
+        5.422720909118652
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944816977
+    },
+    {
+      "tick": 5400,
+      "actor": {
+        "pos_delta_m": 1.0990739860635634,
+        "vel_delta_mps": 0.17363328391561542,
+        "angle_delta_rad": 1.3224002412356008,
+        "angular_velocity_delta_radps": 0.00892259250166569,
+        "actual_speed": 0.1736355218149697,
+        "control_speed": 1.8229726458442905e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.7165346145629883,
+        -0.9474642872810364,
+        5.421917915344238
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944843703
+    },
+    {
+      "tick": 5401,
+      "actor": {
+        "pos_delta_m": 1.0967068339659007,
+        "vel_delta_mps": 0.14313223882400064,
+        "angle_delta_rad": 1.3223579862791686,
+        "angular_velocity_delta_radps": 0.008226086012512956,
+        "actual_speed": 0.14313455428913355,
+        "control_speed": 1.7808331084400557e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.714966058731079,
+        -0.9493860006332397,
+        5.421231269836426
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944870963
+    },
+    {
+      "tick": 5402,
+      "actor": {
+        "pos_delta_m": 1.0948628550476858,
+        "vel_delta_mps": 0.11190555053563292,
+        "angle_delta_rad": 1.3222952137466204,
+        "angular_velocity_delta_radps": 0.009381392812936635,
+        "actual_speed": 0.11190742337208502,
+        "control_speed": 1.798464571382411e-05,
+        "contact": false,
+        "control_contact": false
+      },
+      "actor_position": [
+        2.71380352973938,
+        -0.9509792923927307,
+        5.420644283294678
+      ],
+      "contact_slots": [
+        1850,
+        3050,
+        3852
+      ],
+      "control_contact_slots": [
+        3010,
+        3811,
+        3829,
+        3832,
+        3852
+      ],
+      "real_sample_us": 1796348944898979
+    }
+  ],
+  "errors": []
+}

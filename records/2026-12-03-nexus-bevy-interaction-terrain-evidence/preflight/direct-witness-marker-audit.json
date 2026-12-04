@@ -1,0 +1,33 @@
+{
+  "source_revision": "d905ff7de3c06b809f2a335e3d4d0c99609c9fdc",
+  "source_paths": [
+    "crates/examples2d/rbd_polyline2.rs",
+    "crates/examples3d/rbd_trimesh3.rs"
+  ],
+  "source_control": "NEXUS_WITNESS_NO_TERRAIN_CONTACT",
+  "wrapper_note": "The build completed successfully; its initial post-build wrapper erroneously checked for nonexistent NEXUS_TERRAIN_WITNESS. This audit checks the actual source control and required telemetry markers.",
+  "binaries": [
+    {
+      "binary": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/upstream-playback-target/release/all_examples2",
+      "bytes": 31266736,
+      "sha256": "1a43ae4b15f496f4eeec5dd2c42a43ff82a5cf328ca5ed24133574de1562a2ad",
+      "markers": {
+        "NEXUS_TERRAIN_OBSERVATION": true,
+        "NEXUS_TERRAIN_GEOMETRY": true,
+        "NEXUS_WITNESS_NO_TERRAIN_CONTACT": true
+      },
+      "valid": true
+    },
+    {
+      "binary": "/tmp/nexus-bevy-rigid-expansion-2026-12-03/upstream-playback-target/release/all_examples3",
+      "bytes": 41470496,
+      "sha256": "fb03f2dc15668cc75bed9a74fe8806811476104c22abb83a6b0fbbe18838e188",
+      "markers": {
+        "NEXUS_TERRAIN_OBSERVATION": true,
+        "NEXUS_TERRAIN_GEOMETRY": true,
+        "NEXUS_WITNESS_NO_TERRAIN_CONTACT": true
+      },
+      "valid": true
+    }
+  ]
+}

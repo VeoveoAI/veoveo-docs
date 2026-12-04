@@ -1,0 +1,139 @@
+{
+  "source": "e7480ac319b19e26801b72f980d79f5271ccc0e8",
+  "phase": "checks",
+  "platform": "metal",
+  "commands": [
+    {
+      "name": "fmt",
+      "argv": [
+        "cargo",
+        "fmt",
+        "-p",
+        "bevy_nexus2d",
+        "-p",
+        "bevy_nexus3d",
+        "-p",
+        "bevy_nexus_shared",
+        "-p",
+        "nexus_rbd2d",
+        "-p",
+        "nexus_rbd3d",
+        "--",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.3397635417059064,
+      "started_utc": "2026-12-04T01:48:59.722809+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/e7480ac-full-metal-checks/fmt.log"
+    },
+    {
+      "name": "unit-3",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--lib"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 81.64481208473444,
+      "started_utc": "2026-12-04T01:49:00.063293+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/e7480ac-full-metal-checks/unit-3.log"
+    },
+    {
+      "name": "clippy-3",
+      "argv": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--all-targets",
+        "--no-deps",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 12.539060125127435,
+      "started_utc": "2026-12-04T01:50:21.708767+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/e7480ac-full-metal-checks/clippy-3.log"
+    },
+    {
+      "name": "core-geometry-3",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "nexus_rbd3d",
+        "--lib",
+        "shared_buffers_pack_once_per_geometry_allocation"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 15.808444541878998,
+      "started_utc": "2026-12-04T01:50:34.248703+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/e7480ac-full-metal-checks/core-geometry-3.log"
+    },
+    {
+      "name": "unit-2",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--lib"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 51.28818150050938,
+      "started_utc": "2026-12-04T01:50:50.057629+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/e7480ac-full-metal-checks/unit-2.log"
+    },
+    {
+      "name": "clippy-2",
+      "argv": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--all-targets",
+        "--no-deps",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 13.750322666950524,
+      "started_utc": "2026-12-04T01:51:41.346611+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/e7480ac-full-metal-checks/clippy-2.log"
+    },
+    {
+      "name": "core-geometry-2",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "nexus_rbd2d",
+        "--lib",
+        "shared_buffers_pack_once_per_geometry_allocation"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 16.434938875027,
+      "started_utc": "2026-12-04T01:51:55.097722+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/e7480ac-full-metal-checks/core-geometry-2.log"
+    }
+  ],
+  "failures": []
+}

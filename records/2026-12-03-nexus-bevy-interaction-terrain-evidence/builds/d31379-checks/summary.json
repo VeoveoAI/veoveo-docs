@@ -1,0 +1,134 @@
+{
+  "source_revision": "d31379dadf9db3e9e52d7aa99ffa53d947ad1b8e",
+  "source_clean": true,
+  "lock_sha256": "7091f207beb19de170e9d7aebd5e6fad5c06074e3b6e574ad5f6a8ec7c002a60",
+  "cargo_target_dir": "/tmp/nexus-bevy-joint-expansion-2026-12-03/nexus-target-def08f5",
+  "steps": [
+    {
+      "label": "01-lib-tests",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--lib"
+      ],
+      "started_utc": "2026-12-04T01:05:15.808655+00:00",
+      "elapsed_s": 56.095,
+      "exit_code": 0,
+      "timed_out": false,
+      "log": "/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/d31379-checks/01-lib-tests.log",
+      "log_bytes": 5378,
+      "log_sha256": "3143c4e7d4e6222fe32d66065e1598ebe1def73c38fdb0d76440cace4698313c"
+    },
+    {
+      "label": "02-point-spring-gpu-test",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--lib",
+        "point_spring_shader_applies_angular_impulse_at_an_offset",
+        "--",
+        "--ignored"
+      ],
+      "started_utc": "2026-12-04T01:06:11.905047+00:00",
+      "elapsed_s": 1.01,
+      "exit_code": 0,
+      "timed_out": false,
+      "log": "/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/d31379-checks/02-point-spring-gpu-test.log",
+      "log_bytes": 2254,
+      "log_sha256": "2b164dec3bfdc22429531267e0c7ba7c806cc3ceb79d1a9c072b83f0a049bc21"
+    },
+    {
+      "label": "03-clippy",
+      "argv": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--lib",
+        "--example",
+        "box-pile",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "started_utc": "2026-12-04T01:06:12.916027+00:00",
+      "elapsed_s": 21.759,
+      "exit_code": 0,
+      "timed_out": false,
+      "log": "/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/d31379-checks/03-clippy.log",
+      "log_bytes": 2748,
+      "log_sha256": "993669ab6d65257ab5187ccc8f76d06ee65f489e0bbac13b68a672bbd15b45bb"
+    },
+    {
+      "label": "04-native-check",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--example",
+        "box-pile"
+      ],
+      "started_utc": "2026-12-04T01:06:34.675817+00:00",
+      "elapsed_s": 9.989,
+      "exit_code": 0,
+      "timed_out": false,
+      "log": "/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/d31379-checks/04-native-check.log",
+      "log_bytes": 2747,
+      "log_sha256": "c11ce51650bf053dbbd10a509331ebadac93938c3728a08179480a60df26f485"
+    },
+    {
+      "label": "05-wasm-check",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--example",
+        "box-pile",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "started_utc": "2026-12-04T01:06:44.665448+00:00",
+      "elapsed_s": 57.361,
+      "exit_code": 0,
+      "timed_out": false,
+      "log": "/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/d31379-checks/05-wasm-check.log",
+      "log_bytes": 2748,
+      "log_sha256": "a317436e8f8ea9f373ac8f599ab9f4f5e2485ea9d5984b6bac65cf35cb979c75"
+    },
+    {
+      "label": "06-fmt",
+      "argv": [
+        "cargo",
+        "fmt",
+        "--all",
+        "--",
+        "--check"
+      ],
+      "started_utc": "2026-12-04T01:07:42.027705+00:00",
+      "elapsed_s": 0.624,
+      "exit_code": 0,
+      "timed_out": false,
+      "log": "/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/d31379-checks/06-fmt.log",
+      "log_bytes": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "all_passed": true
+}

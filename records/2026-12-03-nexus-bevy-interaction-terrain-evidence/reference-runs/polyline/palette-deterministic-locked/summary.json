@@ -1,0 +1,823 @@
+{
+  "rev": "83fe7970bbd2ead2d2eb2ece8061c147a2826739",
+  "build": {
+    "argv": [
+      "cargo",
+      "build",
+      "--locked",
+      "--release",
+      "-p",
+      "nexus_examples_2d",
+      "--bin",
+      "all_examples2"
+    ],
+    "rc": 0,
+    "elapsed_s": 62.856614916585386
+  },
+  "runs": [
+    {
+      "variant": "adaptive",
+      "argv": [
+        "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/reference-runs/polyline/palette-deterministic-locked/all_examples2",
+        "--example",
+        "polyline",
+        "--headless",
+        "--run",
+        "--deterministic",
+        "--snapshot",
+        "5",
+        "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/reference-runs/polyline/palette-deterministic-locked/adaptive.png"
+      ],
+      "elapsed_s": 4.449687832966447,
+      "rc": 0,
+      "palette": [
+        "NEXUS_PALETTE_BEFORE 1 32 deterministic=true",
+        "NEXUS_PALETTE_BEFORE 2 32 deterministic=true",
+        "NEXUS_PALETTE_BEFORE 3 32 deterministic=true"
+      ],
+      "observation": [
+        {
+          "tick": 1,
+          "bodies": 30001,
+          "colliders": 30001,
+          "ground_slot": 0,
+          "ground_position": [
+            0.0,
+            0.0
+          ],
+          "pairs": 45665,
+          "pair_capacity": 200000,
+          "active_manifolds": 25414,
+          "ground_contact_bodies": 3,
+          "pose_bytes": 480016,
+          "manifold_bytes": 32000000,
+          "gpu_read_ms": 30.2855,
+          "subjects": [
+            {
+              "name": "terrain-hull",
+              "slot": 14703,
+              "translation": [
+                -1.4096739,
+                23.523455
+              ],
+              "rotation": -0.023086892,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-box",
+              "slot": 15001,
+              "translation": [
+                -0.0022908016,
+                20.686752
+              ],
+              "rotation": -0.007669614,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-capsule",
+              "slot": 15302,
+              "translation": [
+                1.5985715,
+                22.082996
+              ],
+              "rotation": 0.0042374427,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-ball",
+              "slot": 15604,
+              "translation": [
+                2.9999955,
+                24.898296
+              ],
+              "rotation": 0.0,
+              "ground_contact": false
+            }
+          ]
+        },
+        {
+          "tick": 2,
+          "bodies": 30001,
+          "colliders": 30001,
+          "ground_slot": 0,
+          "ground_position": [
+            0.0,
+            0.0
+          ],
+          "pairs": 50135,
+          "pair_capacity": 200000,
+          "active_manifolds": 25414,
+          "ground_contact_bodies": 3,
+          "pose_bytes": 480016,
+          "manifold_bytes": 32000000,
+          "gpu_read_ms": 6.888334,
+          "subjects": [
+            {
+              "name": "terrain-hull",
+              "slot": 14703,
+              "translation": [
+                -1.4185474,
+                23.54595
+              ],
+              "rotation": -0.043219894,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-box",
+              "slot": 15001,
+              "translation": [
+                -0.0048284456,
+                20.670464
+              ],
+              "rotation": -0.015049791,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-capsule",
+              "slot": 15302,
+              "translation": [
+                1.5967106,
+                22.066795
+              ],
+              "rotation": 0.009188295,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-ball",
+              "slot": 15604,
+              "translation": [
+                2.9999955,
+                24.89387
+              ],
+              "rotation": 0.0,
+              "ground_contact": false
+            }
+          ]
+        },
+        {
+          "tick": 3,
+          "bodies": 30001,
+          "colliders": 30001,
+          "ground_slot": 0,
+          "ground_position": [
+            0.0,
+            0.0
+          ],
+          "pairs": 54561,
+          "pair_capacity": 200000,
+          "active_manifolds": 26915,
+          "ground_contact_bodies": 4,
+          "pose_bytes": 480016,
+          "manifold_bytes": 32000000,
+          "gpu_read_ms": 7.966625,
+          "subjects": [
+            {
+              "name": "terrain-hull",
+              "slot": 14703,
+              "translation": [
+                -1.4267714,
+                23.566319
+              ],
+              "rotation": -0.061396647,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-box",
+              "slot": 15001,
+              "translation": [
+                -0.0074046166,
+                20.652317
+              ],
+              "rotation": -0.021561291,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-capsule",
+              "slot": 15302,
+              "translation": [
+                1.5946342,
+                22.04693
+              ],
+              "rotation": 0.015329801,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-ball",
+              "slot": 15604,
+              "translation": [
+                2.9999955,
+                24.886715
+              ],
+              "rotation": 0.0,
+              "ground_contact": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "16",
+      "argv": [
+        "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/reference-runs/polyline/palette-deterministic-locked/all_examples2",
+        "--example",
+        "polyline",
+        "--headless",
+        "--run",
+        "--deterministic",
+        "--snapshot",
+        "5",
+        "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/reference-runs/polyline/palette-deterministic-locked/16.png"
+      ],
+      "elapsed_s": 0.24987395852804184,
+      "rc": 0,
+      "palette": [
+        "NEXUS_PALETTE_BEFORE 1 16 deterministic=true",
+        "NEXUS_PALETTE_BEFORE 2 16 deterministic=true",
+        "NEXUS_PALETTE_BEFORE 3 16 deterministic=true"
+      ],
+      "observation": [
+        {
+          "tick": 1,
+          "bodies": 30001,
+          "colliders": 30001,
+          "ground_slot": 0,
+          "ground_position": [
+            0.0,
+            0.0
+          ],
+          "pairs": 45665,
+          "pair_capacity": 200000,
+          "active_manifolds": 25414,
+          "ground_contact_bodies": 3,
+          "pose_bytes": 480016,
+          "manifold_bytes": 32000000,
+          "gpu_read_ms": 31.210292,
+          "subjects": [
+            {
+              "name": "terrain-hull",
+              "slot": 14703,
+              "translation": [
+                -1.4096739,
+                23.523455
+              ],
+              "rotation": -0.023086892,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-box",
+              "slot": 15001,
+              "translation": [
+                -0.0022908016,
+                20.686752
+              ],
+              "rotation": -0.007669614,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-capsule",
+              "slot": 15302,
+              "translation": [
+                1.5985715,
+                22.082996
+              ],
+              "rotation": 0.0042374427,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-ball",
+              "slot": 15604,
+              "translation": [
+                2.9999955,
+                24.898296
+              ],
+              "rotation": 0.0,
+              "ground_contact": false
+            }
+          ]
+        },
+        {
+          "tick": 2,
+          "bodies": 30001,
+          "colliders": 30001,
+          "ground_slot": 0,
+          "ground_position": [
+            0.0,
+            0.0
+          ],
+          "pairs": 50135,
+          "pair_capacity": 200000,
+          "active_manifolds": 25414,
+          "ground_contact_bodies": 3,
+          "pose_bytes": 480016,
+          "manifold_bytes": 32000000,
+          "gpu_read_ms": 12.465167,
+          "subjects": [
+            {
+              "name": "terrain-hull",
+              "slot": 14703,
+              "translation": [
+                -1.4185474,
+                23.54595
+              ],
+              "rotation": -0.043219894,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-box",
+              "slot": 15001,
+              "translation": [
+                -0.0048284456,
+                20.670464
+              ],
+              "rotation": -0.015049791,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-capsule",
+              "slot": 15302,
+              "translation": [
+                1.5967106,
+                22.066795
+              ],
+              "rotation": 0.009188295,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-ball",
+              "slot": 15604,
+              "translation": [
+                2.9999955,
+                24.89387
+              ],
+              "rotation": 0.0,
+              "ground_contact": false
+            }
+          ]
+        },
+        {
+          "tick": 3,
+          "bodies": 30001,
+          "colliders": 30001,
+          "ground_slot": 0,
+          "ground_position": [
+            0.0,
+            0.0
+          ],
+          "pairs": 54561,
+          "pair_capacity": 200000,
+          "active_manifolds": 26915,
+          "ground_contact_bodies": 4,
+          "pose_bytes": 480016,
+          "manifold_bytes": 32000000,
+          "gpu_read_ms": 9.284042,
+          "subjects": [
+            {
+              "name": "terrain-hull",
+              "slot": 14703,
+              "translation": [
+                -1.4267714,
+                23.566319
+              ],
+              "rotation": -0.061396647,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-box",
+              "slot": 15001,
+              "translation": [
+                -0.0074046166,
+                20.652317
+              ],
+              "rotation": -0.021561291,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-capsule",
+              "slot": 15302,
+              "translation": [
+                1.5946342,
+                22.04693
+              ],
+              "rotation": 0.015329801,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-ball",
+              "slot": 15604,
+              "translation": [
+                2.9999955,
+                24.886715
+              ],
+              "rotation": 0.0,
+              "ground_contact": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "32",
+      "argv": [
+        "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/reference-runs/polyline/palette-deterministic-locked/all_examples2",
+        "--example",
+        "polyline",
+        "--headless",
+        "--run",
+        "--deterministic",
+        "--snapshot",
+        "5",
+        "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/reference-runs/polyline/palette-deterministic-locked/32.png"
+      ],
+      "elapsed_s": 0.22253325022757053,
+      "rc": 0,
+      "palette": [
+        "NEXUS_PALETTE_BEFORE 1 32 deterministic=true",
+        "NEXUS_PALETTE_BEFORE 2 32 deterministic=true",
+        "NEXUS_PALETTE_BEFORE 3 32 deterministic=true"
+      ],
+      "observation": [
+        {
+          "tick": 1,
+          "bodies": 30001,
+          "colliders": 30001,
+          "ground_slot": 0,
+          "ground_position": [
+            0.0,
+            0.0
+          ],
+          "pairs": 45665,
+          "pair_capacity": 200000,
+          "active_manifolds": 25414,
+          "ground_contact_bodies": 3,
+          "pose_bytes": 480016,
+          "manifold_bytes": 32000000,
+          "gpu_read_ms": 32.006167000000005,
+          "subjects": [
+            {
+              "name": "terrain-hull",
+              "slot": 14703,
+              "translation": [
+                -1.4096739,
+                23.523455
+              ],
+              "rotation": -0.023086892,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-box",
+              "slot": 15001,
+              "translation": [
+                -0.0022908016,
+                20.686752
+              ],
+              "rotation": -0.007669614,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-capsule",
+              "slot": 15302,
+              "translation": [
+                1.5985715,
+                22.082996
+              ],
+              "rotation": 0.0042374427,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-ball",
+              "slot": 15604,
+              "translation": [
+                2.9999955,
+                24.898296
+              ],
+              "rotation": 0.0,
+              "ground_contact": false
+            }
+          ]
+        },
+        {
+          "tick": 2,
+          "bodies": 30001,
+          "colliders": 30001,
+          "ground_slot": 0,
+          "ground_position": [
+            0.0,
+            0.0
+          ],
+          "pairs": 50135,
+          "pair_capacity": 200000,
+          "active_manifolds": 25414,
+          "ground_contact_bodies": 3,
+          "pose_bytes": 480016,
+          "manifold_bytes": 32000000,
+          "gpu_read_ms": 11.219209000000001,
+          "subjects": [
+            {
+              "name": "terrain-hull",
+              "slot": 14703,
+              "translation": [
+                -1.4185474,
+                23.54595
+              ],
+              "rotation": -0.043219894,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-box",
+              "slot": 15001,
+              "translation": [
+                -0.0048284456,
+                20.670464
+              ],
+              "rotation": -0.015049791,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-capsule",
+              "slot": 15302,
+              "translation": [
+                1.5967106,
+                22.066795
+              ],
+              "rotation": 0.009188295,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-ball",
+              "slot": 15604,
+              "translation": [
+                2.9999955,
+                24.89387
+              ],
+              "rotation": 0.0,
+              "ground_contact": false
+            }
+          ]
+        },
+        {
+          "tick": 3,
+          "bodies": 30001,
+          "colliders": 30001,
+          "ground_slot": 0,
+          "ground_position": [
+            0.0,
+            0.0
+          ],
+          "pairs": 54561,
+          "pair_capacity": 200000,
+          "active_manifolds": 26915,
+          "ground_contact_bodies": 4,
+          "pose_bytes": 480016,
+          "manifold_bytes": 32000000,
+          "gpu_read_ms": 7.106083,
+          "subjects": [
+            {
+              "name": "terrain-hull",
+              "slot": 14703,
+              "translation": [
+                -1.4267714,
+                23.566319
+              ],
+              "rotation": -0.061396647,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-box",
+              "slot": 15001,
+              "translation": [
+                -0.0074046166,
+                20.652317
+              ],
+              "rotation": -0.021561291,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-capsule",
+              "slot": 15302,
+              "translation": [
+                1.5946342,
+                22.04693
+              ],
+              "rotation": 0.015329801,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-ball",
+              "slot": 15604,
+              "translation": [
+                2.9999955,
+                24.886715
+              ],
+              "rotation": 0.0,
+              "ground_contact": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "8",
+      "argv": [
+        "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/reference-runs/polyline/palette-deterministic-locked/all_examples2",
+        "--example",
+        "polyline",
+        "--headless",
+        "--run",
+        "--deterministic",
+        "--snapshot",
+        "5",
+        "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/reference-runs/polyline/palette-deterministic-locked/8.png"
+      ],
+      "elapsed_s": 0.20985412504523993,
+      "rc": 0,
+      "palette": [
+        "NEXUS_PALETTE_BEFORE 1 8 deterministic=true",
+        "NEXUS_PALETTE_BEFORE 2 8 deterministic=true",
+        "NEXUS_PALETTE_BEFORE 3 8 deterministic=true"
+      ],
+      "observation": [
+        {
+          "tick": 1,
+          "bodies": 30001,
+          "colliders": 30001,
+          "ground_slot": 0,
+          "ground_position": [
+            0.0,
+            0.0
+          ],
+          "pairs": 45665,
+          "pair_capacity": 200000,
+          "active_manifolds": 25414,
+          "ground_contact_bodies": 3,
+          "pose_bytes": 480016,
+          "manifold_bytes": 32000000,
+          "gpu_read_ms": 29.84475,
+          "subjects": [
+            {
+              "name": "terrain-hull",
+              "slot": 14703,
+              "translation": [
+                -1.4096739,
+                23.523455
+              ],
+              "rotation": -0.023086892,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-box",
+              "slot": 15001,
+              "translation": [
+                -0.0022908016,
+                20.686752
+              ],
+              "rotation": -0.007669614,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-capsule",
+              "slot": 15302,
+              "translation": [
+                1.5985715,
+                22.082996
+              ],
+              "rotation": 0.0042374427,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-ball",
+              "slot": 15604,
+              "translation": [
+                2.9999955,
+                24.898296
+              ],
+              "rotation": 0.0,
+              "ground_contact": false
+            }
+          ]
+        },
+        {
+          "tick": 2,
+          "bodies": 30001,
+          "colliders": 30001,
+          "ground_slot": 0,
+          "ground_position": [
+            0.0,
+            0.0
+          ],
+          "pairs": 50135,
+          "pair_capacity": 200000,
+          "active_manifolds": 25414,
+          "ground_contact_bodies": 3,
+          "pose_bytes": 480016,
+          "manifold_bytes": 32000000,
+          "gpu_read_ms": 5.30375,
+          "subjects": [
+            {
+              "name": "terrain-hull",
+              "slot": 14703,
+              "translation": [
+                -1.4185474,
+                23.54595
+              ],
+              "rotation": -0.043219894,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-box",
+              "slot": 15001,
+              "translation": [
+                -0.0048284456,
+                20.670464
+              ],
+              "rotation": -0.015049791,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-capsule",
+              "slot": 15302,
+              "translation": [
+                1.5967106,
+                22.066795
+              ],
+              "rotation": 0.009188295,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-ball",
+              "slot": 15604,
+              "translation": [
+                2.9999955,
+                24.89387
+              ],
+              "rotation": 0.0,
+              "ground_contact": false
+            }
+          ]
+        },
+        {
+          "tick": 3,
+          "bodies": 30001,
+          "colliders": 30001,
+          "ground_slot": 0,
+          "ground_position": [
+            0.0,
+            0.0
+          ],
+          "pairs": 54561,
+          "pair_capacity": 200000,
+          "active_manifolds": 26915,
+          "ground_contact_bodies": 4,
+          "pose_bytes": 480016,
+          "manifold_bytes": 32000000,
+          "gpu_read_ms": 5.4992920000000005,
+          "subjects": [
+            {
+              "name": "terrain-hull",
+              "slot": 14703,
+              "translation": [
+                -1.4267714,
+                23.566319
+              ],
+              "rotation": -0.061396647,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-box",
+              "slot": 15001,
+              "translation": [
+                -0.0074046166,
+                20.652317
+              ],
+              "rotation": -0.021561291,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-capsule",
+              "slot": 15302,
+              "translation": [
+                1.5946342,
+                22.04693
+              ],
+              "rotation": 0.015329801,
+              "ground_contact": false
+            },
+            {
+              "name": "terrain-ball",
+              "slot": 15604,
+              "translation": [
+                2.9999955,
+                24.886715
+              ],
+              "rotation": 0.0,
+              "ground_contact": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "binary": {
+    "bytes": 30976256,
+    "sha256": "e5bbc52cb1d0ac057707b749d8ff9392b581dcbf1837aad51505a9ee893b87df"
+  }
+}

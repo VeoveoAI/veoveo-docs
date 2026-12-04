@@ -1,0 +1,24 @@
+# Verdict — interaction & terrain milestone (Bevy 0.20.1)
+
+**Method.** Five read-only calls: the report plus four batched JSON/source reads over `*-interaction-terrain-evidence` and the fork at `e7480ac`. All figures below were re-extracted from receipt JSON, not the narrative.
+
+## Verified from receipts
+
+- **GPU pick / point spring.** Grab scorecards carry `pick_readback_bytes: 48` per completed ray on all three backends; production WebGPU: 3 requests / 3 completions / 144 B with outcomes miss, miss, hit (`request_id: 3`, local anchor recorded), spring `applied_ticks: 40`, `released_tick: 283` — matching the report's 242-hit / 283-release account. `NexusPointSpring` and `request_pick` exist in `crates/bevy_nexus3d/src/interaction.rs`; `trimesh.rs` / `polyline.rs` ports exist; `e7480ac` ("Return validated shared collider geometry directly") is in-repo.
+- **Hit/release and matched control motion.** `metal-grab-second`: spring 6516→6637 (121 ticks), 8 contact partners (slot 3,885's extended contact window preserved), diagnostic-only 29,376,064 B vs the 48 B pick. `linux-grab`: 5334→5382, 7 partners, slot 3,050 first contact 5361, `selected: 3410` in the NVIDIA control record (`process.json`: exit 0, 38.8 s). `webgpu-grab`: 245→288, 8 partners, 256,568 diagnostic B. Contact-partner rows pair contact ticks with `pos_delta_m`/`vel_delta_mps` against the no-input replay — genuine manifold-based contact evidence.
+- **Terrain.** `terrain-matrix.json` rows reproduce pair peaks 120,299/120,116/119,749 and 131,952-family values; bodies 14,201 / 30,001 incl. ground; shared packing 6 / 601 and 6 / 7,501 (core packing tests in `builds/e7480ac-full-metal-checks`, 7 commands, **all exit 0**, incl. `core-geometry-3/2`). Witness clearances (−2.30/−0.12 mm 3D; −4.48 mm-class 2D) and deterministic 24/24 exactness are recorded per backend; the isolated support + negative-control fixture links are present.
+- **Controls/regression/deployment.** `box-pile-score.json`: `compared: 170`, `exact: true`, per-tick `max_scalar_delta: 0` against a hashed prior control; `regressions/controls/summary.json` `passed: true` on the real Chrome target; `stable-promotion.json`: atomic `gallery-d12b998 → gallery-e7480ac` from source `e7480ac319…`, `total_bytes: 1,414,679,375`; `publication.json`: published head `173175d2…` (README pin) on `bevy-0.20.1`.
+
+## Failed 2 mm ordinary comparison — preserved, not hidden
+
+Confirmed plainly in the report *and* in the matrix data: ordinary Metal Polyline early maxima **31.65 mm (stock) / 24.52 mm (200k control)**, Linux 57.95/9.78, Chrome 45.44/5.01 — all present as rows alongside the deterministic 6.0e-07-class rows. The stock/control/deterministic modes are distinguished and "Ordinary mode keeps its original behavior" is stated. Note the 200k *control* still missed 2 mm — so capacity alone did not satisfy the threshold; the report says exactly this and attributes exactness to determinism from step one.
+
+## Findings
+
+- **Hard failures: none in the accepted evidence.** All recorded early failures (checker's 441-entry assumption, wrapper losing an exit code, single-color framebuffer capture, doubled gallery path, stale Cargo artifact) are preserved as misses with corrected reruns — good practice, no hidden discard.
+- **Sampling limits (stated correctly):** single gestures only; FPS from finite synchronized probes (explicitly *not* sustained interactive rate); GPU timestamp sum ≠ application roundtrip (diagnostic sampling adds tens of MB per tick and is confined to observation builds); no late per-body trajectory claims; picking qualified only for the 4,000-box free-body case (one query / one spring; concave terrain, planar and articulated picking unproven). Small negative witness clearances (−2.3 mm) are penetrations at the reported tick in the *upstream* scene — a physical property of the reference, not an integration defect.
+- **No misleading claim found.** The report discloses host-observed interval definitions, Chrome's N-key stepping variant, per-scene scan cost scaling, and the ordinary/deterministic split.
+
+## Bounded verdict: **PASS**
+
+Picking, fixed-step point-spring impulse, release behavior, matched neighbor motion from real manifold contacts, idle zero-pick behavior, terrain shared packing, and the 14-entry stable deployment are evidenced first-hand on Metal, RTX 4090 (Vulkan) and Chrome WebGPU. Claims must remain bounded: interaction is qualified for the single free-body pile gesture; ordinary-mode Polyline exactness is explicitly *not* achieved (measured 5–58 mm early divergence, preserved); FPS and timeout figures are probe artifacts, not interactive performance.

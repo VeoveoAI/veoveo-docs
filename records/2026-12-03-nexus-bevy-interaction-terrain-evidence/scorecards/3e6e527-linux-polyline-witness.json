@@ -1,0 +1,860 @@
+{
+  "scene": "polyline",
+  "platform": "linux",
+  "basis": "witness",
+  "device": {
+    "adapter": "NVIDIA GeForce RTX 4090",
+    "device_type": "DiscreteGpu",
+    "wgpu_backend": "Vulkan"
+  },
+  "source": {
+    "path": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/linux-runs/3e6e527/witness/polyline/summary.json",
+    "bytes": 46647,
+    "sha256": "adf1b65912aea7edb3faf997f6c671a59453452aafbb3449a87c5c2d0a089ef7"
+  },
+  "controls": [
+    {
+      "path": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/reference-runs/polyline/witness-enabled/summary.json",
+      "bytes": 13406,
+      "sha256": "e69bf3af8e2e28aaa45f1d6ce2486eea0482d4cd19eea5e0b33732380fafca41"
+    }
+  ],
+  "counts": 3,
+  "rows": 10,
+  "early_coordinates": 12,
+  "binary32_equal": 12,
+  "early_max_outside_reference_m": 5.999755856578304e-07,
+  "readback_sizes": [
+    48
+  ],
+  "mapped_bytes": 768,
+  "pair_peak": 2,
+  "pair_capacity": 200000,
+  "minimum_sphere_clearance_m": -0.012768256758059482,
+  "support_samples": [],
+  "final_sphere_clearances_m": [
+    [
+      "terrain-probe-left",
+      -0.0044830786140063195
+    ],
+    [
+      "terrain-probe-right",
+      -1.1534932959134103e-05
+    ]
+  ],
+  "early": [
+    {
+      "tick": 1,
+      "name": "terrain-probe-left",
+      "axis": 0,
+      "value": -46.0,
+      "ref": [
+        -46.0
+      ],
+      "outside_m": 0.0
+    },
+    {
+      "tick": 1,
+      "name": "terrain-probe-left",
+      "axis": 1,
+      "value": 24.898296356201172,
+      "ref": [
+        24.898296
+      ],
+      "outside_m": 3.562011734459247e-07
+    },
+    {
+      "tick": 1,
+      "name": "terrain-probe-right",
+      "axis": 0,
+      "value": 43.60000228881836,
+      "ref": [
+        43.600002
+      ],
+      "outside_m": 2.8881835589800176e-07
+    },
+    {
+      "tick": 1,
+      "name": "terrain-probe-right",
+      "axis": 1,
+      "value": 24.898296356201172,
+      "ref": [
+        24.898296
+      ],
+      "outside_m": 3.562011734459247e-07
+    },
+    {
+      "tick": 2,
+      "name": "terrain-probe-left",
+      "axis": 0,
+      "value": -46.0,
+      "ref": [
+        -46.0
+      ],
+      "outside_m": 0.0
+    },
+    {
+      "tick": 2,
+      "name": "terrain-probe-left",
+      "axis": 1,
+      "value": 24.893869400024414,
+      "ref": [
+        24.89387
+      ],
+      "outside_m": 5.999755856578304e-07
+    },
+    {
+      "tick": 2,
+      "name": "terrain-probe-right",
+      "axis": 0,
+      "value": 43.60000228881836,
+      "ref": [
+        43.600002
+      ],
+      "outside_m": 2.8881835589800176e-07
+    },
+    {
+      "tick": 2,
+      "name": "terrain-probe-right",
+      "axis": 1,
+      "value": 24.893869400024414,
+      "ref": [
+        24.89387
+      ],
+      "outside_m": 5.999755856578304e-07
+    },
+    {
+      "tick": 3,
+      "name": "terrain-probe-left",
+      "axis": 0,
+      "value": -46.0,
+      "ref": [
+        -46.0
+      ],
+      "outside_m": 0.0
+    },
+    {
+      "tick": 3,
+      "name": "terrain-probe-left",
+      "axis": 1,
+      "value": 24.886714935302734,
+      "ref": [
+        24.886715
+      ],
+      "outside_m": 6.469726443469881e-08
+    },
+    {
+      "tick": 3,
+      "name": "terrain-probe-right",
+      "axis": 0,
+      "value": 43.60000228881836,
+      "ref": [
+        43.600002
+      ],
+      "outside_m": 2.8881835589800176e-07
+    },
+    {
+      "tick": 3,
+      "name": "terrain-probe-right",
+      "axis": 1,
+      "value": 24.886714935302734,
+      "ref": [
+        24.886715
+      ],
+      "outside_m": 6.469726443469881e-08
+    }
+  ],
+  "checkpoints": [
+    {
+      "tick": 1,
+      "bodies": 3,
+      "peak_pairs": 2,
+      "readback_bytes": 48,
+      "direct_ground_contacts": [
+        0
+      ],
+      "subjects": [
+        {
+          "name": "terrain-probe-left",
+          "translation": [
+            -46.0,
+            24.898296356201172
+          ],
+          "rotation": 0.0,
+          "bevy": {
+            "height_m": -17.9934126,
+            "vertical_m": 42.89170895620117,
+            "surface_distance_m": 33.57512811658131,
+            "ball_to_core_m": 33.07512811658131,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": 32.67512811658131
+          },
+          "direct": [
+            {
+              "height_m": -17.9934126,
+              "vertical_m": 42.8917086,
+              "surface_distance_m": 33.57512786419635,
+              "ball_to_core_m": 33.07512786419635,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": 32.67512786419635
+            }
+          ],
+          "direct_ground_contact": [
+            false
+          ]
+        },
+        {
+          "name": "terrain-probe-right",
+          "translation": [
+            43.60000228881836,
+            24.898296356201172
+          ],
+          "rotation": 0.0,
+          "bevy": {
+            "height_m": 12.3999593773201,
+            "vertical_m": 12.498336978881072,
+            "surface_distance_m": 10.331691158781908,
+            "ball_to_core_m": 9.831691158781908,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": 9.431691158781907
+          },
+          "direct": [
+            {
+              "height_m": 12.399959592175598,
+              "vertical_m": 12.4983364078244,
+              "surface_distance_m": 10.33169070709131,
+              "ball_to_core_m": 9.83169070709131,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": 9.43169070709131
+            }
+          ],
+          "direct_ground_contact": [
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 2,
+      "bodies": 3,
+      "peak_pairs": 2,
+      "readback_bytes": 48,
+      "direct_ground_contacts": [
+        0
+      ],
+      "subjects": [
+        {
+          "name": "terrain-probe-left",
+          "translation": [
+            -46.0,
+            24.893869400024414
+          ],
+          "rotation": 0.0,
+          "bevy": {
+            "height_m": -17.9934126,
+            "vertical_m": 42.88728200002441,
+            "surface_distance_m": 33.571991413830894,
+            "ball_to_core_m": 33.071991413830894,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": 32.671991413830895
+          },
+          "direct": [
+            {
+              "height_m": -17.9934126,
+              "vertical_m": 42.8872826,
+              "surface_distance_m": 33.57199183894129,
+              "ball_to_core_m": 33.07199183894129,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": 32.67199183894129
+            }
+          ],
+          "direct_ground_contact": [
+            false
+          ]
+        },
+        {
+          "name": "terrain-probe-right",
+          "translation": [
+            43.60000228881836,
+            24.893869400024414
+          ],
+          "rotation": 0.0,
+          "bevy": {
+            "height_m": 12.3999593773201,
+            "vertical_m": 12.493910022704314,
+            "surface_distance_m": 10.327822717069726,
+            "ball_to_core_m": 9.827822717069726,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": 9.427822717069725
+          },
+          "direct": [
+            {
+              "height_m": 12.399959592175598,
+              "vertical_m": 12.493910407824401,
+              "surface_distance_m": 10.327823100922538,
+              "ball_to_core_m": 9.827823100922538,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": 9.427823100922538
+            }
+          ],
+          "direct_ground_contact": [
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 3,
+      "bodies": 3,
+      "peak_pairs": 2,
+      "readback_bytes": 48,
+      "direct_ground_contacts": [
+        0
+      ],
+      "subjects": [
+        {
+          "name": "terrain-probe-left",
+          "translation": [
+            -46.0,
+            24.886714935302734
+          ],
+          "rotation": 0.0,
+          "bevy": {
+            "height_m": -17.9934126,
+            "vertical_m": 42.880127535302734,
+            "surface_distance_m": 33.56692214540487,
+            "ball_to_core_m": 33.06692214540487,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": 32.66692214540487
+          },
+          "direct": [
+            {
+              "height_m": -17.9934126,
+              "vertical_m": 42.880127599999994,
+              "surface_distance_m": 33.56692219124587,
+              "ball_to_core_m": 33.06692219124587,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": 32.666922191245874
+            }
+          ],
+          "direct_ground_contact": [
+            false
+          ]
+        },
+        {
+          "name": "terrain-probe-right",
+          "translation": [
+            43.60000228881836,
+            24.886714935302734
+          ],
+          "rotation": 0.0,
+          "bevy": {
+            "height_m": 12.3999593773201,
+            "vertical_m": 12.486755557982635,
+            "surface_distance_m": 10.321570875250515,
+            "ball_to_core_m": 9.821570875250515,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": 9.421570875250515
+          },
+          "direct": [
+            {
+              "height_m": 12.399959592175598,
+              "vertical_m": 12.4867554078244,
+              "surface_distance_m": 10.321570791356889,
+              "ball_to_core_m": 9.821570791356889,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": 9.421570791356888
+            }
+          ],
+          "direct_ground_contact": [
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 15,
+      "bodies": 3,
+      "peak_pairs": 2,
+      "readback_bytes": 48,
+      "direct_ground_contacts": [
+        0
+      ],
+      "subjects": [
+        {
+          "name": "terrain-probe-left",
+          "translation": [
+            -46.0,
+            24.588327407836914
+          ],
+          "rotation": 0.0,
+          "bevy": {
+            "height_m": -17.9934126,
+            "vertical_m": 42.58174000783691,
+            "surface_distance_m": 33.355500811937574,
+            "ball_to_core_m": 32.855500811937574,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": 32.455500811937576
+          },
+          "direct": [
+            {
+              "height_m": -17.9934126,
+              "vertical_m": 42.5817396,
+              "surface_distance_m": 33.3555005229663,
+              "ball_to_core_m": 32.8555005229663,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": 32.455500522966304
+            }
+          ],
+          "direct_ground_contact": [
+            false
+          ]
+        },
+        {
+          "name": "terrain-probe-right",
+          "translation": [
+            43.60000228881836,
+            24.588327407836914
+          ],
+          "rotation": 0.0,
+          "bevy": {
+            "height_m": 12.3999593773201,
+            "vertical_m": 12.188368030516814,
+            "surface_distance_m": 10.060828570254648,
+            "ball_to_core_m": 9.560828570254648,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": 9.160828570254647
+          },
+          "direct": [
+            {
+              "height_m": 12.399959592175598,
+              "vertical_m": 12.188367407824401,
+              "surface_distance_m": 10.060828073442787,
+              "ball_to_core_m": 9.560828073442787,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": 9.160828073442786
+            }
+          ],
+          "direct_ground_contact": [
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 30,
+      "bodies": 3,
+      "peak_pairs": 2,
+      "readback_bytes": 48,
+      "direct_ground_contacts": [
+        0
+      ],
+      "subjects": [
+        {
+          "name": "terrain-probe-left",
+          "translation": [
+            -46.0,
+            23.663532257080078
+          ],
+          "rotation": 0.0,
+          "bevy": {
+            "height_m": -17.9934126,
+            "vertical_m": 41.65694485708008,
+            "surface_distance_m": 32.70024076934249,
+            "ball_to_core_m": 32.20024076934249,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": 31.800240769342494
+          },
+          "direct": [
+            {
+              "height_m": -17.9934126,
+              "vertical_m": 41.6569446,
+              "surface_distance_m": 32.70024058718939,
+              "ball_to_core_m": 32.20024058718939,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": 31.800240587189393
+            }
+          ],
+          "direct_ground_contact": [
+            false
+          ]
+        },
+        {
+          "name": "terrain-probe-right",
+          "translation": [
+            43.60000228881836,
+            23.663532257080078
+          ],
+          "rotation": 0.0,
+          "bevy": {
+            "height_m": 12.3999593773201,
+            "vertical_m": 11.263572879759979,
+            "surface_distance_m": 9.252707596481855,
+            "ball_to_core_m": 8.752707596481855,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": 8.352707596481855
+          },
+          "direct": [
+            {
+              "height_m": 12.399959592175598,
+              "vertical_m": 11.263572407824402,
+              "surface_distance_m": 9.252707231407019,
+              "ball_to_core_m": 8.752707231407019,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": 8.352707231407019
+            }
+          ],
+          "direct_ground_contact": [
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 60,
+      "bodies": 3,
+      "peak_pairs": 2,
+      "readback_bytes": 48,
+      "direct_ground_contacts": [
+        0
+      ],
+      "subjects": [
+        {
+          "name": "terrain-probe-left",
+          "translation": [
+            -46.0,
+            19.974567413330078
+          ],
+          "rotation": 0.0,
+          "bevy": {
+            "height_m": -17.9934126,
+            "vertical_m": 37.96798001333008,
+            "surface_distance_m": 30.08643893585626,
+            "ball_to_core_m": 29.58643893585626,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": 29.186438935856263
+          },
+          "direct": [
+            {
+              "height_m": -17.9934126,
+              "vertical_m": 37.9679796,
+              "surface_distance_m": 30.08643864299283,
+              "ball_to_core_m": 29.58643864299283,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": 29.186438642992833
+            }
+          ],
+          "direct_ground_contact": [
+            false
+          ]
+        },
+        {
+          "name": "terrain-probe-right",
+          "translation": [
+            43.60000228881836,
+            19.974567413330078
+          ],
+          "rotation": 0.0,
+          "bevy": {
+            "height_m": 12.3999593773201,
+            "vertical_m": 7.574608036009979,
+            "surface_distance_m": 6.07749522613891,
+            "ball_to_core_m": 5.57749522613891,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": 5.17749522613891
+          },
+          "direct": [
+            {
+              "height_m": 12.399959592175598,
+              "vertical_m": 7.574607407824402,
+              "surface_distance_m": 6.077494722045263,
+              "ball_to_core_m": 5.577494722045263,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": 5.177494722045263
+            }
+          ],
+          "direct_ground_contact": [
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 120,
+      "bodies": 3,
+      "peak_pairs": 2,
+      "readback_bytes": 48,
+      "direct_ground_contacts": [
+        0
+      ],
+      "subjects": [
+        {
+          "name": "terrain-probe-left",
+          "translation": [
+            -46.0,
+            5.239080429077148
+          ],
+          "rotation": 0.0,
+          "bevy": {
+            "height_m": -17.9934126,
+            "vertical_m": 23.232493029077148,
+            "surface_distance_m": 19.39842854774989,
+            "ball_to_core_m": 18.89842854774989,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": 18.498428547749892
+          },
+          "direct": [
+            {
+              "height_m": -17.9934126,
+              "vertical_m": 23.232492999999998,
+              "surface_distance_m": 19.398428525574168,
+              "ball_to_core_m": 18.898428525574168,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": 18.49842852557417
+            }
+          ],
+          "direct_ground_contact": [
+            false
+          ]
+        },
+        {
+          "name": "terrain-probe-right",
+          "translation": [
+            46.13693618774414,
+            11.657206535339355
+          ],
+          "rotation": 0.16242443025112152,
+          "bevy": {
+            "height_m": 10.352118657530518,
+            "vertical_m": 1.3050878778088375,
+            "surface_distance_m": 0.9772443384540125,
+            "ball_to_core_m": 0.4772443384540125,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": 0.07724433845401246
+          },
+          "direct": [
+            {
+              "height_m": 10.3521020057584,
+              "vertical_m": 1.3051129942416004,
+              "surface_distance_m": 0.9772631455336985,
+              "ball_to_core_m": 0.47726314553369853,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": 0.07726314553369851
+            }
+          ],
+          "direct_ground_contact": [
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 240,
+      "bodies": 3,
+      "peak_pairs": 2,
+      "readback_bytes": 48,
+      "direct_ground_contacts": [
+        2
+      ],
+      "subjects": [
+        {
+          "name": "terrain-probe-left",
+          "translation": [
+            -37.90474319458008,
+            -18.939599990844727
+          ],
+          "rotation": 1.6890101432800293,
+          "bevy": {
+            "height_m": -19.834523566770173,
+            "vertical_m": 0.8949235759254464,
+            "surface_distance_m": 0.8948010609206112,
+            "ball_to_core_m": 0.3948010609206112,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": -0.005198939079388842
+          },
+          "direct": [
+            {
+              "height_m": -19.83452262672,
+              "vertical_m": 0.8949266267199967,
+              "surface_distance_m": 0.8948041112975115,
+              "ball_to_core_m": 0.3948041112975115,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": -0.005195888702488549
+            }
+          ],
+          "direct_ground_contact": [
+            true
+          ]
+        },
+        {
+          "name": "terrain-probe-right",
+          "translation": [
+            63.462059020996094,
+            -4.7858052253723145
+          ],
+          "rotation": 0.19240249693393707,
+          "bevy": {
+            "height_m": -6.23701036864029,
+            "vertical_m": 1.4512051432679751,
+            "surface_distance_m": 1.0463625072135718,
+            "ball_to_core_m": 0.5463625072135718,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": 0.1463625072135718
+          },
+          "direct": [
+            {
+              "height_m": -6.23719005388868,
+              "vertical_m": 1.4518692538886802,
+              "surface_distance_m": 1.0468413509231391,
+              "ball_to_core_m": 0.5468413509231391,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": 0.1468413509231391
+            }
+          ],
+          "direct_ground_contact": [
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 300,
+      "bodies": 3,
+      "peak_pairs": 2,
+      "readback_bytes": 48,
+      "direct_ground_contacts": [
+        2
+      ],
+      "subjects": [
+        {
+          "name": "terrain-probe-left",
+          "translation": [
+            -30.210590362548828,
+            -17.838573455810547
+          ],
+          "rotation": -1.457362174987793,
+          "bevy": {
+            "height_m": -18.77771546979904,
+            "vertical_m": 0.9391420139884943,
+            "surface_distance_m": 0.8965337052376058,
+            "ball_to_core_m": 0.3965337052376058,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": -0.0034662947623942397
+          },
+          "direct": [
+            {
+              "height_m": -18.777742838486198,
+              "vertical_m": 0.9391088384861987,
+              "surface_distance_m": 0.8965286744007525,
+              "ball_to_core_m": 0.39652867440075246,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": -0.0034713255992475656
+            }
+          ],
+          "direct_ground_contact": [
+            true
+          ]
+        },
+        {
+          "name": "terrain-probe-right",
+          "translation": [
+            77.5079345703125,
+            -15.92341136932373
+          ],
+          "rotation": -2.9856529235839844,
+          "bevy": {
+            "height_m": -16.92389450769043,
+            "vertical_m": 1.0004831383667003,
+            "surface_distance_m": 0.8872317432419405,
+            "ball_to_core_m": 0.38723174324194054,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": -0.012768256758059482
+          },
+          "direct": [
+            {
+              "height_m": -16.92390254869,
+              "vertical_m": 1.0008275486899976,
+              "surface_distance_m": 0.8875371674513173,
+              "ball_to_core_m": 0.3875371674513173,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": -0.012462832548682745
+            }
+          ],
+          "direct_ground_contact": [
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 600,
+      "bodies": 3,
+      "peak_pairs": 2,
+      "readback_bytes": 48,
+      "direct_ground_contacts": [
+        2
+      ],
+      "subjects": [
+        {
+          "name": "terrain-probe-left",
+          "translation": [
+            -35.302764892578125,
+            -18.981943130493164
+          ],
+          "rotation": 2.625131845474243,
+          "bevy": {
+            "height_m": -19.877582664898682,
+            "vertical_m": 0.8956395344055181,
+            "surface_distance_m": 0.8955169213859937,
+            "ball_to_core_m": 0.3955169213859937,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": -0.0044830786140063195
+          },
+          "direct": [
+            {
+              "height_m": -19.877585724612,
+              "vertical_m": 0.8956387246119988,
+              "surface_distance_m": 0.895516111703336,
+              "ball_to_core_m": 0.395516111703336,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": -0.004483888296664018
+            }
+          ],
+          "direct_ground_contact": [
+            true
+          ]
+        },
+        {
+          "name": "terrain-probe-right",
+          "translation": [
+            89.13570404052734,
+            -18.998334884643555
+          ],
+          "rotation": -0.1095852181315422,
+          "bevy": {
+            "height_m": -19.90054972012329,
+            "vertical_m": 0.9022148354797359,
+            "surface_distance_m": 0.8999884650670409,
+            "ball_to_core_m": 0.3999884650670409,
+            "skin_radius_m": 0.4,
+            "ball_clearance_m": -1.1534932959134103e-05
+          },
+          "direct": [
+            {
+              "height_m": -19.90055051216,
+              "vertical_m": 0.9028755121599978,
+              "surface_distance_m": 0.89999788432768,
+              "ball_to_core_m": 0.39999788432768,
+              "skin_radius_m": 0.4,
+              "ball_clearance_m": -2.1156723200022043e-06
+            }
+          ],
+          "direct_ground_contact": [
+            true
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

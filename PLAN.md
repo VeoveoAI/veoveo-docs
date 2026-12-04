@@ -2815,7 +2815,7 @@ The Bevy 0.20.1 gallery now includes the 20-link reduced-coordinate Pendulum and
 
 ### Rigid-body grabbing and terrain geometry
 
-Qualify GPU-pose-aware grabbing and release in the 4,000-box pile and the full 3D Trimesh and 2D Polyline ports on native Metal, NVIDIA Vulkan and Chrome WebGPU. [Qualification protocol](records/2026-12-03-nexus-bevy-interaction-terrain-protocol.md)
+Published the fourteen-entry Bevy 0.20.1 gallery from `e7480ac`. The Box Pile supports GPU-pose picking and a physical point spring. The full Trimesh and Polyline ports, shared geometry and real input passed physical checks on Metal, NVIDIA Vulkan and Chrome WebGPU. Ordinary dense 2D trajectories vary with parallel contact ordering. All three deterministic runs matched the early upstream samples. [Engineering record](records/2026-12-03-nexus-bevy-interaction-terrain.md)
 
 ## Later
 

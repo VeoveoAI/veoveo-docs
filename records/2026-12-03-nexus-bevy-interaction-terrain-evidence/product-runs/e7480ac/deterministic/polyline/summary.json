@@ -1,0 +1,1541 @@
+{
+  "source_revision": "e7480ac319b19e26801b72f980d79f5271ccc0e8",
+  "scene": "polyline",
+  "witness": false,
+  "deterministic": true,
+  "binary": {
+    "path": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/e7480ac-full-metal-native/frozen-polyline",
+    "bytes": 95451440,
+    "sha256": "c9511c8e3fe6dcfbc7af93d1fc86b0553dd998f7833008018beb853530438fe5"
+  },
+  "argv": [
+    "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/e7480ac-full-metal-native/frozen-polyline",
+    "--probe-ticks",
+    "1,2,3,15,30,60,120,240,300,600",
+    "--fixed-per-frame",
+    "4",
+    "--deterministic",
+    "true",
+    "--screenshot",
+    "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/product-runs/e7480ac/deterministic/polyline/capture.png"
+  ],
+  "started_utc": "2026-12-04T01:51:26.643034+00:00",
+  "elapsed_s": 4.252926333807409,
+  "returncode": 0,
+  "timed_out": false,
+  "report": {
+    "active_bodies": 30001,
+    "active_colliders": 30001,
+    "additions": 30001,
+    "authored_tick": 600,
+    "capture": {
+      "height": 1560,
+      "hud_excluded": true,
+      "png_bytes": 925366,
+      "rgba_bytes": 14976000,
+      "tick": 600,
+      "width": 2400
+    },
+    "checkpoints": [
+      {
+        "active_bodies": 30001,
+        "active_colliders": 30001,
+        "additions": 30001,
+        "clock_frame_delta_ms": 66.666668,
+        "collision_geometry": {
+          "collider_references": 7501,
+          "index_elements": 423,
+          "packed_shapes": 6,
+          "vertex_elements": 301
+        },
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 30269.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 42.482040999999995,
+            "main_frames": 4,
+            "mean_wall_ms": 61.423819333333334,
+            "previous_update_wall_ms": 16.200625,
+            "render": {
+              "completed_frames": 3,
+              "extract_commands_to_post_cleanup_wall_ms": 19.112750000000002
+            },
+            "wall_fps": 16.28032920866128
+          },
+          "device": {
+            "adapter": "Apple M3 Max",
+            "device_type": "IntegratedGpu",
+            "wgpu_backend": "Metal"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "Wall frame timing warming up\nShared device ready | Metal | Apple M3 Max (IntegratedGpu)\nTick 0 | 60 Hz fixed | paused\nBodies 0 | colliders 0\nJoints 0 | particles 0\nNexus CPU step pending | GPU awaiting sampled tick\nBevy Update 0.08 ms | Render 16.63 ms\nH HUD | D details | Space pause | N step\nBevy frames 2 | render frames 1 | entities 30262\nFixedUpdate 1 | FixedPostUpdate backlog 1 ticks\nObservation age pending ticks | mapped 0 B\nNexus CPU step total pending\nReserved 30001 bodies | configured 200000 pairs\nRigid solver substeps 4",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 1,
+            "bodies": 30001,
+            "body_reservation": 30001,
+            "colliders": 30001,
+            "configured_pair_capacity": 200000,
+            "encode_submit_cpu_total_ms": 31.815083,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 35,
+              "pass_sum_ms": 12.120503999999999,
+              "tick": 1,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 31.815083,
+            "mapped_readback_bytes": 80,
+            "mpm_solver_substeps": null,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 45665,
+              "readback_bytes": 80,
+              "tick": 1
+            },
+            "particle_reservation": null,
+            "particles": 0,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 1
+          }
+        },
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 12.120503999999999,
+          "tick": 1,
+          "unavailable": null
+        },
+        "impulse_joints": 0,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "peak_pairs": 45665,
+          "poses": [
+            {
+              "angle": -0.007669614162296057,
+              "created_tick": 1,
+              "entity": "4294952035",
+              "name": "terrain-box",
+              "translation": [
+                -0.0022908016107976437,
+                20.686752319335938
+              ]
+            },
+            {
+              "angle": 0.004237442743033171,
+              "created_tick": 1,
+              "entity": "4294951734",
+              "name": "terrain-capsule",
+              "translation": [
+                1.598571538925171,
+                22.082996368408203
+              ]
+            },
+            {
+              "angle": -0.023086892440915108,
+              "created_tick": 1,
+              "entity": "4294952333",
+              "name": "terrain-hull",
+              "translation": [
+                -1.4096739292144775,
+                23.523454666137695
+              ]
+            },
+            {
+              "angle": 0.0,
+              "created_tick": 1,
+              "entity": "4294951432",
+              "name": "terrain-ball",
+              "translation": [
+                2.999995470046997,
+                24.898296356201172
+              ]
+            }
+          ],
+          "readback_bytes": 80,
+          "surge": null,
+          "tick": 1
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 1,
+        "wall_frame_delta_ms": 42.482040999999995
+      },
+      {
+        "active_bodies": 30001,
+        "active_colliders": 30001,
+        "additions": 30001,
+        "clock_frame_delta_ms": 66.666668,
+        "collision_geometry": {
+          "collider_references": 7501,
+          "index_elements": 423,
+          "packed_shapes": 6,
+          "vertex_elements": 301
+        },
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 30269.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 16.027,
+            "main_frames": 8,
+            "mean_wall_ms": 33.32733328571429,
+            "previous_update_wall_ms": 0.031124999999999996,
+            "render": {
+              "completed_frames": 7,
+              "extract_commands_to_post_cleanup_wall_ms": 14.871042
+            },
+            "wall_fps": 30.005401015047564
+          },
+          "device": {
+            "adapter": "Apple M3 Max",
+            "device_type": "IntegratedGpu",
+            "wgpu_backend": "Metal"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "19.3 FPS | 51.79 ms/frame\nShared GPU | Metal | Apple M3 Max (IntegratedGpu)\nTick 1 | 60 Hz fixed | paused\nBodies 30001 | colliders 30001\nJoints 0 | particles 0\nNexus CPU step 31.82 ms | GPU 12.12 ms @ tick 1\nBevy Update 0.72 ms | Render 19.12 ms\nH HUD | D details | Space pause | N step\nBevy frames 5 | render frames 4 | entities 30269\nFixedUpdate 1 | FixedPostUpdate backlog 1 ticks\nObservation age 0 ticks | mapped 160 B\nNexus CPU step total 31.82 ms\nReserved 30001 bodies | configured 200000 pairs\nRigid solver substeps 4\nSample 1 | peak pairs 45665 | healthy\nTimed solver passes 35 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 2,
+            "bodies": 30001,
+            "body_reservation": 30001,
+            "colliders": 30001,
+            "configured_pair_capacity": 200000,
+            "encode_submit_cpu_total_ms": 33.746374,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 35,
+              "pass_sum_ms": 12.120503999999999,
+              "tick": 1,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 1.9312909999999999,
+            "mapped_readback_bytes": 240,
+            "mpm_solver_substeps": null,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 50135,
+              "readback_bytes": 80,
+              "tick": 2
+            },
+            "particle_reservation": null,
+            "particles": 0,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 2
+          }
+        },
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 12.120503999999999,
+          "tick": 1,
+          "unavailable": null
+        },
+        "impulse_joints": 0,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "peak_pairs": 50135,
+          "poses": [
+            {
+              "angle": -0.01504979096353054,
+              "created_tick": 1,
+              "entity": "4294952035",
+              "name": "terrain-box",
+              "translation": [
+                -0.004828445613384247,
+                20.67046356201172
+              ]
+            },
+            {
+              "angle": 0.009188295342028141,
+              "created_tick": 1,
+              "entity": "4294951734",
+              "name": "terrain-capsule",
+              "translation": [
+                1.5967105627059937,
+                22.066795349121094
+              ]
+            },
+            {
+              "angle": -0.04321989417076111,
+              "created_tick": 1,
+              "entity": "4294952333",
+              "name": "terrain-hull",
+              "translation": [
+                -1.4185473918914795,
+                23.545949935913086
+              ]
+            },
+            {
+              "angle": 0.0,
+              "created_tick": 1,
+              "entity": "4294951432",
+              "name": "terrain-ball",
+              "translation": [
+                2.999995470046997,
+                24.893869400024414
+              ]
+            }
+          ],
+          "readback_bytes": 80,
+          "surge": null,
+          "tick": 2
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 2,
+        "wall_frame_delta_ms": 16.027
+      },
+      {
+        "active_bodies": 30001,
+        "active_colliders": 30001,
+        "additions": 30001,
+        "clock_frame_delta_ms": 66.666668,
+        "collision_geometry": {
+          "collider_references": 7501,
+          "index_elements": 423,
+          "packed_shapes": 6,
+          "vertex_elements": 301
+        },
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 30269.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 5.650292,
+            "main_frames": 11,
+            "mean_wall_ms": 25.781929199999997,
+            "previous_update_wall_ms": 0.036541000000000004,
+            "render": {
+              "completed_frames": 10,
+              "extract_commands_to_post_cleanup_wall_ms": 4.417791
+            },
+            "wall_fps": 38.78685695871045
+          },
+          "device": {
+            "adapter": "Apple M3 Max",
+            "device_type": "IntegratedGpu",
+            "wgpu_backend": "Metal"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "33.2 FPS | 30.15 ms/frame\nShared GPU | Metal | Apple M3 Max (IntegratedGpu)\nTick 2 | 60 Hz fixed | paused\nBodies 30001 | colliders 30001\nJoints 0 | particles 0\nNexus CPU step 1.93 ms | GPU 12.12 ms @ tick 1\nBevy Update 0.06 ms | Render 6.60 ms\nH HUD | D details | Space pause | N step\nBevy frames 9 | render frames 8 | entities 30269\nFixedUpdate 1 | FixedPostUpdate backlog 1 ticks\nObservation age 0 ticks | mapped 240 B\nNexus CPU step total 33.75 ms\nReserved 30001 bodies | configured 200000 pairs\nRigid solver substeps 4\nSample 2 | peak pairs 50135 | healthy\nTimed solver passes 35 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 3,
+            "bodies": 30001,
+            "body_reservation": 30001,
+            "colliders": 30001,
+            "configured_pair_capacity": 200000,
+            "encode_submit_cpu_total_ms": 35.987999,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 35,
+              "pass_sum_ms": 12.120503999999999,
+              "tick": 1,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 2.241625,
+            "mapped_readback_bytes": 320,
+            "mpm_solver_substeps": null,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 54561,
+              "readback_bytes": 80,
+              "tick": 3
+            },
+            "particle_reservation": null,
+            "particles": 0,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 3
+          }
+        },
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 12.120503999999999,
+          "tick": 1,
+          "unavailable": null
+        },
+        "impulse_joints": 0,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "peak_pairs": 54561,
+          "poses": [
+            {
+              "angle": -0.021561291068792343,
+              "created_tick": 1,
+              "entity": "4294952035",
+              "name": "terrain-box",
+              "translation": [
+                -0.007404616568237543,
+                20.65231704711914
+              ]
+            },
+            {
+              "angle": 0.015329800546169281,
+              "created_tick": 1,
+              "entity": "4294951734",
+              "name": "terrain-capsule",
+              "translation": [
+                1.5946341753005981,
+                22.04693031311035
+              ]
+            },
+            {
+              "angle": -0.06139664724469185,
+              "created_tick": 1,
+              "entity": "4294952333",
+              "name": "terrain-hull",
+              "translation": [
+                -1.4267714023590088,
+                23.56631851196289
+              ]
+            },
+            {
+              "angle": 0.0,
+              "created_tick": 1,
+              "entity": "4294951432",
+              "name": "terrain-ball",
+              "translation": [
+                2.999995470046997,
+                24.886714935302734
+              ]
+            }
+          ],
+          "readback_bytes": 80,
+          "surge": null,
+          "tick": 3
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 3,
+        "wall_frame_delta_ms": 5.650292
+      },
+      {
+        "active_bodies": 30001,
+        "active_colliders": 30001,
+        "additions": 30001,
+        "clock_frame_delta_ms": 66.666668,
+        "collision_geometry": {
+          "collider_references": 7501,
+          "index_elements": 423,
+          "packed_shapes": 6,
+          "vertex_elements": 301
+        },
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 30269.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 13.412375,
+            "main_frames": 17,
+            "mean_wall_ms": 21.888885437499997,
+            "previous_update_wall_ms": 0.030708,
+            "render": {
+              "completed_frames": 16,
+              "extract_commands_to_post_cleanup_wall_ms": 12.508833000000001
+            },
+            "wall_fps": 45.685286391366546
+          },
+          "device": {
+            "adapter": "Apple M3 Max",
+            "device_type": "IntegratedGpu",
+            "wgpu_backend": "Metal"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "41.1 FPS | 24.34 ms/frame\nShared GPU | Metal | Apple M3 Max (IntegratedGpu)\nTick 11 | 60 Hz fixed | paused\nBodies 30001 | colliders 30001\nJoints 0 | particles 0\nNexus CPU step 4.01 ms | GPU 12.12 ms @ tick 1\nBevy Update 0.04 ms | Render 14.39 ms\nH HUD | D details | Space pause | N step\nBevy frames 14 | render frames 13 | entities 30269\nFixedUpdate 4 | FixedPostUpdate backlog 4 ticks\nObservation age 8 ticks | mapped 320 B\nNexus CPU step total 61.23 ms\nReserved 30001 bodies | configured 200000 pairs\nRigid solver substeps 4\nSample 3 | peak pairs 54561 | healthy\nTimed solver passes 35 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 15,
+            "bodies": 30001,
+            "body_reservation": 30001,
+            "colliders": 30001,
+            "configured_pair_capacity": 200000,
+            "encode_submit_cpu_total_ms": 71.51212399999999,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 35,
+              "pass_sum_ms": 12.120503999999999,
+              "tick": 1,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 2.9714590000000003,
+            "mapped_readback_bytes": 400,
+            "mpm_solver_substeps": null,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 63272,
+              "readback_bytes": 80,
+              "tick": 15
+            },
+            "particle_reservation": null,
+            "particles": 0,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 15
+          }
+        },
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 12.120503999999999,
+          "tick": 1,
+          "unavailable": null
+        },
+        "impulse_joints": 0,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "peak_pairs": 63272,
+          "poses": [
+            {
+              "angle": -0.0667639896273613,
+              "created_tick": 1,
+              "entity": "4294952035",
+              "name": "terrain-box",
+              "translation": [
+                -0.03795936331152916,
+                20.248197555541992
+              ]
+            },
+            {
+              "angle": 0.06035669147968292,
+              "created_tick": 1,
+              "entity": "4294951734",
+              "name": "terrain-capsule",
+              "translation": [
+                1.5972636938095093,
+                21.671104431152344
+              ]
+            },
+            {
+              "angle": -0.17857691645622253,
+              "created_tick": 1,
+              "entity": "4294952333",
+              "name": "terrain-hull",
+              "translation": [
+                -1.4866849184036255,
+                23.46270179748535
+              ]
+            },
+            {
+              "angle": 0.0,
+              "created_tick": 1,
+              "entity": "4294951432",
+              "name": "terrain-ball",
+              "translation": [
+                2.999995470046997,
+                24.588327407836914
+              ]
+            }
+          ],
+          "readback_bytes": 80,
+          "surge": null,
+          "tick": 15
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 15,
+        "wall_frame_delta_ms": 13.412375
+      },
+      {
+        "active_bodies": 30001,
+        "active_colliders": 30001,
+        "additions": 30001,
+        "clock_frame_delta_ms": 66.666668,
+        "collision_geometry": {
+          "collider_references": 7501,
+          "index_elements": 423,
+          "packed_shapes": 6,
+          "vertex_elements": 301
+        },
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 30269.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 6.764917,
+            "main_frames": 24,
+            "mean_wall_ms": 19.17359239130435,
+            "previous_update_wall_ms": 0.036667,
+            "render": {
+              "completed_frames": 23,
+              "extract_commands_to_post_cleanup_wall_ms": 5.533583
+            },
+            "wall_fps": 52.15506721909465
+          },
+          "device": {
+            "adapter": "Apple M3 Max",
+            "device_type": "IntegratedGpu",
+            "wgpu_backend": "Metal"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "49.3 FPS | 20.30 ms/frame\nShared GPU | Metal | Apple M3 Max (IntegratedGpu)\nTick 27 | 60 Hz fixed | paused\nBodies 30001 | colliders 30001\nJoints 0 | particles 0\nNexus CPU step 3.90 ms | GPU 12.12 ms @ tick 1\nBevy Update 0.04 ms | Render 15.29 ms\nH HUD | D details | Space pause | N step\nBevy frames 21 | render frames 20 | entities 30269\nFixedUpdate 3 | FixedPostUpdate backlog 3 ticks\nObservation age 12 ticks | mapped 400 B\nNexus CPU step total 100.20 ms\nReserved 30001 bodies | configured 200000 pairs\nRigid solver substeps 4\nSample 15 | peak pairs 63272 | healthy\nTimed solver passes 35 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 30,
+            "bodies": 30001,
+            "body_reservation": 30001,
+            "colliders": 30001,
+            "configured_pair_capacity": 200000,
+            "encode_submit_cpu_total_ms": 107.20766699999996,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 35,
+              "pass_sum_ms": 12.120503999999999,
+              "tick": 1,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 2.5651659999999996,
+            "mapped_readback_bytes": 480,
+            "mpm_solver_substeps": null,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 66362,
+              "readback_bytes": 80,
+              "tick": 30
+            },
+            "particle_reservation": null,
+            "particles": 0,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 30
+          }
+        },
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 12.120503999999999,
+          "tick": 1,
+          "unavailable": null
+        },
+        "impulse_joints": 0,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "peak_pairs": 66362,
+          "poses": [
+            {
+              "angle": -0.11578502506017685,
+              "created_tick": 1,
+              "entity": "4294952035",
+              "name": "terrain-box",
+              "translation": [
+                -0.07602393627166748,
+                19.19690704345703
+              ]
+            },
+            {
+              "angle": 0.07866749167442322,
+              "created_tick": 1,
+              "entity": "4294951734",
+              "name": "terrain-capsule",
+              "translation": [
+                1.6655611991882324,
+                20.70545196533203
+              ]
+            },
+            {
+              "angle": -0.22355583310127258,
+              "created_tick": 1,
+              "entity": "4294952333",
+              "name": "terrain-hull",
+              "translation": [
+                -1.5293872356414795,
+                22.592283248901367
+              ]
+            },
+            {
+              "angle": -0.023579895496368408,
+              "created_tick": 1,
+              "entity": "4294951432",
+              "name": "terrain-ball",
+              "translation": [
+                2.993419885635376,
+                23.609426498413086
+              ]
+            }
+          ],
+          "readback_bytes": 80,
+          "surge": null,
+          "tick": 30
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 30,
+        "wall_frame_delta_ms": 6.764917
+      },
+      {
+        "active_bodies": 30001,
+        "active_colliders": 30001,
+        "additions": 30001,
+        "clock_frame_delta_ms": 66.666668,
+        "collision_geometry": {
+          "collider_references": 7501,
+          "index_elements": 423,
+          "packed_shapes": 6,
+          "vertex_elements": 301
+        },
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 30269.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 7.857125,
+            "main_frames": 35,
+            "mean_wall_ms": 17.391513470588233,
+            "previous_update_wall_ms": 0.033334,
+            "render": {
+              "completed_frames": 34,
+              "extract_commands_to_post_cleanup_wall_ms": 6.795417
+            },
+            "wall_fps": 57.49930859618148
+          },
+          "device": {
+            "adapter": "Apple M3 Max",
+            "device_type": "IntegratedGpu",
+            "wgpu_backend": "Metal"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "55.6 FPS | 17.97 ms/frame\nShared GPU | Metal | Apple M3 Max (IntegratedGpu)\nTick 58 | 60 Hz fixed | paused\nBodies 30001 | colliders 30001\nJoints 0 | particles 0\nNexus CPU step 2.30 ms | GPU 12.12 ms @ tick 1\nBevy Update 0.03 ms | Render 14.21 ms\nH HUD | D details | Space pause | N step\nBevy frames 32 | render frames 31 | entities 30269\nFixedUpdate 2 | FixedPostUpdate backlog 2 ticks\nObservation age 28 ticks | mapped 480 B\nNexus CPU step total 161.98 ms\nReserved 30001 bodies | configured 200000 pairs\nRigid solver substeps 4\nSample 30 | peak pairs 66362 | healthy\nTimed solver passes 35 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 60,
+            "bodies": 30001,
+            "body_reservation": 30001,
+            "colliders": 30001,
+            "configured_pair_capacity": 200000,
+            "encode_submit_cpu_total_ms": 165.9214589999999,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 35,
+              "pass_sum_ms": 4.223872,
+              "tick": 60,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 1.997334,
+            "mapped_readback_bytes": 560,
+            "mpm_solver_substeps": null,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 66674,
+              "readback_bytes": 80,
+              "tick": 60
+            },
+            "particle_reservation": null,
+            "particles": 0,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 60
+          }
+        },
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 4.223872,
+          "tick": 60,
+          "unavailable": null
+        },
+        "impulse_joints": 0,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "peak_pairs": 66674,
+          "poses": [
+            {
+              "angle": -0.21382714807987213,
+              "created_tick": 1,
+              "entity": "4294952035",
+              "name": "terrain-box",
+              "translation": [
+                -0.1521533876657486,
+                15.254948616027832
+              ]
+            },
+            {
+              "angle": 0.6605151295661926,
+              "created_tick": 1,
+              "entity": "4294951734",
+              "name": "terrain-capsule",
+              "translation": [
+                1.5619453191757202,
+                16.8347110748291
+              ]
+            },
+            {
+              "angle": -0.5338454246520996,
+              "created_tick": 1,
+              "entity": "4294952333",
+              "name": "terrain-hull",
+              "translation": [
+                -1.9362750053405762,
+                18.81244468688965
+              ]
+            },
+            {
+              "angle": -0.6292693614959717,
+              "created_tick": 1,
+              "entity": "4294951432",
+              "name": "terrain-ball",
+              "translation": [
+                2.696646213531494,
+                20.055892944335938
+              ]
+            }
+          ],
+          "readback_bytes": 80,
+          "surge": null,
+          "tick": 60
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 60,
+        "wall_frame_delta_ms": 7.857125
+      },
+      {
+        "active_bodies": 30001,
+        "active_colliders": 30001,
+        "additions": 30001,
+        "clock_frame_delta_ms": 66.666668,
+        "collision_geometry": {
+          "collider_references": 7501,
+          "index_elements": 423,
+          "packed_shapes": 6,
+          "vertex_elements": 301
+        },
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 30269.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 25.150834,
+            "main_frames": 53,
+            "mean_wall_ms": 16.99594071153846,
+            "previous_update_wall_ms": 0.090416,
+            "render": {
+              "completed_frames": 52,
+              "extract_commands_to_post_cleanup_wall_ms": 23.823166999999998
+            },
+            "wall_fps": 58.83757874732435
+          },
+          "device": {
+            "adapter": "Apple M3 Max",
+            "device_type": "IntegratedGpu",
+            "wgpu_backend": "Metal"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "58.7 FPS | 17.02 ms/frame\nShared GPU | Metal | Apple M3 Max (IntegratedGpu)\nTick 116 | 60 Hz fixed | paused\nBodies 30001 | colliders 30001\nJoints 0 | particles 0\nNexus CPU step 1.82 ms | GPU 4.22 ms @ tick 60\nBevy Update 0.03 ms | Render 16.96 ms\nH HUD | D details | Space pause | N step\nBevy frames 50 | render frames 49 | entities 30269\nFixedUpdate 4 | FixedPostUpdate backlog 4 ticks\nObservation age 56 ticks | mapped 560 B\nNexus CPU step total 276.95 ms\nReserved 30001 bodies | configured 200000 pairs\nRigid solver substeps 4\nSample 60 | peak pairs 66674 | healthy\nTimed solver passes 35 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 120,
+            "bodies": 30001,
+            "body_reservation": 30001,
+            "colliders": 30001,
+            "configured_pair_capacity": 200000,
+            "encode_submit_cpu_total_ms": 284.803297,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 35,
+              "pass_sum_ms": 4.402289000000001,
+              "tick": 120,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 1.838209,
+            "mapped_readback_bytes": 640,
+            "mpm_solver_substeps": null,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 74727,
+              "readback_bytes": 80,
+              "tick": 120
+            },
+            "particle_reservation": null,
+            "particles": 0,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 120
+          }
+        },
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 4.402289000000001,
+          "tick": 120,
+          "unavailable": null
+        },
+        "impulse_joints": 0,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "peak_pairs": 74727,
+          "poses": [
+            {
+              "angle": -2.3766822814941406,
+              "created_tick": 1,
+              "entity": "4294952035",
+              "name": "terrain-box",
+              "translation": [
+                -2.28684663772583,
+                4.677209854125977
+              ]
+            },
+            {
+              "angle": 2.3247594833374023,
+              "created_tick": 1,
+              "entity": "4294951734",
+              "name": "terrain-capsule",
+              "translation": [
+                -2.264476776123047,
+                6.053647041320801
+              ]
+            },
+            {
+              "angle": 0.3355153799057007,
+              "created_tick": 1,
+              "entity": "4294952333",
+              "name": "terrain-hull",
+              "translation": [
+                -6.642649173736572,
+                4.981729984283447
+              ]
+            },
+            {
+              "angle": -1.1524698734283447,
+              "created_tick": 1,
+              "entity": "4294951432",
+              "name": "terrain-ball",
+              "translation": [
+                -2.6415019035339355,
+                10.057629585266113
+              ]
+            }
+          ],
+          "readback_bytes": 80,
+          "surge": null,
+          "tick": 120
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 120,
+        "wall_frame_delta_ms": 25.150834
+      },
+      {
+        "active_bodies": 30001,
+        "active_colliders": 30001,
+        "additions": 30001,
+        "clock_frame_delta_ms": 66.666668,
+        "collision_geometry": {
+          "collider_references": 7501,
+          "index_elements": 423,
+          "packed_shapes": 6,
+          "vertex_elements": 301
+        },
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 30269.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 15.778375,
+            "main_frames": 86,
+            "mean_wall_ms": 17.391932736842104,
+            "previous_update_wall_ms": 0.032417,
+            "render": {
+              "completed_frames": 85,
+              "extract_commands_to_post_cleanup_wall_ms": 14.42125
+            },
+            "wall_fps": 57.49792246388209
+          },
+          "device": {
+            "adapter": "Apple M3 Max",
+            "device_type": "IntegratedGpu",
+            "wgpu_backend": "Metal"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "57.9 FPS | 17.28 ms/frame\nShared GPU | Metal | Apple M3 Max (IntegratedGpu)\nTick 236 | 60 Hz fixed | paused\nBodies 30001 | colliders 30001\nJoints 0 | particles 0\nNexus CPU step 2.40 ms | GPU 4.81 ms @ tick 180\nBevy Update 0.04 ms | Render 24.48 ms\nH HUD | D details | Space pause | N step\nBevy frames 83 | render frames 82 | entities 30269\nFixedUpdate 4 | FixedPostUpdate backlog 4 ticks\nObservation age 56 ticks | mapped 720 B\nNexus CPU step total 520.35 ms\nReserved 30001 bodies | configured 200000 pairs\nRigid solver substeps 4\nSample 180 | peak pairs 86846 | healthy\nTimed solver passes 35 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 240,
+            "bodies": 30001,
+            "body_reservation": 30001,
+            "colliders": 30001,
+            "configured_pair_capacity": 200000,
+            "encode_submit_cpu_total_ms": 528.1926290000001,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 35,
+              "pass_sum_ms": 5.201625,
+              "tick": 240,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 2.0625,
+            "mapped_readback_bytes": 800,
+            "mpm_solver_substeps": null,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 93723,
+              "readback_bytes": 80,
+              "tick": 240
+            },
+            "particle_reservation": null,
+            "particles": 0,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 240
+          }
+        },
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 5.201625,
+          "tick": 240,
+          "unavailable": null
+        },
+        "impulse_joints": 0,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "peak_pairs": 93723,
+          "poses": [
+            {
+              "angle": -2.344627857208252,
+              "created_tick": 1,
+              "entity": "4294952035",
+              "name": "terrain-box",
+              "translation": [
+                -4.089345455169678,
+                2.8673813343048096
+              ]
+            },
+            {
+              "angle": 1.5981823205947876,
+              "created_tick": 1,
+              "entity": "4294951734",
+              "name": "terrain-capsule",
+              "translation": [
+                -3.5882961750030518,
+                3.8562331199645996
+              ]
+            },
+            {
+              "angle": 1.1374804973602295,
+              "created_tick": 1,
+              "entity": "4294952333",
+              "name": "terrain-hull",
+              "translation": [
+                -9.234169960021973,
+                -0.2037046104669571
+              ]
+            },
+            {
+              "angle": 0.6778736114501953,
+              "created_tick": 1,
+              "entity": "4294951432",
+              "name": "terrain-ball",
+              "translation": [
+                -6.335541725158691,
+                3.598893165588379
+              ]
+            }
+          ],
+          "readback_bytes": 80,
+          "surge": null,
+          "tick": 240
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 240,
+        "wall_frame_delta_ms": 15.778375
+      },
+      {
+        "active_bodies": 30001,
+        "active_colliders": 30001,
+        "additions": 30001,
+        "clock_frame_delta_ms": 66.666668,
+        "collision_geometry": {
+          "collider_references": 7501,
+          "index_elements": 423,
+          "packed_shapes": 6,
+          "vertex_elements": 301
+        },
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 30269.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 8.877667,
+            "main_frames": 104,
+            "mean_wall_ms": 19.08900882692308,
+            "previous_update_wall_ms": 0.048458,
+            "render": {
+              "completed_frames": 103,
+              "extract_commands_to_post_cleanup_wall_ms": 6.363958
+            },
+            "wall_fps": 52.38616677622376
+          },
+          "device": {
+            "adapter": "Apple M3 Max",
+            "device_type": "IntegratedGpu",
+            "wgpu_backend": "Metal"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "52.2 FPS | 19.14 ms/frame\nShared GPU | Metal | Apple M3 Max (IntegratedGpu)\nTick 296 | 60 Hz fixed | paused\nBodies 30001 | colliders 30001\nJoints 0 | particles 0\nNexus CPU step 3.99 ms | GPU 5.20 ms @ tick 240\nBevy Update 0.10 ms | Render 21.70 ms\nH HUD | D details | Space pause | N step\nBevy frames 101 | render frames 100 | entities 30269\nFixedUpdate 4 | FixedPostUpdate backlog 4 ticks\nObservation age 56 ticks | mapped 800 B\nNexus CPU step total 700.31 ms\nReserved 30001 bodies | configured 200000 pairs\nRigid solver substeps 4\nSample 240 | peak pairs 93723 | healthy\nTimed solver passes 35 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 300,
+            "bodies": 30001,
+            "body_reservation": 30001,
+            "colliders": 30001,
+            "configured_pair_capacity": 200000,
+            "encode_submit_cpu_total_ms": 716.1760039999996,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 35,
+              "pass_sum_ms": 5.776330999999997,
+              "tick": 300,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 4.19925,
+            "mapped_readback_bytes": 880,
+            "mpm_solver_substeps": null,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 103588,
+              "readback_bytes": 80,
+              "tick": 300
+            },
+            "particle_reservation": null,
+            "particles": 0,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 300
+          }
+        },
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 5.776330999999997,
+          "tick": 300,
+          "unavailable": null
+        },
+        "impulse_joints": 0,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "peak_pairs": 103588,
+          "poses": [
+            {
+              "angle": -2.349313974380493,
+              "created_tick": 1,
+              "entity": "4294952035",
+              "name": "terrain-box",
+              "translation": [
+                -4.123170375823975,
+                2.828235387802124
+              ]
+            },
+            {
+              "angle": 1.6536425352096558,
+              "created_tick": 1,
+              "entity": "4294951734",
+              "name": "terrain-capsule",
+              "translation": [
+                -3.6110353469848633,
+                3.792235851287842
+              ]
+            },
+            {
+              "angle": 1.1455131769180298,
+              "created_tick": 1,
+              "entity": "4294952333",
+              "name": "terrain-hull",
+              "translation": [
+                -9.296353340148926,
+                -0.29385870695114136
+              ]
+            },
+            {
+              "angle": 0.7916126251220703,
+              "created_tick": 1,
+              "entity": "4294951432",
+              "name": "terrain-ball",
+              "translation": [
+                -6.430492877960205,
+                3.426211357116699
+              ]
+            }
+          ],
+          "readback_bytes": 80,
+          "surge": null,
+          "tick": 300
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 300,
+        "wall_frame_delta_ms": 8.877667
+      },
+      {
+        "active_bodies": 30001,
+        "active_colliders": 30001,
+        "additions": 30001,
+        "clock_frame_delta_ms": 66.666668,
+        "collision_geometry": {
+          "collider_references": 7501,
+          "index_elements": 423,
+          "packed_shapes": 6,
+          "vertex_elements": 301
+        },
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 30269.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 24.092375,
+            "main_frames": 182,
+            "mean_wall_ms": 27.678653916666683,
+            "previous_update_wall_ms": 0.07579100000000001,
+            "render": {
+              "completed_frames": 181,
+              "extract_commands_to_post_cleanup_wall_ms": 22.356667
+            },
+            "wall_fps": 36.128924586099565
+          },
+          "device": {
+            "adapter": "Apple M3 Max",
+            "device_type": "IntegratedGpu",
+            "wgpu_backend": "Metal"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "35.3 FPS | 28.31 ms/frame\nShared GPU | Metal | Apple M3 Max (IntegratedGpu)\nTick 596 | 60 Hz fixed | paused\nBodies 30001 | colliders 30001\nJoints 0 | particles 0\nNexus CPU step 3.18 ms | GPU 6.73 ms @ tick 540\nBevy Update 0.04 ms | Render 25.13 ms\nH HUD | D details | Space pause | N step\nBevy frames 179 | render frames 178 | entities 30269\nFixedUpdate 4 | FixedPostUpdate backlog 4 ticks\nObservation age 56 ticks | mapped 1200 B\nNexus CPU step total 1552.29 ms\nReserved 30001 bodies | configured 200000 pairs\nRigid solver substeps 4\nSample 540 | peak pairs 131472 | healthy\nTimed solver passes 35 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 600,
+            "bodies": 30001,
+            "body_reservation": 30001,
+            "colliders": 30001,
+            "configured_pair_capacity": 200000,
+            "encode_submit_cpu_total_ms": 1564.117708999999,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 35,
+              "pass_sum_ms": 6.709125,
+              "tick": 600,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 3.1550409999999998,
+            "mapped_readback_bytes": 1280,
+            "mpm_solver_substeps": null,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 131472,
+              "readback_bytes": 80,
+              "tick": 600
+            },
+            "particle_reservation": null,
+            "particles": 0,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 600
+          }
+        },
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 6.709125,
+          "tick": 600,
+          "unavailable": null
+        },
+        "impulse_joints": 0,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "peak_pairs": 131472,
+          "poses": [
+            {
+              "angle": -2.1418678760528564,
+              "created_tick": 1,
+              "entity": "4294952035",
+              "name": "terrain-box",
+              "translation": [
+                -4.379698276519775,
+                2.751570701599121
+              ]
+            },
+            {
+              "angle": 1.7583523988723755,
+              "created_tick": 1,
+              "entity": "4294951734",
+              "name": "terrain-capsule",
+              "translation": [
+                -3.5738961696624756,
+                3.7382874488830566
+              ]
+            },
+            {
+              "angle": 1.1393094062805176,
+              "created_tick": 1,
+              "entity": "4294952333",
+              "name": "terrain-hull",
+              "translation": [
+                -9.391904830932617,
+                -0.26087191700935364
+              ]
+            },
+            {
+              "angle": 0.5173324346542358,
+              "created_tick": 1,
+              "entity": "4294951432",
+              "name": "terrain-ball",
+              "translation": [
+                -6.586936950683594,
+                3.429448127746582
+              ]
+            }
+          ],
+          "readback_bytes": 80,
+          "surge": null,
+          "tick": 600
+        },
+        "particles": 0,
+        "removals": 0,
+        "tick": 600,
+        "wall_frame_delta_ms": 24.092375
+      }
+    ],
+    "clock_frame_delta_ms": 66.666668,
+    "collision_geometry": {
+      "collider_references": 7501,
+      "index_elements": 423,
+      "packed_shapes": 6,
+      "vertex_elements": 301
+    },
+    "complete": true,
+    "deterministic": true,
+    "diagnostics": {
+      "bevy": {
+        "entity_count": 30271.0,
+        "fixed_update_iterations": 0,
+        "latest_wall_ms": 21.591458,
+        "main_frames": 187,
+        "mean_wall_ms": 25.395331205128223,
+        "previous_update_wall_ms": 17.356666999999998,
+        "render": {
+          "completed_frames": 186,
+          "extract_commands_to_post_cleanup_wall_ms": 2.871625
+        },
+        "wall_fps": 39.37731671710052
+      },
+      "device": {
+        "adapter": "Apple M3 Max",
+        "device_type": "IntegratedGpu",
+        "wgpu_backend": "Metal"
+      },
+      "fixed_input_backlog_ticks": 0,
+      "hud_text": "35.3 FPS | 28.31 ms/frame\nShared GPU | Metal | Apple M3 Max (IntegratedGpu)\nTick 596 | 60 Hz fixed | paused\nBodies 30001 | colliders 30001\nJoints 0 | particles 0\nNexus CPU step 3.18 ms | GPU 6.73 ms @ tick 540\nBevy Update 0.04 ms | Render 25.13 ms\nH HUD | D details | Space pause | N step\nBevy frames 179 | render frames 178 | entities 30269\nFixedUpdate 4 | FixedPostUpdate backlog 4 ticks\nObservation age 56 ticks | mapped 1200 B\nNexus CPU step total 1552.29 ms\nReserved 30001 bodies | configured 200000 pairs\nRigid solver substeps 4\nSample 540 | peak pairs 131472 | healthy\nTimed solver passes 35 / 2048",
+      "observation_age_ticks": 0,
+      "physics": {
+        "articulated_joints": 0,
+        "authored_tick": 600,
+        "bodies": 30001,
+        "body_reservation": 30001,
+        "colliders": 30001,
+        "configured_pair_capacity": 200000,
+        "encode_submit_cpu_total_ms": 1564.117708999999,
+        "error": null,
+        "fixed_hz": 59.99999880000003,
+        "gpu_solver_sample": {
+          "pass_capacity": 2048,
+          "pass_count": 35,
+          "pass_sum_ms": 6.709125,
+          "tick": 600,
+          "unavailable": null
+        },
+        "impulse_joints": 0,
+        "last_cpu_step_ms": 3.1550409999999998,
+        "mapped_readback_bytes": 1280,
+        "mpm_solver_substeps": null,
+        "observation": {
+          "effective_pair_capacity": null,
+          "first_invalid_tick": null,
+          "peak_pairs": 131472,
+          "readback_bytes": 80,
+          "tick": 600
+        },
+        "particle_reservation": null,
+        "particles": 0,
+        "paused": true,
+        "rigid_solver_substeps": 4,
+        "shared_device": true,
+        "submitted_tick": 600
+      }
+    },
+    "encode_submit_cpu_ms": 1564.117708999999,
+    "error": null,
+    "example": "Polyline (30,000)",
+    "gpu_rigid_impulse_joints": 0,
+    "gpu_step_timing": {
+      "pass_capacity": 2048,
+      "pass_count": 35,
+      "pass_sum_ms": 6.709125,
+      "tick": 600,
+      "unavailable": null
+    },
+    "impulse_joints": 0,
+    "mapped_readback_bytes": 1280,
+    "moved_slots": 0,
+    "observation": {
+      "first_invalid_tick": null,
+      "missing": [],
+      "peak_pairs": 131472,
+      "poses": [
+        {
+          "angle": -2.1418678760528564,
+          "created_tick": 1,
+          "entity": "4294952035",
+          "name": "terrain-box",
+          "translation": [
+            -4.379698276519775,
+            2.751570701599121
+          ]
+        },
+        {
+          "angle": 1.7583523988723755,
+          "created_tick": 1,
+          "entity": "4294951734",
+          "name": "terrain-capsule",
+          "translation": [
+            -3.5738961696624756,
+            3.7382874488830566
+          ]
+        },
+        {
+          "angle": 1.1393094062805176,
+          "created_tick": 1,
+          "entity": "4294952333",
+          "name": "terrain-hull",
+          "translation": [
+            -9.391904830932617,
+            -0.26087191700935364
+          ]
+        },
+        {
+          "angle": 0.5173324346542358,
+          "created_tick": 1,
+          "entity": "4294951432",
+          "name": "terrain-ball",
+          "translation": [
+            -6.586936950683594,
+            3.429448127746582
+          ]
+        }
+      ],
+      "readback_bytes": 80,
+      "surge": null,
+      "tick": 600
+    },
+    "particles": 0,
+    "removals": 0,
+    "shared_device": true,
+    "submitted_tick": 600,
+    "target_tick": 600,
+    "wall_frame_delta_ms": 21.591458
+  },
+  "gpu_selection": {
+    "DISPLAY": "/var/run/com.apple.launchd.07z3l80caO/org.xquartz:0"
+  },
+  "stdout": {
+    "bytes": 32726,
+    "sha256": "0a28b6ab2e62c34e32b3604fd8a9e65942ae063918c7d88679c8592304a6c2d3"
+  },
+  "stderr": {
+    "bytes": 677,
+    "sha256": "f4cb0134041d8f158df508aaed669a106a3d64dfe22ae4c79b5532da84c2911e"
+  },
+  "capture": {
+    "path": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/product-runs/e7480ac/deterministic/polyline/capture.png",
+    "bytes": 925366,
+    "sha256": "8dc2eb6f8d58ba8d943ae4d164cbf56bb46c9c688f13bdf07b56ed247ce80cf0",
+    "png": true,
+    "dimensions": [
+      2400,
+      1560
+    ]
+  },
+  "validation_errors": []
+}

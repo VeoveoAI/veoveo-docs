@@ -1,0 +1,59 @@
+{
+  "rev": "860b6d43284c3ea1a897a69754e69743ea2b78ae",
+  "steps": [
+    {
+      "stage": "wasm",
+      "argv": [
+        "cargo",
+        "build",
+        "--release",
+        "--locked",
+        "--target",
+        "wasm32-unknown-unknown",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--example",
+        "box-pile"
+      ],
+      "started": "2026-12-04T01:29:08.197823+00:00",
+      "elapsed_s": 82.60281183291227,
+      "exit": 0
+    },
+    {
+      "stage": "bindings",
+      "argv": [
+        "wasm-bindgen",
+        "--target",
+        "web",
+        "--no-typescript",
+        "--out-name",
+        "nexus_gallery",
+        "--out-dir",
+        "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/pull-web-860b6d4/box-pile",
+        "/tmp/nexus-bevy-joint-expansion-2026-12-03/nexus-target-def08f5/wasm32-unknown-unknown/release/examples/box-pile.wasm"
+      ],
+      "started": "2026-12-04T01:30:30.801107+00:00",
+      "elapsed_s": 4.578960500657558,
+      "exit": 0
+    }
+  ],
+  "assets": [
+    {
+      "file": "nexus_gallery_bg.wasm",
+      "bytes": 107614285,
+      "sha256": "733a45d428b6172767fd7a09ec7f6df230e137928ac9e8aa05f64f30e115eb56"
+    },
+    {
+      "file": "nexus_gallery.js",
+      "bytes": 112304,
+      "sha256": "c262d8fa8ca43d51b106ac00962dd3fa9ce6729631809a8420a7cb7ac3769fee"
+    },
+    {
+      "file": "index.html",
+      "bytes": 2820,
+      "sha256": "c398420105ee599f459ea5bd1b239a9c54de65705f57372913ab997c04016b6f"
+    }
+  ]
+}

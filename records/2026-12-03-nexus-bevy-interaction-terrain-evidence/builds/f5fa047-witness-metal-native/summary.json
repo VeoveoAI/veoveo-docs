@@ -1,0 +1,46 @@
+{
+  "source": "f5fa047388ee8343728234647e08e512f3009ca2",
+  "phase": "native",
+  "platform": "metal",
+  "commands": [
+    {
+      "name": "release-trimesh",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--example",
+        "trimesh"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 9.012579208239913,
+      "started_utc": "2026-12-04T01:35:27.694773+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/f5fa047-witness-metal-native/release-trimesh.log"
+    },
+    {
+      "name": "release-polyline",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--example",
+        "polyline"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 6.521875665523112,
+      "started_utc": "2026-12-04T01:35:40.544270+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/f5fa047-witness-metal-native/release-polyline.log"
+    }
+  ],
+  "failures": []
+}

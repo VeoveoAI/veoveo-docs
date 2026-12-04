@@ -1,0 +1,40 @@
+{
+  "source": "dcc8d9588c4b43d8666891ffe9f51aa4fe16a0a3",
+  "binary_sha256": "2dafefc07a8bc6fcb7c22deda1247bc57d05570bed5a7a70ab5a513d313a7922",
+  "note": "linux-gesture.py initially saved an X11 import screenshot to before.png. Bevy Screenshot::primary_window used the same destination asynchronously and overwrote it. pull-process.json records the initial import file identity. The final before.png is the actual Bevy RGBA framebuffer capture; the earlier import copy is preserved separately if available. Do not treat the two hashes as one image.",
+  "final_files": {
+    "before.png": {
+      "bytes": 640908,
+      "sha256": "c138ccbf85b20cc433720be6c7c47ebc6397355919eb1b3098794ffde4b8312b"
+    },
+    "during.png": {
+      "bytes": 375703,
+      "sha256": "43e8d7e063f9328ee550321f5eaca427b12b4d9e4e33f2c6c9a4851252bfa9bd"
+    },
+    "after.png": {
+      "bytes": 375113,
+      "sha256": "45d399d17b68fd1ab7debf85371c2478e37b0c0eeb41622bb4d0b9391efad14a"
+    },
+    "pull.png": {
+      "bytes": 592373,
+      "sha256": "a9e7383b56e42a6e731bef5745c6c3b99a886abdab254a4cbf8a6f55dc67427e"
+    },
+    "released.png": {
+      "bytes": 593021,
+      "sha256": "6cb73cfc6633745310fe0a63b3a23dbd3fd6987e198172f130c3c263859d36f5"
+    },
+    "stdout.log": {
+      "bytes": 1546427,
+      "sha256": "b6fc344968026e1696cf86588c46ab80c949d82af139679db7729c72d42b48a6"
+    },
+    "events.json": {
+      "bytes": 1033,
+      "sha256": "605339877bf78e0d3840393ef939969198b51c1f2cccba62c3043bb7df250b2e"
+    },
+    "initial-import-copy": {
+      "bytes": 154780,
+      "sha256": "203786feee6782404941e6fab1a45fa93f76fe606f5661053e9f2e9b1c8dc720",
+      "path": "/tmp/nexus-bevy-interaction-terrain-2026-12-03/product-runs/linux-pull-dcc8-03-before.png"
+    }
+  }
+}

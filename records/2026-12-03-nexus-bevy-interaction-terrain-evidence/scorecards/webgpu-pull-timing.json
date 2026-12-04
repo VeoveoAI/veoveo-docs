@@ -1,0 +1,35 @@
+{
+  "events": "chrome-runs/pull-trace-final/instrumented/summary.json",
+  "score": "scorecards/webgpu-grab.json",
+  "clock": "wall microseconds from input post and before diagnostic GPU readback after submitted solver step",
+  "button_to_first_applied_step_observation_ms": 134.978,
+  "pointer_move_to_response_by_position_threshold_m": {
+    "0.0001": {
+      "after_drag_ms": 20.918,
+      "after_button_ms": 217.978,
+      "tick": 246,
+      "observed_delta_m": 0.01913216304608562
+    },
+    "0.001": {
+      "after_drag_ms": 20.918,
+      "after_button_ms": 217.978,
+      "tick": 246,
+      "observed_delta_m": 0.01913216304608562
+    },
+    "0.01": {
+      "after_drag_ms": 20.918,
+      "after_button_ms": 217.978,
+      "tick": 246,
+      "observed_delta_m": 0.01913216304608562
+    },
+    "0.1": {
+      "after_drag_ms": 161.918,
+      "after_button_ms": 358.978,
+      "tick": 248,
+      "observed_delta_m": 0.1030558335125339
+    }
+  },
+  "mouseup_to_released_observation_ms": 5.6,
+  "pick_request_to_async_result_ms": 83,
+  "note": "Instrumented timings include input/frame scheduling. The app-reported pick includes queueing, GPU execution and async readback."
+}

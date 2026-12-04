@@ -1,0 +1,52 @@
+[
+  {
+    "scene": "trimesh",
+    "synthetic": "direct_replayed_as_fixture",
+    "expected_exit": 0,
+    "errors": [],
+    "max_early_diff": 0.0
+  },
+  {
+    "scene": "trimesh",
+    "synthetic": "early_position_shift",
+    "expected_exit": 1,
+    "errors": [
+      "1 terrain-cylinder.0 early 0.125 m"
+    ],
+    "max_early_diff": 0.125
+  },
+  {
+    "scene": "trimesh",
+    "synthetic": "body_through_terrain",
+    "expected_exit": 1,
+    "errors": [
+      "600 terrain-ball terrain penetration -95.1177"
+    ],
+    "max_early_diff": 0.0
+  },
+  {
+    "scene": "polyline",
+    "synthetic": "direct_replayed_as_fixture",
+    "expected_exit": 0,
+    "errors": [],
+    "max_early_diff": 0.0
+  },
+  {
+    "scene": "polyline",
+    "synthetic": "early_position_shift",
+    "expected_exit": 1,
+    "errors": [
+      "1 terrain-hull.0 early 0.125 m"
+    ],
+    "max_early_diff": 0.125
+  },
+  {
+    "scene": "polyline",
+    "synthetic": "body_through_terrain",
+    "expected_exit": 1,
+    "errors": [
+      "600 terrain-ball terrain penetration -81.8197"
+    ],
+    "max_early_diff": 0.0
+  }
+]

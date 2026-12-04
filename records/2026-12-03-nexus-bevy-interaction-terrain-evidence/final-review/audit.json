@@ -1,0 +1,132 @@
+{
+  "requested_model": "deepinfra/XiaomiMiMo/MiMo-V2.6-Pro",
+  "session": "ses_f9886b549c5f4284904d6c302b1af1a7",
+  "reused": true,
+  "seconds": 270.21771758422256,
+  "events": 18,
+  "event_types": {
+    "step_start": 6,
+    "tool_use": 5,
+    "step_finish": 5,
+    "text": 2
+  },
+  "export_verified_models": [
+    {
+      "id": "msg_23ec87a74001WQbJpIIQQAJipI",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_23ec8f855001zbMLNPJSTJCxxi",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_23ec97aeb001R4TLwLouyNwG4C",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_23ec9debb001WCiEHF3u4edmTx",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_23eca7ee1001THQNTdva8RqiLG",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    },
+    {
+      "id": "msg_23ecb247d001Hene6ShJg3q7Xy",
+      "model": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "providerID": "deepinfra",
+        "variant": "default"
+      }
+    }
+  ],
+  "events_sha256": "c1faeb6ecefe59daaa0234d2b1eea86d1a07dbcfca0112d12754322e52f967e0",
+  "tool_count": 5,
+  "tools": [
+    {
+      "tool": "read",
+      "status": "completed",
+      "input": {
+        "path": "/Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-03-nexus-bevy-interaction-terrain.md"
+      },
+      "exit_code": null,
+      "duration_ms": 635,
+      "output_bytes": 25948,
+      "output_sha256": "9512cb031008dfddd5affe390fca1a6af1c0b6644ff6cfda174e4a4f02457eba",
+      "output_excerpt": "Read file /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-03-nexus-bevy-interaction-terrain.md, lines 1-83\n1: # Bevy 0.20.1 rigid-body grabbing and terrain geometry\n2: \n3: The gallery now has fourteen entries. Shift + left drag moves a body in the existing 4,000-box pile. The two new examples implement the original 14,200-body Trimesh and 30,000-body Polyline scenes. All three ran on native Appl",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-03-nexus-bevy-interaction-terrain-evidence\npython3 - <<'EOF'\nimport json\nt=json.load(open('scorecards/terrain-matrix.json'))\ns=json.dumps(t)[:400]; print('terrain-matrix keys:', list(t.keys())[:12])\nrows=t.get('rows') or t.get('scenes') or t\nimport re\nprint([m.group() for m in re.finditer(r'\"(bodies|packed_geometr[a-z_]*|references|peak_pairs|gpu[a-z_]*|fps|wall[a-z_]*|sample_ticket)\"\\s*:\\s*[^,}]{1,25}', json.dumps(t))][:26])\nfor f in ['scorecards/metal-grab-second.json','scorecards/linux-grab.json','scorecards/webgpu-grab.json']:\n    d=json.load(open(f))\n    ks=[k for k in d if not isinstance(d[k],(list,dict))]\n    print('==',f, 'keys:', list(d.keys())[:14])\n    print('  ', {k:d[k] for k in ks if any(t in k.lower() for t in ('pick','ms','tick','slot','contact','separation','travel','release','spring','hit','bytes'))})\n    m=d.get('matched_neighbors') or d.get('neighbor') or d.get('contacts')\n    print('   contacts/neighbors:', json.dumps(m)[:260])\nEOF"
+      },
+      "exit_code": 1,
+      "duration_ms": 9948,
+      "output_bytes": 127,
+      "output_sha256": "2f8a7c65204338016d3281fd70334810aaf13747bf3dd256f78daee118d573f8",
+      "output_excerpt": "Traceback (most recent call last):\n  File \"<stdin>\", line 3, in <module>\nAttributeError: 'list' object has no attribute 'keys'\n",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-03-nexus-bevy-interaction-terrain-evidence\npython3 - <<'EOF'\nimport json,re\nt=json.load(open('scorecards/terrain-matrix.json'))\nprint('terrain-matrix rows:', len(t))\nfor r in t[:8]:\n    print({k:r[k] for k in r if not isinstance(r[k],(list,dict)) and any(x in k.lower() for x in ('scene','platform','bodies','packed','refer','peak','gpu','fps','wall','tick'))})\nfor f in ['scorecards/metal-grab-second.json','scorecards/linux-grab.json','scorecards/webgpu-grab.json']:\n    d=json.load(open(f))\n    print('==',f)\n    print('  keys:', list(d.keys())[:16])\n    flat={k:d[k] for k in d if not isinstance(d[k],(list,dict)) and any(x in k.lower() for x in ('pick','tick','slot','contact','separation','travel','release','spring','hit','byte','ms'))}\n    print('  ', json.dumps(flat)[:420])\n    for k in ('contacts','contact_partners','matched_neighbors','neighbors','events'):\n        if isinstance(d.get(k),list): print('  ',k,'len',len(d[k]), json.dumps(d[k][:2])[:220])\nEOF"
+      },
+      "exit_code": 0,
+      "duration_ms": 11633,
+      "output_bytes": 3133,
+      "output_sha256": "ab37d4a80230430d5a453ef9a1b17e559031886bec3ce87fc6f024d269d17769",
+      "output_excerpt": "terrain-matrix rows: 21\n{'platform': 'metal', 'scene': 'trimesh', 'early_max_outside_reference_m': 3.562011716695679e-07, 'pair_peak': 120299}\n{'platform': 'metal', 'scene': 'trimesh', 'early_max_outside_reference_m': 3.562011716695679e-07, 'pair_peak': 120299}\n{'platform': 'metal', 'scene': 'polyline', 'early_max_outside_reference_m': 0.03165223205566292, 'pair_peak': 131952}\n{'platform': 'metal'",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-03-nexus-bevy-interaction-terrain-evidence\npython3 - <<'EOF'\nimport json,re\nc=json.load(open('chrome-runs/e7480ac/production-pull/production/summary.json'))\ns=json.dumps(c)\nprint('chrome prod:', [m.group() for m in re.finditer(r'\"(submitted_tick|observed_tick|pick[a-z_]*|hit[a-z_]*|miss[a-z_]*|ray[a-z_]*|release[a-z_]*|spring[a-z_]*)\"\\s*:\\s*[^,}]{1,45}', s)][:16])\np=json.load(open('product-runs/linux-pull-dcc8-03/control/process.json'))\nprint('linux control exit:', p.get('exit') or p.get('exit_code'), 'keys:', list(p.keys())[:12])\ns2=json.dumps(p)\nprint(' ', [m.group() for m in re.finditer(r'\"(adapter|device_type|wgpu_backend|shared_device|submitted_tick|pick[a-z_]*|rays?|bytes)\"\\s*:\\s*[^,}]{1,45}', s2)][:10])\nsp=json.load(open('deployment/e7480ac/stable-promotion.json'))\nflat={k:sp[k] for k in sp if not isinstance(sp[k],(list,dict))}\nprint('stable-promotion:', json.dumps(flat)[:320])\nprint('  checks/verified:', type(sp.get('checks')), sp.get('verified_count'), sp.get('all_passed'))\npub=json.load(open('deployment/publication.json'))\nprint('publication:', [m.group() for m in re.finditer(r'\"(published_head|qualified|branch|remote_head|match|fast)\"\\s*:\\s*[^,}]{1,60}', json.dumps(pub))][:6])\nEOF"
+      },
+      "exit_code": 0,
+      "duration_ms": 13584,
+      "output_bytes": 944,
+      "output_sha256": "f7c1c64d6b29a41c1896de15d9edae2bd30930c798ddee8cde51818ce643c43f",
+      "output_excerpt": "chrome prod: ['\"submitted_tick\": 304', '\"pick\": {\"hit\": {\"created_tick\": 1', '\"pick_completions\": 3', '\"pick_readback_bytes\": 144', '\"pick_requests\": 3', '\"spring\": {\"applied_ticks\": 40', '\"released_tick\": 283', '\"missing\": []', '\"submitted_tick\": 304', '\"submitted_tick\": 1', '\"pick\": null', '\"pick_completions\": 0', '\"pick_readback_bytes\": 0', '\"pick_requests\": 0', '\"spring\": null', '\"submitted_ti",
+      "truncated": false
+    },
+    {
+      "tool": "shell",
+      "status": "completed",
+      "input": {
+        "command": "cd /Users/rozgo/VeoveoAI/veoveo-docs/records/2026-12-03-nexus-bevy-interaction-terrain-evidence\npython3 - <<'EOF'\nimport json,re,gzip\nc=json.load(open('chrome-runs/e7480ac/production-pull/production/summary.json'))\nph=json.dumps(c).find('\"hit\"')\nprint('prod pick.hit ok:', '\"latency_ms\"' in json.dumps(c) or '9.5' in json.dumps(c))\nm=re.search(r'\"hit\": \\{[^}]{0,300}', json.dumps(c)); print(m.group()[:280] if m else 'n/a')\np=json.load(open('product-runs/linux-pull-dcc8-03/control/process.json'))\nprint('linux control exit:', p.get('exit'), 'elapsed:', p.get('elapsed_s'))\nprint(' extra/selected:', json.dumps(p.get('extra'))[:200], json.dumps(p.get('selected'))[:140])\nsp=json.load(open('deployment/e7480ac/stable-promotion.json'))\nprint('stable keys:', list(sp.keys()))\nprint(' ', {k:sp[k] for k in sp if isinstance(sp[k],(int,bool,str))})\nb=json.load(open('builds/e7480ac-full-metal-checks/summary.json'))\nst=b.get('steps',b.get('commands',[]))\nprint('build cmds:', len(st), 'all exit 0:', all((x.get('exit_code',x.get('exit'))==0) for x in st), 'names:', [x.get('name') for x in st][:10])\nbp=json.load(open('regressions/box-pile-score.json'))\nprint('box-pile:', {k:bp[k] for k in bp if isinstance(bp[k],(int,bool,str)) or k in ('pick','picks','idle')})\nprint(' ', json.dumps(bp)[:260])\nrc=json.load(open('regressions/controls/summary.json'))\nprint('controls:', {k:rc[k] for k in rc if isinstance(rc[k],(int,bool,str))}, json.dumps(rc)[:180])\nEOF\ngit -C /Users/rozgo/VeoveoAI/nexus log --oneline -3 e7480ac319b19e26801b72f980d79f5271ccc0e8 2>/dev/null | head -3\nls /Users/rozgo/VeoveoAI/nexus/crates/bevy_nexus3d/src/interaction.rs /Users/rozgo/VeoveoAI/nexus/crates/bevy_nexus3d/examples/trimesh.rs /Users/rozgo/VeoveoAI/nexus/crates/bevy_nexus2d/examples/polyline.rs 2>&1\ngrep -c \"request_pick\\|NexusPointSpring\" /Users/rozgo/VeoveoAI/nexus/crates/bevy_nexus3d/src/interaction.rs"
+      },
+      "exit_code": 0,
+      "duration_ms": 14925,
+      "output_bytes": 2200,
+      "output_sha256": "984acbf20e87d1c8207beb7dfef7c9b6e630325a590ddbf7239dcebaef7438f2",
+      "output_excerpt": "prod pick.hit ok: True\n\"hit\": {\"created_tick\": 1, \"distance\": 40.08854675292969, \"entity\": \"4294963919\", \"local_point\": [-0.5292050838470459, 0.20405793190002441, -0.31741783022880554], \"request_id\": 3, \"world_point\": [6.621746063232422, -6.621748447418213, 6.237332344055176]\nlinux control exit: 0 elapsed: 38.79820317728445\n extra/selected: [1850, 3010, 3050, 3811, 3829, 3832, 3852] 3410\nstable ke",
+      "truncated": false
+    }
+  ]
+}

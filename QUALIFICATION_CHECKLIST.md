@@ -460,9 +460,9 @@ resulting interval in the run evidence. Distances use the authored world units
 
 ### O.5 Grabbing and terrain geometry
 
-- [ ] Verify a real grab, off-center pull, second-body response and release on the running pile. Record timing and observation costs.
-- [ ] Qualify both complete upstream terrain scenes, physical contact and shared geometry storage across the three backends.
-- [ ] Verify existing controls and scenes, publish the fourteen-entry gallery and record its independent review.
+- [x] Verify a real grab, off-center pull, second-body response and release on the running pile. Record timing and observation costs.
+- [x] Qualify both complete upstream terrain scenes, physical contact and shared geometry storage across the three backends.
+- [x] Verify existing controls and scenes, publish the fourteen-entry gallery and record its independent review.
 
 ## G. Model-driven acceptance (last)
 

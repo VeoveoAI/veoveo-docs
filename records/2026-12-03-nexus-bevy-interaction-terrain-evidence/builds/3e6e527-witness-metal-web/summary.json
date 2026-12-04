@@ -1,0 +1,86 @@
+{
+  "source": "3e6e527d13ec178ae5e3b33c78c753a42a65c5b1",
+  "phase": "web",
+  "platform": "metal",
+  "commands": [
+    {
+      "name": "wasm-trimesh",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--example",
+        "trimesh",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 7.667045874521136,
+      "started_utc": "2026-12-04T01:51:44.473343+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/3e6e527-witness-metal-web/wasm-trimesh.log"
+    },
+    {
+      "name": "bindgen-trimesh",
+      "argv": [
+        "wasm-bindgen",
+        "--target",
+        "web",
+        "--no-typescript",
+        "--out-name",
+        "nexus_gallery",
+        "--out-dir",
+        "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/witness-3e6e527/trimesh",
+        "/private/tmp/nexus-bevy-rigid-expansion-2026-12-03/nexus-target-16593/wasm32-unknown-unknown/release/examples/trimesh.wasm"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 6.492021665908396,
+      "started_utc": "2026-12-04T01:51:52.142179+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/3e6e527-witness-metal-web/bindgen-trimesh.log"
+    },
+    {
+      "name": "wasm-polyline",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--example",
+        "polyline",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 7.947370790876448,
+      "started_utc": "2026-12-04T01:51:58.635904+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/3e6e527-witness-metal-web/wasm-polyline.log"
+    },
+    {
+      "name": "bindgen-polyline",
+      "argv": [
+        "wasm-bindgen",
+        "--target",
+        "web",
+        "--no-typescript",
+        "--out-name",
+        "nexus_gallery",
+        "--out-dir",
+        "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/witness-3e6e527/polyline",
+        "/private/tmp/nexus-bevy-rigid-expansion-2026-12-03/nexus-target-16593/wasm32-unknown-unknown/release/examples/polyline.wasm"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 4.043630457483232,
+      "started_utc": "2026-12-04T01:52:06.583770+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/3e6e527-witness-metal-web/bindgen-polyline.log"
+    }
+  ],
+  "failures": []
+}

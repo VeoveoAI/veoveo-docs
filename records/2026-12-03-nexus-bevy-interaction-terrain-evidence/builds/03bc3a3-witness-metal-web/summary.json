@@ -1,0 +1,70 @@
+{
+  "source": "03bc3a3c5dbeb4a8f25b289ae54e0d8ab83160f1",
+  "phase": "web",
+  "platform": "metal",
+  "commands": [
+    {
+      "name": "wasm-trimesh",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--example",
+        "trimesh",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.6903164153918624,
+      "started_utc": "2026-12-04T01:31:35.908095+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/03bc3a3-witness-metal-web/wasm-trimesh.log"
+    },
+    {
+      "name": "bindgen-trimesh",
+      "argv": [
+        "wasm-bindgen",
+        "--target",
+        "web",
+        "--no-typescript",
+        "--out-name",
+        "nexus_gallery",
+        "--out-dir",
+        "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/witness-03bc3a3/trimesh",
+        "/private/tmp/nexus-bevy-rigid-expansion-2026-12-03/nexus-target-16593/wasm32-unknown-unknown/release/examples/trimesh.wasm"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 4.44462133385241,
+      "started_utc": "2026-12-04T01:31:36.599663+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/03bc3a3-witness-metal-web/bindgen-trimesh.log"
+    },
+    {
+      "name": "wasm-polyline",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "gallery",
+        "--example",
+        "polyline",
+        "--target",
+        "wasm32-unknown-unknown"
+      ],
+      "exit_code": 101,
+      "elapsed_s": 0.7357765408232808,
+      "started_utc": "2026-12-04T01:31:41.045653+00:00",
+      "log": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/builds/03bc3a3-witness-metal-web/wasm-polyline.log"
+    }
+  ],
+  "failures": [
+    "wasm-polyline"
+  ]
+}

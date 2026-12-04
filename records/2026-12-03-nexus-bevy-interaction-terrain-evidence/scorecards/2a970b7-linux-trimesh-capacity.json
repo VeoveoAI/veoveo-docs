@@ -1,0 +1,2064 @@
+{
+  "scene": "trimesh",
+  "platform": "linux",
+  "basis": "capacity",
+  "device": {
+    "adapter": "NVIDIA GeForce RTX 4090",
+    "device_type": "DiscreteGpu",
+    "wgpu_backend": "Vulkan"
+  },
+  "source": {
+    "path": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/linux-runs/2a970b7/full/trimesh/summary.json",
+    "bytes": 68619,
+    "sha256": "a9108996892f4811f0df4eb21d96bcc430fef6d6effb773d9e875426ec5768bd"
+  },
+  "controls": [
+    {
+      "path": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/reference-runs/trimesh/capacity-repeat-01/summary.json",
+      "bytes": 232288,
+      "sha256": "360c695eb3312a3708f3c52ba9a3fc84af556df2b0dc18d269ba22ea74fc8d67"
+    },
+    {
+      "path": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/reference-runs/trimesh/capacity-repeat-02/summary.json",
+      "bytes": 232296,
+      "sha256": "4d8713191f37ceecf7a7f2180e7ff810ce09ff9140a92cf719c3ab2170fb8a2c"
+    }
+  ],
+  "counts": 14201,
+  "rows": 10,
+  "early_coordinates": 36,
+  "binary32_equal": 36,
+  "early_max_outside_reference_m": 3.562011716695679e-07,
+  "readback_sizes": [
+    188
+  ],
+  "mapped_bytes": 3008,
+  "pair_peak": 119901,
+  "pair_capacity": 200000,
+  "minimum_sphere_clearance_m": 2.690408192367839,
+  "support_samples": [
+    {
+      "tick": 120,
+      "name": "terrain-cylinder",
+      "bevy_gap_m": -0.002973502892571589,
+      "direct_gaps_m": [
+        -0.03905543352220475,
+        -0.004157221559476398
+      ]
+    },
+    {
+      "tick": 240,
+      "name": "terrain-cylinder",
+      "bevy_gap_m": -0.0020491534584577975,
+      "direct_gaps_m": [
+        -0.025011181683909034,
+        -0.0015106992583960865
+      ]
+    },
+    {
+      "tick": 300,
+      "name": "terrain-cylinder",
+      "bevy_gap_m": -0.000828267206801625,
+      "direct_gaps_m": [
+        -0.027108408186796717,
+        -0.0018623422769392661
+      ]
+    },
+    {
+      "tick": 600,
+      "name": "terrain-cylinder",
+      "bevy_gap_m": -0.0010318951676979715,
+      "direct_gaps_m": [
+        -0.027065107291308177,
+        -0.0014642843308202425
+      ]
+    }
+  ],
+  "final_sphere_clearances_m": [
+    [
+      "terrain-ball",
+      2.7515717789957064
+    ]
+  ],
+  "early": [
+    {
+      "tick": 1,
+      "name": "terrain-ball",
+      "axis": 0,
+      "value": 0.03999999910593033,
+      "ref": [
+        0.04,
+        0.04
+      ],
+      "outside_m": 8.940696724635266e-10
+    },
+    {
+      "tick": 1,
+      "name": "terrain-ball",
+      "axis": 1,
+      "value": 8.398296356201172,
+      "ref": [
+        8.398296,
+        8.398296
+      ],
+      "outside_m": 3.562011716695679e-07
+    },
+    {
+      "tick": 1,
+      "name": "terrain-ball",
+      "axis": 2,
+      "value": 0.03999999910593033,
+      "ref": [
+        0.04,
+        0.04
+      ],
+      "outside_m": 8.940696724635266e-10
+    },
+    {
+      "tick": 1,
+      "name": "terrain-box",
+      "axis": 0,
+      "value": 0.009999999776482582,
+      "ref": [
+        0.01,
+        0.01
+      ],
+      "outside_m": 2.2351741811588166e-10
+    },
+    {
+      "tick": 1,
+      "name": "terrain-box",
+      "axis": 1,
+      "value": 3.598296880722046,
+      "ref": [
+        3.5982969,
+        3.5982969
+      ],
+      "outside_m": 1.9277953899887734e-08
+    },
+    {
+      "tick": 1,
+      "name": "terrain-box",
+      "axis": 2,
+      "value": 0.009999999776482582,
+      "ref": [
+        0.01,
+        0.01
+      ],
+      "outside_m": 2.2351741811588166e-10
+    },
+    {
+      "tick": 1,
+      "name": "terrain-cylinder",
+      "axis": 0,
+      "value": 0.0,
+      "ref": [
+        0.0,
+        0.0
+      ],
+      "outside_m": 0.0
+    },
+    {
+      "tick": 1,
+      "name": "terrain-cylinder",
+      "axis": 1,
+      "value": 1.998296856880188,
+      "ref": [
+        1.9982969,
+        1.9982969
+      ],
+      "outside_m": 4.311981194327075e-08
+    },
+    {
+      "tick": 1,
+      "name": "terrain-cylinder",
+      "axis": 2,
+      "value": 0.0,
+      "ref": [
+        0.0,
+        0.0
+      ],
+      "outside_m": 0.0
+    },
+    {
+      "tick": 1,
+      "name": "terrain-hull",
+      "axis": 0,
+      "value": 1.149999976158142,
+      "ref": [
+        1.15,
+        1.15
+      ],
+      "outside_m": 2.3841857821338408e-08
+    },
+    {
+      "tick": 1,
+      "name": "terrain-hull",
+      "axis": 1,
+      "value": 9.998296737670898,
+      "ref": [
+        9.998297,
+        9.998297
+      ],
+      "outside_m": 2.6232910244061713e-07
+    },
+    {
+      "tick": 1,
+      "name": "terrain-hull",
+      "axis": 2,
+      "value": 1.149999976158142,
+      "ref": [
+        1.15,
+        1.15
+      ],
+      "outside_m": 2.3841857821338408e-08
+    },
+    {
+      "tick": 2,
+      "name": "terrain-ball",
+      "axis": 0,
+      "value": 0.03999999910593033,
+      "ref": [
+        0.04,
+        0.04
+      ],
+      "outside_m": 8.940696724635266e-10
+    },
+    {
+      "tick": 2,
+      "name": "terrain-ball",
+      "axis": 1,
+      "value": 8.393867492675781,
+      "ref": [
+        8.3938675,
+        8.3938675
+      ],
+      "outside_m": 7.324219453153091e-09
+    },
+    {
+      "tick": 2,
+      "name": "terrain-ball",
+      "axis": 2,
+      "value": 0.03999999910593033,
+      "ref": [
+        0.04,
+        0.04
+      ],
+      "outside_m": 8.940696724635266e-10
+    },
+    {
+      "tick": 2,
+      "name": "terrain-box",
+      "axis": 0,
+      "value": 0.009999999776482582,
+      "ref": [
+        0.01,
+        0.01
+      ],
+      "outside_m": 2.2351741811588166e-10
+    },
+    {
+      "tick": 2,
+      "name": "terrain-box",
+      "axis": 1,
+      "value": 3.5938687324523926,
+      "ref": [
+        3.5938687,
+        3.5938687
+      ],
+      "outside_m": 3.245239277305245e-08
+    },
+    {
+      "tick": 2,
+      "name": "terrain-box",
+      "axis": 2,
+      "value": 0.009999999776482582,
+      "ref": [
+        0.01,
+        0.01
+      ],
+      "outside_m": 2.2351741811588166e-10
+    },
+    {
+      "tick": 2,
+      "name": "terrain-cylinder",
+      "axis": 0,
+      "value": 0.0,
+      "ref": [
+        0.0,
+        0.0
+      ],
+      "outside_m": 0.0
+    },
+    {
+      "tick": 2,
+      "name": "terrain-cylinder",
+      "axis": 1,
+      "value": 1.9938688278198242,
+      "ref": [
+        1.9938688,
+        1.9938688
+      ],
+      "outside_m": 2.781982422206397e-08
+    },
+    {
+      "tick": 2,
+      "name": "terrain-cylinder",
+      "axis": 2,
+      "value": 0.0,
+      "ref": [
+        0.0,
+        0.0
+      ],
+      "outside_m": 0.0
+    },
+    {
+      "tick": 2,
+      "name": "terrain-hull",
+      "axis": 0,
+      "value": 1.149999976158142,
+      "ref": [
+        1.15,
+        1.15
+      ],
+      "outside_m": 2.3841857821338408e-08
+    },
+    {
+      "tick": 2,
+      "name": "terrain-hull",
+      "axis": 1,
+      "value": 9.993867874145508,
+      "ref": [
+        9.993868,
+        9.993868
+      ],
+      "outside_m": 1.2585449304935992e-07
+    },
+    {
+      "tick": 2,
+      "name": "terrain-hull",
+      "axis": 2,
+      "value": 1.149999976158142,
+      "ref": [
+        1.15,
+        1.15
+      ],
+      "outside_m": 2.3841857821338408e-08
+    },
+    {
+      "tick": 3,
+      "name": "terrain-ball",
+      "axis": 0,
+      "value": 0.03999999910593033,
+      "ref": [
+        0.04,
+        0.04
+      ],
+      "outside_m": 8.940696724635266e-10
+    },
+    {
+      "tick": 3,
+      "name": "terrain-ball",
+      "axis": 1,
+      "value": 8.386714935302734,
+      "ref": [
+        8.386715,
+        8.386715
+      ],
+      "outside_m": 6.469726621105565e-08
+    },
+    {
+      "tick": 3,
+      "name": "terrain-ball",
+      "axis": 2,
+      "value": 0.03999999910593033,
+      "ref": [
+        0.04,
+        0.04
+      ],
+      "outside_m": 8.940696724635266e-10
+    },
+    {
+      "tick": 3,
+      "name": "terrain-box",
+      "axis": 0,
+      "value": 0.009999999776482582,
+      "ref": [
+        0.01,
+        0.01
+      ],
+      "outside_m": 2.2351741811588166e-10
+    },
+    {
+      "tick": 3,
+      "name": "terrain-box",
+      "axis": 1,
+      "value": 3.5867156982421875,
+      "ref": [
+        3.5867157,
+        3.5867157
+      ],
+      "outside_m": 1.7578125621753315e-09
+    },
+    {
+      "tick": 3,
+      "name": "terrain-box",
+      "axis": 2,
+      "value": 0.009999999776482582,
+      "ref": [
+        0.01,
+        0.01
+      ],
+      "outside_m": 2.2351741811588166e-10
+    },
+    {
+      "tick": 3,
+      "name": "terrain-cylinder",
+      "axis": 0,
+      "value": 0.0,
+      "ref": [
+        0.0,
+        0.0
+      ],
+      "outside_m": 0.0
+    },
+    {
+      "tick": 3,
+      "name": "terrain-cylinder",
+      "axis": 1,
+      "value": 1.9867156744003296,
+      "ref": [
+        1.9867157,
+        1.9867157
+      ],
+      "outside_m": 2.559967038351374e-08
+    },
+    {
+      "tick": 3,
+      "name": "terrain-cylinder",
+      "axis": 2,
+      "value": 0.0,
+      "ref": [
+        0.0,
+        0.0
+      ],
+      "outside_m": 0.0
+    },
+    {
+      "tick": 3,
+      "name": "terrain-hull",
+      "axis": 0,
+      "value": 1.149999976158142,
+      "ref": [
+        1.15,
+        1.15
+      ],
+      "outside_m": 2.3841857821338408e-08
+    },
+    {
+      "tick": 3,
+      "name": "terrain-hull",
+      "axis": 1,
+      "value": 9.986715316772461,
+      "ref": [
+        9.986715,
+        9.986715
+      ],
+      "outside_m": 3.167724607067157e-07
+    },
+    {
+      "tick": 3,
+      "name": "terrain-hull",
+      "axis": 2,
+      "value": 1.149999976158142,
+      "ref": [
+        1.15,
+        1.15
+      ],
+      "outside_m": 2.3841857821338408e-08
+    }
+  ],
+  "checkpoints": [
+    {
+      "tick": 1,
+      "bodies": 14201,
+      "peak_pairs": 2100,
+      "readback_bytes": 188,
+      "direct_ground_contacts": [
+        31,
+        31
+      ],
+      "subjects": [
+        {
+          "name": "terrain-ball",
+          "translation": [
+            0.03999999910593033,
+            8.398296356201172,
+            0.03999999910593033
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.6891494459887975,
+            "vertical_m": 7.709146910212374,
+            "surface_distance_m": 7.520557221597761,
+            "ball_to_core_m": 7.020557221597761,
+            "skin_radius_m": 0.0,
+            "ball_clearance_m": 7.020557221597761
+          },
+          "direct": [
+            {
+              "height_m": 0.6891494456883508,
+              "vertical_m": 7.7091465543116495,
+              "surface_distance_m": 7.520556874114719,
+              "ball_to_core_m": 7.020556874114719,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 7.020556874114719
+            },
+            {
+              "height_m": 0.6891494456883508,
+              "vertical_m": 7.7091465543116495,
+              "surface_distance_m": 7.520556874114719,
+              "ball_to_core_m": 7.020556874114719,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 7.020556874114719
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-box",
+          "translation": [
+            0.009999999776482582,
+            3.598296880722046,
+            0.009999999776482582
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.6992307614971993,
+            "vertical_m": 2.8990661192248464,
+            "support_gap_to_local_plane_m": 2.1697396121108623
+          },
+          "direct": [
+            {
+              "height_m": 0.6992307614220877,
+              "vertical_m": 2.899066138577912,
+              "support_gap_to_local_plane_m": 2.1697396309321455
+            },
+            {
+              "height_m": 0.6992307614220877,
+              "vertical_m": 2.899066138577912,
+              "support_gap_to_local_plane_m": 2.1697396309321455
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-cylinder",
+          "translation": [
+            0.0,
+            1.998296856880188,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.7025912,
+            "vertical_m": 1.295705656880188,
+            "support_gap_to_local_plane_m": 0.6574358290773857
+          },
+          "direct": [
+            {
+              "height_m": 0.7025912,
+              "vertical_m": 1.2957057,
+              "support_gap_to_local_plane_m": 0.6574358710123526
+            },
+            {
+              "height_m": 0.7025912,
+              "vertical_m": 1.2957057,
+              "support_gap_to_local_plane_m": 0.6574358710123526
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-hull",
+          "translation": [
+            1.149999976158142,
+            9.998296737670898,
+            1.149999976158142
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.31614077155199727,
+            "vertical_m": 9.682155966118902
+          },
+          "direct": [
+            {
+              "height_m": 0.31614076354008724,
+              "vertical_m": 9.682156236459914
+            },
+            {
+              "height_m": 0.31614076354008724,
+              "vertical_m": 9.682156236459914
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 2,
+      "bodies": 14201,
+      "peak_pairs": 2100,
+      "readback_bytes": 188,
+      "direct_ground_contacts": [
+        31,
+        31
+      ],
+      "subjects": [
+        {
+          "name": "terrain-ball",
+          "translation": [
+            0.03999999910593033,
+            8.393867492675781,
+            0.03999999910593033
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.6891494459887975,
+            "vertical_m": 7.704718046686984,
+            "surface_distance_m": 7.516234280778959,
+            "ball_to_core_m": 7.016234280778959,
+            "skin_radius_m": 0.0,
+            "ball_clearance_m": 7.016234280778959
+          },
+          "direct": [
+            {
+              "height_m": 0.6891494456883508,
+              "vertical_m": 7.70471805431165,
+              "surface_distance_m": 7.516234288127075,
+              "ball_to_core_m": 7.016234288127075,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 7.016234288127075
+            },
+            {
+              "height_m": 0.6891494456883508,
+              "vertical_m": 7.70471805431165,
+              "surface_distance_m": 7.516234288127075,
+              "ball_to_core_m": 7.016234288127075,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 7.016234288127075
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-box",
+          "translation": [
+            0.009999999776482582,
+            3.5938687324523926,
+            0.009999999776482582
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.6992307614971993,
+            "vertical_m": 2.894637970955193,
+            "support_gap_to_local_plane_m": 2.1654331403920972
+          },
+          "direct": [
+            {
+              "height_m": 0.6992307614220877,
+              "vertical_m": 2.894637938577912,
+              "support_gap_to_local_plane_m": 2.1654331089044785
+            },
+            {
+              "height_m": 0.6992307614220877,
+              "vertical_m": 2.894637938577912,
+              "support_gap_to_local_plane_m": 2.1654331089044785
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-cylinder",
+          "translation": [
+            0.0,
+            1.9938688278198242,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.7025912,
+            "vertical_m": 1.2912776278198241,
+            "support_gap_to_local_plane_m": 0.6531294732922802
+          },
+          "direct": [
+            {
+              "height_m": 0.7025912,
+              "vertical_m": 1.2912776,
+              "support_gap_to_local_plane_m": 0.6531294462368885
+            },
+            {
+              "height_m": 0.7025912,
+              "vertical_m": 1.2912776,
+              "support_gap_to_local_plane_m": 0.6531294462368885
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-hull",
+          "translation": [
+            1.149999976158142,
+            9.993867874145508,
+            1.149999976158142
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.31614077155199727,
+            "vertical_m": 9.677727102593511
+          },
+          "direct": [
+            {
+              "height_m": 0.31614076354008724,
+              "vertical_m": 9.677727236459914
+            },
+            {
+              "height_m": 0.31614076354008724,
+              "vertical_m": 9.677727236459914
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 3,
+      "bodies": 14201,
+      "peak_pairs": 2100,
+      "readback_bytes": 188,
+      "direct_ground_contacts": [
+        32,
+        32
+      ],
+      "subjects": [
+        {
+          "name": "terrain-ball",
+          "translation": [
+            0.03999999910593033,
+            8.386714935302734,
+            0.03999999910593033
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.6891494459887975,
+            "vertical_m": 7.697565489313937,
+            "surface_distance_m": 7.50925278735729,
+            "ball_to_core_m": 7.00925278735729,
+            "skin_radius_m": 0.0,
+            "ball_clearance_m": 7.00925278735729
+          },
+          "direct": [
+            {
+              "height_m": 0.6891494456883508,
+              "vertical_m": 7.69756555431165,
+              "surface_distance_m": 7.509252850706295,
+              "ball_to_core_m": 7.009252850706295,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 7.009252850706295
+            },
+            {
+              "height_m": 0.6891494456883508,
+              "vertical_m": 7.69756555431165,
+              "surface_distance_m": 7.509252850706295,
+              "ball_to_core_m": 7.009252850706295,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 7.009252850706295
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-box",
+          "translation": [
+            0.009999999776482582,
+            3.5867156982421875,
+            0.009999999776482582
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.6992307614971993,
+            "vertical_m": 2.887484936744988,
+            "support_gap_to_local_plane_m": 2.158476657082649
+          },
+          "direct": [
+            {
+              "height_m": 0.6992307614220877,
+              "vertical_m": 2.8874849385779124,
+              "support_gap_to_local_plane_m": 2.158476658865209
+            },
+            {
+              "height_m": 0.6992307614220877,
+              "vertical_m": 2.8874849385779124,
+              "support_gap_to_local_plane_m": 2.158476658865209
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-cylinder",
+          "translation": [
+            0.0,
+            1.9867156744003296,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.7025912,
+            "vertical_m": 1.2841244744003295,
+            "support_gap_to_local_plane_m": 0.6461728740491722
+          },
+          "direct": [
+            {
+              "height_m": 0.7025912,
+              "vertical_m": 1.2841245,
+              "support_gap_to_local_plane_m": 0.6461728989454155
+            },
+            {
+              "height_m": 0.7025912,
+              "vertical_m": 1.2841245,
+              "support_gap_to_local_plane_m": 0.6461728989454155
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-hull",
+          "translation": [
+            1.149999976158142,
+            9.986715316772461,
+            1.149999976158142
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.31614077155199727,
+            "vertical_m": 9.670574545220465
+          },
+          "direct": [
+            {
+              "height_m": 0.31614076354008724,
+              "vertical_m": 9.670574236459913
+            },
+            {
+              "height_m": 0.31614076354008724,
+              "vertical_m": 9.670574236459913
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 15,
+      "bodies": 14201,
+      "peak_pairs": 2139,
+      "readback_bytes": 188,
+      "direct_ground_contacts": [
+        63,
+        63
+      ],
+      "subjects": [
+        {
+          "name": "terrain-ball",
+          "translation": [
+            0.03999999910593033,
+            8.088327407836914,
+            0.03999999910593033
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.6891494459887975,
+            "vertical_m": 7.399177961848117,
+            "surface_distance_m": 7.218001807962776,
+            "ball_to_core_m": 6.718001807962776,
+            "skin_radius_m": 0.0,
+            "ball_clearance_m": 6.718001807962776
+          },
+          "direct": [
+            {
+              "height_m": 0.6891494456883508,
+              "vertical_m": 7.399177554311649,
+              "surface_distance_m": 7.218001410079616,
+              "ball_to_core_m": 6.718001410079616,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 6.718001410079616
+            },
+            {
+              "height_m": 0.6891494456883508,
+              "vertical_m": 7.399177554311649,
+              "surface_distance_m": 7.218001410079616,
+              "ball_to_core_m": 6.718001410079616,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 6.718001410079616
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-box",
+          "translation": [
+            0.009999999776482582,
+            3.288328170776367,
+            0.009999999776482582
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.6992307614971993,
+            "vertical_m": 2.5890974092791676,
+            "support_gap_to_local_plane_m": 1.8682882148685527
+          },
+          "direct": [
+            {
+              "height_m": 0.6992307614220877,
+              "vertical_m": 2.5890974385779124,
+              "support_gap_to_local_plane_m": 1.8682882433622272
+            },
+            {
+              "height_m": 0.6992307614220877,
+              "vertical_m": 2.5890974385779124,
+              "support_gap_to_local_plane_m": 1.8682882433622272
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-cylinder",
+          "translation": [
+            0.0,
+            1.6883282661437988,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.7025912,
+            "vertical_m": 0.9857370661437989,
+            "support_gap_to_local_plane_m": 0.3559845477687358
+          },
+          "direct": [
+            {
+              "height_m": 0.7025912,
+              "vertical_m": 0.9857371,
+              "support_gap_to_local_plane_m": 0.3559845806946371
+            },
+            {
+              "height_m": 0.7025912,
+              "vertical_m": 0.9857371,
+              "support_gap_to_local_plane_m": 0.3559845806946371
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-hull",
+          "translation": [
+            1.149999976158142,
+            9.68832778930664,
+            1.149999976158142
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.31614077155199727,
+            "vertical_m": 9.372187017754644
+          },
+          "direct": [
+            {
+              "height_m": 0.31614076354008724,
+              "vertical_m": 9.372187236459913
+            },
+            {
+              "height_m": 0.31614076354008724,
+              "vertical_m": 9.372187236459913
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 30,
+      "bodies": 14201,
+      "peak_pairs": 3281,
+      "readback_bytes": 188,
+      "direct_ground_contacts": [
+        164,
+        164
+      ],
+      "subjects": [
+        {
+          "name": "terrain-ball",
+          "translation": [
+            0.03999999910593033,
+            7.163531303405762,
+            0.03999999910593033
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.6891494459887975,
+            "vertical_m": 6.474381857416964,
+            "surface_distance_m": 6.315326612902886,
+            "ball_to_core_m": 5.815326612902886,
+            "skin_radius_m": 0.0,
+            "ball_clearance_m": 5.815326612902886
+          },
+          "direct": [
+            {
+              "height_m": 0.6891494456883508,
+              "vertical_m": 6.474381854311649,
+              "surface_distance_m": 6.315326609778568,
+              "ball_to_core_m": 5.815326609778568,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 5.815326609778568
+            },
+            {
+              "height_m": 0.6891494456883508,
+              "vertical_m": 6.474381854311649,
+              "surface_distance_m": 6.315326609778568,
+              "ball_to_core_m": 5.815326609778568,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 5.815326609778568
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-box",
+          "translation": [
+            0.010072676464915276,
+            2.3621153831481934,
+            0.028353923931717873
+          ],
+          "rotation": [
+            0.02503729611635208,
+            -0.0003887430648319423,
+            -0.00030018441611900926,
+            0.9996863603591919
+          ],
+          "bevy": {
+            "height_m": 0.6965102929688358,
+            "vertical_m": 1.6656050901793575,
+            "support_gap_to_local_plane_m": 0.991889086057492
+          },
+          "direct": [
+            {
+              "height_m": 0.6957627763941832,
+              "vertical_m": 1.666228823605817,
+              "support_gap_to_local_plane_m": 0.9983982249406456
+            },
+            {
+              "height_m": 0.6958660606921652,
+              "vertical_m": 1.665454439307835,
+              "support_gap_to_local_plane_m": 0.9962908482269666
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-cylinder",
+          "translation": [
+            0.00046835202374495566,
+            1.2144392728805542,
+            0.148475781083107
+          ],
+          "rotation": [
+            0.10192149877548218,
+            -0.00014132953947409987,
+            -0.000721423071809113,
+            0.994792103767395
+          ],
+          "bevy": {
+            "height_m": 0.6806062637241752,
+            "vertical_m": 0.533833009156379,
+            "support_gap_to_local_plane_m": -0.06699080069374652
+          },
+          "direct": [
+            {
+              "height_m": 0.6806084217749198,
+              "vertical_m": 0.5321262782250802,
+              "support_gap_to_local_plane_m": -0.06879515727164176
+            },
+            {
+              "height_m": 0.6806085266557155,
+              "vertical_m": 0.5321264733442844,
+              "support_gap_to_local_plane_m": -0.06879486521636335
+            }
+          ],
+          "direct_ground_contact": [
+            true,
+            true
+          ]
+        },
+        {
+          "name": "terrain-hull",
+          "translation": [
+            1.149999976158142,
+            8.763531684875488,
+            1.149999976158142
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bevy": {
+            "height_m": 0.31614077155199727,
+            "vertical_m": 8.447390913323492
+          },
+          "direct": [
+            {
+              "height_m": 0.31614076354008724,
+              "vertical_m": 8.447391236459913
+            },
+            {
+              "height_m": 0.31614076354008724,
+              "vertical_m": 8.447391236459913
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 60,
+      "bodies": 14201,
+      "peak_pairs": 14954,
+      "readback_bytes": 188,
+      "direct_ground_contacts": [
+        400,
+        400
+      ],
+      "subjects": [
+        {
+          "name": "terrain-ball",
+          "translation": [
+            0.019996503368020058,
+            5.005268573760986,
+            0.03487219288945198
+          ],
+          "rotation": [
+            0.4284588694572449,
+            0.005874518770724535,
+            -0.12971802055835724,
+            0.8941820859909058
+          ],
+          "bevy": {
+            "height_m": 0.6936776900903515,
+            "vertical_m": 4.311590883670635,
+            "surface_distance_m": 4.2074584530685035,
+            "ball_to_core_m": 3.7074584530685035,
+            "skin_radius_m": 0.0,
+            "ball_clearance_m": 3.7074584530685035
+          },
+          "direct": [
+            {
+              "height_m": 0.6849499541210292,
+              "vertical_m": 4.245120045878971,
+              "surface_distance_m": 4.145449804013165,
+              "ball_to_core_m": 3.6454498040131647,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 3.6454498040131647
+            },
+            {
+              "height_m": 0.6885934721209293,
+              "vertical_m": 4.440858327879071,
+              "surface_distance_m": 4.324851641718239,
+              "ball_to_core_m": 3.824851641718239,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 3.824851641718239
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-box",
+          "translation": [
+            0.1376381665468216,
+            2.17228364944458,
+            0.38486698269844055
+          ],
+          "rotation": [
+            0.09335833042860031,
+            0.06382489949464798,
+            -0.06214280426502228,
+            0.9916394352912903
+          ],
+          "bevy": {
+            "height_m": 0.6198784128767953,
+            "vertical_m": 1.5524052365677847,
+            "support_gap_to_local_plane_m": 0.9709524670903611
+          },
+          "direct": [
+            {
+              "height_m": 0.6218376305722101,
+              "vertical_m": 1.5519284694277897,
+              "support_gap_to_local_plane_m": 0.9604674560416241
+            },
+            {
+              "height_m": 0.6539626303338122,
+              "vertical_m": 1.5527219696661878,
+              "support_gap_to_local_plane_m": 1.0009491374139996
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-cylinder",
+          "translation": [
+            0.027577131986618042,
+            1.187251091003418,
+            0.2540048360824585
+          ],
+          "rotation": [
+            0.09254125505685806,
+            0.0645359605550766,
+            -0.062150951474905014,
+            0.9916694760322571
+          ],
+          "bevy": {
+            "height_m": 0.6599314131461814,
+            "vertical_m": 0.5273196778572365,
+            "support_gap_to_local_plane_m": -0.015291908486055439
+          },
+          "direct": [
+            {
+              "height_m": 0.6577851676059424,
+              "vertical_m": 0.5238300323940576,
+              "support_gap_to_local_plane_m": -0.03752757075633073
+            },
+            {
+              "height_m": 0.6695344602934469,
+              "vertical_m": 0.5225654397065532,
+              "support_gap_to_local_plane_m": -0.0006580355225194179
+            }
+          ],
+          "direct_ground_contact": [
+            true,
+            true
+          ]
+        },
+        {
+          "name": "terrain-hull",
+          "translation": [
+            1.2557827234268188,
+            5.38374662399292,
+            1.2508527040481567
+          ],
+          "rotation": [
+            0.0037003145553171635,
+            -0.03468721732497215,
+            0.008354321122169495,
+            0.9993563890457153
+          ],
+          "bevy": {
+            "height_m": 0.28132018880472354,
+            "vertical_m": 5.102426435188196
+          },
+          "direct": [
+            {
+              "height_m": 0.2840171210512662,
+              "vertical_m": 5.131962878948734
+            },
+            {
+              "height_m": 0.280035520944567,
+              "vertical_m": 5.169654479055433
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 120,
+      "bodies": 14201,
+      "peak_pairs": 56187,
+      "readback_bytes": 188,
+      "direct_ground_contacts": [
+        539,
+        539
+      ],
+      "subjects": [
+        {
+          "name": "terrain-ball",
+          "translation": [
+            -0.05667993798851967,
+            4.4405622482299805,
+            0.18147999048233032
+          ],
+          "rotation": [
+            0.7871698141098022,
+            -0.08285411447286606,
+            0.3007165193557739,
+            0.5320416688919067
+          ],
+          "bevy": {
+            "height_m": 0.6708434484326138,
+            "vertical_m": 3.7697187997973667,
+            "surface_distance_m": 3.688500913173591,
+            "ball_to_core_m": 3.188500913173591,
+            "skin_radius_m": 0.0,
+            "ball_clearance_m": 3.188500913173591
+          },
+          "direct": [
+            {
+              "height_m": 0.5880412569273481,
+              "vertical_m": 3.8393087430726514,
+              "surface_distance_m": 3.7227014337616495,
+              "ball_to_core_m": 3.2227014337616495,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 3.2227014337616495
+            },
+            {
+              "height_m": 0.5248925373472688,
+              "vertical_m": 4.019854862652732,
+              "surface_distance_m": 3.8990277142036,
+              "ball_to_core_m": 3.3990277142036,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 3.3990277142036
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-box",
+          "translation": [
+            0.3222672641277313,
+            2.144284248352051,
+            0.4325559735298157
+          ],
+          "rotation": [
+            0.10550428926944733,
+            -0.06468123942613602,
+            -0.08903465420007706,
+            0.9883106350898743
+          ],
+          "bevy": {
+            "height_m": 0.578030323257978,
+            "vertical_m": 1.5662539250940728,
+            "support_gap_to_local_plane_m": 0.9800075091505848
+          },
+          "direct": [
+            {
+              "height_m": 0.6335274363468005,
+              "vertical_m": 1.5211861636531996,
+              "support_gap_to_local_plane_m": 0.8752846930964079
+            },
+            {
+              "height_m": 0.6407449108286458,
+              "vertical_m": 1.5402989891713543,
+              "support_gap_to_local_plane_m": 0.9643906497069673
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-cylinder",
+          "translation": [
+            0.15310534834861755,
+            1.1774028539657593,
+            0.2610222399234772
+          ],
+          "rotation": [
+            0.09690941870212555,
+            -0.06367215514183044,
+            -0.09072932600975037,
+            0.9891018271446228
+          ],
+          "bevy": {
+            "height_m": 0.6352259323273324,
+            "vertical_m": 0.5421769216384269,
+            "support_gap_to_local_plane_m": -0.002973502892571589
+          },
+          "direct": [
+            {
+              "height_m": 0.6592365164848137,
+              "vertical_m": 0.5172426835151862,
+              "support_gap_to_local_plane_m": -0.03905543352220475
+            },
+            {
+              "height_m": 0.6645741481917835,
+              "vertical_m": 0.5314048518082164,
+              "support_gap_to_local_plane_m": -0.004157221559476398
+            }
+          ],
+          "direct_ground_contact": [
+            true,
+            true
+          ]
+        },
+        {
+          "name": "terrain-hull",
+          "translation": [
+            2.3641154766082764,
+            4.180034637451172,
+            2.074049234390259
+          ],
+          "rotation": [
+            0.09726414084434509,
+            0.005887781269848347,
+            -0.12276254594326019,
+            0.9876407384872437
+          ],
+          "bevy": {
+            "height_m": -0.049077464427042916,
+            "vertical_m": 4.229112101878215
+          },
+          "direct": [
+            {
+              "height_m": 0.04365371651441047,
+              "vertical_m": 4.2487399834855895
+            },
+            {
+              "height_m": -0.011341576490436156,
+              "vertical_m": 4.044005576490436
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 240,
+      "bodies": 14201,
+      "peak_pairs": 119901,
+      "readback_bytes": 188,
+      "direct_ground_contacts": [
+        1826,
+        1809
+      ],
+      "subjects": [
+        {
+          "name": "terrain-ball",
+          "translation": [
+            -0.2029905766248703,
+            3.94474720954895,
+            0.08873014897108078
+          ],
+          "rotation": [
+            0.8044576048851013,
+            0.008021654561161995,
+            0.552280843257904,
+            0.21856218576431274
+          ],
+          "bevy": {
+            "height_m": 0.6716569011853304,
+            "vertical_m": 3.27309030836362,
+            "surface_distance_m": 3.190408192367839,
+            "ball_to_core_m": 2.690408192367839,
+            "skin_radius_m": 0.0,
+            "ball_clearance_m": 2.690408192367839
+          },
+          "direct": [
+            {
+              "height_m": 0.4583017346160617,
+              "vertical_m": 3.952007265383938,
+              "surface_distance_m": 3.8417742321376296,
+              "ball_to_core_m": 3.3417742321376296,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 3.3417742321376296
+            },
+            {
+              "height_m": 0.4674231394087549,
+              "vertical_m": 3.149338260591245,
+              "surface_distance_m": 3.054553946025602,
+              "ball_to_core_m": 2.554553946025602,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 2.554553946025602
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-box",
+          "translation": [
+            0.4562751054763794,
+            2.139711856842041,
+            0.5347664952278137
+          ],
+          "rotation": [
+            0.1313934326171875,
+            -0.055707111954689026,
+            -0.12887762486934662,
+            0.981337308883667
+          ],
+          "bevy": {
+            "height_m": 0.5376871540458492,
+            "vertical_m": 1.6020247027961918,
+            "support_gap_to_local_plane_m": 0.9639305489418571
+          },
+          "direct": [
+            {
+              "height_m": 0.5969353751321748,
+              "vertical_m": 1.576216124867825,
+              "support_gap_to_local_plane_m": 0.9506590063661087
+            },
+            {
+              "height_m": 0.6412361787119107,
+              "vertical_m": 1.5559722212880893,
+              "support_gap_to_local_plane_m": 0.9798549455220839
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-cylinder",
+          "translation": [
+            0.20748426020145416,
+            1.1985328197479248,
+            0.3080904483795166
+          ],
+          "rotation": [
+            0.12963296473026276,
+            -0.05781058967113495,
+            -0.13006256520748138,
+            0.9812934398651123
+          ],
+          "bevy": {
+            "height_m": 0.6180303865887697,
+            "vertical_m": 0.5805024331591551,
+            "support_gap_to_local_plane_m": -0.0020491534584577975
+          },
+          "direct": [
+            {
+              "height_m": 0.6463371106539886,
+              "vertical_m": 0.5454280893460115,
+              "support_gap_to_local_plane_m": -0.025011181683909034
+            },
+            {
+              "height_m": 0.6648980986159807,
+              "vertical_m": 0.5388228013840193,
+              "support_gap_to_local_plane_m": -0.0015106992583960865
+            }
+          ],
+          "direct_ground_contact": [
+            true,
+            true
+          ]
+        },
+        {
+          "name": "terrain-hull",
+          "translation": [
+            2.8677144050598145,
+            3.6644375324249268,
+            2.610142230987549
+          ],
+          "rotation": [
+            0.32618144154548645,
+            -0.19189491868019104,
+            -0.13522779941558838,
+            0.9156939387321472
+          ],
+          "bevy": {
+            "height_m": -0.22310088521168325,
+            "vertical_m": 3.88753841763661
+          },
+          "direct": [
+            {
+              "height_m": -0.09830218514584693,
+              "vertical_m": 4.108796185145846
+            },
+            {
+              "height_m": -0.2873966455907774,
+              "vertical_m": 3.9079401455907776
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 300,
+      "bodies": 14201,
+      "peak_pairs": 119901,
+      "readback_bytes": 188,
+      "direct_ground_contacts": [
+        2891,
+        2912
+      ],
+      "subjects": [
+        {
+          "name": "terrain-ball",
+          "translation": [
+            -0.22148649394512177,
+            3.9866867065429688,
+            0.1266481727361679
+          ],
+          "rotation": [
+            0.8295591473579407,
+            -0.008301201276481152,
+            0.5364664196968079,
+            0.15481078624725342
+          ],
+          "bevy": {
+            "height_m": 0.6644385768722239,
+            "vertical_m": 3.322248129670745,
+            "surface_distance_m": 3.2406995125952305,
+            "ball_to_core_m": 2.7406995125952305,
+            "skin_radius_m": 0.0,
+            "ball_clearance_m": 2.7406995125952305
+          },
+          "direct": [
+            {
+              "height_m": 0.4610720687114681,
+              "vertical_m": 3.9401319312885317,
+              "surface_distance_m": 3.8285844451063724,
+              "ball_to_core_m": 3.3285844451063724,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 3.3285844451063724
+            },
+            {
+              "height_m": 0.46537614493486934,
+              "vertical_m": 3.1485609550651303,
+              "surface_distance_m": 3.054932229443977,
+              "ball_to_core_m": 2.554932229443977,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 2.554932229443977
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-box",
+          "translation": [
+            0.4517790973186493,
+            2.1413650512695312,
+            0.5097851157188416
+          ],
+          "rotation": [
+            0.12369590252637863,
+            -0.05274615436792374,
+            -0.12870670855045319,
+            0.9825231432914734
+          ],
+          "bevy": {
+            "height_m": 0.5422191114064998,
+            "vertical_m": 1.5991459398630314,
+            "support_gap_to_local_plane_m": 0.9686048827461736
+          },
+          "direct": [
+            {
+              "height_m": 0.5980446778372003,
+              "vertical_m": 1.5737244221627997,
+              "support_gap_to_local_plane_m": 0.9509309926271834
+            },
+            {
+              "height_m": 0.6399874302934094,
+              "vertical_m": 1.5596711697065904,
+              "support_gap_to_local_plane_m": 0.9817524467622943
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-cylinder",
+          "translation": [
+            0.20397600531578064,
+            1.195884108543396,
+            0.3003183603286743
+          ],
+          "rotation": [
+            0.12295866012573242,
+            -0.0543002113699913,
+            -0.1291445791721344,
+            0.9824734926223755
+          ],
+          "bevy": {
+            "height_m": 0.6198381273229747,
+            "vertical_m": 0.5760459812204213,
+            "support_gap_to_local_plane_m": -0.000828267206801625
+          },
+          "direct": [
+            {
+              "height_m": 0.6453994607873068,
+              "vertical_m": 0.5422178392126933,
+              "support_gap_to_local_plane_m": -0.027108408186796717
+            },
+            {
+              "height_m": 0.6642533749220747,
+              "vertical_m": 0.5429739250779253,
+              "support_gap_to_local_plane_m": -0.0018623422769392661
+            }
+          ],
+          "direct_ground_contact": [
+            true,
+            true
+          ]
+        },
+        {
+          "name": "terrain-hull",
+          "translation": [
+            2.887305974960327,
+            3.653634786605835,
+            2.6153247356414795
+          ],
+          "rotation": [
+            0.3441714942455292,
+            -0.20391277968883514,
+            -0.13360778987407684,
+            0.9067052006721497
+          ],
+          "bevy": {
+            "height_m": -0.22755951994183557,
+            "vertical_m": 3.8811943065476706
+          },
+          "direct": [
+            {
+              "height_m": -0.10277525064615628,
+              "vertical_m": 4.115346250646157
+            },
+            {
+              "height_m": -0.35887293588729924,
+              "vertical_m": 3.963109335887299
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 600,
+      "bodies": 14201,
+      "peak_pairs": 119901,
+      "readback_bytes": 188,
+      "direct_ground_contacts": [
+        4403,
+        4372
+      ],
+      "subjects": [
+        {
+          "name": "terrain-ball",
+          "translation": [
+            -0.22849495708942413,
+            3.9962399005889893,
+            0.13164833188056946
+          ],
+          "rotation": [
+            0.8296024799346924,
+            -0.029755832627415657,
+            0.5394669771194458,
+            0.1408890336751938
+          ],
+          "bevy": {
+            "height_m": 0.6630849271289254,
+            "vertical_m": 3.333154973460064,
+            "surface_distance_m": 3.2515717789957064,
+            "ball_to_core_m": 2.7515717789957064,
+            "skin_radius_m": 0.0,
+            "ball_clearance_m": 2.7515717789957064
+          },
+          "direct": [
+            {
+              "height_m": 0.46210379817624314,
+              "vertical_m": 3.9363628018237566,
+              "surface_distance_m": 3.8242431482332173,
+              "ball_to_core_m": 3.3242431482332173,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 3.3242431482332173
+            },
+            {
+              "height_m": 0.47376502128951536,
+              "vertical_m": 3.117822778710485,
+              "surface_distance_m": 3.024787595143791,
+              "ball_to_core_m": 2.524787595143791,
+              "skin_radius_m": 0.0,
+              "ball_clearance_m": 2.524787595143791
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-box",
+          "translation": [
+            0.4493449032306671,
+            2.1405019760131836,
+            0.5011346340179443
+          ],
+          "rotation": [
+            0.12150406837463379,
+            -0.054667163640260696,
+            -0.12831014394760132,
+            0.9827434420585632
+          ],
+          "bevy": {
+            "height_m": 0.5439538608560133,
+            "vertical_m": 1.5965481151571703,
+            "support_gap_to_local_plane_m": 0.9684021340306485
+          },
+          "direct": [
+            {
+              "height_m": 0.5978534708369394,
+              "vertical_m": 1.5741519291630608,
+              "support_gap_to_local_plane_m": 0.9517891348875558
+            },
+            {
+              "height_m": 0.6389737902115495,
+              "vertical_m": 1.5595717097884503,
+              "support_gap_to_local_plane_m": 0.9802772878485859
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        },
+        {
+          "name": "terrain-cylinder",
+          "translation": [
+            0.20337124168872833,
+            1.1937124729156494,
+            0.29626116156578064
+          ],
+          "rotation": [
+            0.12017697095870972,
+            -0.0558132529258728,
+            -0.12786845862865448,
+            0.9828997850418091
+          ],
+          "bevy": {
+            "height_m": 0.6205505058857422,
+            "vertical_m": 0.5731619670299072,
+            "support_gap_to_local_plane_m": -0.0010318951676979715
+          },
+          "direct": [
+            {
+              "height_m": 0.6450299516626907,
+              "vertical_m": 0.5422127483373094,
+              "support_gap_to_local_plane_m": -0.027065107291308177
+            },
+            {
+              "height_m": 0.6638826121230978,
+              "vertical_m": 0.5425219878769021,
+              "support_gap_to_local_plane_m": -0.0014642843308202425
+            }
+          ],
+          "direct_ground_contact": [
+            true,
+            true
+          ]
+        },
+        {
+          "name": "terrain-hull",
+          "translation": [
+            2.8869028091430664,
+            3.6510534286499023,
+            2.616039752960205
+          ],
+          "rotation": [
+            0.35020798444747925,
+            -0.20607005059719086,
+            -0.12686732411384583,
+            0.9048724174499512
+          ],
+          "bevy": {
+            "height_m": -0.22758894376405076,
+            "vertical_m": 3.878642372413953
+          },
+          "direct": [
+            {
+              "height_m": -0.10530689540217547,
+              "vertical_m": 4.120047895402175
+            },
+            {
+              "height_m": -0.3522203864438874,
+              "vertical_m": 3.9654720864438877
+            }
+          ],
+          "direct_ground_contact": [
+            false,
+            false
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

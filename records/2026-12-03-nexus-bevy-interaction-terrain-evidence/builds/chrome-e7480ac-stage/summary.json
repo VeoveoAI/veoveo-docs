@@ -1,0 +1,48 @@
+[
+  {
+    "label": "full",
+    "route": "gallery-e7480ac",
+    "output": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/chrome-runs/e7480ac/full",
+    "argv": [
+      "node",
+      "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/chrome-terrain.mjs"
+    ],
+    "exit": 0,
+    "wall_s": 121.63236516620964
+  },
+  {
+    "label": "det",
+    "route": "gallery-e7480ac",
+    "output": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/chrome-runs/e7480ac/deterministic",
+    "argv": [
+      "node",
+      "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/chrome-terrain.mjs",
+      "polyline",
+      "polyline/?probe-ticks=1,2,3,15,30,60,120,240,300,600&fixed-per-frame=4&deterministic=true"
+    ],
+    "exit": 0,
+    "wall_s": 4.965188375674188
+  },
+  {
+    "label": "production",
+    "route": "gallery-e7480ac",
+    "output": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/chrome-runs/e7480ac/production-pull",
+    "argv": [
+      "node",
+      "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/chrome-pull.mjs"
+    ],
+    "exit": 0,
+    "wall_s": 6.049807500094175
+  },
+  {
+    "label": "witness",
+    "route": "witness-3e6e527",
+    "output": "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/chrome-runs/3e6e527/witness",
+    "argv": [
+      "node",
+      "/private/tmp/nexus-bevy-interaction-terrain-2026-12-03/chrome-terrain.mjs"
+    ],
+    "exit": 0,
+    "wall_s": 11.795807957649231
+  }
+]
