@@ -1,0 +1,72 @@
+{
+  "source_revision": "4c6e1c0ceb6bbbf9751a12918619032d84e0e554",
+  "commands": [
+    {
+      "label": "adapter-shared-measurement-tests",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus_shared",
+        "--features",
+        "particle-measurement",
+        "--lib"
+      ],
+      "source_revision": "4c6e1c0ceb6bbbf9751a12918619032d84e0e554",
+      "target_dir": "/tmp/nexus-bevy-mpm-2026-12-04/target-4c6",
+      "started_utc": "2026-12-04T17:32:23.665078+00:00",
+      "elapsed_s": 13.163,
+      "exit_code": 0,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/checks-4c6/adapter-shared-measurement-tests.log",
+      "log_bytes": 4019,
+      "log_sha256": "de13a0a8e19c28d29a589cb2158053c9ac47f39bfeedddac5d32349439756f4d"
+    },
+    {
+      "label": "adapter-gallery-lib-tests",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--lib"
+      ],
+      "source_revision": "4c6e1c0ceb6bbbf9751a12918619032d84e0e554",
+      "target_dir": "/tmp/nexus-bevy-mpm-2026-12-04/target-4c6",
+      "started_utc": "2026-12-04T17:32:36.829499+00:00",
+      "elapsed_s": 142.969,
+      "exit_code": 0,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/checks-4c6/adapter-gallery-lib-tests.log",
+      "log_bytes": 19371,
+      "log_sha256": "b143d443c93efa771931a66e1ba535c1b527d44e5b8703d177f7c71ce88eeb0d"
+    },
+    {
+      "label": "mpm-core-lib-tests",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "nexus_rbd2d",
+        "-p",
+        "nexus_rbd3d",
+        "--features",
+        "mpm",
+        "--lib"
+      ],
+      "source_revision": "4c6e1c0ceb6bbbf9751a12918619032d84e0e554",
+      "target_dir": "/tmp/nexus-bevy-mpm-2026-12-04/target-4c6",
+      "started_utc": "2026-12-04T17:34:59.797587+00:00",
+      "elapsed_s": 0.034,
+      "exit_code": 101,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/checks-4c6/mpm-core-lib-tests.log",
+      "log_bytes": 1970,
+      "log_sha256": "b1c8c1c6a2febe1dd90085d55f77db6702c847145224760cf3bcbce3afb2dd66"
+    }
+  ]
+}

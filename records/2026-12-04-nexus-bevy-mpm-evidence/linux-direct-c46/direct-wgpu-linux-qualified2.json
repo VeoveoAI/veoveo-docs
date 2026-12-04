@@ -1,0 +1,62 @@
+{
+  "source_head": "523fe683f1a173b607bde9c219efc8a55f13127b",
+  "source_bundle_sha256": "f1b83cd04131aacb2866d5d6b50970af496344fdb82bf2ad043b6e770e264f59",
+  "runner_sha256": "3dc572d5dc082679667f9233eb657d1b10eb47125cd39e9a7ed71c88f722fa10",
+  "started_utc": "2026-12-04T18:33:25.976441+00:00",
+  "target": "/home/rozgo/VeoveoAI-reference/target",
+  "stages": [
+    {
+      "label": "build",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "nexus_examples_2d",
+        "-p",
+        "nexus_examples_3d",
+        "--bins"
+      ],
+      "cwd": "/tmp/nexus-bevy-mpm-2026-12-04/upstream-523fe-direct",
+      "started_utc": "2026-12-04T18:33:25.976465+00:00",
+      "env": {},
+      "exit_code": 0,
+      "elapsed_s": 0.6978189945220947,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/direct-wgpu-linux-build-qualified2/cargo-build.log",
+      "log_bytes": 2045,
+      "ended_utc": "2026-12-04T18:33:26.674324+00:00"
+    },
+    {
+      "label": "direct-matrix",
+      "argv": [
+        "python3",
+        "-B",
+        "/tmp/nexus-bevy-mpm-2026-12-04/upstream-523fe-direct/direct_mpm_matrix.py",
+        "--bin-dir",
+        "/home/rozgo/VeoveoAI-reference/target/release",
+        "--cwd",
+        "/tmp/nexus-bevy-mpm-2026-12-04/upstream-523fe-direct",
+        "--build-manifest",
+        "/tmp/nexus-bevy-mpm-2026-12-04/direct-wgpu-linux-build-qualified2/summary.json",
+        "--out",
+        "/tmp/nexus-bevy-mpm-2026-12-04/direct-wgpu-linux-runs-qualified2",
+        "--hardware",
+        "RTX 4090 Linux Vulkan (native wgpu/WebGPU)",
+        "--expected-solver-backend",
+        "WebGPU",
+        "--require-capture"
+      ],
+      "cwd": "/tmp/nexus-bevy-mpm-2026-12-04/upstream-523fe-direct",
+      "started_utc": "2026-12-04T18:33:26.729839+00:00",
+      "env": {},
+      "exit_code": 1,
+      "elapsed_s": 0.1454298496246338,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/direct-wgpu-linux-qualified2.log",
+      "log_bytes": 527,
+      "ended_utc": "2026-12-04T18:33:26.875288+00:00"
+    }
+  ],
+  "ended_utc": "2026-12-04T18:33:26.875489+00:00",
+  "status": "fail"
+}

@@ -1,0 +1,30 @@
+{
+  "label": "direct-elasticity-ordinary-repeat",
+  "argv": [
+    "python3",
+    "-B",
+    "/tmp/nexus-bevy-mpm-2026-12-04/direct_mpm_matrix.py",
+    "--bin-dir",
+    "/tmp/nexus-bevy-baselines-2026-12-02/upstream-target-mpm/release",
+    "--cwd",
+    "/tmp/nexus-bevy-mpm-2026-12-04/upstream-523fe",
+    "--build-manifest",
+    "/tmp/nexus-bevy-mpm-2026-12-04/direct-wgpu-build/summary.json",
+    "--out",
+    "/tmp/nexus-bevy-mpm-2026-12-04/discrepancy-controls-mac-retry/direct-elasticity-ordinary-repeat/matrix",
+    "--hardware",
+    "Apple M3 Max Metal (native wgpu/WebGPU)",
+    "--expected-solver-backend",
+    "WebGPU",
+    "--scene",
+    "elasticity",
+    "--mode",
+    "ordinary",
+    "--require-capture"
+  ],
+  "cwd": "/tmp/nexus-bevy-mpm-2026-12-04/upstream-523fe",
+  "started_utc": "2026-12-04T18:34:25.697237+00:00",
+  "elapsed_s": 9.154162168502808,
+  "exit_code": 0,
+  "runner_log": "/tmp/nexus-bevy-mpm-2026-12-04/discrepancy-controls-mac-retry/direct-elasticity-ordinary-repeat/runner.log"
+}

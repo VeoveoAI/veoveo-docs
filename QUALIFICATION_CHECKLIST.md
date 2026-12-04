@@ -467,8 +467,8 @@ resulting interval in the run evidence. Distances use the authored world units
 ### O.6 Material point gallery
 
 - [x] Fast-forward the fork's default branch to Dimforge `523fe68` and merge that revision with the Bevy branch's solver changes.
-- [ ] Compare all nine planar and eight spatial MPM scenes to the upstream GPU reference at matched fixed ticks. [Protocol and physical measures](records/2026-12-04-nexus-bevy-mpm-protocol.md)
-- [ ] Qualify Metal, NVIDIA Vulkan and Chrome WebGPU, exercise a separate Cargo consumer, compare WASM packages, and verify the published gallery and its existing scenes.
+- [x] Compare all nine planar and eight spatial MPM scenes to the upstream GPU reference at matched fixed ticks. The scorecards preserve ordinary contact deviations and deterministic controls. [Protocol](records/2026-12-04-nexus-bevy-mpm-protocol.md) · [Measured results](records/2026-12-04-nexus-bevy-mpm.md)
+- [x] Exercise Metal, NVIDIA Vulkan and Chrome WebGPU, an independent Cargo consumer, shared and standalone packaging, the published gallery and its existing scenes. [Qualification evidence](records/2026-12-04-nexus-bevy-mpm.md)
 
 ## G. Model-driven acceptance (last)
 

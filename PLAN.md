@@ -2819,7 +2819,7 @@ Published the fourteen-entry Bevy 0.20.1 gallery from `e7480ac`. The Box Pile su
 
 ### Material point examples on current Nexus
 
-The fork's default branch tracks Dimforge revision `523fe68`. Its 17 registered MPM scenes are the scope for the Bevy 0.20.1 gallery, including the two existing ports. The milestone includes upstream physics comparisons, native Apple and NVIDIA runs, Chrome WebGPU, an independent Erosion consumer and measurements of shared WASM packaging. [Qualification protocol](records/2026-12-04-nexus-bevy-mpm-protocol.md)
+Published all 17 registered upstream MPM scenes with Bevy 0.20.1. The fork tracks Dimforge `523fe68`. The 29-entry gallery shares two WASM modules. Native Metal, Linux NVIDIA and Chrome exercised the full-sized scenes. The independent Erosion application reproduced a wet/dry difference. Late-contact tolerances and device-specific results are recorded per scene. [Engineering record](records/2026-12-04-nexus-bevy-mpm.md)
 
 ## Later
 

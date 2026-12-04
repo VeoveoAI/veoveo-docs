@@ -1,0 +1,30 @@
+{
+  "label": "direct-elasticity-deterministic",
+  "argv": [
+    "python3",
+    "-B",
+    "/tmp/nexus-bevy-mpm-2026-12-04/direct_mpm_matrix.py",
+    "--bin-dir",
+    "/tmp/nexus-bevy-baselines-2026-12-02/upstream-target-mpm/release",
+    "--cwd",
+    "/tmp/nexus-bevy-mpm-2026-12-04/upstream-523fe",
+    "--build-manifest",
+    "/tmp/nexus-bevy-mpm-2026-12-04/direct-wgpu-build/summary.json",
+    "--out",
+    "/tmp/nexus-bevy-mpm-2026-12-04/discrepancy-controls-mac-retry/direct-elasticity-deterministic/matrix",
+    "--hardware",
+    "Apple M3 Max Metal (native wgpu/WebGPU)",
+    "--expected-solver-backend",
+    "WebGPU",
+    "--scene",
+    "elasticity",
+    "--mode",
+    "deterministic",
+    "--require-capture"
+  ],
+  "cwd": "/tmp/nexus-bevy-mpm-2026-12-04/upstream-523fe",
+  "started_utc": "2026-12-04T18:34:34.851911+00:00",
+  "elapsed_s": 10.51788067817688,
+  "exit_code": 0,
+  "runner_log": "/tmp/nexus-bevy-mpm-2026-12-04/discrepancy-controls-mac-retry/direct-elasticity-deterministic/runner.log"
+}

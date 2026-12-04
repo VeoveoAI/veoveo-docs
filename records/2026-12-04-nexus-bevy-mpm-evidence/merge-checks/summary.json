@@ -1,0 +1,88 @@
+{
+  "source_revision": "22264b2a300e3254c77de7b4e1f40d5416342b24",
+  "commands": [
+    {
+      "label": "lib-tests",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "nexus2d",
+        "-p",
+        "nexus3d",
+        "--features",
+        "rbd,mpm",
+        "--lib"
+      ],
+      "source_revision": "22264b2a300e3254c77de7b4e1f40d5416342b24",
+      "target_dir": "/tmp/nexus-bevy-mpm-2026-12-04/target-merge",
+      "started_utc": "2026-12-04T17:27:07.860429+00:00",
+      "elapsed_s": 125.749,
+      "exit_code": 0,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/merge-checks/lib-tests.log",
+      "log_bytes": 8631,
+      "log_sha256": "12d7e6d03118c987881f386d0008a759246f91304f89952da7bd577502691629"
+    },
+    {
+      "label": "spatial-custom-solver-check",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "nexus3d",
+        "--features",
+        "custom-solver,rbd,mpm,webgpu"
+      ],
+      "source_revision": "22264b2a300e3254c77de7b4e1f40d5416342b24",
+      "target_dir": "/tmp/nexus-bevy-mpm-2026-12-04/target-merge",
+      "started_utc": "2026-12-04T17:29:13.601035+00:00",
+      "elapsed_s": 23.847,
+      "exit_code": 0,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/merge-checks/spatial-custom-solver-check.log",
+      "log_bytes": 7209,
+      "log_sha256": "26644bb2e11725800f8d5f50999beccccdafc60936b91d2f498bad46fb6490e5"
+    },
+    {
+      "label": "planar-custom-solver-check",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "nexus2d",
+        "--features",
+        "custom-solver,rbd,mpm,webgpu"
+      ],
+      "source_revision": "22264b2a300e3254c77de7b4e1f40d5416342b24",
+      "target_dir": "/tmp/nexus-bevy-mpm-2026-12-04/target-merge",
+      "started_utc": "2026-12-04T17:29:37.439045+00:00",
+      "elapsed_s": 8.37,
+      "exit_code": 0,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/merge-checks/planar-custom-solver-check.log",
+      "log_bytes": 2455,
+      "log_sha256": "b33c971d53805920c3a1946d72d4e4d87273de7ca9265294e2a14f0fe4b680fe"
+    },
+    {
+      "label": "tilelang-example-check",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "nexus_examples_3d",
+        "--features",
+        "tilelang"
+      ],
+      "source_revision": "22264b2a300e3254c77de7b4e1f40d5416342b24",
+      "target_dir": "/tmp/nexus-bevy-mpm-2026-12-04/target-merge",
+      "started_utc": "2026-12-04T17:29:45.808112+00:00",
+      "elapsed_s": 14.197,
+      "exit_code": 101,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/merge-checks/tilelang-example-check.log",
+      "log_bytes": 11165,
+      "log_sha256": "416e0ca032bd4e13d489dd682c16a79093486e195b2ef74e3add4a3af80d35c1"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+//! Qualification-only consumer of the adapter's sealed fixed input packets.
+
+use std::{collections::BTreeMap, time::Instant};
+
+use bevy::prelude::*;
+use bevy_nexusDIMd::{NexusParticleBatch, NexusPhysicsSettings, Particle, install_authoring_witness};
+use nexusDIMd::mpm::solver::{GpuParticleModel, MODEL_DATA_WORDS};
+use serde_json::{Value, json};
+
+#[derive(Eq, Ord, PartialEq, PartialOrd)]
+struct Cohort {
+    render_group_id: u32,
+    model_tag: u32,
+    model_words: [u32; MODEL_DATA_WORDS],
+    radius_bits: u32,
+    mass_bits: u32,
+    damping_bits: u32,
+    boundary_friction_bits: u32,
+}
+
+fn endpoint(particle: &Particle) -> Value {
+    json!({
+        "translation": particle.position.to_array(),
+        "velocity": particle.dynamics.velocity.to_array(),
+        "render_group_id": particle.dynamics.group_id,
+        "boundary_friction": particle.dynamics.boundary_friction,
+    })
+}
+
+fn describe_batch(batch: &NexusParticleBatch, groups: &mut BTreeMap<u32, u64>) -> Value {
+    let mut cohorts = BTreeMap::new();
+    for particle in &batch.particles {
+        let dynamics = particle.dynamics;
+        assert!(particle.position.is_finite() && dynamics.velocity.is_finite());
+        assert!(dynamics.mass.is_finite() && dynamics.mass > 0.);
+        assert!(dynamics.init_radius.is_finite() && dynamics.init_radius > 0.);
+        assert!(dynamics.damping.is_finite() && dynamics.boundary_friction.is_finite());
+        let model = GpuParticleModel::from(particle.model);
+        *groups.entry(dynamics.group_id).or_insert(0) += 1;
+        *cohorts.entry(Cohort {
+            render_group_id: dynamics.group_id,
+            model_tag: model.tag,
+            model_words: model.data,
+            radius_bits: dynamics.init_radius.to_bits(),
+            mass_bits: dynamics.mass.to_bits(),
+            damping_bits: dynamics.damping.to_bits(),
+            boundary_friction_bits: dynamics.boundary_friction.to_bits(),
+        }).or_insert(0_u64) += 1;
+    }
+    let cohorts: Vec<_> = cohorts.into_iter().map(|(cohort, count)| json!({
+        "render_group_id": cohort.render_group_id,
+        "constitutive_model_tag": cohort.model_tag,
+        "constitutive_model_words": cohort.model_words,
+        "radius": f32::from_bits(cohort.radius_bits),
+        "mass": f32::from_bits(cohort.mass_bits),
+        "damping": f32::from_bits(cohort.damping_bits),
+        "boundary_friction": f32::from_bits(cohort.boundary_friction_bits),
+        "count": count,
+    })).collect();
+    json!({
+        "emitter": batch.emitter.to_bits().to_string(),
+        "particle_count": batch.particles.len(),
+        "first": batch.particles.first().map(endpoint),
+        "last": batch.particles.last().map(endpoint),
+        "cohorts": cohorts,
+    })
+}
+
+pub(super) fn app(scene_name: &'static str, settings: NexusPhysicsSettings, ticks: &str) -> App {
+    let mut app = App::new();
+    let targets: Vec<u64> = ticks
+        .split(',')
+        .map(|tick| tick.parse::<u64>().expect("positive authoring checkpoint"))
+        .collect();
+    assert!(!targets.is_empty() && targets[0] > 0 && targets.is_sorted_by(|a, b| a < b));
+    let capacity = settings.mpm.as_ref().expect("qualify an MPM app").particle_capacity as usize;
+    let scene = super::option("scene").expect("a registered gallery scene slug");
+    app.insert_resource(Time::<Fixed>::from_hz(60.))
+        .insert_resource(settings)
+        .init_resource::<Assets<Mesh>>()
+        .init_resource::<super::Inspect>();
+    MATERIAL_ASSETS
+    let mut take_packet = install_authoring_witness(&mut app);
+
+    app.set_runner(move |mut app| {
+        let started = Instant::now();
+        app.finish();
+        app.cleanup();
+        let world = app.world_mut();
+        world.run_schedule(Startup);
+        let step = world.resource::<Time<Fixed>>().timestep();
+        let mut groups = BTreeMap::new();
+        let mut total = 0;
+        for tick in 1..=*targets.last().expect("authoring terminal tick") {
+            world.resource_mut::<Time<Fixed>>().advance_by(step);
+            world.run_schedule(FixedUpdate);
+            world.run_schedule(FixedPostUpdate);
+            let (sealed_tick, duration, batches) = take_packet();
+            assert_eq!((sealed_tick, duration), (tick, step));
+            let new = batches.iter().map(|batch| batch.particles.len()).sum::<usize>();
+            let before = total;
+            total += new;
+            assert!(total <= capacity, "authored batches exceed the reserved GPU population");
+            let descriptions: Vec<_> = batches.iter()
+                .map(|batch| describe_batch(batch, &mut groups))
+                .collect();
+            let checkpoint = targets.binary_search(&tick).is_ok();
+            if new > 0 || checkpoint {
+                let render_groups: Vec<_> = groups.iter()
+                    .map(|(id, count)| json!({"group_id": id, "count": count}))
+                    .collect();
+                let row = json!({
+                    "scene": scene, "scene_name": scene_name, "dimension": DIM,
+                    "tick": tick, "checkpoint": checkpoint, "fixed_step_ns": step.as_nanos() as u64,
+                    "qualification": "cpu_sealed_fixed_input", "gpu_submitted": false,
+                    "configured_particle_capacity": capacity,
+                    "particles_before": before, "particles_after": total, "particles_emitted": new,
+                    "render_groups": render_groups, "batches_in_sealed_order": descriptions,
+                });
+                println!("NEXUS_MPM_AUTHORING {row}");
+            }
+        }
+        println!("NEXUS_MPM_AUTHORING_DONE {}", json!({
+            "scene": scene, "sealed_ticks": targets.last(), "particles_after": total,
+            "wall_us": started.elapsed().as_micros(), "gpu_submitted": false,
+        }));
+        AppExit::Success
+    });
+    app
+}

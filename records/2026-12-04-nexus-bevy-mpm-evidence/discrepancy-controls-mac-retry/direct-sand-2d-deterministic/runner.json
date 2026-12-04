@@ -1,0 +1,30 @@
+{
+  "label": "direct-sand-2d-deterministic",
+  "argv": [
+    "python3",
+    "-B",
+    "/tmp/nexus-bevy-mpm-2026-12-04/direct_mpm_matrix.py",
+    "--bin-dir",
+    "/tmp/nexus-bevy-baselines-2026-12-02/upstream-target-mpm/release",
+    "--cwd",
+    "/tmp/nexus-bevy-mpm-2026-12-04/upstream-523fe",
+    "--build-manifest",
+    "/tmp/nexus-bevy-mpm-2026-12-04/direct-wgpu-build/summary.json",
+    "--out",
+    "/tmp/nexus-bevy-mpm-2026-12-04/discrepancy-controls-mac-retry/direct-sand-2d-deterministic/matrix",
+    "--hardware",
+    "Apple M3 Max Metal (native wgpu/WebGPU)",
+    "--expected-solver-backend",
+    "WebGPU",
+    "--scene",
+    "sand-2d",
+    "--mode",
+    "deterministic",
+    "--require-capture"
+  ],
+  "cwd": "/tmp/nexus-bevy-mpm-2026-12-04/upstream-523fe",
+  "started_utc": "2026-12-04T18:34:04.851258+00:00",
+  "elapsed_s": 7.830461025238037,
+  "exit_code": 0,
+  "runner_log": "/tmp/nexus-bevy-mpm-2026-12-04/discrepancy-controls-mac-retry/direct-sand-2d-deterministic/runner.log"
+}

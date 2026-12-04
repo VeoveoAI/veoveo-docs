@@ -1,0 +1,71 @@
+{
+  "revision": "2a9cccc4e900897e6561ffd8358ed2ab526604e7",
+  "target": "/tmp/nexus-bevy-mpm-2026-12-04/target-native-c46",
+  "steps": [
+    {
+      "name": "bevy_nexus2d",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus2d",
+        "--features",
+        "shared-gallery",
+        "--example",
+        "gallery-2d"
+      ],
+      "cwd": "/tmp/nexus-bevy-mpm-2026-12-04/source-authoring-c46",
+      "start": "2026-12-04T18:43:15.052525+00:00",
+      "elapsed_s": 112.67360091209412,
+      "exit_code": 0,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/authoring-witness-build/bevy_nexus2d.log",
+      "log_bytes": 5304
+    },
+    {
+      "name": "bevy_nexus3d",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "shared-gallery",
+        "--example",
+        "gallery-3d"
+      ],
+      "cwd": "/tmp/nexus-bevy-mpm-2026-12-04/source-authoring-c46",
+      "start": "2026-12-04T18:45:07.726385+00:00",
+      "elapsed_s": 73.17860984802246,
+      "exit_code": 0,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/authoring-witness-build/bevy_nexus3d.log",
+      "log_bytes": 2787
+    },
+    {
+      "name": "authoring-matrix",
+      "argv": [
+        "python3",
+        "-B",
+        "/tmp/nexus-bevy-mpm-2026-12-04/authoring_mpm_matrix.py",
+        "--bin-dir",
+        "/tmp/nexus-bevy-mpm-2026-12-04/target-native-c46/release/examples",
+        "--out",
+        "/tmp/nexus-bevy-mpm-2026-12-04/authoring-c46-results",
+        "--direct-dir",
+        "/tmp/nexus-bevy-mpm-2026-12-04/direct-mpm-523fe-mac",
+        "--require-direct"
+      ],
+      "cwd": "/tmp/nexus-bevy-mpm-2026-12-04/source-authoring-c46",
+      "start": "2026-12-04T18:46:20.905204+00:00",
+      "elapsed_s": 4.500246047973633,
+      "exit_code": 0,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/authoring-witness-build/authoring-matrix.log",
+      "log_bytes": 298
+    }
+  ],
+  "status": "pass",
+  "finished_utc": "2026-12-04T18:46:25.405585+00:00"
+}

@@ -1,0 +1,12 @@
+[package]
+name = "external-nexus-erosion"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+bevy = { version = "=0.20.1", default-features = false, features = ["std", "async_executor", "bevy_asset", "bevy_camera", "bevy_core_pipeline", "bevy_image", "bevy_log", "bevy_render", "bevy_winit", "webgpu", "x11"] }
+bevy_nexus3d = { git = "https://github.com/VeoveoAI/nexus", rev = "c46fd5552d9d043e8ccd5ff137205d33b06601ef", features = ["mpm"] }
+serde_json = "1"

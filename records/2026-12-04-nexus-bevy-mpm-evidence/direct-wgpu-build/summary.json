@@ -1,0 +1,36 @@
+{
+  "source": "/tmp/nexus-bevy-mpm-2026-12-04/upstream-523fe",
+  "base_revision": "523fe683f1a173b607bde9c219efc8a55f13127b",
+  "working_tree": [
+    " M src/lib.rs",
+    " M src/pipeline.rs",
+    "?? src/mpm_probe.rs"
+  ],
+  "target": "/tmp/nexus-bevy-baselines-2026-12-02/upstream-target-mpm",
+  "command": [
+    "cargo",
+    "build",
+    "--locked",
+    "--release",
+    "-p",
+    "nexus_examples_2d",
+    "-p",
+    "nexus_examples_3d",
+    "--bins"
+  ],
+  "start_epoch": 1796407161.9540758,
+  "exit_code": 0,
+  "end_epoch": 1796407799.113327,
+  "binaries": [
+    {
+      "path": "/tmp/nexus-bevy-baselines-2026-12-02/upstream-target-mpm/release/all_examples2",
+      "bytes": 31384560,
+      "sha256": "91b7e0ad651c53a043ec775041d77d0d8ea8351baa9922bb889c442112dac94e"
+    },
+    {
+      "path": "/tmp/nexus-bevy-baselines-2026-12-02/upstream-target-mpm/release/all_examples3",
+      "bytes": 41709152,
+      "sha256": "02868756303d0ae3a86f0c8c82d4429ce58e9650a2c1a43e10691c68f59ca2f7"
+    }
+  ]
+}

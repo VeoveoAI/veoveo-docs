@@ -1,0 +1,2850 @@
+{
+  "bevy": {
+    "bytes": 26447,
+    "path": "/private/tmp/nexus-bevy-mpm-2026-12-04/linux-native-c46/remote-runs/runs/snowballs/on/summary.json",
+    "sha256": "95e536358edec8eb7668971452c3712bdca6df1847ba792da19fb4b595312f2e"
+  },
+  "cell_width": 0.2,
+  "counts": {
+    "fail": 1,
+    "pass": 227,
+    "unmeasured": 4
+  },
+  "direct": {
+    "bytes": 5084,
+    "path": "/private/tmp/nexus-bevy-mpm-2026-12-04/linux-direct-c46/direct-wgpu-linux-runs-verified/snowballs/combined.log",
+    "sha256": "25b48e8681176258edd0aecdb096acf32aafa4d4b90bcec49c5f5c527786e6ce"
+  },
+  "fixed_hz": 60.0,
+  "gates": [
+    {
+      "bevy": [
+        1,
+        60,
+        180
+      ],
+      "direct": [
+        1,
+        60,
+        180
+      ],
+      "gate": "matched_checkpoint_sequence",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        "snowballs"
+      ],
+      "direct": [
+        "snowballs"
+      ],
+      "gate": "direct.scene_label",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "preregistered_checkpoints_present",
+      "required": true,
+      "required_ticks": [
+        1,
+        60,
+        180
+      ],
+      "status": "pass"
+    },
+    {
+      "bevy": true,
+      "direct": true,
+      "gate": "bevy.final_complete",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "bevy.final_no_error",
+      "observed": null,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 180,
+      "direct": 180,
+      "gate": "bevy.final_submitted_tick",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": true,
+      "direct": true,
+      "gate": "bevy.shared_device",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": false,
+      "direct": false,
+      "gate": "bevy.mode",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "direct.receipt_verified_mode",
+      "modes": [],
+      "required": false,
+      "status": "unmeasured",
+      "supplied_mode": "ordinary"
+    },
+    {
+      "bevy": 1,
+      "direct": 1,
+      "gate": "tick1.bevy_observation_tick",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.bevy_gpu_audit",
+      "observed": {},
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.direct.particles_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.bevy.particles_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 135555,
+      "direct": 135555,
+      "gate": "tick1.particles",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.direct.colliders_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.bevy.colliders_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 3,
+      "direct": 3,
+      "gate": "tick1.colliders",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.direct.bodies_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.bevy.bodies_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 3,
+      "direct": 3,
+      "gate": "tick1.bodies",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "actual_group_histogram": [
+        {
+          "count": 96000,
+          "group_id": 0
+        },
+        {
+          "count": 2821,
+          "group_id": 1
+        },
+        {
+          "count": 11289,
+          "group_id": 2
+        },
+        {
+          "count": 25445,
+          "group_id": 3
+        }
+      ],
+      "gate": "tick1.direct.material_group_histogram_covers_live_population",
+      "group_count": 4,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": null,
+      "direct": [
+        {
+          "count": 96000,
+          "group_id": 0
+        },
+        {
+          "count": 2821,
+          "group_id": 1
+        },
+        {
+          "count": 11289,
+          "group_id": 2
+        },
+        {
+          "count": 25445,
+          "group_id": 3
+        }
+      ],
+      "gate": "tick1.actual_material_population_ids",
+      "required": false,
+      "status": "unmeasured"
+    },
+    {
+      "expected": 0,
+      "gate": "tick1.bank.direct.slot",
+      "live": 135555,
+      "observed": 0,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.bank.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 0,
+      "gate": "tick1.bank.bevy.slot",
+      "live": 135555,
+      "observed": 0,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.bank.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 0,
+      "direct": 0,
+      "gate": "tick1.bank.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        -23.949966430664062,
+        0.24875593185424805
+      ],
+      "direct": [
+        -23.949966431,
+        0.248756006
+      ],
+      "error": 7.414651297906827e-08,
+      "error_in_cells": 3.707325648953413e-07,
+      "gate": "tick1.bank.position",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "expected": 96000,
+      "gate": "tick1.blue.direct.slot",
+      "live": 135555,
+      "observed": 96000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.blue.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 96000,
+      "gate": "tick1.blue.bevy.slot",
+      "live": 135555,
+      "observed": 96000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.blue.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 96000,
+      "direct": 96000,
+      "gate": "tick1.blue.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        -18.700021743774414,
+        29.99858283996582
+      ],
+      "direct": [
+        -18.700021744,
+        29.99858284
+      ],
+      "error": 2.2816147523373342e-10,
+      "error_in_cells": 1.1408073761686671e-09,
+      "gate": "tick1.blue.position",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "expected": 98821,
+      "gate": "tick1.red.direct.slot",
+      "live": 135555,
+      "observed": 98821,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.red.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 98821,
+      "gate": "tick1.red.bevy.slot",
+      "live": 135555,
+      "observed": 98821,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.red.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 98821,
+      "direct": 98821,
+      "gate": "tick1.red.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        9.699997901916504,
+        29.99858283996582
+      ],
+      "direct": [
+        9.699997902,
+        29.99858284
+      ],
+      "error": 9.022127719057415e-11,
+      "error_in_cells": 4.5110638595287074e-10,
+      "gate": "tick1.red.position",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "expected": 110110,
+      "gate": "tick1.green.direct.slot",
+      "live": 135555,
+      "observed": 110110,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.green.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 110110,
+      "gate": "tick1.green.bevy.slot",
+      "live": 135555,
+      "observed": 110110,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.green.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 110110,
+      "direct": 110110,
+      "gate": "tick1.green.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        -9.0,
+        44.798583984375
+      ],
+      "direct": [
+        -9.0,
+        44.798583984
+      ],
+      "error": 3.750031396521081e-10,
+      "error_in_cells": 1.8750156982605404e-09,
+      "gate": "tick1.green.position",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "gate": "tick1.bank.direct.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 96000,
+        "end": 96000,
+        "finite_count": 96000,
+        "max": [
+          23.950000763,
+          20.148584366
+        ],
+        "min": [
+          -23.950000763,
+          0.248691455
+        ],
+        "name": "bank",
+        "p99_x": 23.549999237,
+        "start": 0
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.bank.bevy.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 96000,
+        "end": 96000,
+        "finite_count": 96000,
+        "max": [
+          23.950000762939453,
+          20.148584365844727
+        ],
+        "min": [
+          -23.950000762939453,
+          0.24869143962860107
+        ],
+        "name": "bank",
+        "start": 0
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        0,
+        96000,
+        96000
+      ],
+      "direct": [
+        0,
+        96000,
+        96000
+      ],
+      "gate": "tick1.bank.range_and_count",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": -23.950000762939453,
+      "direct": -23.950000763,
+      "error": 6.054534651411814e-11,
+      "error_in_cells": 3.027267325705907e-10,
+      "gate": "tick1.bank.x.min",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 23.950000762939453,
+      "direct": 23.950000763,
+      "error": 6.054534651411814e-11,
+      "error_in_cells": 3.027267325705907e-10,
+      "gate": "tick1.bank.x.max",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 47.900001525878906,
+      "direct": 47.900001526,
+      "error": 1.2109069302823627e-10,
+      "error_in_cells": 6.054534651411814e-10,
+      "gate": "tick1.bank.x.width",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 0.24869143962860107,
+      "direct": 0.248691455,
+      "error": 1.5371398931485203e-08,
+      "error_in_cells": 7.685699465742601e-08,
+      "gate": "tick1.bank.y.min",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 20.148584365844727,
+      "direct": 20.148584366,
+      "error": 1.552749040456547e-10,
+      "error_in_cells": 7.763745202282735e-10,
+      "gate": "tick1.bank.y.max",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 19.899892926216125,
+      "direct": 19.899892911000002,
+      "error": 1.5216123472328036e-08,
+      "error_in_cells": 7.608061736164018e-08,
+      "gate": "tick1.bank.y.width",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "gate": "tick1.blue.direct.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 2821,
+        "end": 98821,
+        "finite_count": 2821,
+        "max": [
+          -12.699997902,
+          32.998584747
+        ],
+        "min": [
+          -18.700021744,
+          26.99858284
+        ],
+        "name": "blue",
+        "p99_x": -12.899997711,
+        "start": 96000
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.blue.bevy.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 2821,
+        "end": 98821,
+        "finite_count": 2821,
+        "max": [
+          -12.699997901916504,
+          32.99858474731445
+        ],
+        "min": [
+          -18.700021743774414,
+          26.99858283996582
+        ],
+        "name": "blue",
+        "start": 96000
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        96000,
+        98821,
+        2821
+      ],
+      "direct": [
+        96000,
+        98821,
+        2821
+      ],
+      "gate": "tick1.blue.range_and_count",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": -18.700021743774414,
+      "direct": -18.700021744,
+      "error": 2.255866604627954e-10,
+      "error_in_cells": 1.127933302313977e-09,
+      "gate": "tick1.blue.x.min",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": -12.699997901916504,
+      "direct": -12.699997902,
+      "error": 8.349587687916937e-11,
+      "error_in_cells": 4.1747938439584686e-10,
+      "gate": "tick1.blue.x.max",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 6.00002384185791,
+      "direct": 6.000023842000001,
+      "error": 1.4209078358362603e-10,
+      "error_in_cells": 7.104539179181302e-10,
+      "gate": "tick1.blue.x.width",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 26.99858283996582,
+      "direct": 26.99858284,
+      "error": 3.418065830373962e-11,
+      "error_in_cells": 1.709032915186981e-10,
+      "gate": "tick1.blue.y.min",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 32.99858474731445,
+      "direct": 32.998584747,
+      "error": 3.1445068771063234e-10,
+      "error_in_cells": 1.5722534385531617e-09,
+      "gate": "tick1.blue.y.max",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 6.000001907348633,
+      "direct": 6.0000019070000015,
+      "error": 3.4863134601437196e-10,
+      "error_in_cells": 1.7431567300718598e-09,
+      "gate": "tick1.blue.y.width",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "gate": "tick1.red.direct.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 11289,
+        "end": 110110,
+        "finite_count": 11289,
+        "max": [
+          21.700021744,
+          35.998584747
+        ],
+        "min": [
+          9.699997902,
+          23.99858284
+        ],
+        "name": "red",
+        "p99_x": 21.300022125,
+        "start": 98821
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.red.bevy.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 11289,
+        "end": 110110,
+        "finite_count": 11289,
+        "max": [
+          21.700021743774414,
+          35.99858474731445
+        ],
+        "min": [
+          9.699997901916504,
+          23.99858283996582
+        ],
+        "name": "red",
+        "start": 98821
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        98821,
+        110110,
+        11289
+      ],
+      "direct": [
+        98821,
+        110110,
+        11289
+      ],
+      "gate": "tick1.red.range_and_count",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 9.699997901916504,
+      "direct": 9.699997902,
+      "error": 8.349587687916937e-11,
+      "error_in_cells": 4.1747938439584686e-10,
+      "gate": "tick1.red.x.min",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 21.700021743774414,
+      "direct": 21.700021744,
+      "error": 2.255866604627954e-10,
+      "error_in_cells": 1.127933302313977e-09,
+      "gate": "tick1.red.x.max",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 12.00002384185791,
+      "direct": 12.000023842000001,
+      "error": 1.4209078358362603e-10,
+      "error_in_cells": 7.104539179181302e-10,
+      "gate": "tick1.red.x.width",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 23.99858283996582,
+      "direct": 23.99858284,
+      "error": 3.418065830373962e-11,
+      "error_in_cells": 1.709032915186981e-10,
+      "gate": "tick1.red.y.min",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 35.99858474731445,
+      "direct": 35.998584747,
+      "error": 3.1445068771063234e-10,
+      "error_in_cells": 1.5722534385531617e-09,
+      "gate": "tick1.red.y.max",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 12.000001907348633,
+      "direct": 12.000001907000001,
+      "error": 3.4863134601437196e-10,
+      "error_in_cells": 1.7431567300718598e-09,
+      "gate": "tick1.red.y.width",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "gate": "tick1.green.direct.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 25445,
+        "end": 135555,
+        "finite_count": 25445,
+        "max": [
+          9.0,
+          53.798583984
+        ],
+        "min": [
+          -9.0,
+          35.798583984
+        ],
+        "name": "green",
+        "p99_x": 8.400000572,
+        "start": 110110
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.green.bevy.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 25445,
+        "end": 135555,
+        "finite_count": 25445,
+        "max": [
+          9.0,
+          53.798583984375
+        ],
+        "min": [
+          -9.0,
+          35.798583984375
+        ],
+        "name": "green",
+        "start": 110110
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        110110,
+        135555,
+        25445
+      ],
+      "direct": [
+        110110,
+        135555,
+        25445
+      ],
+      "gate": "tick1.green.range_and_count",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": -9.0,
+      "direct": -9.0,
+      "error": 0.0,
+      "error_in_cells": 0.0,
+      "gate": "tick1.green.x.min",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 9.0,
+      "direct": 9.0,
+      "error": 0.0,
+      "error_in_cells": 0.0,
+      "gate": "tick1.green.x.max",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 18.0,
+      "direct": 18.0,
+      "error": 0.0,
+      "error_in_cells": 0.0,
+      "gate": "tick1.green.x.width",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 35.798583984375,
+      "direct": 35.798583984,
+      "error": 3.750031396521081e-10,
+      "error_in_cells": 1.8750156982605404e-09,
+      "gate": "tick1.green.y.min",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 53.798583984375,
+      "direct": 53.798583984,
+      "error": 3.750031396521081e-10,
+      "error_in_cells": 1.8750156982605404e-09,
+      "gate": "tick1.green.y.max",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 18.0,
+      "direct": 18.0,
+      "error": 0.0,
+      "error_in_cells": 0.0,
+      "gate": "tick1.green.y.width",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 60,
+      "direct": 60,
+      "gate": "tick60.bevy_observation_tick",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.bevy_gpu_audit",
+      "observed": {},
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.direct.particles_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.bevy.particles_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 135555,
+      "direct": 135555,
+      "gate": "tick60.particles",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.direct.colliders_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.bevy.colliders_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 3,
+      "direct": 3,
+      "gate": "tick60.colliders",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.direct.bodies_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.bevy.bodies_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 3,
+      "direct": 3,
+      "gate": "tick60.bodies",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "actual_group_histogram": [
+        {
+          "count": 96000,
+          "group_id": 0
+        },
+        {
+          "count": 2821,
+          "group_id": 1
+        },
+        {
+          "count": 11289,
+          "group_id": 2
+        },
+        {
+          "count": 25445,
+          "group_id": 3
+        }
+      ],
+      "gate": "tick60.direct.material_group_histogram_covers_live_population",
+      "group_count": 4,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": null,
+      "direct": [
+        {
+          "count": 96000,
+          "group_id": 0
+        },
+        {
+          "count": 2821,
+          "group_id": 1
+        },
+        {
+          "count": 11289,
+          "group_id": 2
+        },
+        {
+          "count": 25445,
+          "group_id": 3
+        }
+      ],
+      "gate": "tick60.actual_material_population_ids",
+      "required": false,
+      "status": "unmeasured"
+    },
+    {
+      "expected": 0,
+      "gate": "tick60.bank.direct.slot",
+      "live": 135555,
+      "observed": 0,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.bank.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 0,
+      "gate": "tick60.bank.bevy.slot",
+      "live": 135555,
+      "observed": 0,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.bank.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 0,
+      "direct": 0,
+      "gate": "tick60.bank.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        -23.93559455871582,
+        0.14125175774097443
+      ],
+      "direct": [
+        -23.935596466,
+        0.141247272
+      ],
+      "error": 4.874382528165167e-06,
+      "error_in_cells": 2.437191264082583e-05,
+      "gate": "tick60.bank.position",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "expected": 96000,
+      "gate": "tick60.blue.direct.slot",
+      "live": 135555,
+      "observed": 96000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.blue.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 96000,
+      "gate": "tick60.blue.bevy.slot",
+      "live": 135555,
+      "observed": 96000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.blue.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 96000,
+      "direct": 96000,
+      "gate": "tick60.blue.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        -9.83102798461914,
+        18.714962005615234
+      ],
+      "direct": [
+        -9.833198547,
+        18.714723587
+      ],
+      "error": 0.0021836172936878463,
+      "error_in_cells": 0.01091808646843923,
+      "gate": "tick60.blue.position",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "expected": 98821,
+      "gate": "tick60.red.direct.slot",
+      "live": 135555,
+      "observed": 98821,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.red.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 98821,
+      "gate": "tick60.red.bevy.slot",
+      "live": 135555,
+      "observed": 98821,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.red.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 98821,
+      "direct": 98821,
+      "gate": "tick60.red.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        -1.5085307359695435,
+        21.874217987060547
+      ],
+      "direct": [
+        -1.508432269,
+        21.874734879
+      ],
+      "error": 0.0005261872491431741,
+      "error_in_cells": 0.0026309362457158703,
+      "gate": "tick60.red.position",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "expected": 110110,
+      "gate": "tick60.green.direct.slot",
+      "live": 135555,
+      "observed": 110110,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.green.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 110110,
+      "gate": "tick60.green.bevy.slot",
+      "live": 135555,
+      "observed": 110110,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.green.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 110110,
+      "direct": 110110,
+      "gate": "tick60.green.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        -11.309183120727539,
+        29.843843460083008
+      ],
+      "direct": [
+        -11.310009003,
+        29.844581604
+      ],
+      "error": 0.0011076723207493083,
+      "error_in_cells": 0.005538361603746541,
+      "gate": "tick60.green.position",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "gate": "tick60.bank.direct.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 96000,
+        "end": 96000,
+        "finite_count": 96000,
+        "max": [
+          23.951698303,
+          18.787744522
+        ],
+        "min": [
+          -23.951690674,
+          0.141247272
+        ],
+        "name": "bank",
+        "p99_x": 23.527662277,
+        "start": 0
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.bank.bevy.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 96000,
+        "end": 96000,
+        "finite_count": 96000,
+        "max": [
+          23.951696395874023,
+          18.78775405883789
+        ],
+        "min": [
+          -23.95170021057129,
+          0.14124828577041626
+        ],
+        "name": "bank",
+        "start": 0
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        0,
+        96000,
+        96000
+      ],
+      "direct": [
+        0,
+        96000,
+        96000
+      ],
+      "gate": "tick60.bank.range_and_count",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": -23.95170021057129,
+      "direct": -23.951690674,
+      "error": 9.536571287327433e-06,
+      "error_in_cells": 4.7682856436637167e-05,
+      "gate": "tick60.bank.x.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 23.951696395874023,
+      "direct": 23.951698303,
+      "error": 1.9071259771408222e-06,
+      "error_in_cells": 9.535629885704111e-06,
+      "gate": "tick60.bank.x.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 47.90339660644531,
+      "direct": 47.903388977000006,
+      "error": 7.629445306633897e-06,
+      "error_in_cells": 3.814722653316949e-05,
+      "gate": "tick60.bank.x.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 0.14124828577041626,
+      "direct": 0.141247272,
+      "error": 1.013770416252724e-06,
+      "error_in_cells": 5.0688520812636195e-06,
+      "gate": "tick60.bank.y.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 18.78775405883789,
+      "direct": 18.787744522,
+      "error": 9.536837890067318e-06,
+      "error_in_cells": 4.768418945033659e-05,
+      "gate": "tick60.bank.y.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 18.646505773067474,
+      "direct": 18.64649725,
+      "error": 8.523067474897061e-06,
+      "error_in_cells": 4.261533737448531e-05,
+      "gate": "tick60.bank.y.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "gate": "tick60.blue.direct.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 2821,
+        "end": 98821,
+        "finite_count": 2821,
+        "max": [
+          -3.424930096,
+          23.342515945
+        ],
+        "min": [
+          -10.351570129,
+          17.748203278
+        ],
+        "name": "blue",
+        "p99_x": -3.69801712,
+        "start": 96000
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.blue.bevy.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 2821,
+        "end": 98821,
+        "finite_count": 2821,
+        "max": [
+          -3.423339605331421,
+          23.34210777282715
+        ],
+        "min": [
+          -10.350395202636719,
+          17.74746322631836
+        ],
+        "name": "blue",
+        "start": 96000
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        96000,
+        98821,
+        2821
+      ],
+      "direct": [
+        96000,
+        98821,
+        2821
+      ],
+      "gate": "tick60.blue.range_and_count",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": -10.350395202636719,
+      "direct": -10.351570129,
+      "error": 0.0011749263632818696,
+      "error_in_cells": 0.005874631816409348,
+      "gate": "tick60.blue.x.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": -3.423339605331421,
+      "direct": -3.424930096,
+      "error": 0.001590490668579303,
+      "error_in_cells": 0.007952453342896515,
+      "gate": "tick60.blue.x.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 6.927055597305298,
+      "direct": 6.926640033,
+      "error": 0.00041556430529787747,
+      "error_in_cells": 0.0020778215264893873,
+      "gate": "tick60.blue.x.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 17.74746322631836,
+      "direct": 17.748203278,
+      "error": 0.0007400516816389313,
+      "error_in_cells": 0.0037002584081946566,
+      "gate": "tick60.blue.y.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 23.34210777282715,
+      "direct": 23.342515945,
+      "error": 0.0004081721728503851,
+      "error_in_cells": 0.0020408608642519255,
+      "gate": "tick60.blue.y.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 5.594644546508789,
+      "direct": 5.5943126670000005,
+      "error": 0.0003318795087885462,
+      "error_in_cells": 0.001659397543942731,
+      "gate": "tick60.blue.y.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "gate": "tick60.red.direct.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 11289,
+        "end": 110110,
+        "finite_count": 11289,
+        "max": [
+          10.68778801,
+          27.902641296
+        ],
+        "min": [
+          -3.870886803,
+          17.238918304
+        ],
+        "name": "red",
+        "p99_x": 9.845957756,
+        "start": 98821
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.red.bevy.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 11289,
+        "end": 110110,
+        "finite_count": 11289,
+        "max": [
+          10.682642936706543,
+          27.903154373168945
+        ],
+        "min": [
+          -3.8687853813171387,
+          17.235923767089844
+        ],
+        "name": "red",
+        "start": 98821
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        98821,
+        110110,
+        11289
+      ],
+      "direct": [
+        98821,
+        110110,
+        11289
+      ],
+      "gate": "tick60.red.range_and_count",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": -3.8687853813171387,
+      "direct": -3.870886803,
+      "error": 0.0021014216828612042,
+      "error_in_cells": 0.010507108414306021,
+      "gate": "tick60.red.x.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 10.682642936706543,
+      "direct": 10.68778801,
+      "error": 0.0051450732934572585,
+      "error_in_cells": 0.025725366467286293,
+      "gate": "tick60.red.x.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 14.551428318023682,
+      "direct": 14.558674813,
+      "error": 0.007246494976318019,
+      "error_in_cells": 0.03623247488159009,
+      "gate": "tick60.red.x.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 17.235923767089844,
+      "direct": 17.238918304,
+      "error": 0.0029945369101547215,
+      "error_in_cells": 0.014972684550773607,
+      "gate": "tick60.red.y.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 27.903154373168945,
+      "direct": 27.902641296,
+      "error": 0.0005130771689465519,
+      "error_in_cells": 0.0025653858447327593,
+      "gate": "tick60.red.y.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 10.667230606079102,
+      "direct": 10.663722992,
+      "error": 0.0035076140791012733,
+      "error_in_cells": 0.017538070395506367,
+      "gate": "tick60.red.y.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "gate": "tick60.green.direct.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 25445,
+        "end": 135555,
+        "finite_count": 25445,
+        "max": [
+          9.178565025,
+          39.286327362
+        ],
+        "min": [
+          -11.310009003,
+          21.033628464
+        ],
+        "name": "green",
+        "p99_x": 8.431510925,
+        "start": 110110
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.green.bevy.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 25445,
+        "end": 135555,
+        "finite_count": 25445,
+        "max": [
+          9.180935859680176,
+          39.28788757324219
+        ],
+        "min": [
+          -11.309183120727539,
+          21.03364372253418
+        ],
+        "name": "green",
+        "start": 110110
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        110110,
+        135555,
+        25445
+      ],
+      "direct": [
+        110110,
+        135555,
+        25445
+      ],
+      "gate": "tick60.green.range_and_count",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": -11.309183120727539,
+      "direct": -11.310009003,
+      "error": 0.0008258822724602766,
+      "error_in_cells": 0.004129411362301383,
+      "gate": "tick60.green.x.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 9.180935859680176,
+      "direct": 9.178565025,
+      "error": 0.0023708346801765146,
+      "error_in_cells": 0.011854173400882573,
+      "gate": "tick60.green.x.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 20.490118980407715,
+      "direct": 20.488574028,
+      "error": 0.001544952407716238,
+      "error_in_cells": 0.00772476203858119,
+      "gate": "tick60.green.x.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 21.03364372253418,
+      "direct": 21.033628464,
+      "error": 1.5258534180162542e-05,
+      "error_in_cells": 7.629267090081271e-05,
+      "gate": "tick60.green.y.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 39.28788757324219,
+      "direct": 39.286327362,
+      "error": 0.0015602112421859715,
+      "error_in_cells": 0.007801056210929858,
+      "gate": "tick60.green.y.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 18.254243850708008,
+      "direct": 18.252698898000002,
+      "error": 0.001544952708005809,
+      "error_in_cells": 0.007724763540029045,
+      "gate": "tick60.green.y.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 180,
+      "direct": 180,
+      "gate": "tick180.bevy_observation_tick",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.bevy_gpu_audit",
+      "observed": {},
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.direct.particles_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.bevy.particles_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 135555,
+      "direct": 135555,
+      "gate": "tick180.particles",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.direct.colliders_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.bevy.colliders_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 3,
+      "direct": 3,
+      "gate": "tick180.colliders",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.direct.bodies_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.bevy.bodies_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 3,
+      "direct": 3,
+      "gate": "tick180.bodies",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "actual_group_histogram": [
+        {
+          "count": 96000,
+          "group_id": 0
+        },
+        {
+          "count": 2821,
+          "group_id": 1
+        },
+        {
+          "count": 11289,
+          "group_id": 2
+        },
+        {
+          "count": 25445,
+          "group_id": 3
+        }
+      ],
+      "gate": "tick180.direct.material_group_histogram_covers_live_population",
+      "group_count": 4,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": null,
+      "direct": [
+        {
+          "count": 96000,
+          "group_id": 0
+        },
+        {
+          "count": 2821,
+          "group_id": 1
+        },
+        {
+          "count": 11289,
+          "group_id": 2
+        },
+        {
+          "count": 25445,
+          "group_id": 3
+        }
+      ],
+      "gate": "tick180.actual_material_population_ids",
+      "required": false,
+      "status": "unmeasured"
+    },
+    {
+      "expected": 0,
+      "gate": "tick180.bank.direct.slot",
+      "live": 135555,
+      "observed": 0,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.bank.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 0,
+      "gate": "tick180.bank.bevy.slot",
+      "live": 135555,
+      "observed": 0,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.bank.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 0,
+      "direct": 0,
+      "gate": "tick180.bank.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        -23.910566329956055,
+        0.09897497296333313
+      ],
+      "direct": [
+        -23.911272049,
+        0.099747777
+      ],
+      "error": 0.0010465493051341754,
+      "error_in_cells": 0.0052327465256708765,
+      "gate": "tick180.bank.position",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "expected": 96000,
+      "gate": "tick180.blue.direct.slot",
+      "live": 135555,
+      "observed": 96000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.blue.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 96000,
+      "gate": "tick180.blue.bevy.slot",
+      "live": 135555,
+      "observed": 96000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.blue.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 96000,
+      "direct": 96000,
+      "gate": "tick180.blue.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        -10.870075225830078,
+        16.215412139892578
+      ],
+      "direct": [
+        -10.857410431,
+        16.228286743
+      ],
+      "error": 0.018059690840699832,
+      "error_in_cells": 0.09029845420349916,
+      "gate": "tick180.blue.position",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "expected": 98821,
+      "gate": "tick180.red.direct.slot",
+      "live": 135555,
+      "observed": 98821,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.red.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 98821,
+      "gate": "tick180.red.bevy.slot",
+      "live": 135555,
+      "observed": 98821,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.red.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 98821,
+      "direct": 98821,
+      "gate": "tick180.red.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        -2.6801650524139404,
+        19.03692626953125
+      ],
+      "direct": [
+        -2.678492785,
+        19.041992188
+      ],
+      "error": 0.005334792239228424,
+      "error_in_cells": 0.02667396119614212,
+      "gate": "tick180.red.position",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "expected": 110110,
+      "gate": "tick180.green.direct.slot",
+      "live": 135555,
+      "observed": 110110,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.green.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 110110,
+      "gate": "tick180.green.bevy.slot",
+      "live": 135555,
+      "observed": 110110,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.green.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 110110,
+      "direct": 110110,
+      "gate": "tick180.green.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        -17.129438400268555,
+        18.506343841552734
+      ],
+      "direct": [
+        -17.137857437,
+        18.544082642
+      ],
+      "error": 0.03866648728141629,
+      "error_in_cells": 0.19333243640708145,
+      "gate": "tick180.green.position",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "gate": "tick180.bank.direct.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 96000,
+        "end": 96000,
+        "finite_count": 96000,
+        "max": [
+          23.95176506,
+          18.843002319
+        ],
+        "min": [
+          -23.953325272,
+          0.095478103
+        ],
+        "name": "bank",
+        "p99_x": 23.458656311,
+        "start": 0
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.bank.bevy.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 96000,
+        "end": 96000,
+        "finite_count": 96000,
+        "max": [
+          23.951740264892578,
+          18.850893020629883
+        ],
+        "min": [
+          -23.953351974487305,
+          0.09507814794778824
+        ],
+        "name": "bank",
+        "start": 0
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        0,
+        96000,
+        96000
+      ],
+      "direct": [
+        0,
+        96000,
+        96000
+      ],
+      "gate": "tick180.bank.range_and_count",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": -23.953351974487305,
+      "direct": -23.953325272,
+      "error": 2.6702487303964517e-05,
+      "error_in_cells": 0.00013351243651982259,
+      "gate": "tick180.bank.x.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 23.951740264892578,
+      "direct": 23.95176506,
+      "error": 2.47951074214825e-05,
+      "error_in_cells": 0.0001239755371074125,
+      "gate": "tick180.bank.x.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 47.90509223937988,
+      "direct": 47.905090332,
+      "error": 1.9073798824820187e-06,
+      "error_in_cells": 9.536899412410094e-06,
+      "gate": "tick180.bank.x.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 0.09507814794778824,
+      "direct": 0.095478103,
+      "error": 0.0003999550522117562,
+      "error_in_cells": 0.001999775261058781,
+      "gate": "tick180.bank.y.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 18.850893020629883,
+      "direct": 18.843002319,
+      "error": 0.007890701629882813,
+      "error_in_cells": 0.03945350814941406,
+      "gate": "tick180.bank.y.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 18.755814872682095,
+      "direct": 18.747524216,
+      "error": 0.008290656682095943,
+      "error_in_cells": 0.04145328341047971,
+      "gate": "tick180.bank.y.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "gate": "tick180.blue.direct.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 2821,
+        "end": 98821,
+        "finite_count": 2821,
+        "max": [
+          -4.556230545,
+          19.679628372
+        ],
+        "min": [
+          -12.353049278,
+          15.084033966
+        ],
+        "name": "blue",
+        "p99_x": -4.754290104,
+        "start": 96000
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.blue.bevy.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 2821,
+        "end": 98821,
+        "finite_count": 2821,
+        "max": [
+          -4.5597991943359375,
+          19.653940200805664
+        ],
+        "min": [
+          -12.356212615966797,
+          15.080887794494629
+        ],
+        "name": "blue",
+        "start": 96000
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        96000,
+        98821,
+        2821
+      ],
+      "direct": [
+        96000,
+        98821,
+        2821
+      ],
+      "gate": "tick180.blue.range_and_count",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": -12.356212615966797,
+      "direct": -12.353049278,
+      "error": 0.0031633379667965755,
+      "error_in_cells": 0.015816689833982878,
+      "gate": "tick180.blue.x.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": -4.5597991943359375,
+      "direct": -4.556230545,
+      "error": 0.0035686493359374793,
+      "error_in_cells": 0.017843246679687397,
+      "gate": "tick180.blue.x.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 7.796413421630859,
+      "direct": 7.796818733,
+      "error": 0.0004053113691409038,
+      "error_in_cells": 0.002026556845704519,
+      "gate": "tick180.blue.x.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 15.080887794494629,
+      "direct": 15.084033966,
+      "error": 0.003146171505370887,
+      "error_in_cells": 0.015730857526854436,
+      "gate": "tick180.blue.y.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 19.653940200805664,
+      "direct": 19.679628372,
+      "error": 0.02568817119433575,
+      "error_in_cells": 0.12844085597167876,
+      "gate": "tick180.blue.y.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 4.573052406311035,
+      "direct": 4.595594406,
+      "error": 0.022541999688964864,
+      "error_in_cells": 0.11270999844482432,
+      "gate": "tick180.blue.y.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "gate": "tick180.red.direct.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 11289,
+        "end": 110110,
+        "finite_count": 11289,
+        "max": [
+          14.930678368,
+          23.770191193
+        ],
+        "min": [
+          -4.818705559,
+          14.924632072
+        ],
+        "name": "red",
+        "p99_x": 12.863226891,
+        "start": 98821
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.red.bevy.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 11289,
+        "end": 110110,
+        "finite_count": 11289,
+        "max": [
+          15.05892276763916,
+          23.752803802490234
+        ],
+        "min": [
+          -4.827460765838623,
+          14.910209655761719
+        ],
+        "name": "red",
+        "start": 98821
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        98821,
+        110110,
+        11289
+      ],
+      "direct": [
+        98821,
+        110110,
+        11289
+      ],
+      "gate": "tick180.red.range_and_count",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": -4.827460765838623,
+      "direct": -4.818705559,
+      "error": 0.008755206838623408,
+      "error_in_cells": 0.04377603419311704,
+      "gate": "tick180.red.x.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 15.05892276763916,
+      "direct": 14.930678368,
+      "error": 0.12824439963915957,
+      "error_in_cells": 0.6412219981957978,
+      "gate": "tick180.red.x.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 19.886383533477783,
+      "direct": 19.749383927,
+      "error": 0.13699960647778298,
+      "error_in_cells": 0.6849980323889149,
+      "gate": "tick180.red.x.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 14.910209655761719,
+      "direct": 14.924632072,
+      "error": 0.014422416238280888,
+      "error_in_cells": 0.07211208119140444,
+      "gate": "tick180.red.y.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 23.752803802490234,
+      "direct": 23.770191193,
+      "error": 0.017387390509764344,
+      "error_in_cells": 0.08693695254882172,
+      "gate": "tick180.red.y.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 8.842594146728516,
+      "direct": 8.845559120999999,
+      "error": 0.002964974271483456,
+      "error_in_cells": 0.01482487135741728,
+      "gate": "tick180.red.y.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "gate": "tick180.green.direct.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 25445,
+        "end": 135555,
+        "finite_count": 25445,
+        "max": [
+          20.870199203,
+          32.401218414
+        ],
+        "min": [
+          -24.101026535,
+          17.495353699
+        ],
+        "name": "green",
+        "p99_x": 18.411142349,
+        "start": 110110
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.green.bevy.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 25445,
+        "end": 135555,
+        "finite_count": 25445,
+        "max": [
+          20.75650978088379,
+          32.45153045654297
+        ],
+        "min": [
+          -23.94489288330078,
+          17.516542434692383
+        ],
+        "name": "green",
+        "start": 110110
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        110110,
+        135555,
+        25445
+      ],
+      "direct": [
+        110110,
+        135555,
+        25445
+      ],
+      "gate": "tick180.green.range_and_count",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": -23.94489288330078,
+      "direct": -24.101026535,
+      "error": 0.15613365169921778,
+      "error_in_cells": 0.7806682584960889,
+      "gate": "tick180.green.x.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 20.75650978088379,
+      "direct": 20.870199203,
+      "error": 0.11368942211620947,
+      "error_in_cells": 0.5684471105810474,
+      "gate": "tick180.green.x.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 44.70140266418457,
+      "direct": 44.971225738,
+      "error": 0.2698230738154308,
+      "error_in_cells": 1.349115369077154,
+      "gate": "tick180.green.x.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "fail",
+      "units": "scene units"
+    },
+    {
+      "bevy": 17.516542434692383,
+      "direct": 17.495353699,
+      "error": 0.021188735692383887,
+      "error_in_cells": 0.10594367846191943,
+      "gate": "tick180.green.y.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 32.45153045654297,
+      "direct": 32.401218414,
+      "error": 0.05031204254296995,
+      "error_in_cells": 0.25156021271484974,
+      "gate": "tick180.green.y.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 14.934988021850586,
+      "direct": 14.905864715,
+      "error": 0.02912330685058606,
+      "error_in_cells": 0.1456165342529303,
+      "gate": "tick180.green.y.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 27.52034993294227,
+      "direct": 27.486788906345826,
+      "error": 0.033561026596444776,
+      "error_in_cells": 0.16780513298222388,
+      "gate": "ticks1-180.green.net_displacement",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 0.15487641389857626,
+      "direct": 0.15395034104567062,
+      "error": 0.000926072852905635,
+      "error_in_cells": 0.004630364264528175,
+      "gate": "ticks1-180.bank.net_displacement",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "displacements": {
+        "bank": 0.15395034104567062,
+        "green": 27.486788906345826
+      },
+      "gate": "direct.dynamic_particle_moved",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "displacements": {
+        "bank": 0.15487641389857626,
+        "green": 27.52034993294227
+      },
+      "gate": "bevy.dynamic_particle_moved",
+      "required": true,
+      "status": "pass"
+    }
+  ],
+  "matched_checkpoint_ticks": [
+    1,
+    60,
+    180
+  ],
+  "mode_label": "ordinary",
+  "platform_label": "RTX 4090 Vulkan",
+  "profile": "checkpoints",
+  "receipt_costs": [
+    {
+      "bevy": {
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 317.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 322.699715,
+            "main_frames": 4,
+            "mean_wall_ms": 625.2668015000002,
+            "previous_update_wall_ms": 0.072246,
+            "render": {
+              "completed_frames": 3,
+              "extract_commands_to_post_cleanup_wall_ms": 321.059218
+            },
+            "wall_fps": 1.599317279601322
+          },
+          "device": {
+            "adapter": "NVIDIA GeForce RTX 4090",
+            "device_type": "DiscreteGpu",
+            "wgpu_backend": "Vulkan"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "1.6 FPS | 625.27 ms/frame\nShared GPU | Vulkan | NVIDIA GeForce RTX 4090 (DiscreteGpu)\nTick 1 | 60 Hz fixed | paused\nBodies 3 | colliders 3\nJoints 0 | particles 135555\nNexus CPU step 672.24 ms | GPU 6.44 ms @ tick 1\nBevy Update 0.07 ms | Render 321.06 ms\nH HUD | D details | Space pause | N step\nBevy frames 4 | render frames 3 | entities 317\nFixedUpdate 0 | FixedPostUpdate backlog 0 ticks\nObservation age 0 ticks | mapped 176 B\nNexus CPU step total 672.24 ms\nReserved 3 bodies | configured 8192 pairs | 135555 particles\nRigid solver substeps 4 | MPM substeps 25\nSample 1 | peak pairs 2 | healthy\nTimed solver passes 257 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 1,
+            "bodies": 3,
+            "body_reservation": 3,
+            "colliders": 3,
+            "configured_pair_capacity": 8192,
+            "encode_submit_cpu_total_ms": 672.2409110000001,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 257,
+              "pass_sum_ms": 6.437344000000002,
+              "tick": 1,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 672.2409110000001,
+            "mapped_readback_bytes": 176,
+            "mpm_solver_substeps": 25,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 2,
+              "readback_bytes": 176,
+              "tick": 1
+            },
+            "particle_reservation": 135555,
+            "particles": 135555,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 1
+          }
+        },
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 257,
+          "pass_sum_ms": 6.437344000000002,
+          "tick": 1,
+          "unavailable": null
+        },
+        "readback": {
+          "readback_bytes": 176
+        }
+      },
+      "direct": {
+        "diagnostics": null,
+        "gpu_step_timing": null,
+        "readback": {
+          "logical_position_bytes": 1084440,
+          "mapped_position_bytes": 2097152,
+          "mapped_property_bytes": 8388608,
+          "particle_readback_elapsed_us": 7503,
+          "rigid_pose_mapped_bytes": 0,
+          "rigid_pose_readback_elapsed_us": 0
+        }
+      },
+      "tick": 1
+    },
+    {
+      "bevy": {
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 317.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 25.190896000000002,
+            "main_frames": 23,
+            "mean_wall_ms": 38.254251050000015,
+            "previous_update_wall_ms": 0.027722,
+            "render": {
+              "completed_frames": 22,
+              "extract_commands_to_post_cleanup_wall_ms": 24.900772
+            },
+            "wall_fps": 26.140885589237005
+          },
+          "device": {
+            "adapter": "NVIDIA GeForce RTX 4090",
+            "device_type": "DiscreteGpu",
+            "wgpu_backend": "Vulkan"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "22.7 FPS | 44.14 ms/frame\nShared GPU | Vulkan | NVIDIA GeForce RTX 4090 (DiscreteGpu)\nTick 57 | 60 Hz fixed | paused\nBodies 3 | colliders 3\nJoints 0 | particles 135555\nNexus CPU step 6.79 ms | GPU 6.44 ms @ tick 1\nBevy Update 0.03 ms | Render 25.63 ms\nH HUD | D details | Space pause | N step\nBevy frames 19 | render frames 18 | entities 317\nFixedUpdate 3 | FixedPostUpdate backlog 3 ticks\nObservation age 56 ticks | mapped 176 B\nNexus CPU step total 1014.58 ms\nReserved 3 bodies | configured 8192 pairs | 135555 particles\nRigid solver substeps 4 | MPM substeps 25\nSample 1 | peak pairs 2 | healthy\nTimed solver passes 257 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 60,
+            "bodies": 3,
+            "body_reservation": 3,
+            "colliders": 3,
+            "configured_pair_capacity": 8192,
+            "encode_submit_cpu_total_ms": 1033.6082000000001,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 257,
+              "pass_sum_ms": 6.229759999999996,
+              "tick": 60,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 7.422350000000001,
+            "mapped_readback_bytes": 352,
+            "mpm_solver_substeps": 25,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 2,
+              "readback_bytes": 176,
+              "tick": 60
+            },
+            "particle_reservation": 135555,
+            "particles": 135555,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 60
+          }
+        },
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 257,
+          "pass_sum_ms": 6.229759999999996,
+          "tick": 60,
+          "unavailable": null
+        },
+        "readback": {
+          "readback_bytes": 176
+        }
+      },
+      "direct": {
+        "diagnostics": null,
+        "gpu_step_timing": null,
+        "readback": {
+          "logical_position_bytes": 1084440,
+          "mapped_position_bytes": 2097152,
+          "mapped_property_bytes": 8388608,
+          "particle_readback_elapsed_us": 12975,
+          "rigid_pose_mapped_bytes": 0,
+          "rigid_pose_readback_elapsed_us": 0
+        }
+      },
+      "tick": 60
+    },
+    {
+      "bevy": {
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 317.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 28.451722,
+            "main_frames": 57,
+            "mean_wall_ms": 25.885729368421057,
+            "previous_update_wall_ms": 0.022402,
+            "render": {
+              "completed_frames": 56,
+              "extract_commands_to_post_cleanup_wall_ms": 27.819916
+            },
+            "wall_fps": 38.631324069235475
+          },
+          "device": {
+            "adapter": "NVIDIA GeForce RTX 4090",
+            "device_type": "DiscreteGpu",
+            "wgpu_backend": "Vulkan"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "38.3 FPS | 26.10 ms/frame\nShared GPU | Vulkan | NVIDIA GeForce RTX 4090 (DiscreteGpu)\nTick 176 | 60 Hz fixed | paused\nBodies 3 | colliders 3\nJoints 0 | particles 135555\nNexus CPU step 5.56 ms | GPU 6.38 ms @ tick 120\nBevy Update 0.03 ms | Render 29.01 ms\nH HUD | D details | Space pause | N step\nBevy frames 53 | render frames 52 | entities 317\nFixedUpdate 4 | FixedPostUpdate backlog 4 ticks\nObservation age 56 ticks | mapped 368 B\nNexus CPU step total 1732.60 ms\nReserved 3 bodies | configured 8192 pairs | 135555 particles\nRigid solver substeps 4 | MPM substeps 25\nSample 120 | peak pairs 2 | healthy\nTimed solver passes 257 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 180,
+            "bodies": 3,
+            "body_reservation": 3,
+            "colliders": 3,
+            "configured_pair_capacity": 8192,
+            "encode_submit_cpu_total_ms": 1756.1078940000004,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 257,
+              "pass_sum_ms": 6.343296000000002,
+              "tick": 180,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 7.433061,
+            "mapped_readback_bytes": 544,
+            "mpm_solver_substeps": 25,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 2,
+              "readback_bytes": 176,
+              "tick": 180
+            },
+            "particle_reservation": 135555,
+            "particles": 135555,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 180
+          }
+        },
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 257,
+          "pass_sum_ms": 6.343296000000002,
+          "tick": 180,
+          "unavailable": null
+        },
+        "readback": {
+          "readback_bytes": 176
+        }
+      },
+      "direct": {
+        "diagnostics": null,
+        "gpu_step_timing": null,
+        "readback": {
+          "logical_position_bytes": 1084440,
+          "mapped_position_bytes": 2097152,
+          "mapped_property_bytes": 8388608,
+          "particle_readback_elapsed_us": 8997,
+          "rigid_pose_mapped_bytes": 0,
+          "rigid_pose_readback_elapsed_us": 0
+        }
+      },
+      "tick": 180
+    }
+  ],
+  "receipt_identity": {
+    "bevy_device": {
+      "adapter": "NVIDIA GeForce RTX 4090",
+      "device_type": "DiscreteGpu",
+      "wgpu_backend": "Vulkan"
+    },
+    "bevy_example": "Snowballs",
+    "direct_backend_targets": [
+      "Wgsl"
+    ],
+    "direct_scene_labels": [
+      "snowballs"
+    ]
+  },
+  "reference_revision": "523fe683f1a173b607bde9c219efc8a55f13127b",
+  "required_ticks": [
+    1,
+    60,
+    180
+  ],
+  "required_unmeasured": 0,
+  "scene": "snowballs",
+  "status": "fail"
+}

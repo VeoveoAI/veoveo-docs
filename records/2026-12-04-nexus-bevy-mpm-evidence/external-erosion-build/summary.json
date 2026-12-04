@@ -1,0 +1,47 @@
+{
+  "source_dir": "/tmp/nexus-bevy-mpm-2026-12-04/external-erosion",
+  "execution_dir": "/tmp/nexus-bevy-mpm-2026-12-04/external-erosion-c46-git",
+  "main_sha256": "35a4d25270a4d9150105bd4a06c01ccaeffb1caeb5ef4bdaeb53a26db5049784",
+  "manifest_sha256": "3a0e718c1d3f123eff5c7a34ac11887d5d6153400734c5c9c901ff9feebdd24e",
+  "manifest_dependency": "bevy_nexus3d = { git = \"https://github.com/VeoveoAI/nexus\", rev = \"c46fd5552d9d043e8ccd5ff137205d33b06601ef\", features = [\"mpm\"] }",
+  "git_revision": "c46fd5552d9d043e8ccd5ff137205d33b06601ef",
+  "target": "/tmp/nexus-bevy-joint-expansion-2026-12-03/nexus-target-def08f5",
+  "steps": [
+    {
+      "command": [
+        "cargo",
+        "generate-lockfile"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 7.95,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/external-erosion-build/0-generate-lockfile.log",
+      "log_bytes": 163,
+      "log_sha256": "51b7099a0b99a2120ee2a2e278a3136e4c63b4e7c518d9991c641d2d5188350f"
+    },
+    {
+      "command": [
+        "cargo",
+        "build",
+        "--locked",
+        "--release"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 319.669,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/external-erosion-build/1-build.log",
+      "log_bytes": 2646,
+      "log_sha256": "11c052cfccbdf44d5ca5b27c101dfb36656d2babb98053825608f4b5a2c43a6a"
+    }
+  ],
+  "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)\nbinary: rustc\ncommit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a\ncommit-date: 2026-11-09\nhost: aarch64-apple-darwin\nrelease: 1.100.0\nLLVM version: 23.1.5",
+  "lock": {
+    "path": "/tmp/nexus-bevy-mpm-2026-12-04/external-erosion-c46-git/Cargo.lock",
+    "bytes": 155349,
+    "sha256": "e36dcb9931cbf80f77d6f421e30853d85e59b7bc97f12865f33f8afd27a3f57e"
+  },
+  "binary": {
+    "path": "/tmp/nexus-bevy-joint-expansion-2026-12-03/nexus-target-def08f5/release/external-nexus-erosion",
+    "bytes": 69074656,
+    "sha256": "b2278ba4406ff1e7483166ea850b6f160d56f9dfee61aa5525b3de6a4a94d192"
+  },
+  "status": "pass"
+}

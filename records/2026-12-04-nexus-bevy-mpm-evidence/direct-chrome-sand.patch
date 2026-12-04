@@ -1,0 +1,496 @@
+diff --git a/Cargo.lock b/Cargo.lock
+index 9d7acf8..60c611c 100644
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -2653,6 +2653,7 @@ version = "0.7.0"
+ dependencies = [
+  "Inflector",
+  "anyhow",
++ "futures",
+  "getrandom 0.2.17",
+  "glamx",
+  "khal",
+@@ -2664,6 +2665,10 @@ dependencies = [
+  "pollster 1.0.1",
+  "rand 0.10.3",
+  "rapier2d",
++ "serde_json",
++ "wasm-bindgen",
++ "wasm-bindgen-futures",
++ "web-time",
+ ]
+ 
+ [[package]]
+diff --git a/crates/examples2d/Cargo.toml b/crates/examples2d/Cargo.toml
+index 607a76b..b63d88b 100644
+--- a/crates/examples2d/Cargo.toml
++++ b/crates/examples2d/Cargo.toml
+@@ -29,7 +29,16 @@ pollster = { workspace = true }
+ 
+ [target.'cfg(target_arch = "wasm32")'.dependencies]
+ getrandom = { workspace = true }
++futures = { workspace = true }
++serde_json = "1"
++wasm-bindgen = "=0.2.129"
++wasm-bindgen-futures = "=0.4.79"
++web-time = { workspace = true }
+ 
+ [[bin]]
+ name = "all_examples2"
+ path = "all_examples2.rs"
++
++[[bin]]
++name = "planar_sand_browser_reference"
++path = "planar_sand_browser_reference.rs"
+diff --git a/crates/examples2d/planar_sand_authored.rs b/crates/examples2d/planar_sand_authored.rs
+new file mode 100644
+index 0000000..e2342f9
+--- /dev/null
++++ b/crates/examples2d/planar_sand_authored.rs
+@@ -0,0 +1,119 @@
++//! Compute setup mechanically extracted from the registered mpm_sand2.rs.
++use glamx::Vec2;
++use khal::backend::GpuBackend;
++use nexus2d::mpm::solver::{BoundaryCondition, Particle, ParticleModel, SimulationParams};
++use nexus2d::prelude::{NexusState, RbdCoupling};
++use rapier2d::prelude::{Collider, ColliderBuilder, RigidBody, RigidBodyBuilder, RigidBodyHandle};
++
++fn insert_boundary(state: &mut NexusState, body: RigidBody, collider: Collider) -> RigidBodyHandle {
++    let friction = BoundaryCondition::separate(1.0);
++    state.insert_rigid_body(body, collider, RbdCoupling::MpmOneWay(friction))
++}
++
++pub(crate) fn setup(backend: &GpuBackend) -> anyhow::Result<(NexusState, [RigidBodyHandle; 2])> {
++    let mut state = NexusState::default();
++
++    let offset_y = 46.0;
++    // let cell_width = 0.1;
++    let cell_width = 0.2;
++    let ny = 700;
++
++    let mut particles = vec![];
++    for i in 0..700 {
++        for j in 0..ny {
++            let position =
++                glamx::vec2(i as f32 + 0.5, j as f32 + 0.5) * cell_width / 2.0 + Vec2::Y * offset_y;
++            let density = 1000.0;
++            let radius = cell_width / 4.0;
++            let young_modulus = 1.0e7;
++            let poisson_ratio = 0.2;
++            let model = ParticleModel::sand(young_modulus, poisson_ratio);
++
++            particles.push(Particle::with_group(position, radius, density, model, j));
++        }
++    }
++
++    let params = SimulationParams {
++        gravity: glamx::vec2(0.0, -9.81),
++        padding: 0.0,
++        dt: 1.0 / 60.0,
++    };
++    state.set_mpm_params(backend, params, cell_width)?;
++    state.set_mpm_substeps(10);
++    state.add_particles(backend, particles)?;
++
++    const ANGVEL: f32 = 2.0;
++
++    /*
++     * Static platforms.
++     */
++    insert_boundary(
++        &mut state,
++        RigidBodyBuilder::fixed()
++            .translation(glamx::vec2(35.0, -1.0))
++            .build(),
++        ColliderBuilder::cuboid(42.0, 1.0).build(),
++    );
++    insert_boundary(
++        &mut state,
++        RigidBodyBuilder::fixed()
++            .translation(glamx::vec2(-25.0, 45.0))
++            .rotation(0.5)
++            .build(),
++        ColliderBuilder::cuboid(1.0, 52.0).build(),
++    );
++    insert_boundary(
++        &mut state,
++        RigidBodyBuilder::fixed()
++            .translation(glamx::vec2(95.0, 45.0))
++            .rotation(-0.5)
++            .build(),
++        ColliderBuilder::cuboid(1.0, 52.0).build(),
++    );
++
++    /*
++     * Rotating platforms.
++     */
++    let rotor_left = insert_boundary(
++        &mut state,
++        RigidBodyBuilder::kinematic_velocity_based()
++            .translation(glamx::vec2(5.0, 35.0))
++            .angvel(ANGVEL)
++            .build(),
++        ColliderBuilder::cuboid(1.0, 10.0).build(),
++    );
++    let rotor_middle = insert_boundary(
++        &mut state,
++        RigidBodyBuilder::kinematic_velocity_based()
++            .translation(glamx::vec2(35.0, 35.0))
++            .angvel(-ANGVEL)
++            .build(),
++        ColliderBuilder::cuboid(10.0, 1.0).build(),
++    );
++    insert_boundary(
++        &mut state,
++        RigidBodyBuilder::kinematic_velocity_based()
++            .translation(glamx::vec2(65.0, 35.0))
++            .angvel(ANGVEL)
++            .build(),
++        ColliderBuilder::cuboid(1.0, 10.0).build(),
++    );
++    insert_boundary(
++        &mut state,
++        RigidBodyBuilder::kinematic_velocity_based()
++            .translation(glamx::vec2(20.0, 20.0))
++            .angvel(-ANGVEL)
++            .build(),
++        ColliderBuilder::ball(5.0).build(),
++    );
++    insert_boundary(
++        &mut state,
++        RigidBodyBuilder::kinematic_velocity_based()
++            .translation(glamx::vec2(50.0, 20.0))
++            .angvel(-ANGVEL)
++            .build(),
++        ColliderBuilder::capsule_y(5.0, 3.0).build(),
++    );
++
++    Ok((state, [rotor_left, rotor_middle]))
++}
+diff --git a/crates/examples2d/planar_sand_browser_reference.html b/crates/examples2d/planar_sand_browser_reference.html
+new file mode 100644
+index 0000000..256d76e
+--- /dev/null
++++ b/crates/examples2d/planar_sand_browser_reference.html
+@@ -0,0 +1,41 @@
++<!doctype html>
++<html lang="en">
++<head>
++<meta charset="utf-8">
++<title>Nexus Planar Sand WebGPU witness</title>
++</head>
++<body>
++<h1>Upstream Nexus Planar Sand</h1>
++<p>Deterministic compute-only WebGPU witness. Exact measurements at ticks 1, 60, and 180.</p>
++<pre id="status">Loading WebAssembly</pre>
++<script type="module">
++const text = document.querySelector("#status");
++try {
++    const module = await import("./nexus_direct_sand.js");
++    await module.default();
++    window.nexusDirectSand = { status: () => JSON.parse(module.status_json()) };
++    const refresh = () => {
++        const report = window.nexusDirectSand.status();
++        text.textContent = JSON.stringify({
++            stage: report.stage,
++            submitted_tick: report.submitted_tick,
++            completed_tick: report.completed_tick,
++            error: report.error,
++        }, null, 2);
++    };
++    const timer = setInterval(refresh, 300);
++    try {
++        await module.run_reference();
++    } finally {
++        clearInterval(timer);
++        refresh();
++    }
++} catch (error) {
++    const failure = { stage: "error", complete: false, error: String(error) };
++    window.nexusDirectSand = { status: () => failure };
++    text.textContent = failure.error;
++    console.error(error);
++}
++</script>
++</body>
++</html>
+diff --git a/crates/examples2d/planar_sand_browser_reference.rs b/crates/examples2d/planar_sand_browser_reference.rs
+new file mode 100644
+index 0000000..fa69ada
+--- /dev/null
++++ b/crates/examples2d/planar_sand_browser_reference.rs
+@@ -0,0 +1,274 @@
++#[cfg(target_arch = "wasm32")]
++mod planar_sand_authored;
++
++#[cfg(target_arch = "wasm32")]
++mod browser {
++    use std::cell::RefCell;
++    use std::sync::{Arc, Mutex};
++    use std::time::Duration;
++
++    use anyhow::{Context, Result, ensure};
++    use futures::channel::oneshot;
++    use khal::{
++        backend::{Backend, GpuBackend, webgpu::WebGpu},
++        re_exports::wgpu,
++    };
++    use nexus2d::{
++        mpm::{mpm_shaders::solver::particle::ParticleProperties, solver::ParticlePosition},
++        prelude::{NexusPipeline, NexusPipelineMask, NexusState},
++    };
++    use rapier2d::prelude::RigidBodyHandle;
++    use serde_json::{Value, json};
++    use wasm_bindgen::prelude::*;
++    use web_time::Instant;
++
++    use super::planar_sand_authored;
++
++    const REVISION: &str = "523fe683f1a173b607bde9c219efc8a55f13127b";
++    const PARTICLES: usize = 490_000;
++    const TICKS: [u64; 3] = [1, 60, 180];
++
++    thread_local! {
++        static REPORT: RefCell<Value> = RefCell::new(json!({
++            "scenario": "sand-2d", "reference_revision": REVISION,
++            "deterministic": true, "stage": "initializing",
++            "submitted_tick": 0, "completed_tick": 0, "complete": false,
++            "error": null, "checkpoints": [],
++            "scope": "independent upstream WebGPU solver, direct compute only",
++        }));
++    }
++
++    fn update(f: impl FnOnce(&mut Value)) {
++        REPORT.with(|report| f(&mut report.borrow_mut()));
++    }
++
++    #[wasm_bindgen]
++    pub fn status_json() -> String {
++        REPORT.with(|report| report.borrow().to_string())
++    }
++
++    #[wasm_bindgen]
++    pub async fn run_reference() {
++        let result = run().await;
++        update(|report| match result {
++            Ok(()) => {
++                report["stage"] = json!("complete");
++                report["complete"] = json!(true);
++            }
++            Err(error) => {
++                report["stage"] = json!("error");
++                report["error"] = json!(format!("{error:#}"));
++            }
++        });
++    }
++
++    type DeviceError = Arc<Mutex<Option<String>>>;
++
++    async fn request_gpu() -> Result<(WebGpu, DeviceError)> {
++        let instance = wgpu::Instance::new(wgpu::InstanceDescriptor {
++            backends: wgpu::Backends::BROWSER_WEBGPU,
++            ..wgpu::InstanceDescriptor::new_without_display_handle()
++        });
++        let adapter = instance
++            .request_adapter(&wgpu::RequestAdapterOptions {
++                power_preference: wgpu::PowerPreference::HighPerformance,
++                ..Default::default()
++            })
++            .await
++            .context("request direct BrowserWebGPU adapter")?;
++        let info = adapter.get_info();
++        ensure!(
++            info.backend == wgpu::Backend::BrowserWebGpu,
++            "unexpected GPU backend"
++        );
++        let (device, queue) = adapter
++            .request_device(&wgpu::DeviceDescriptor {
++                label: Some("Upstream Nexus Planar Sand witness"),
++                required_limits: adapter.limits(),
++                required_features: adapter.features(),
++                ..Default::default()
++            })
++            .await
++            .context("request direct BrowserWebGPU device")?;
++        let limits = device.limits();
++        update(|report| {
++            report["device"] = json!({
++                "backend": format!("{:?}", info.backend),
++                "name": info.name, "driver": info.driver, "driver_info": info.driver_info,
++                "vendor": info.vendor, "id": info.device, "features": format!("{:?}", device.features()),
++                "max_buffer_size": limits.max_buffer_size,
++                "max_storage_buffer_binding_size": limits.max_storage_buffer_binding_size,
++                "max_compute_workgroup_storage_size": limits.max_compute_workgroup_storage_size,
++            })
++        });
++        let error = DeviceError::default();
++        let uncaptured = error.clone();
++        device.on_uncaptured_error(Arc::new(move |failure: wgpu::Error| {
++            uncaptured
++                .lock()
++                .expect("GPU error lock")
++                .get_or_insert_with(|| failure.to_string());
++        }));
++        let lost = error.clone();
++        device.set_device_lost_callback(move |reason, message| {
++            lost.lock()
++                .expect("GPU error lock")
++                .get_or_insert_with(|| format!("WebGPU device lost ({reason:?}): {message}"));
++        });
++        Ok((WebGpu::from_device(instance, adapter, device, queue), error))
++    }
++
++    async fn completed(gpu: &WebGpu, error: &DeviceError) -> Result<()> {
++        let (tx, rx) = oneshot::channel();
++        gpu.queue().on_submitted_work_done(move || {
++            let _ = tx.send(());
++        });
++        rx.await
++            .context("direct BrowserWebGPU queue completion callback dropped")?;
++        let error = error.lock().expect("GPU error lock");
++        ensure!(error.is_none(), "{}", error.as_deref().unwrap_or_default());
++        Ok(())
++    }
++
++    async fn run() -> Result<()> {
++        let start = Instant::now();
++        update(|report| report["stage"] = json!("requesting-device"));
++        let (gpu, errors) = request_gpu().await?;
++        let backend = GpuBackend::WebGpu(gpu.clone());
++        let mut pipeline = NexusPipeline::default();
++        update(|report| report["stage"] = json!("compiling-shaders"));
++        let scope = gpu.device().push_error_scope(wgpu::ErrorFilter::Validation);
++        let prep = pipeline.preload_pipelines(&backend, NexusPipelineMask::all());
++        let failure = scope.pop().await;
++        ensure!(failure.is_none(), "shader/device validation: {failure:?}");
++        prep.context("preload upstream planar solver")?;
++        let (mut state, rotors) = planar_sand_authored::setup(&backend)?;
++        state
++            .finalize(&backend)
++            .await
++            .context("finalize upstream planar world")?;
++        // The viewer's first sync applies its deterministic setting before
++        // scene_synced allows the first simulation step.
++        state.set_deterministic(&backend, true);
++        let count = state.counts();
++        ensure!(
++            count.particles == PARTICLES && count.rigid_bodies == 8 && count.colliders == 8,
++            "unexpected initialized Planar Sand counts"
++        );
++        let mpm = state.mpm.as_ref().context("MPM state")?;
++        update(|report| {
++            report["stage"] = json!("stepping");
++            report["settings"] = json!({
++                "mpm_dt_seconds": mpm.base_dt, "mpm_substeps": state.mpm_substeps(), "mpm_cpic": mpm.use_cpic,
++                "gravity": mpm.gravity.to_array(), "rbd_substeps": state.rbd_substeps(),
++                "rbd_steps_per_frame": state.rbd_steps_per_frame(),
++                "particle_capacity": mpm.particles.positions.capacity(),
++                "rbd_pair_capacity": count.collision_pairs_capacity,
++                "queue_fence_interval_ticks": 4,
++            });
++        });
++        for tick in 1..=TICKS[2] {
++            pipeline
++                .simulate(&backend, &mut state, None)
++                .await
++                .with_context(|| format!("direct upstream tick {tick}"))?;
++            update(|report| report["submitted_tick"] = json!(tick));
++            let checkpoint = TICKS.contains(&tick);
++            if checkpoint || tick % 4 == 0 {
++                completed(&gpu, &errors).await?;
++                update(|report| report["completed_tick"] = json!(tick));
++            }
++            if checkpoint {
++                let snapshot = measure(&backend, &state, &rotors, tick).await?;
++                update(|report| report["checkpoints"].as_array_mut().unwrap().push(snapshot));
++            }
++        }
++        completed(&gpu, &errors).await?;
++        update(|report| report["elapsed_ms"] = json!(millis(start.elapsed())));
++        Ok(())
++    }
++
++    fn millis(duration: Duration) -> f64 {
++        duration.as_secs_f64() * 1000.
++    }
++
++    async fn measure(
++        backend: &GpuBackend,
++        state: &NexusState,
++        rotors: &[RigidBodyHandle; 2],
++        tick: u64,
++    ) -> Result<Value> {
++        let mpm = state.mpm.as_ref().context("MPM state before observation")?;
++        let started = Instant::now();
++        let positions = mpm.particles.read_positions(backend).await?;
++        ensure!(
++            positions.len() == PARTICLES && positions.iter().all(|point| point.is_finite()),
++            "nonfinite or incomplete Planar Sand position snapshot at tick {tick}"
++        );
++        let mut low = positions[0];
++        let mut high = positions[0];
++        for point in &positions {
++            low = low.min(*point);
++            high = high.max(*point);
++        }
++        let property_capacity = mpm.particles.properties.capacity() as usize;
++        let mut properties = vec![ParticleProperties::default(); property_capacity];
++        backend
++            .slow_read_buffer(mpm.particles.properties.buffer(), &mut properties)
++            .await?;
++        let mut groups = std::collections::BTreeMap::new();
++        for point in &properties[..positions.len()] {
++            *groups.entry(point.group_id).or_insert(0_usize) += 1;
++        }
++        ensure!(
++            groups.len() == 700 && groups.values().all(|&count| count == 700),
++            "unexpected actual Planar Sand render groups at tick {tick}"
++        );
++        let entries: Vec<_> = groups
++            .into_iter()
++            .map(|(id, count)| {
++                json!({
++                    "group_id": id, "count": count,
++                })
++            })
++            .collect();
++        let poses = state.read_rigid_body_poses(backend).await;
++        let mut rigid = Vec::new();
++        for (&handle, name) in rotors.iter().zip(["rotor-left", "rotor-middle"]) {
++            let slot = state
++                .rigid_body_gpu_index(0, handle)
++                .context("missing finalized rotor ID")?;
++            let pose = poses.get(slot as usize).context("missing rotor pose")?;
++            let angle = pose.rotation.angle();
++            ensure!(
++                pose.translation.is_finite() && angle.is_finite(),
++                "nonfinite rotor pose"
++            );
++            rigid.push(json!({
++                "name": name, "slot": slot, "translation": pose.translation.to_array(), "rotation": angle,
++            }));
++        }
++        let caps = state.counts();
++        Ok(json!({
++            "scene": "sand-2d", "tick": tick, "deterministic": state.deterministic(),
++            "backend": "WebGPU", "backend_target": format!("{:?}", backend.target()),
++            "live_particles": positions.len(), "active_bodies": caps.rigid_bodies,
++            "active_colliders": caps.colliders, "material_groups": entries,
++            "slots": [
++                {"name": "first", "slot": 0, "translation": positions[0].to_array()},
++                {"name": "latest", "slot": positions.len()-1,
++                    "translation": positions.last().unwrap().to_array()},
++            ],
++            "regions": [{"name": "population", "start": 0, "end": positions.len(),
++                         "count": positions.len(), "finite_count": positions.len(),
++                         "min": low.to_array(), "max": high.to_array(), "below_plane": null}],
++            "rigid_slots": rigid,
++            "mapped_position_bytes": mpm.particles.positions.capacity() as usize * size_of::<ParticlePosition>(),
++            "mapped_property_bytes": property_capacity * size_of::<ParticleProperties>(),
++            "combined_measurement_elapsed_ms": millis(started.elapsed()),
++            "collision_pair_capacity": caps.collision_pairs_capacity,
++        }))
++    }
++}
++
++fn main() {}

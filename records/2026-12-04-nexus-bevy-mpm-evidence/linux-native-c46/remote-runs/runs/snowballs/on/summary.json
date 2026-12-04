@@ -1,0 +1,853 @@
+{
+  "argv": [
+    "/home/rozgo/VeoveoAI-reference/target/release/examples/snowballs",
+    "--deterministic",
+    "false",
+    "--probe-ticks",
+    "1,60,180",
+    "--fixed-per-frame",
+    "4",
+    "--screenshot",
+    "/tmp/nexus-bevy-mpm-2026-12-04/linux-native-c46/runs/snowballs/on/capture.png"
+  ],
+  "binary": {
+    "bytes": 149038336,
+    "path": "/home/rozgo/VeoveoAI-reference/target/release/examples/snowballs",
+    "sha256": "7e8c42f810f5f7a873e531361523166219d754e3cda6c9d5750e32e1bd4a3f25"
+  },
+  "capture": {
+    "bytes": 387318,
+    "dimensions": [
+      2400,
+      1560
+    ],
+    "path": "/tmp/nexus-bevy-mpm-2026-12-04/linux-native-c46/runs/snowballs/on/capture.png",
+    "sha256": "37ccf4d8a6ba091be0b7f78e8fcd27816e93761be40c1e483a6f0f405400a530"
+  },
+  "deadline_s": 900.0,
+  "elapsed_s": 6.313192647881806,
+  "environment_override_keys": [
+    "DISPLAY"
+  ],
+  "errors": [],
+  "hardware_label": "RTX 4090 Linux",
+  "log_paths": {
+    "stderr": {
+      "bytes": 956,
+      "path": "/tmp/nexus-bevy-mpm-2026-12-04/linux-native-c46/runs/snowballs/on/stderr.log",
+      "sha256": "e1d4a14c6aed7fbdf4b5c536d74b14ff60f2fb825192387fd395d1a73cdc153f"
+    },
+    "stdout": {
+      "bytes": 14382,
+      "path": "/tmp/nexus-bevy-mpm-2026-12-04/linux-native-c46/runs/snowballs/on/stdout.log",
+      "sha256": "4bc484e3c9746f96266003b863260a73a76adb16ae10a3d852619a207b7beaeb"
+    }
+  },
+  "mode": "ordinary",
+  "report": {
+    "active_bodies": 3,
+    "active_colliders": 3,
+    "additions": 3,
+    "authored_tick": 180,
+    "capture": {
+      "height": 1560,
+      "hud_excluded": true,
+      "png_bytes": 387318,
+      "rgba_bytes": 14976000,
+      "tick": 180,
+      "width": 2400
+    },
+    "checkpoints": [
+      {
+        "active_bodies": 3,
+        "active_colliders": 3,
+        "additions": 3,
+        "clock_frame_delta_ms": 66.666668,
+        "collision_geometry": {
+          "collider_references": 0,
+          "index_elements": 0,
+          "packed_shapes": 0,
+          "vertex_elements": 0
+        },
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 317.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 322.699715,
+            "main_frames": 4,
+            "mean_wall_ms": 625.2668015000002,
+            "previous_update_wall_ms": 0.072246,
+            "render": {
+              "completed_frames": 3,
+              "extract_commands_to_post_cleanup_wall_ms": 321.059218
+            },
+            "wall_fps": 1.599317279601322
+          },
+          "device": {
+            "adapter": "NVIDIA GeForce RTX 4090",
+            "device_type": "DiscreteGpu",
+            "wgpu_backend": "Vulkan"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "1.6 FPS | 625.27 ms/frame\nShared GPU | Vulkan | NVIDIA GeForce RTX 4090 (DiscreteGpu)\nTick 1 | 60 Hz fixed | paused\nBodies 3 | colliders 3\nJoints 0 | particles 135555\nNexus CPU step 672.24 ms | GPU 6.44 ms @ tick 1\nBevy Update 0.07 ms | Render 321.06 ms\nH HUD | D details | Space pause | N step\nBevy frames 4 | render frames 3 | entities 317\nFixedUpdate 0 | FixedPostUpdate backlog 0 ticks\nObservation age 0 ticks | mapped 176 B\nNexus CPU step total 672.24 ms\nReserved 3 bodies | configured 8192 pairs | 135555 particles\nRigid solver substeps 4 | MPM substeps 25\nSample 1 | peak pairs 2 | healthy\nTimed solver passes 257 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 1,
+            "bodies": 3,
+            "body_reservation": 3,
+            "colliders": 3,
+            "configured_pair_capacity": 8192,
+            "encode_submit_cpu_total_ms": 672.2409110000001,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 257,
+              "pass_sum_ms": 6.437344000000002,
+              "tick": 1,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 672.2409110000001,
+            "mapped_readback_bytes": 176,
+            "mpm_solver_substeps": 25,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 2,
+              "readback_bytes": 176,
+              "tick": 1
+            },
+            "particle_reservation": 135555,
+            "particles": 135555,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 1
+          }
+        },
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 257,
+          "pass_sum_ms": 6.437344000000002,
+          "tick": 1,
+          "unavailable": null
+        },
+        "impulse_joints": 0,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "particle_positions": [
+            {
+              "name": "bank",
+              "slot": 0,
+              "translation": [
+                -23.949966430664062,
+                0.24875593185424805
+              ]
+            },
+            {
+              "name": "blue",
+              "slot": 96000,
+              "translation": [
+                -18.700021743774414,
+                29.99858283996582
+              ]
+            },
+            {
+              "name": "red",
+              "slot": 98821,
+              "translation": [
+                9.699997901916504,
+                29.99858283996582
+              ]
+            },
+            {
+              "name": "green",
+              "slot": 110110,
+              "translation": [
+                -9.0,
+                44.798583984375
+              ]
+            }
+          ],
+          "particle_regions": [
+            {
+              "below_plane": null,
+              "count": 96000,
+              "end": 96000,
+              "finite_count": 96000,
+              "max": [
+                23.950000762939453,
+                20.148584365844727
+              ],
+              "min": [
+                -23.950000762939453,
+                0.24869143962860107
+              ],
+              "name": "bank",
+              "start": 0
+            },
+            {
+              "below_plane": null,
+              "count": 2821,
+              "end": 98821,
+              "finite_count": 2821,
+              "max": [
+                -12.699997901916504,
+                32.99858474731445
+              ],
+              "min": [
+                -18.700021743774414,
+                26.99858283996582
+              ],
+              "name": "blue",
+              "start": 96000
+            },
+            {
+              "below_plane": null,
+              "count": 11289,
+              "end": 110110,
+              "finite_count": 11289,
+              "max": [
+                21.700021743774414,
+                35.99858474731445
+              ],
+              "min": [
+                9.699997901916504,
+                23.99858283996582
+              ],
+              "name": "red",
+              "start": 98821
+            },
+            {
+              "below_plane": null,
+              "count": 25445,
+              "end": 135555,
+              "finite_count": 25445,
+              "max": [
+                9.0,
+                53.798583984375
+              ],
+              "min": [
+                -9.0,
+                35.798583984375
+              ],
+              "name": "green",
+              "start": 110110
+            }
+          ],
+          "peak_pairs": 2,
+          "poses": [],
+          "readback_bytes": 176,
+          "surge": null,
+          "tick": 1
+        },
+        "particles": 135555,
+        "removals": 0,
+        "tick": 1,
+        "wall_frame_delta_ms": 322.699715
+      },
+      {
+        "active_bodies": 3,
+        "active_colliders": 3,
+        "additions": 3,
+        "clock_frame_delta_ms": 66.666668,
+        "collision_geometry": {
+          "collider_references": 0,
+          "index_elements": 0,
+          "packed_shapes": 0,
+          "vertex_elements": 0
+        },
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 317.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 25.190896000000002,
+            "main_frames": 23,
+            "mean_wall_ms": 38.254251050000015,
+            "previous_update_wall_ms": 0.027722,
+            "render": {
+              "completed_frames": 22,
+              "extract_commands_to_post_cleanup_wall_ms": 24.900772
+            },
+            "wall_fps": 26.140885589237005
+          },
+          "device": {
+            "adapter": "NVIDIA GeForce RTX 4090",
+            "device_type": "DiscreteGpu",
+            "wgpu_backend": "Vulkan"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "22.7 FPS | 44.14 ms/frame\nShared GPU | Vulkan | NVIDIA GeForce RTX 4090 (DiscreteGpu)\nTick 57 | 60 Hz fixed | paused\nBodies 3 | colliders 3\nJoints 0 | particles 135555\nNexus CPU step 6.79 ms | GPU 6.44 ms @ tick 1\nBevy Update 0.03 ms | Render 25.63 ms\nH HUD | D details | Space pause | N step\nBevy frames 19 | render frames 18 | entities 317\nFixedUpdate 3 | FixedPostUpdate backlog 3 ticks\nObservation age 56 ticks | mapped 176 B\nNexus CPU step total 1014.58 ms\nReserved 3 bodies | configured 8192 pairs | 135555 particles\nRigid solver substeps 4 | MPM substeps 25\nSample 1 | peak pairs 2 | healthy\nTimed solver passes 257 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 60,
+            "bodies": 3,
+            "body_reservation": 3,
+            "colliders": 3,
+            "configured_pair_capacity": 8192,
+            "encode_submit_cpu_total_ms": 1033.6082000000001,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 257,
+              "pass_sum_ms": 6.229759999999996,
+              "tick": 60,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 7.422350000000001,
+            "mapped_readback_bytes": 352,
+            "mpm_solver_substeps": 25,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 2,
+              "readback_bytes": 176,
+              "tick": 60
+            },
+            "particle_reservation": 135555,
+            "particles": 135555,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 60
+          }
+        },
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 257,
+          "pass_sum_ms": 6.229759999999996,
+          "tick": 60,
+          "unavailable": null
+        },
+        "impulse_joints": 0,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "particle_positions": [
+            {
+              "name": "bank",
+              "slot": 0,
+              "translation": [
+                -23.93559455871582,
+                0.14125175774097443
+              ]
+            },
+            {
+              "name": "blue",
+              "slot": 96000,
+              "translation": [
+                -9.83102798461914,
+                18.714962005615234
+              ]
+            },
+            {
+              "name": "red",
+              "slot": 98821,
+              "translation": [
+                -1.5085307359695435,
+                21.874217987060547
+              ]
+            },
+            {
+              "name": "green",
+              "slot": 110110,
+              "translation": [
+                -11.309183120727539,
+                29.843843460083008
+              ]
+            }
+          ],
+          "particle_regions": [
+            {
+              "below_plane": null,
+              "count": 96000,
+              "end": 96000,
+              "finite_count": 96000,
+              "max": [
+                23.951696395874023,
+                18.78775405883789
+              ],
+              "min": [
+                -23.95170021057129,
+                0.14124828577041626
+              ],
+              "name": "bank",
+              "start": 0
+            },
+            {
+              "below_plane": null,
+              "count": 2821,
+              "end": 98821,
+              "finite_count": 2821,
+              "max": [
+                -3.423339605331421,
+                23.34210777282715
+              ],
+              "min": [
+                -10.350395202636719,
+                17.74746322631836
+              ],
+              "name": "blue",
+              "start": 96000
+            },
+            {
+              "below_plane": null,
+              "count": 11289,
+              "end": 110110,
+              "finite_count": 11289,
+              "max": [
+                10.682642936706543,
+                27.903154373168945
+              ],
+              "min": [
+                -3.8687853813171387,
+                17.235923767089844
+              ],
+              "name": "red",
+              "start": 98821
+            },
+            {
+              "below_plane": null,
+              "count": 25445,
+              "end": 135555,
+              "finite_count": 25445,
+              "max": [
+                9.180935859680176,
+                39.28788757324219
+              ],
+              "min": [
+                -11.309183120727539,
+                21.03364372253418
+              ],
+              "name": "green",
+              "start": 110110
+            }
+          ],
+          "peak_pairs": 2,
+          "poses": [],
+          "readback_bytes": 176,
+          "surge": null,
+          "tick": 60
+        },
+        "particles": 135555,
+        "removals": 0,
+        "tick": 60,
+        "wall_frame_delta_ms": 25.190896000000002
+      },
+      {
+        "active_bodies": 3,
+        "active_colliders": 3,
+        "additions": 3,
+        "clock_frame_delta_ms": 66.666668,
+        "collision_geometry": {
+          "collider_references": 0,
+          "index_elements": 0,
+          "packed_shapes": 0,
+          "vertex_elements": 0
+        },
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 317.0,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 28.451722,
+            "main_frames": 57,
+            "mean_wall_ms": 25.885729368421057,
+            "previous_update_wall_ms": 0.022402,
+            "render": {
+              "completed_frames": 56,
+              "extract_commands_to_post_cleanup_wall_ms": 27.819916
+            },
+            "wall_fps": 38.631324069235475
+          },
+          "device": {
+            "adapter": "NVIDIA GeForce RTX 4090",
+            "device_type": "DiscreteGpu",
+            "wgpu_backend": "Vulkan"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "38.3 FPS | 26.10 ms/frame\nShared GPU | Vulkan | NVIDIA GeForce RTX 4090 (DiscreteGpu)\nTick 176 | 60 Hz fixed | paused\nBodies 3 | colliders 3\nJoints 0 | particles 135555\nNexus CPU step 5.56 ms | GPU 6.38 ms @ tick 120\nBevy Update 0.03 ms | Render 29.01 ms\nH HUD | D details | Space pause | N step\nBevy frames 53 | render frames 52 | entities 317\nFixedUpdate 4 | FixedPostUpdate backlog 4 ticks\nObservation age 56 ticks | mapped 368 B\nNexus CPU step total 1732.60 ms\nReserved 3 bodies | configured 8192 pairs | 135555 particles\nRigid solver substeps 4 | MPM substeps 25\nSample 120 | peak pairs 2 | healthy\nTimed solver passes 257 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 180,
+            "bodies": 3,
+            "body_reservation": 3,
+            "colliders": 3,
+            "configured_pair_capacity": 8192,
+            "encode_submit_cpu_total_ms": 1756.1078940000004,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 257,
+              "pass_sum_ms": 6.343296000000002,
+              "tick": 180,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 7.433061,
+            "mapped_readback_bytes": 544,
+            "mpm_solver_substeps": 25,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 2,
+              "readback_bytes": 176,
+              "tick": 180
+            },
+            "particle_reservation": 135555,
+            "particles": 135555,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 180
+          }
+        },
+        "gpu_rigid_impulse_joints": 0,
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 257,
+          "pass_sum_ms": 6.343296000000002,
+          "tick": 180,
+          "unavailable": null
+        },
+        "impulse_joints": 0,
+        "moved_slots": 0,
+        "observation": {
+          "first_invalid_tick": null,
+          "missing": [],
+          "particle_positions": [
+            {
+              "name": "bank",
+              "slot": 0,
+              "translation": [
+                -23.910566329956055,
+                0.09897497296333313
+              ]
+            },
+            {
+              "name": "blue",
+              "slot": 96000,
+              "translation": [
+                -10.870075225830078,
+                16.215412139892578
+              ]
+            },
+            {
+              "name": "red",
+              "slot": 98821,
+              "translation": [
+                -2.6801650524139404,
+                19.03692626953125
+              ]
+            },
+            {
+              "name": "green",
+              "slot": 110110,
+              "translation": [
+                -17.129438400268555,
+                18.506343841552734
+              ]
+            }
+          ],
+          "particle_regions": [
+            {
+              "below_plane": null,
+              "count": 96000,
+              "end": 96000,
+              "finite_count": 96000,
+              "max": [
+                23.951740264892578,
+                18.850893020629883
+              ],
+              "min": [
+                -23.953351974487305,
+                0.09507814794778824
+              ],
+              "name": "bank",
+              "start": 0
+            },
+            {
+              "below_plane": null,
+              "count": 2821,
+              "end": 98821,
+              "finite_count": 2821,
+              "max": [
+                -4.5597991943359375,
+                19.653940200805664
+              ],
+              "min": [
+                -12.356212615966797,
+                15.080887794494629
+              ],
+              "name": "blue",
+              "start": 96000
+            },
+            {
+              "below_plane": null,
+              "count": 11289,
+              "end": 110110,
+              "finite_count": 11289,
+              "max": [
+                15.05892276763916,
+                23.752803802490234
+              ],
+              "min": [
+                -4.827460765838623,
+                14.910209655761719
+              ],
+              "name": "red",
+              "start": 98821
+            },
+            {
+              "below_plane": null,
+              "count": 25445,
+              "end": 135555,
+              "finite_count": 25445,
+              "max": [
+                20.75650978088379,
+                32.45153045654297
+              ],
+              "min": [
+                -23.94489288330078,
+                17.516542434692383
+              ],
+              "name": "green",
+              "start": 110110
+            }
+          ],
+          "peak_pairs": 2,
+          "poses": [],
+          "readback_bytes": 176,
+          "surge": null,
+          "tick": 180
+        },
+        "particles": 135555,
+        "removals": 0,
+        "tick": 180,
+        "wall_frame_delta_ms": 28.451722
+      }
+    ],
+    "clock_frame_delta_ms": 66.666668,
+    "collision_geometry": {
+      "collider_references": 0,
+      "index_elements": 0,
+      "packed_shapes": 0,
+      "vertex_elements": 0
+    },
+    "complete": true,
+    "deterministic": false,
+    "diagnostics": {
+      "bevy": {
+        "entity_count": 319.0,
+        "fixed_update_iterations": 0,
+        "latest_wall_ms": 28.551128,
+        "main_frames": 64,
+        "mean_wall_ms": 25.624825552631584,
+        "previous_update_wall_ms": 26.815723,
+        "render": {
+          "completed_frames": 63,
+          "extract_commands_to_post_cleanup_wall_ms": 1.020024
+        },
+        "wall_fps": 39.024655912137646
+      },
+      "device": {
+        "adapter": "NVIDIA GeForce RTX 4090",
+        "device_type": "DiscreteGpu",
+        "wgpu_backend": "Vulkan"
+      },
+      "fixed_input_backlog_ticks": 0,
+      "hud_text": "38.3 FPS | 26.10 ms/frame\nShared GPU | Vulkan | NVIDIA GeForce RTX 4090 (DiscreteGpu)\nTick 176 | 60 Hz fixed | paused\nBodies 3 | colliders 3\nJoints 0 | particles 135555\nNexus CPU step 5.56 ms | GPU 6.38 ms @ tick 120\nBevy Update 0.03 ms | Render 29.01 ms\nH HUD | D details | Space pause | N step\nBevy frames 53 | render frames 52 | entities 317\nFixedUpdate 4 | FixedPostUpdate backlog 4 ticks\nObservation age 56 ticks | mapped 368 B\nNexus CPU step total 1732.60 ms\nReserved 3 bodies | configured 8192 pairs | 135555 particles\nRigid solver substeps 4 | MPM substeps 25\nSample 120 | peak pairs 2 | healthy\nTimed solver passes 257 / 2048",
+      "observation_age_ticks": 0,
+      "physics": {
+        "articulated_joints": 0,
+        "authored_tick": 180,
+        "bodies": 3,
+        "body_reservation": 3,
+        "colliders": 3,
+        "configured_pair_capacity": 8192,
+        "encode_submit_cpu_total_ms": 1756.1078940000004,
+        "error": null,
+        "fixed_hz": 59.99999880000003,
+        "gpu_solver_sample": {
+          "pass_capacity": 2048,
+          "pass_count": 257,
+          "pass_sum_ms": 6.343296000000002,
+          "tick": 180,
+          "unavailable": null
+        },
+        "impulse_joints": 0,
+        "last_cpu_step_ms": 7.433061,
+        "mapped_readback_bytes": 544,
+        "mpm_solver_substeps": 25,
+        "observation": {
+          "effective_pair_capacity": null,
+          "first_invalid_tick": null,
+          "peak_pairs": 2,
+          "readback_bytes": 176,
+          "tick": 180
+        },
+        "particle_reservation": 135555,
+        "particles": 135555,
+        "paused": true,
+        "rigid_solver_substeps": 4,
+        "shared_device": true,
+        "submitted_tick": 180
+      }
+    },
+    "encode_submit_cpu_ms": 1756.1078940000004,
+    "error": null,
+    "example": "Snowballs",
+    "gpu_rigid_impulse_joints": 0,
+    "gpu_step_timing": {
+      "pass_capacity": 2048,
+      "pass_count": 257,
+      "pass_sum_ms": 6.343296000000002,
+      "tick": 180,
+      "unavailable": null
+    },
+    "impulse_joints": 0,
+    "mapped_readback_bytes": 544,
+    "moved_slots": 0,
+    "observation": {
+      "first_invalid_tick": null,
+      "missing": [],
+      "particle_positions": [
+        {
+          "name": "bank",
+          "slot": 0,
+          "translation": [
+            -23.910566329956055,
+            0.09897497296333313
+          ]
+        },
+        {
+          "name": "blue",
+          "slot": 96000,
+          "translation": [
+            -10.870075225830078,
+            16.215412139892578
+          ]
+        },
+        {
+          "name": "red",
+          "slot": 98821,
+          "translation": [
+            -2.6801650524139404,
+            19.03692626953125
+          ]
+        },
+        {
+          "name": "green",
+          "slot": 110110,
+          "translation": [
+            -17.129438400268555,
+            18.506343841552734
+          ]
+        }
+      ],
+      "particle_regions": [
+        {
+          "below_plane": null,
+          "count": 96000,
+          "end": 96000,
+          "finite_count": 96000,
+          "max": [
+            23.951740264892578,
+            18.850893020629883
+          ],
+          "min": [
+            -23.953351974487305,
+            0.09507814794778824
+          ],
+          "name": "bank",
+          "start": 0
+        },
+        {
+          "below_plane": null,
+          "count": 2821,
+          "end": 98821,
+          "finite_count": 2821,
+          "max": [
+            -4.5597991943359375,
+            19.653940200805664
+          ],
+          "min": [
+            -12.356212615966797,
+            15.080887794494629
+          ],
+          "name": "blue",
+          "start": 96000
+        },
+        {
+          "below_plane": null,
+          "count": 11289,
+          "end": 110110,
+          "finite_count": 11289,
+          "max": [
+            15.05892276763916,
+            23.752803802490234
+          ],
+          "min": [
+            -4.827460765838623,
+            14.910209655761719
+          ],
+          "name": "red",
+          "start": 98821
+        },
+        {
+          "below_plane": null,
+          "count": 25445,
+          "end": 135555,
+          "finite_count": 25445,
+          "max": [
+            20.75650978088379,
+            32.45153045654297
+          ],
+          "min": [
+            -23.94489288330078,
+            17.516542434692383
+          ],
+          "name": "green",
+          "start": 110110
+        }
+      ],
+      "peak_pairs": 2,
+      "poses": [],
+      "readback_bytes": 176,
+      "surge": null,
+      "tick": 180
+    },
+    "particles": 135555,
+    "removals": 0,
+    "shared_device": true,
+    "submitted_tick": 180,
+    "target_tick": 180,
+    "wall_frame_delta_ms": 28.551128
+  },
+  "requested_adapter_contains": "NVIDIA GeForce RTX 4090",
+  "requested_backend": "Vulkan",
+  "returncode": 0,
+  "revision": "c46fd5552d9d043e8ccd5ff137205d33b06601ef",
+  "scene": "snowballs",
+  "started_utc": "2026-12-04T18:22:00.258595+00:00",
+  "status": "pass",
+  "ticks": [
+    1,
+    60,
+    180
+  ],
+  "timed_out": false,
+  "variant": "on",
+  "working_directory": "/tmp/nexus-bevy-mpm-2026-12-04/source-c46"
+}

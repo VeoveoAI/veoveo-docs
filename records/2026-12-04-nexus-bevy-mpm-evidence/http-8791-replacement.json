@@ -1,0 +1,23 @@
+{
+  "old_pid": 78370,
+  "old_command": "/opt/homebrew/bin/python3 -m http.server 8791 --bind 127.0.0.1 --directory /tmp/nexus-bevy-baselines-2026-12-02/sites/75a",
+  "old_symptom": "TCP listener accepted then closed requests without HTTP response; stdout/stderr pipes were 16 KiB and undrained",
+  "preflight_test_port": 8792,
+  "replacement_command": [
+    "/opt/homebrew/bin/python3",
+    "-m",
+    "http.server",
+    "8791",
+    "--bind",
+    "127.0.0.1",
+    "--directory",
+    "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a"
+  ],
+  "log": "/tmp/nexus-bevy-mpm-2026-12-04/http-8791-replacement.log",
+  "started_epoch": 1796407595.9722612,
+  "new_pid": 99870,
+  "readiness_status": 200,
+  "readiness_bytes": 3305,
+  "ready_epoch": 1796407596.29968,
+  "elapsed_s": 0.327
+}

@@ -1,0 +1,226 @@
+diff --git a/crates/bevy_nexus2d/examples/common/capture_probe.rs b/crates/bevy_nexus2d/examples/common/capture_probe.rs
+new file mode 100644
+index 0000000..86eec74
+--- /dev/null
++++ b/crates/bevy_nexus2d/examples/common/capture_probe.rs
+@@ -0,0 +1,179 @@
++//! Scratch-only Metal final-frame discriminator. The original image gate stays active.
++
++use bevy::{
++    prelude::*,
++    render::{
++        Extract, ExtractSchedule, RenderApp,
++        camera::ExtractedCamera,
++        render_resource::{CachedPipelineState, PipelineCache, PipelineDescriptor},
++        renderer::{RenderGraph, RenderGraphSystems},
++        sync_world::MainEntity,
++        view::{ExtractedWindow, ViewTarget, screenshot::ScreenshotCaptured},
++    },
++    window::{PrimaryWindow, WindowOccluded},
++};
++use serde_json::{Value, json};
++
++#[derive(Component)]
++pub(super) struct Request(pub u64);
++
++#[derive(Resource, Default)]
++struct ExtractedRequest(Option<(Entity, u64, Value)>);
++
++pub(super) fn install(app: &mut App) {
++    app.add_systems(Update, log_occlusion);
++    app.sub_app_mut(RenderApp)
++        .init_resource::<ExtractedRequest>()
++        .add_systems(ExtractSchedule, extract_request)
++        .add_systems(
++            RenderGraph,
++            diagnose_frame.in_set(RenderGraphSystems::Finish),
++        );
++}
++
++fn log_occlusion(mut events: MessageReader<WindowOccluded>) {
++    for event in events.read() {
++        println!(
++            "NEXUS_METAL_OCCLUSION {}",
++            json!({
++                "window": event.window.to_bits().to_string(),
++                "occluded": event.occluded,
++            })
++        );
++    }
++}
++
++fn extract_request(
++    requests: Extract<Query<(Entity, &Request)>>,
++    primary: Extract<Query<(Entity, &Window), With<PrimaryWindow>>>,
++    mut sample: ResMut<ExtractedRequest>,
++) {
++    sample.0 = requests.iter().next().map(|(entity, request)| {
++        let window = primary.iter().next().map(|(id, window)| {
++            json!({
++                "entity": id.to_bits().to_string(), "focused": window.focused,
++                "visible": window.visible, "scale_factor": window.resolution.scale_factor(),
++                "physical_width": window.resolution.physical_width(),
++                "physical_height": window.resolution.physical_height(),
++            })
++        });
++        (entity, request.0, json!(window))
++    });
++}
++
++fn diagnose_frame(
++    mut frame: Local<u64>,
++    mut previous_request: Local<Option<Entity>>,
++    request: Res<ExtractedRequest>,
++    windows: Query<(&MainEntity, &ExtractedWindow)>,
++    views: Query<(Entity, &ExtractedCamera, Option<&ViewTarget>)>,
++    cache: Res<PipelineCache>,
++) {
++    *frame += 1;
++    let Some((entity, tick, primary)) = request.0.as_ref() else {
++        return;
++    };
++    if *previous_request == Some(*entity) {
++        return;
++    }
++    *previous_request = Some(*entity);
++
++    let windows: Vec<_> = windows.iter().map(|(main, window)| json!({
++        "main_entity": format!("{main:?}"),
++        "physical_width": window.physical_width, "physical_height": window.physical_height,
++        "swapchain_texture": window.swap_chain_texture.is_some(),
++        "swapchain_texture_view": window.swap_chain_texture_view.is_some(),
++        "swapchain_texture_view_id": window.swap_chain_texture_view.as_ref().map(|view| format!("{:?}", view.id())),
++        "swapchain_format": format!("{:?}", window.swap_chain_texture_format),
++        "swapchain_view_format": format!("{:?}", window.swap_chain_texture_view_format),
++        "initial_present_needed": window.needs_initial_present,
++        "size_changed": window.size_changed,
++    })).collect();
++    let views: Vec<_> = views.iter().map(|(entity, camera, target)| json!({
++        "render_entity": entity.to_bits().to_string(),
++        "target": format!("{:?}", camera.target),
++        "output_mode": format!("{:?}", camera.output_mode),
++        "target_size": camera.physical_target_size.map(|size| size.to_array()),
++        "viewport_size": camera.physical_viewport_size.map(|size| size.to_array()),
++        "clear_color": format!("{:?}", camera.clear_color),
++        "has_view_target": target.is_some(),
++        "output_texture_id": target.and_then(ViewTarget::out_texture).map(|texture| format!("{:?}", texture.id())),
++        "output_format": target.and_then(ViewTarget::out_texture_view_format).map(|format| format!("{format:?}")),
++        "needs_present": target.is_some_and(ViewTarget::needs_present),
++    })).collect();
++    let pipeline_counts = json!({
++        "total": cache.pipelines().count(), "queued": cache.waiting_pipelines().count(),
++        "ready": cache.pipelines().filter(|pipeline| matches!(pipeline.state, CachedPipelineState::Ok(_))).count(),
++        "errors": cache.pipelines().filter(|pipeline| matches!(pipeline.state, CachedPipelineState::Err(_))).count(),
++    });
++    let relevant: Vec<_> = cache
++        .pipelines()
++        .filter_map(|pipeline| {
++            let PipelineDescriptor::RenderPipelineDescriptor(descriptor) = &pipeline.descriptor
++            else {
++                return None;
++            };
++            let label = descriptor.label.as_deref()?;
++            if !["screenshot", "mesh2d", "particle", "blit", "present"]
++                .iter()
++                .any(|needle| label.contains(needle))
++            {
++                return None;
++            }
++            let state = match &pipeline.state {
++                CachedPipelineState::Queued => "queued".to_owned(),
++                CachedPipelineState::Creating(_) => "creating".to_owned(),
++                CachedPipelineState::Ok(_) => "ready".to_owned(),
++                CachedPipelineState::Err(error) => format!("{error:?}"),
++            };
++            Some(json!({"label": label, "state": state}))
++        })
++        .collect();
++    println!(
++        "NEXUS_METAL_FRAME {}",
++        json!({
++            "request": entity.to_bits().to_string(), "submitted_tick": tick,
++            "render_graph_frame": *frame, "stage": "RenderGraph finish before screenshot submit and present",
++            "main_primary_window": primary, "extracted_windows": windows, "cameras": views,
++            "pipeline_counts": pipeline_counts, "relevant_render_pipelines": relevant,
++        })
++    );
++}
++
++pub(super) fn log_pixels(event: &ScreenshotCaptured, tick: Option<u64>) {
++    let image = &event.image;
++    let format = format!("{:?}", image.texture_descriptor.format);
++    let bytes = image.data.as_deref().unwrap_or_default();
++    let (pixels, remainder) = bytes.as_chunks::<4>();
++    let first = pixels.first().copied();
++    let normalize = |mut pixel: [u8; 4]| {
++        if format.starts_with("Bgra8") {
++            pixel.swap(0, 2);
++        }
++        pixel
++    };
++    let rgba8 = format.starts_with("Bgra8") || format.starts_with("Rgba8");
++    let mut min = [255; 4];
++    let mut max = [0; 4];
++    for pixel in pixels {
++        for (index, &channel) in pixel.iter().enumerate() {
++            min[index] = min[index].min(channel);
++            max[index] = max[index].max(channel);
++        }
++    }
++    let not_equal_to_first =
++        first.map(|reference| pixels.iter().filter(|pixel| **pixel != reference).count());
++    println!(
++        "NEXUS_METAL_PIXELS {}",
++        json!({
++            "request": event.entity.to_bits().to_string(), "submitted_tick": tick,
++            "width": image.width(), "height": image.height(), "texture_format": format,
++            "bytes": bytes.len(), "four_byte_groups": pixels.len(), "remaining_bytes": remainder.len(),
++            "first_raw_four_bytes": first,
++            "first_rgba8": first.filter(|_| rgba8).map(normalize),
++            "raw_channel_min": min, "raw_channel_max": max,
++            "nonzero_bytes": bytes.iter().filter(|&&b| b != 0).count(),
++            "pixels_different_from_first": not_equal_to_first,
++        })
++    );
++}
+diff --git a/crates/bevy_nexus2d/examples/common/mod.rs b/crates/bevy_nexus2d/examples/common/mod.rs
+index 9d32ee7..36f4a52 100644
+--- a/crates/bevy_nexus2d/examples/common/mod.rs
++++ b/crates/bevy_nexus2d/examples/common/mod.rs
+@@ -23,6 +23,8 @@ use bevy_nexus2d::{
+ use serde_json::{Value, json};
+ use web_time::Instant;
+ 
++mod capture_probe;
++
+ #[cfg(target_arch = "wasm32")]
+ use wasm_bindgen::prelude::*;
+ 
+@@ -106,6 +108,7 @@ pub fn app(name: &'static str, mut settings: NexusPhysicsSettings) -> App {
+     ))
+     .add_systems(FixedUpdate, checkpoint.after(NexusFixedInput))
+     .add_systems(Update, report);
++    capture_probe::install(&mut app);
+ 
+     let positive = |s: &str| {
+         s.parse::<u64>()
+@@ -315,7 +318,10 @@ fn report(
+     {
+         run.capture_started = Some(Instant::now());
+         commands
+-            .spawn(Screenshot::primary_window())
++            .spawn((
++                Screenshot::primary_window(),
++                capture_probe::Request(*run.targets.last().expect("terminal capture tick")),
++            ))
+             .observe(captured);
+     }
+     if let Some(Err(capture_error)) = &run.capture {
+@@ -382,6 +388,7 @@ fn report(
+ }
+ 
+ fn captured(event: On<ScreenshotCaptured>, mut run: ResMut<Run>) {
++    capture_probe::log_pixels(&event, run.targets.last().copied());
+     run.capture = Some((|| {
+         let image = &event.image;
+         let bytes = image.data.as_ref().ok_or("empty Bevy capture")?;

@@ -1,0 +1,198 @@
+{
+  "argv": [
+    "/private/tmp/nexus-bevy-mpm-2026-12-04/target-native-c46/release/examples/gallery-2d",
+    "--scene",
+    "elasticity",
+    "--authoring-ticks",
+    "1,60,180"
+  ],
+  "authoring_cap": null,
+  "binary": {
+    "bytes": 96022496,
+    "path": "/private/tmp/nexus-bevy-mpm-2026-12-04/target-native-c46/release/examples/gallery-2d",
+    "sha256": "a68bf4e0cae463e650570d021775df946972c8f801209fefe717b54133f458eb"
+  },
+  "direct_gpu_cap_groups": null,
+  "direct_gpu_render_groups": {
+    "artifact": {
+      "bytes": 7948,
+      "path": "/tmp/nexus-bevy-mpm-2026-12-04/direct-mpm-523fe-mac/elasticity/summary.json",
+      "sha256": "df630fbccc8856912e3c6714898b561b5a487673e8d67ce16fdcdae2c39b0f26"
+    },
+    "compared_checkpoints": [
+      {
+        "same_count": true,
+        "same_render_groups": true,
+        "tick": 1
+      },
+      {
+        "same_count": true,
+        "same_render_groups": true,
+        "tick": 60
+      },
+      {
+        "same_count": true,
+        "same_render_groups": true,
+        "tick": 180
+      }
+    ],
+    "direct_backend": [
+      "WebGPU"
+    ],
+    "direct_hardware": "Apple M3 Max Metal (native wgpu/WebGPU)",
+    "requested_ticks_missing_in_this_reference": [],
+    "status": "pass"
+  },
+  "elapsed_s": 0.030411042273044586,
+  "errors": [],
+  "launch_formula_comparison": [],
+  "raw_log": {
+    "bytes": 1883,
+    "path": "/private/tmp/nexus-bevy-mpm-2026-12-04/authoring-c46-results/elasticity/combined.log",
+    "sha256": "24a29fcfed9f6652c4532d13e2f74e41fd9fe7871350499792857ec020f0305a"
+  },
+  "returncode": 0,
+  "rows": [
+    {
+      "batches_in_sealed_order": [
+        {
+          "cohorts": [
+            {
+              "boundary_friction": 1.0,
+              "constitutive_model_tag": 0,
+              "constitutive_model_words": [
+                1235847879,
+                1241403434,
+                1056964608,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "count": 490000,
+              "damping": 0.0,
+              "mass": 10.000000953674316,
+              "radius": 0.05000000074505806,
+              "render_group_id": 0
+            }
+          ],
+          "emitter": "4294967266",
+          "first": {
+            "boundary_friction": 1.0,
+            "render_group_id": 0,
+            "translation": [
+              0.05000000074505806,
+              10.050000190734863
+            ],
+            "velocity": [
+              0.0,
+              0.0
+            ]
+          },
+          "last": {
+            "boundary_friction": 1.0,
+            "render_group_id": 0,
+            "translation": [
+              72.55000305175781,
+              79.95000457763672
+            ],
+            "velocity": [
+              0.0,
+              0.0
+            ]
+          },
+          "particle_count": 490000
+        }
+      ],
+      "checkpoint": true,
+      "configured_particle_capacity": 490000,
+      "dimension": 2,
+      "fixed_step_ns": 16666667,
+      "gpu_submitted": false,
+      "particles_after": 490000,
+      "particles_before": 0,
+      "particles_emitted": 490000,
+      "qualification": "cpu_sealed_fixed_input",
+      "render_groups": [
+        {
+          "count": 490000,
+          "group_id": 0
+        }
+      ],
+      "scene": "elasticity",
+      "scene_name": "Elasticity (2D)",
+      "tick": 1
+    },
+    {
+      "batches_in_sealed_order": [],
+      "checkpoint": true,
+      "configured_particle_capacity": 490000,
+      "dimension": 2,
+      "fixed_step_ns": 16666667,
+      "gpu_submitted": false,
+      "particles_after": 490000,
+      "particles_before": 490000,
+      "particles_emitted": 0,
+      "qualification": "cpu_sealed_fixed_input",
+      "render_groups": [
+        {
+          "count": 490000,
+          "group_id": 0
+        }
+      ],
+      "scene": "elasticity",
+      "scene_name": "Elasticity (2D)",
+      "tick": 60
+    },
+    {
+      "batches_in_sealed_order": [],
+      "checkpoint": true,
+      "configured_particle_capacity": 490000,
+      "dimension": 2,
+      "fixed_step_ns": 16666667,
+      "gpu_submitted": false,
+      "particles_after": 490000,
+      "particles_before": 490000,
+      "particles_emitted": 0,
+      "qualification": "cpu_sealed_fixed_input",
+      "render_groups": [
+        {
+          "count": 490000,
+          "group_id": 0
+        }
+      ],
+      "scene": "elasticity",
+      "scene_name": "Elasticity (2D)",
+      "tick": 180
+    }
+  ],
+  "scene": "elasticity",
+  "source_overlay": "2a9cccc4e900897e6561ffd8358ed2ab526604e7",
+  "status": "pass",
+  "terminal": [
+    {
+      "gpu_submitted": false,
+      "particles_after": 490000,
+      "scene": "elasticity",
+      "sealed_ticks": 180,
+      "wall_us": 10386
+    }
+  ]
+}

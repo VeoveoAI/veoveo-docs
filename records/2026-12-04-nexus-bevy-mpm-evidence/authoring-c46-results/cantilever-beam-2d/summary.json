@@ -1,0 +1,198 @@
+{
+  "argv": [
+    "/private/tmp/nexus-bevy-mpm-2026-12-04/target-native-c46/release/examples/gallery-2d",
+    "--scene",
+    "cantilever-beam-2d",
+    "--authoring-ticks",
+    "1,60,180"
+  ],
+  "authoring_cap": null,
+  "binary": {
+    "bytes": 96022496,
+    "path": "/private/tmp/nexus-bevy-mpm-2026-12-04/target-native-c46/release/examples/gallery-2d",
+    "sha256": "a68bf4e0cae463e650570d021775df946972c8f801209fefe717b54133f458eb"
+  },
+  "direct_gpu_cap_groups": null,
+  "direct_gpu_render_groups": {
+    "artifact": {
+      "bytes": 6771,
+      "path": "/tmp/nexus-bevy-mpm-2026-12-04/direct-mpm-523fe-mac/cantilever-beam-2d/summary.json",
+      "sha256": "805ebec4dd046f8f79685bae6f45b6519259001b7211b75f53779ca8708d6c26"
+    },
+    "compared_checkpoints": [
+      {
+        "same_count": true,
+        "same_render_groups": true,
+        "tick": 1
+      },
+      {
+        "same_count": true,
+        "same_render_groups": true,
+        "tick": 60
+      },
+      {
+        "same_count": true,
+        "same_render_groups": true,
+        "tick": 180
+      }
+    ],
+    "direct_backend": [
+      "WebGPU"
+    ],
+    "direct_hardware": "Apple M3 Max Metal (native wgpu/WebGPU)",
+    "requested_ticks_missing_in_this_reference": [],
+    "status": "pass"
+  },
+  "elapsed_s": 2.440062042325735,
+  "errors": [],
+  "launch_formula_comparison": [],
+  "raw_log": {
+    "bytes": 1867,
+    "path": "/private/tmp/nexus-bevy-mpm-2026-12-04/authoring-c46-results/cantilever-beam-2d/combined.log",
+    "sha256": "7d40db979cdbb5ab65d6c355990f3d3c837778780c301f19dc5854c575f359f0"
+  },
+  "returncode": 0,
+  "rows": [
+    {
+      "batches_in_sealed_order": [
+        {
+          "cohorts": [
+            {
+              "boundary_friction": 1.0,
+              "constitutive_model_tag": 1,
+              "constitutive_model_words": [
+                1281102888,
+                1276295193,
+                1056964608,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "count": 2200,
+              "damping": 0.0,
+              "mass": 10.000000953674316,
+              "radius": 0.05000000074505806,
+              "render_group_id": 0
+            }
+          ],
+          "emitter": "4294967266",
+          "first": {
+            "boundary_friction": 1.0,
+            "render_group_id": 0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "velocity": [
+              0.0,
+              0.0
+            ]
+          },
+          "last": {
+            "boundary_friction": 1.0,
+            "render_group_id": 0,
+            "translation": [
+              10.90000057220459,
+              1.899999976158142
+            ],
+            "velocity": [
+              0.0,
+              0.0
+            ]
+          },
+          "particle_count": 2200
+        }
+      ],
+      "checkpoint": true,
+      "configured_particle_capacity": 2200,
+      "dimension": 2,
+      "fixed_step_ns": 16666667,
+      "gpu_submitted": false,
+      "particles_after": 2200,
+      "particles_before": 0,
+      "particles_emitted": 2200,
+      "qualification": "cpu_sealed_fixed_input",
+      "render_groups": [
+        {
+          "count": 2200,
+          "group_id": 0
+        }
+      ],
+      "scene": "cantilever-beam-2d",
+      "scene_name": "Cantilever beam (2D)",
+      "tick": 1
+    },
+    {
+      "batches_in_sealed_order": [],
+      "checkpoint": true,
+      "configured_particle_capacity": 2200,
+      "dimension": 2,
+      "fixed_step_ns": 16666667,
+      "gpu_submitted": false,
+      "particles_after": 2200,
+      "particles_before": 2200,
+      "particles_emitted": 0,
+      "qualification": "cpu_sealed_fixed_input",
+      "render_groups": [
+        {
+          "count": 2200,
+          "group_id": 0
+        }
+      ],
+      "scene": "cantilever-beam-2d",
+      "scene_name": "Cantilever beam (2D)",
+      "tick": 60
+    },
+    {
+      "batches_in_sealed_order": [],
+      "checkpoint": true,
+      "configured_particle_capacity": 2200,
+      "dimension": 2,
+      "fixed_step_ns": 16666667,
+      "gpu_submitted": false,
+      "particles_after": 2200,
+      "particles_before": 2200,
+      "particles_emitted": 0,
+      "qualification": "cpu_sealed_fixed_input",
+      "render_groups": [
+        {
+          "count": 2200,
+          "group_id": 0
+        }
+      ],
+      "scene": "cantilever-beam-2d",
+      "scene_name": "Cantilever beam (2D)",
+      "tick": 180
+    }
+  ],
+  "scene": "cantilever-beam-2d",
+  "source_overlay": "2a9cccc4e900897e6561ffd8358ed2ab526604e7",
+  "status": "pass",
+  "terminal": [
+    {
+      "gpu_submitted": false,
+      "particles_after": 2200,
+      "scene": "cantilever-beam-2d",
+      "sealed_ticks": 180,
+      "wall_us": 886
+    }
+  ]
+}

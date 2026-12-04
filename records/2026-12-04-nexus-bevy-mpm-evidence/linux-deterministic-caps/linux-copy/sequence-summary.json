@@ -1,0 +1,83 @@
+{
+  "source": "c46fd5552d9d043e8ccd5ff137205d33b06601ef",
+  "direct": "523fe683f1a173b607bde9c219efc8a55f13127b",
+  "scenes": [
+    "sand-emitter-2d",
+    "erosion"
+  ],
+  "rows": [
+    {
+      "label": "direct-deterministic-cap",
+      "argv": [
+        "python3",
+        "-B",
+        "/tmp/nexus-bevy-mpm-2026-12-04/upstream-523fe-direct/direct_mpm_matrix.py",
+        "--bin-dir",
+        "/home/rozgo/VeoveoAI-reference/target/release",
+        "--cwd",
+        "/tmp/nexus-bevy-mpm-2026-12-04/upstream-523fe-direct",
+        "--build-manifest",
+        "/tmp/nexus-bevy-mpm-2026-12-04/direct-wgpu-linux-build-qualified2/summary.json",
+        "--out",
+        "/tmp/nexus-bevy-mpm-2026-12-04/linux-deterministic-caps/direct",
+        "--hardware",
+        "RTX 4090 Linux Vulkan (native wgpu/WebGPU)",
+        "--expected-solver-backend",
+        "WebGPU",
+        "--profile",
+        "cap",
+        "--require-capture",
+        "--mode",
+        "deterministic",
+        "--scene",
+        "sand-emitter-2d",
+        "--scene",
+        "erosion"
+      ],
+      "cwd": "/tmp/nexus-bevy-mpm-2026-12-04/upstream-523fe-direct",
+      "started_utc": "2026-12-04T18:53:35.663369+00:00",
+      "elapsed_s": 71.897568624001,
+      "exit_code": 0,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/linux-deterministic-caps/direct-deterministic-cap.log"
+    },
+    {
+      "label": "bevy-deterministic-cap",
+      "argv": [
+        "python3",
+        "-B",
+        "/tmp/nexus-bevy-mpm-2026-12-04/native_mpm_matrix.py",
+        "--bin-dir",
+        "/home/rozgo/VeoveoAI-reference/target/release/examples",
+        "--out",
+        "/tmp/nexus-bevy-mpm-2026-12-04/linux-deterministic-caps/bevy",
+        "--revision",
+        "c46fd5552d9d043e8ccd5ff137205d33b06601ef",
+        "--backend",
+        "Vulkan",
+        "--adapter",
+        "NVIDIA GeForce RTX 4090",
+        "--hardware",
+        "RTX 4090 Linux",
+        "--cwd",
+        "/tmp/nexus-bevy-mpm-2026-12-04/source-c46",
+        "--profile",
+        "cap",
+        "--mode",
+        "deterministic",
+        "--env",
+        "DISPLAY=:0",
+        "--scene",
+        "sand-emitter-2d",
+        "--scene",
+        "erosion"
+      ],
+      "cwd": "/tmp/nexus-bevy-mpm-2026-12-04/source-c46",
+      "started_utc": "2026-12-04T18:54:47.561088+00:00",
+      "elapsed_s": 59.95686571858823,
+      "exit_code": 0,
+      "log": "/tmp/nexus-bevy-mpm-2026-12-04/linux-deterministic-caps/bevy-deterministic-cap.log"
+    }
+  ],
+  "status": "pass",
+  "finished_utc": "2026-12-04T18:55:47.518032+00:00"
+}

@@ -1,0 +1,33 @@
+# Verdict — Nexus/Bevy 0.20.1 MPM gallery milestone
+
+**Method.** Read-only: the report plus ~10 batched JSON reads under `2026-12-04-nexus-bevy-mpm-evidence` and the local checkout. No sessions, network or edits.
+
+## Tool-derived evidence
+
+**Revisions and pin.** `publication.json`: upstream/`origin_main` = `523fe683`, qualified Rust source `c46fd55`, integration tip `2c8a43fc`, `fast_forward: true` to `bevy-0.20.1`. Local repo confirms `2c8a43f` tip with `c46fd55` ancestor. Both adapters pin `bevy = "=0.20.1"` (exact) in `crates/bevy_nexus{2d,3d}/Cargo.toml`.
+
+**Named numerical miss — verified at gate level.** `chromium-protocol-controls/sand-2d-deterministic.json` fails exactly four measured gates beyond its 0.2 limit: `tick180.population.x.min` 0.2026, `x.width` 0.2079, `y.max` 0.2832, `y.width` 0.2821 scene units — precisely the report's "0.203–0.283 m", plain in the P/M/V table (Planar Sand "Miss" on all three). Ordinary-mode ancestors also retain misses (Metal `tick180.latest.position` 0.316; Chrome 0.403; Linux 1.05 + 0.20/0.25).
+
+**Planar Sand native-vs-browser vs direct Chrome.** `direct-chrome-sand-run-02/score/score.json`: deterministic mode, same browser/WGSL backend, `status: pass`, **zero** failing measured gates of 131 (128 scored + 3 optional unmeasured, matching the report's parenthetical), reference revision `523fe683`. This independently confirms the 0.203–0.283 m differences are cross-backend (native upstream vs Chrome), not an integration defect — an honest, well-evidenced distinction.
+
+**Erosion wet/dry control.** `external-erosion-runs/comparison-repeat.json` tick 300: `sand-under-jet` 9.0013218 m, `sand-outer-flank` 0.0044184 m, `difference_in_dry_sand_above_8m` −1,098, dry population 91,244; dry-repeat deltas 1.558e-05 / 1.840e-06 m with count unchanged. Every reported figure matches to the shown digits; it is a binary-identical dry control, not a simulation.
+
+**Package bytes (on disk).** `packages-c46/shared.json`: total 198,314,536 B, WASM 197,994,894 B (planar 89,554,241 + spatial 108,440,653). `standalone.json`: 2,884,801,954 B / 29 modules. Difference 2,686,487,418 B = 93.13 % — arithmetic reproduces. Stable alias: `gallery-e7480ac → gallery-c46fd55-mpm`, scenes 29, bytes 198,314,536, `all_links_resolve: true` (17 upstream MPM registered + prior routes served; the report preserves the first index checker's five-route overlook).
+
+**Native vs browser measurements.** Erosion receipts confirm differing readback economics: Bevy maps 140 B/checkpoint vs upstream fixture's `mapped_position_bytes` 2,097,152 (+4,194,304 properties); Chrome's tick-300 `pass_count` 207 and `pass_sum_ms` 43.778 match the table exactly; Metal's 11.76 ms CPU step and 142.186 ms extract match; HUD FPS strings (6.74/18.37/7.22-class) are finite-probe windows, correctly disclaimed.
+
+**Caps and swapchain.** Cap gates (`tick1041/1051`, `tick1381/1391`, `tick2479/2482` `emission_cadence_and_complete_batches`) pass on both clients — table structure confirmed. Metal swapchain diagnostic shows `swapchain_texture: false`, `texture_view: false` with visible→occluded transition: the rejected spatial-emitter cap capture is a documented window-presentation failure (external cause unmeasured), explicitly kept as the single remaining image limitation — main-matrix captures are separate and passing.
+
+## Provenance classification
+
+- **Execution:** comparison scorecards, caps, wet/dry rerun, Chrome/Linux legacy matrices (14 routes/166.62 s confirmed, real grab hit/spring/release/miss), package byte manifests.
+- **Source authoring:** `authoring-c46-results` CPU witness (sealed inputs pre-solver; not runtime physics).
+- **Synthetic fixture only:** `package-alias-fixture-35345` (fake module bytes validate filesystem/packaging ops) — correctly excluded from browser/WASM claims.
+
+## Blocking inconsistencies: none
+
+The report preserves every miss (Planar Sand 200 mm limit; Snowballs on Vulkan; ordinary cap tracer 0.459 m; Erosion >28 m water width at 2,400 ticks) and attributes nondeterministic spread (direct-Nexus 0.538/0.390 m; Bevy-Vulkan 1.306 m) to parallel contact ordering — supported by the deterministic reruns passing the same cases.
+
+## Verdict: **PASS with declared numerical misses**
+
+The MPM integration is qualified on Metal, Vulkan and Chrome with cross-backend nondeterministic sensitivity honestly bounded: deterministic mode passes every affected case; ordinary mode's Planar Sand/Elasticity misses are measured upstream-order sensitivity, not adapter defects. Limits: sustained FPS, allocation counts, the one spatial-emitter Metal cap screenshot, and any claim of exact late trajectories remain outside the evidence.

@@ -1,0 +1,1362 @@
+{
+  "bevy": {
+    "bytes": 27446,
+    "path": "/private/tmp/nexus-bevy-mpm-2026-12-04/chrome-mpm-c46/elastic-cut-2d/summary.json",
+    "sha256": "f735447eb2a1e7e90f5d75fbd4d0542805dd017d6bd8a734379e68797490c682"
+  },
+  "cell_width": 0.2,
+  "counts": {
+    "fail": 0,
+    "pass": 111,
+    "unmeasured": 4
+  },
+  "direct": {
+    "bytes": 2824,
+    "path": "/private/tmp/nexus-bevy-mpm-2026-12-04/direct-mpm-523fe-mac/elastic-cut-2d/combined.log",
+    "sha256": "ba0ae60e89b9a13ad478576563f44da94591fff20c518389219558caa23a635c"
+  },
+  "fixed_hz": 60.0,
+  "gates": [
+    {
+      "bevy": [
+        1,
+        60,
+        180
+      ],
+      "direct": [
+        1,
+        60,
+        180
+      ],
+      "gate": "matched_checkpoint_sequence",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        "elastic-cut-2d"
+      ],
+      "direct": [
+        "elastic-cut-2d"
+      ],
+      "gate": "direct.scene_label",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "preregistered_checkpoints_present",
+      "required": true,
+      "required_ticks": [
+        1,
+        60,
+        180
+      ],
+      "status": "pass"
+    },
+    {
+      "bevy": true,
+      "direct": true,
+      "gate": "bevy.final_complete",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "bevy.final_no_error",
+      "observed": null,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 180,
+      "direct": 180,
+      "gate": "bevy.final_submitted_tick",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": true,
+      "direct": true,
+      "gate": "bevy.shared_device",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": false,
+      "direct": false,
+      "gate": "bevy.mode",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "direct.receipt_verified_mode",
+      "modes": [],
+      "required": false,
+      "status": "unmeasured",
+      "supplied_mode": "ordinary"
+    },
+    {
+      "bevy": 1,
+      "direct": 1,
+      "gate": "tick1.bevy_observation_tick",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.bevy_gpu_audit",
+      "observed": {},
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.direct.particles_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.bevy.particles_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 490000,
+      "direct": 490000,
+      "gate": "tick1.particles",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.direct.colliders_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.bevy.colliders_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 8,
+      "direct": 8,
+      "gate": "tick1.colliders",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.direct.bodies_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.bevy.bodies_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 8,
+      "direct": 8,
+      "gate": "tick1.bodies",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "actual_group_histogram": [
+        {
+          "count": 490000,
+          "group_id": 0
+        }
+      ],
+      "gate": "tick1.direct.material_group_histogram_covers_live_population",
+      "group_count": 1,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": null,
+      "direct": [
+        {
+          "count": 490000,
+          "group_id": 0
+        }
+      ],
+      "gate": "tick1.actual_material_population_ids",
+      "required": false,
+      "status": "unmeasured"
+    },
+    {
+      "expected": 140000,
+      "gate": "tick1.cut-left.direct.slot",
+      "live": 490000,
+      "observed": 140000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.cut-left.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 140000,
+      "gate": "tick1.cut-left.bevy.slot",
+      "live": 490000,
+      "observed": 140000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.cut-left.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 140000,
+      "direct": 140000,
+      "gate": "tick1.cut-left.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        20.05000114440918,
+        46.048545837402344
+      ],
+      "direct": [
+        20.050001144,
+        46.048545837
+      ],
+      "error": 5.738552348771771e-10,
+      "error_in_cells": 2.8692761743858853e-09,
+      "gate": "tick1.cut-left.position",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "expected": 350000,
+      "gate": "tick1.cut-right.direct.slot",
+      "live": 490000,
+      "observed": 350000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.cut-right.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 350000,
+      "gate": "tick1.cut-right.bevy.slot",
+      "live": 490000,
+      "observed": 350000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.cut-right.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 350000,
+      "direct": 350000,
+      "gate": "tick1.cut-right.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        50.04999923706055,
+        46.048545837402344
+      ],
+      "direct": [
+        50.049999237,
+        46.048545837
+      ],
+      "error": 4.0687479214619977e-10,
+      "error_in_cells": 2.0343739607309987e-09,
+      "gate": "tick1.cut-right.position",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "gate": "tick1.population.direct.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 490000,
+        "end": 490000,
+        "finite_count": 490000,
+        "max": [
+          69.950126648,
+          115.948547363
+        ],
+        "min": [
+          0.049857534,
+          46.048545837
+        ],
+        "name": "population",
+        "p99_x": 69.25,
+        "start": 0
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick1.population.bevy.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 490000,
+        "end": 490000,
+        "finite_count": 490000,
+        "max": [
+          69.95012664794922,
+          115.94854736328125
+        ],
+        "min": [
+          0.04985753446817398,
+          46.048545837402344
+        ],
+        "name": "population",
+        "start": 0
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        0,
+        490000,
+        490000
+      ],
+      "direct": [
+        0,
+        490000,
+        490000
+      ],
+      "gate": "tick1.population.range_and_count",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 0.04985753446817398,
+      "direct": 0.049857534,
+      "error": 4.681739787515404e-10,
+      "error_in_cells": 2.340869893757702e-09,
+      "gate": "tick1.population.x.min",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 69.95012664794922,
+      "direct": 69.950126648,
+      "error": 5.077538389741676e-11,
+      "error_in_cells": 2.538769194870838e-10,
+      "gate": "tick1.population.x.max",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 69.90026911348104,
+      "direct": 69.900269114,
+      "error": 5.189519924897468e-10,
+      "error_in_cells": 2.594759962448734e-09,
+      "gate": "tick1.population.x.width",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 46.048545837402344,
+      "direct": 46.048545837,
+      "error": 4.0234482412415673e-10,
+      "error_in_cells": 2.0117241206207837e-09,
+      "gate": "tick1.population.y.min",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 115.94854736328125,
+      "direct": 115.948547363,
+      "error": 2.8124702566856286e-10,
+      "error_in_cells": 1.4062351283428143e-09,
+      "gate": "tick1.population.y.max",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 69.9000015258789,
+      "direct": 69.90000152600001,
+      "error": 1.2110490388295148e-10,
+      "error_in_cells": 6.055245194147574e-10,
+      "gate": "tick1.population.y.width",
+      "limit": 0.05,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 60,
+      "direct": 60,
+      "gate": "tick60.bevy_observation_tick",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.bevy_gpu_audit",
+      "observed": {},
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.direct.particles_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.bevy.particles_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 490000,
+      "direct": 490000,
+      "gate": "tick60.particles",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.direct.colliders_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.bevy.colliders_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 8,
+      "direct": 8,
+      "gate": "tick60.colliders",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.direct.bodies_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.bevy.bodies_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 8,
+      "direct": 8,
+      "gate": "tick60.bodies",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "actual_group_histogram": [
+        {
+          "count": 490000,
+          "group_id": 0
+        }
+      ],
+      "gate": "tick60.direct.material_group_histogram_covers_live_population",
+      "group_count": 1,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": null,
+      "direct": [
+        {
+          "count": 490000,
+          "group_id": 0
+        }
+      ],
+      "gate": "tick60.actual_material_population_ids",
+      "required": false,
+      "status": "unmeasured"
+    },
+    {
+      "expected": 140000,
+      "gate": "tick60.cut-left.direct.slot",
+      "live": 490000,
+      "observed": 140000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.cut-left.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 140000,
+      "gate": "tick60.cut-left.bevy.slot",
+      "live": 490000,
+      "observed": 140000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.cut-left.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 140000,
+      "direct": 140000,
+      "gate": "tick60.cut-left.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        20.65037727355957,
+        43.346675872802734
+      ],
+      "direct": [
+        20.650377274,
+        43.346675873
+      ],
+      "error": 4.825900596185995e-10,
+      "error_in_cells": 2.4129502980929973e-09,
+      "gate": "tick60.cut-left.position",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "expected": 350000,
+      "gate": "tick60.cut-right.direct.slot",
+      "live": 490000,
+      "observed": 350000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.cut-right.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 350000,
+      "gate": "tick60.cut-right.bevy.slot",
+      "live": 490000,
+      "observed": 350000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.cut-right.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 350000,
+      "direct": 350000,
+      "gate": "tick60.cut-right.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        50.642295837402344,
+        43.36616516113281
+      ],
+      "direct": [
+        50.642280579,
+        43.366188049
+      ],
+      "error": 2.750769540529396e-05,
+      "error_in_cells": 0.0001375384770264698,
+      "gate": "tick60.cut-right.position",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "gate": "tick60.population.direct.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 490000,
+        "end": 490000,
+        "finite_count": 490000,
+        "max": [
+          70.559295654,
+          112.558929443
+        ],
+        "min": [
+          -0.556803882,
+          41.23091507
+        ],
+        "name": "population",
+        "p99_x": 69.625694275,
+        "start": 0
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick60.population.bevy.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 490000,
+        "end": 490000,
+        "finite_count": 490000,
+        "max": [
+          70.55929565429688,
+          112.55891418457031
+        ],
+        "min": [
+          -0.5568041205406189,
+          41.23090362548828
+        ],
+        "name": "population",
+        "start": 0
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        0,
+        490000,
+        490000
+      ],
+      "direct": [
+        0,
+        490000,
+        490000
+      ],
+      "gate": "tick60.population.range_and_count",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": -0.5568041205406189,
+      "direct": -0.556803882,
+      "error": 2.385406189242545e-07,
+      "error_in_cells": 1.1927030946212724e-06,
+      "gate": "tick60.population.x.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 70.55929565429688,
+      "direct": 70.559295654,
+      "error": 2.9687896585528506e-10,
+      "error_in_cells": 1.4843948292764253e-09,
+      "gate": "tick60.population.x.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 71.1160997748375,
+      "direct": 71.116099536,
+      "error": 2.3883750088771194e-07,
+      "error_in_cells": 1.1941875044385597e-06,
+      "gate": "tick60.population.x.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 41.23090362548828,
+      "direct": 41.23091507,
+      "error": 1.1444511720526407e-05,
+      "error_in_cells": 5.7222558602632034e-05,
+      "gate": "tick60.population.y.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 112.55891418457031,
+      "direct": 112.558929443,
+      "error": 1.5258429684195107e-05,
+      "error_in_cells": 7.629214842097554e-05,
+      "gate": "tick60.population.y.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 71.32801055908203,
+      "direct": 71.328014373,
+      "error": 3.8139179707741278e-06,
+      "error_in_cells": 1.906958985387064e-05,
+      "gate": "tick60.population.y.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 180,
+      "direct": 180,
+      "gate": "tick180.bevy_observation_tick",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.bevy_gpu_audit",
+      "observed": {},
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.direct.particles_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.bevy.particles_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 490000,
+      "direct": 490000,
+      "gate": "tick180.particles",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.direct.colliders_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.bevy.colliders_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 8,
+      "direct": 8,
+      "gate": "tick180.colliders",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.direct.bodies_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.bevy.bodies_count_is_integer",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 8,
+      "direct": 8,
+      "gate": "tick180.bodies",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "actual_group_histogram": [
+        {
+          "count": 490000,
+          "group_id": 0
+        }
+      ],
+      "gate": "tick180.direct.material_group_histogram_covers_live_population",
+      "group_count": 1,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": null,
+      "direct": [
+        {
+          "count": 490000,
+          "group_id": 0
+        }
+      ],
+      "gate": "tick180.actual_material_population_ids",
+      "required": false,
+      "status": "unmeasured"
+    },
+    {
+      "expected": 140000,
+      "gate": "tick180.cut-left.direct.slot",
+      "live": 490000,
+      "observed": 140000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.cut-left.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 140000,
+      "gate": "tick180.cut-left.bevy.slot",
+      "live": 490000,
+      "observed": 140000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.cut-left.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 140000,
+      "direct": 140000,
+      "gate": "tick180.cut-left.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        26.552011489868164,
+        28.592552185058594
+      ],
+      "direct": [
+        26.546609879,
+        28.606214523
+      ],
+      "error": 0.01469138788529639,
+      "error_in_cells": 0.07345693942648195,
+      "gate": "tick180.cut-left.position",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "expected": 350000,
+      "gate": "tick180.cut-right.direct.slot",
+      "live": 490000,
+      "observed": 350000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.cut-right.direct.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "expected": 350000,
+      "gate": "tick180.cut-right.bevy.slot",
+      "live": 490000,
+      "observed": 350000,
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.cut-right.bevy.finite",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": 350000,
+      "direct": 350000,
+      "gate": "tick180.cut-right.matching_slots",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        56.97884750366211,
+        27.524803161621094
+      ],
+      "direct": [
+        56.985427856,
+        27.508220673
+      ],
+      "error": 0.017840402623245138,
+      "error_in_cells": 0.08920201311622568,
+      "gate": "tick180.cut-right.position",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "gate": "tick180.population.direct.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 490000,
+        "end": 490000,
+        "finite_count": 490000,
+        "max": [
+          78.620613098,
+          115.193824768
+        ],
+        "min": [
+          -0.108298339,
+          21.09371376
+        ],
+        "name": "population",
+        "p99_x": 76.251159668,
+        "start": 0
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "gate": "tick180.population.bevy.finite_range",
+      "observed": {
+        "below_plane": null,
+        "count": 490000,
+        "end": 490000,
+        "finite_count": 490000,
+        "max": [
+          78.71617889404297,
+          115.1939468383789
+        ],
+        "min": [
+          -0.1081942766904831,
+          21.08896827697754
+        ],
+        "name": "population",
+        "start": 0
+      },
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": [
+        0,
+        490000,
+        490000
+      ],
+      "direct": [
+        0,
+        490000,
+        490000
+      ],
+      "gate": "tick180.population.range_and_count",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "bevy": -0.1081942766904831,
+      "direct": -0.108298339,
+      "error": 0.00010406230951690021,
+      "error_in_cells": 0.000520311547584501,
+      "gate": "tick180.population.x.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 78.71617889404297,
+      "direct": 78.620613098,
+      "error": 0.09556579604296189,
+      "error_in_cells": 0.47782898021480946,
+      "gate": "tick180.population.x.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 78.82437317073345,
+      "direct": 78.72891143700001,
+      "error": 0.09546173373344402,
+      "error_in_cells": 0.4773086686672201,
+      "gate": "tick180.population.x.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 21.08896827697754,
+      "direct": 21.09371376,
+      "error": 0.004745483022460917,
+      "error_in_cells": 0.023727415112304584,
+      "gate": "tick180.population.y.min",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 115.1939468383789,
+      "direct": 115.193824768,
+      "error": 0.00012207037890732408,
+      "error_in_cells": 0.0006103518945366204,
+      "gate": "tick180.population.y.max",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 94.10497856140137,
+      "direct": 94.100111008,
+      "error": 0.004867553401368241,
+      "error_in_cells": 0.024337767006841204,
+      "gate": "tick180.population.y.width",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 18.627609962717198,
+      "direct": 18.61292149886802,
+      "error": 0.0146884638491791,
+      "error_in_cells": 0.0734423192458955,
+      "gate": "ticks1-180.cut-left.net_displacement",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "bevy": 19.777208625590898,
+      "direct": 19.795045524476468,
+      "error": 0.017836898885569497,
+      "error_in_cells": 0.08918449442784748,
+      "gate": "ticks1-180.cut-right.net_displacement",
+      "limit": 0.2,
+      "required": true,
+      "status": "pass",
+      "units": "scene units"
+    },
+    {
+      "displacements": {
+        "cut-left": 18.61292149886802,
+        "cut-right": 19.795045524476468
+      },
+      "gate": "direct.dynamic_particle_moved",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "displacements": {
+        "cut-left": 18.627609962717198,
+        "cut-right": 19.777208625590898
+      },
+      "gate": "bevy.dynamic_particle_moved",
+      "required": true,
+      "status": "pass"
+    }
+  ],
+  "matched_checkpoint_ticks": [
+    1,
+    60,
+    180
+  ],
+  "mode_label": "ordinary",
+  "platform_label": "Chrome WebGPU",
+  "profile": "checkpoints",
+  "receipt_costs": [
+    {
+      "bevy": {
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 278,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 5,
+            "main_frames": 8,
+            "mean_wall_ms": 107.82857142857142,
+            "previous_update_wall_ms": 0.1,
+            "render": {
+              "completed_frames": 7,
+              "extract_commands_to_post_cleanup_wall_ms": 1.5
+            },
+            "wall_fps": 9.273979862215157
+          },
+          "device": {
+            "adapter": null,
+            "device_type": "Other",
+            "wgpu_backend": "BrowserWebGpu"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "8.0 FPS | 124.97 ms/frame\nShared GPU | awaiting observation | BrowserWebGpu | Other | name unavailable\nTick 1 | 60 Hz fixed | paused\nBodies 8 | colliders 8\nJoints 0 | particles 490000\nNexus CPU step 85.90 ms | GPU awaiting sampled tick\nBevy Update 0.00 ms | Render 0.90 ms\nH HUD | D details | Space pause | N step\nBevy frames 7 | render frames 6 | entities 278\nFixedUpdate 0 | FixedPostUpdate backlog 0 ticks\nObservation age pending ticks | mapped 0 B\nNexus CPU step total 85.90 ms\nReserved 8 bodies | configured 8192 pairs | 490000 particles\nRigid solver substeps 4 | MPM substeps 15",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 1,
+            "bodies": 8,
+            "body_reservation": 8,
+            "colliders": 8,
+            "configured_pair_capacity": 8192,
+            "encode_submit_cpu_total_ms": 85.9,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 157,
+              "pass_sum_ms": 37.945344,
+              "tick": 1,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 85.9,
+            "mapped_readback_bytes": 64,
+            "mpm_solver_substeps": 15,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 6,
+              "readback_bytes": 64,
+              "tick": 1
+            },
+            "particle_reservation": 490000,
+            "particles": 490000,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 1
+          }
+        },
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 157,
+          "pass_sum_ms": 37.945344,
+          "tick": 1,
+          "unavailable": null
+        },
+        "readback": {
+          "readback_bytes": 64
+        }
+      },
+      "direct": {
+        "diagnostics": null,
+        "gpu_step_timing": null,
+        "readback": {
+          "logical_position_bytes": 3920000,
+          "mapped_position_bytes": 4194304,
+          "mapped_property_bytes": 16777216,
+          "particle_readback_elapsed_us": 100429,
+          "rigid_pose_mapped_bytes": 0,
+          "rigid_pose_readback_elapsed_us": 0
+        }
+      },
+      "tick": 1
+    },
+    {
+      "bevy": {
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 278,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 7.7,
+            "main_frames": 30,
+            "mean_wall_ms": 87.30000000000005,
+            "previous_update_wall_ms": 0.2,
+            "render": {
+              "completed_frames": 29,
+              "extract_commands_to_post_cleanup_wall_ms": 1
+            },
+            "wall_fps": 11.454753722794953
+          },
+          "device": {
+            "adapter": null,
+            "device_type": "Other",
+            "wgpu_backend": "BrowserWebGpu"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "5.0 FPS | 201.83 ms/frame\nShared GPU | BrowserWebGpu | Other | name unavailable\nTick 57 | 60 Hz fixed | paused\nBodies 8 | colliders 8\nJoints 0 | particles 490000\nNexus CPU step 2.60 ms | GPU 37.95 ms @ tick 1\nBevy Update 0.20 ms | Render 12.40 ms\nH HUD | D details | Space pause | N step\nBevy frames 23 | render frames 22 | entities 278\nFixedUpdate 3 | FixedPostUpdate backlog 3 ticks\nObservation age 56 ticks | mapped 64 B\nNexus CPU step total 222.50 ms\nReserved 8 bodies | configured 8192 pairs | 490000 particles\nRigid solver substeps 4 | MPM substeps 15\nSample 1 | peak pairs 6 | healthy\nTimed solver passes 157 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 60,
+            "bodies": 8,
+            "body_reservation": 8,
+            "colliders": 8,
+            "configured_pair_capacity": 8192,
+            "encode_submit_cpu_total_ms": 230.59999999999994,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 157,
+              "pass_sum_ms": 41.28768,
+              "tick": 60,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 3,
+            "mapped_readback_bytes": 128,
+            "mpm_solver_substeps": 15,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 6,
+              "readback_bytes": 64,
+              "tick": 60
+            },
+            "particle_reservation": 490000,
+            "particles": 490000,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 60
+          }
+        },
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 157,
+          "pass_sum_ms": 41.28768,
+          "tick": 60,
+          "unavailable": null
+        },
+        "readback": {
+          "readback_bytes": 64
+        }
+      },
+      "direct": {
+        "diagnostics": null,
+        "gpu_step_timing": null,
+        "readback": {
+          "logical_position_bytes": 3920000,
+          "mapped_position_bytes": 4194304,
+          "mapped_property_bytes": 16777216,
+          "particle_readback_elapsed_us": 111003,
+          "rigid_pose_mapped_bytes": 0,
+          "rigid_pose_readback_elapsed_us": 0
+        }
+      },
+      "tick": 60
+    },
+    {
+      "bevy": {
+        "diagnostics": {
+          "bevy": {
+            "entity_count": 278,
+            "fixed_update_iterations": 0,
+            "latest_wall_ms": 8.3,
+            "main_frames": 66,
+            "mean_wall_ms": 137.6571428571429,
+            "previous_update_wall_ms": 0.2,
+            "render": {
+              "completed_frames": 65,
+              "extract_commands_to_post_cleanup_wall_ms": 1.2
+            },
+            "wall_fps": 7.264425072644248
+          },
+          "device": {
+            "adapter": null,
+            "device_type": "Other",
+            "wgpu_backend": "BrowserWebGpu"
+          },
+          "fixed_input_backlog_ticks": 0,
+          "hud_text": "5.3 FPS | 189.90 ms/frame\nShared GPU | BrowserWebGpu | Other | name unavailable\nTick 180 | 60 Hz fixed | paused\nBodies 8 | colliders 8\nJoints 0 | particles 490000\nNexus CPU step 3.60 ms | GPU 41.75 ms @ tick 120\nBevy Update 0.30 ms | Render 1.90 ms\nH HUD | D details | Space pause | N step\nBevy frames 64 | render frames 63 | entities 278\nFixedUpdate 0 | FixedPostUpdate backlog 0 ticks\nObservation age 60 ticks | mapped 144 B\nNexus CPU step total 633.30 ms\nReserved 8 bodies | configured 8192 pairs | 490000 particles\nRigid solver substeps 4 | MPM substeps 15\nSample 120 | peak pairs 6 | healthy\nTimed solver passes 157 / 2048",
+          "observation_age_ticks": 0,
+          "physics": {
+            "articulated_joints": 0,
+            "authored_tick": 180,
+            "bodies": 8,
+            "body_reservation": 8,
+            "colliders": 8,
+            "configured_pair_capacity": 8192,
+            "encode_submit_cpu_total_ms": 633.3000000000001,
+            "error": null,
+            "fixed_hz": 59.99999880000003,
+            "gpu_solver_sample": {
+              "pass_capacity": 2048,
+              "pass_count": 157,
+              "pass_sum_ms": 43.909120000000016,
+              "tick": 180,
+              "unavailable": null
+            },
+            "impulse_joints": 0,
+            "last_cpu_step_ms": 3.6,
+            "mapped_readback_bytes": 208,
+            "mpm_solver_substeps": 15,
+            "observation": {
+              "effective_pair_capacity": null,
+              "first_invalid_tick": null,
+              "peak_pairs": 6,
+              "readback_bytes": 64,
+              "tick": 180
+            },
+            "particle_reservation": 490000,
+            "particles": 490000,
+            "paused": true,
+            "rigid_solver_substeps": 4,
+            "shared_device": true,
+            "submitted_tick": 180
+          }
+        },
+        "gpu_step_timing": {
+          "pass_capacity": 2048,
+          "pass_count": 157,
+          "pass_sum_ms": 43.909120000000016,
+          "tick": 180,
+          "unavailable": null
+        },
+        "readback": {
+          "readback_bytes": 64
+        }
+      },
+      "direct": {
+        "diagnostics": null,
+        "gpu_step_timing": null,
+        "readback": {
+          "logical_position_bytes": 3920000,
+          "mapped_position_bytes": 4194304,
+          "mapped_property_bytes": 16777216,
+          "particle_readback_elapsed_us": 85295,
+          "rigid_pose_mapped_bytes": 0,
+          "rigid_pose_readback_elapsed_us": 0
+        }
+      },
+      "tick": 180
+    }
+  ],
+  "receipt_identity": {
+    "bevy_device": {
+      "adapter": null,
+      "device_type": "Other",
+      "wgpu_backend": "BrowserWebGpu"
+    },
+    "bevy_example": "Elastic cut (2D)",
+    "direct_backend_targets": [
+      "Wgsl"
+    ],
+    "direct_scene_labels": [
+      "elastic-cut-2d"
+    ]
+  },
+  "reference_revision": "523fe683f1a173b607bde9c219efc8a55f13127b",
+  "required_ticks": [
+    1,
+    60,
+    180
+  ],
+  "required_unmeasured": 0,
+  "scene": "elastic-cut-2d",
+  "status": "pass"
+}
