@@ -464,6 +464,12 @@ resulting interval in the run evidence. Distances use the authored world units
 - [x] Qualify both complete upstream terrain scenes, physical contact and shared geometry storage across the three backends.
 - [x] Verify existing controls and scenes, publish the fourteen-entry gallery and record its independent review.
 
+### O.6 Material point gallery
+
+- [x] Fast-forward the fork's default branch to Dimforge `523fe68` and merge that revision with the Bevy branch's solver changes.
+- [ ] Compare all nine planar and eight spatial MPM scenes to the upstream GPU reference at matched fixed ticks. [Protocol and physical measures](records/2026-12-04-nexus-bevy-mpm-protocol.md)
+- [ ] Qualify Metal, NVIDIA Vulkan and Chrome WebGPU, exercise a separate Cargo consumer, compare WASM packages, and verify the published gallery and its existing scenes.
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in
