@@ -2835,16 +2835,17 @@ repository instead of the monolith's `apps/website`. The owner's order is to bri
 locally with the whitepaper, and replace the published site once they are happy with it.
 
 [veoveo-website](https://github.com/VeoveoAI/veoveo-website) (private until it is published) holds the site and the
-whitepaper with its figures, their generators, the PDF and the brand files it uses, imported from `BiomaAI/veoveo`
+whitepaper with its figures, their generators, the PDF and the brand files it uses, imported from the monolith at
 `5e3f551`. Its build is identical to the monolith's, and each of the 68 files veoveo.ai serves matched it by SHA-256
 on 2026-12-05. `npm run dev` serves it at `127.0.0.1:8787` and rebuilds on every change. Until the publish below,
 veoveo.ai serves the monolith's build of 2026-10-11.
 
 - [x] Import the site and the whitepaper; build and serve them locally; pin Wrangler 4.171.0.
 - [ ] Bring the whitepaper to the current platform. It describes the monolith (agent kernel, gateway, SurrealDB,
-      Recording Hub, Console and Workspace apps), its platform map links to monolith source, and it does not mention
+      Recording Hub, Console and Workspace apps), its platform map draws the monolith, and it does not mention
       the Hub, OpenShell, Lore, the factory, Computers or n8n. Reprint the PDF.
-- [ ] Point the site's GitHub links (`BiomaAI/veoveo` today) at VeoveoAI.
+- [x] Point the site at VeoveoAI: its GitHub links go to the organization, the platform map no longer links
+      monolith source, and the repository and its history name only VeoveoAI.
 - [ ] Publish with `npm run deploy`, compare veoveo.ai with the build, make the repository public, add it to
       [ARCHITECTURE.md](ARCHITECTURE.md), and replace the monolith's `apps/website` with a pointer here.
 
