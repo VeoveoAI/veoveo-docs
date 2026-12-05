@@ -1,0 +1,96 @@
+{
+  "source": {
+    "revision": "d59aea20950b1c3d116620655b33d33287db6865",
+    "source_tar": "/tmp/nexus-bevy-grabbing-2026-12-04/nexus-d59aea2.tar",
+    "source_tar_bytes": 37621760,
+    "source_tar_sha256": "60432ac04c81faf2d54365fee0ec8c4f9c5684d9e07b4e835ce5118548f97817",
+    "package": "/tmp/nexus-bevy-baselines-2026-12-02/sites/75a/gallery-d59aea2-shared"
+  },
+  "working_tree_note": "Original repo was dirty only in coder-owned Cargo/README/DESIGN edits; frozen source archive is from Git d59aea2 and build checkout is detached.",
+  "routes": {
+    "count": 29,
+    "by_dimension": {
+      "2d": 13,
+      "3d": 16
+    },
+    "mapping_file": "/tmp/nexus-bevy-source-links-2026-12-04/expected-scene-module-map.json",
+    "slugs": [
+      "dynamic-insertion",
+      "dynamic-insertion-2d",
+      "trimesh",
+      "polyline",
+      "joints",
+      "multibody-pendulum",
+      "prismatic-joints",
+      "dam-break",
+      "sand-emitter",
+      "cantilever-beam-2d",
+      "cantilever-beam",
+      "sand-2d",
+      "sand",
+      "sand-emitter-2d",
+      "elasticity",
+      "elastic-cut-2d",
+      "elastic-cut",
+      "cohesion-sweep",
+      "snowballs",
+      "hourglass",
+      "heightfield",
+      "erosion",
+      "snow",
+      "jelly-drop",
+      "box-pile",
+      "pyramid",
+      "compound-colliders",
+      "compound-colliders-2d",
+      "joint-lattice"
+    ]
+  },
+  "interaction_baseline": {
+    "scene": "box-pile",
+    "target_id": "D4EBDF7EB59C61DA91A1F229365B4C5E",
+    "url": "http://127.0.0.1:8791/gallery/box-pile/",
+    "browser_backend": "BrowserWebGpu",
+    "visible": true,
+    "samples": 20,
+    "interval_ms": 250,
+    "elapsed_wall_ms": 4801.2,
+    "ticks": [
+      2529,
+      2817
+    ],
+    "bodies": 4001,
+    "fps_first_last": [
+      101.11122234457902,
+      100.86746025909571
+    ],
+    "pointer_requests_total": 0,
+    "pointer_completions_total": 0,
+    "pointer_readback_bytes_total": 0,
+    "pick_nonnull": 0,
+    "spring_nonnull": 0,
+    "mapped_readback_bytes_first_last": [
+      8084,
+      8836
+    ],
+    "all_errors": [],
+    "samples_file": "/tmp/nexus-bevy-grabbing-2026-12-04/baseline-idle-boxpile-samples.json"
+  },
+  "candidate_real_input_geometry": [
+    "box-pile (3D, distinct boxes with clear stack neighbors)",
+    "dynamic-insertion-2d (2D rigid heap)",
+    "sand-emitter-2d (2D MPM grains and paddles)",
+    "sand-emitter (3D MPM grains in basin)"
+  ],
+  "prior_real_input_evidence": {
+    "mac_3d_drag": "/tmp/nexus-bevy-interaction-terrain-2026-12-03/product-runs/native-pull-mac-dcc8-02",
+    "linux_3d_drag": "/tmp/nexus-bevy-interaction-terrain-2026-12-03/product-runs/linux-pull-dcc8-03",
+    "chrome_instrumented_3d_drag": "/tmp/nexus-bevy-interaction-terrain-2026-12-03/chrome-runs/pull-trace-final/instrumented/summary.json",
+    "caveat": "Prior real drag paths qualify the dcc8 point-spring source, not d59 or the new MPM pointer collider; diagnostic tracer has additional full-state readback overhead."
+  },
+  "requested_slice_check": {
+    "revision": "55256f31c719b98ee7267fd71b6b3690c9be1723",
+    "lock_sha256": "92aee5a20f6a04bac0229c3920f38bd4c6ea393e09154909461b0a8cb87e98b8",
+    "summary": "/tmp/nexus-bevy-grabbing-2026-12-04/checks-55256f3/summary.json"
+  }
+}

@@ -2828,6 +2828,12 @@ All 29 examples have previews from the Linux RTX 4090 captures. The gallery supp
 The fork now opens on the Bevy branch, and GitHub Pages serves the qualified gallery. [Public gallery](https://veoveoai.github.io/nexus/) · [Release and deployment](records/2026-12-04-nexus-bevy-pages.md)
 Each card and player links to its version of the Rust scene. [Source link verification](records/2026-12-04-nexus-gallery-source-links.md)
 
+The planar and spatial adapters now expose GPU selection and fixed-tick
+grabbing for compound bodies and constrained links. Material scenes accept
+a one-way disk or sphere on the same gesture. Matched GPU runs measured
+both the selected link's response and material displacement after release.
+[Grabbing implementation and device measurements](records/2026-12-04-nexus-bevy-grabbing.md)
+
 ## 26. The website moves to veoveo-website
 
 Started 2026-12-05 at the owner's request: veoveo.ai is to be published from a VeoveoAI

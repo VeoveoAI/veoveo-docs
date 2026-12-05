@@ -1,0 +1,57 @@
+{
+  "revision": "59df6885aa09dceab870332fc6230e14540e4bdd",
+  "lock_sha256": "60582ba899789ff1c9dc9d449f1d0c6ee174bda6bc6c292f9287d5e21e40f5ff",
+  "target": "/tmp/nexus-bevy-joint-expansion-2026-12-03/nexus-target-def08f5",
+  "results": [
+    {
+      "name": "gallery-all-targets",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "bevy_nexus2d/gallery,bevy_nexus3d/gallery",
+        "--all-targets"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 95.137,
+      "log": "/tmp/nexus-bevy-grabbing-2026-12-04/checks-59df688/gallery-all-targets.log"
+    },
+    {
+      "name": "shared-picking-tests",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus_shared",
+        "--features",
+        "picking"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 13.381,
+      "log": "/tmp/nexus-bevy-grabbing-2026-12-04/checks-59df688/shared-picking-tests.log"
+    },
+    {
+      "name": "planar-gpu-pick-test",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus2d",
+        "--lib",
+        "planar_gpu_pick_prioritizes_dynamic_and_spring_applies_torque",
+        "--",
+        "--ignored"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 32.571,
+      "log": "/tmp/nexus-bevy-grabbing-2026-12-04/checks-59df688/planar-gpu-pick-test.log"
+    }
+  ]
+}

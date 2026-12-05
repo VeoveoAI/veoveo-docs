@@ -476,6 +476,12 @@ resulting interval in the run evidence. Distances use the authored world units
 - [x] Set the fork default to `bevy-0.20.1` and publish the qualified shared package through GitHub Pages. [Deployment and external probes](records/2026-12-04-nexus-bevy-pages.md)
 - [x] Link all 29 cards and players to their Rust scene modules at the published commit. [Source link verification](records/2026-12-04-nexus-gallery-source-links.md)
 
+### O.8 Physics grabbing
+
+- [x] Compare an off-center planar pull and a constrained spatial pull with their controls. Check fixed anchors and external-force restoration.
+- [x] Measure GPU particle positions before and after releasing the same one-way tool in two and three dimensions on macOS and the Linux RTX 4090.
+- [x] Exercise real pointer input and fixed-tick release across all 12 rigid and 17 material examples. Verify the public Pages package and live players. [Grabbing qualification](records/2026-12-04-nexus-bevy-grabbing.md)
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` in

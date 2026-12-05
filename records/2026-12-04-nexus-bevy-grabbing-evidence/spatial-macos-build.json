@@ -1,0 +1,40 @@
+{
+  "revision": "55256f31c719b98ee7267fd71b6b3690c9be1723",
+  "lock_sha256": "92aee5a20f6a04bac0229c3920f38bd4c6ea393e09154909461b0a8cb87e98b8",
+  "target": "/tmp/nexus-bevy-joint-expansion-2026-12-03/nexus-target-def08f5",
+  "results": [
+    {
+      "name": "gallery-all-targets",
+      "argv": [
+        "cargo",
+        "check",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--features",
+        "gallery",
+        "--all-targets"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 63.298,
+      "log": "/tmp/nexus-bevy-grabbing-2026-12-04/checks-55256f3/gallery-all-targets.log"
+    },
+    {
+      "name": "targeted-gpu-pick-test",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "-p",
+        "bevy_nexus3d",
+        "--lib",
+        "pick_crosses_workgroups_and_respects_composed_collider_poses",
+        "--",
+        "--ignored"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 18.024,
+      "log": "/tmp/nexus-bevy-grabbing-2026-12-04/checks-55256f3/targeted-gpu-pick-test.log"
+    }
+  ]
+}
