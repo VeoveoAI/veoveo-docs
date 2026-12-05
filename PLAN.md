@@ -2843,8 +2843,9 @@ locally with the whitepaper, and replace the published site once they are happy 
 [veoveo-website](https://github.com/VeoveoAI/veoveo-website) (private until it is published) holds the site and the
 whitepaper with its figures, their generators, the PDF and the brand files it uses, imported from the monolith at
 `5e3f551`. Its build is identical to the monolith's, and each of the 68 files veoveo.ai serves matched it by SHA-256
-on 2026-12-05. `npm run dev` serves it at `127.0.0.1:8787` and rebuilds on every change. Until the publish below,
-veoveo.ai serves the monolith's build of 2026-10-11.
+on 2026-12-05. `npm run dev` serves it at `127.0.0.1:8787` and rebuilds on every change. Since 2026-12-05 veoveo.ai serves
+its build, with the whitepaper at version 3.0
+([record](records/2026-12-05-veoveo-website-published.md)).
 
 - [x] Import the site and the whitepaper; build and serve them locally; pin Wrangler 4.171.0.
 - [x] Bring the whitepaper to the current platform. Version 3.0 describes the Hub, the factory, Computers, n8n and
@@ -2854,8 +2855,11 @@ veoveo.ai serves the monolith's build of 2026-10-11.
       `127.0.0.1:8787/whitepaper/` before the publish below.
 - [x] Point the site at VeoveoAI: its GitHub links go to the organization, the platform map no longer links
       monolith source, and the repository and its history name only VeoveoAI.
-- [ ] Publish with `npm run deploy`, compare veoveo.ai with the build, make the repository public, add it to
-      [ARCHITECTURE.md](ARCHITECTURE.md), and replace the monolith's `apps/website` with a pointer here.
+- [x] Publish with `npm run deploy`, compare veoveo.ai with the build, and add the repository to
+      [ARCHITECTURE.md](ARCHITECTURE.md). Worker version `36ee389a` serves it, and all 72 served files match the
+      build by SHA-256 ([record](records/2026-12-05-veoveo-website-published.md)).
+- [ ] Make the repository public, and replace the monolith's `apps/website` with a pointer here, when the owner
+      decides.
 
 ## Later
 

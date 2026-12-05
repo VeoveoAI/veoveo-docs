@@ -53,6 +53,7 @@ model proxy: the agent calls its model provider directly through OpenShell's pro
 | OpenShell | Sandboxes, templates, workspaces, policies, providers and credential custody, forwarding, lifecycle and diagnostics | [VeoveoAI/OpenShell](https://github.com/VeoveoAI/OpenShell), a fork of [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) | OpenShell's own documentation |
 | OpenCode | The agent in every Computer; it does no version control | [VeoveoAI/opencode](https://github.com/VeoveoAI/opencode), a fork | its `VEOVEO_FORK.md` |
 | OpenShell qualification | Scenarios that qualify an OpenShell release for Veoveo | [veoveo-qualify-openshell](https://github.com/VeoveoAI/veoveo-qualify-openshell) | its [README](https://github.com/VeoveoAI/veoveo-qualify-openshell/blob/main/README.md) |
+| Website | veoveo.ai: the public site and the technical whitepaper, with its figures, their generators, the platform map and the printed PDF, published as the Cloudflare Worker `veoveo-website` | [veoveo-website](https://github.com/VeoveoAI/veoveo-website) | [website](https://github.com/VeoveoAI/veoveo-website/blob/main/DESIGN.md) |
 
 The repositories form layers. Each depends only on the layers below it, through Git
 dependencies pinned to one revision, and never in a cycle:
@@ -317,6 +318,7 @@ its own repository, and reusable fixes go to the template first.
 | Thumbnails and the confinement of what draws them | [Thumb](https://github.com/VeoveoAI/veoveo-mcp-thumb/blob/main/crates/veoveo-mcp-thumb/DESIGN.md) |
 | The look of Apps and their gallery | [Hub UI](https://github.com/VeoveoAI/veoveo-hub-ui/blob/main/DESIGN.md) |
 | Seeing what happened in Lore repositories, and their gallery | [Repo](https://github.com/VeoveoAI/veoveo-mcp-repo/blob/main/crates/veoveo-mcp-repo/DESIGN.md) |
+| veoveo.ai, the whitepaper, its figures and its printing | [website](https://github.com/VeoveoAI/veoveo-website/blob/main/DESIGN.md) |
 
 What is next is in the [plan](PLAN.md), what is proven in the
 [qualification checklist](QUALIFICATION_CHECKLIST.md), and dated evidence in the
