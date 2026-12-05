@@ -68,3 +68,32 @@ painted across the antimeridian, Russia whole, and the simplified county with th
   scene add up, and a scene's 16 MiB of descriptions is the only bound on how many.
 - Absolute shapes drawn with long edges sag below their altitudes by the same amount, 67 m for Russia.
 - GPU time is not measured; Chrome alone.
+
+## `fetch(url)` in place of `lore()`, and a skill that names no installation
+
+The `draw-earth` skill's examples named Bioma's repository id, so they failed in any other installation, and the skill
+explained Lore, another server's concern. The owner asked that the skill say only how to use Earth, and that files be
+named by URL, the standard way, with what Earth may reach left to the Hub and OpenShell rather than refused by Earth.
+
+| Revision | What |
+|---|---|
+| VeoveoAI/veoveo-mcp-earth `e9c5341` | `fetch(url)` replaces `lore()`: a GET of any `http` or `https` URL, its redirects followed, its body as text. A URL on the installation's Hub is sent with the caller's Hub token, exchanged for the person's forwarded token as for models, and its redirects are not followed, so the token reaches the Hub alone; a file in Lore is fetched by its Hub URL like any other. Earth adds no network rule and refuses no URL of its own; a refusal, an unreachable host or an unsuccessful answer comes back as the script's error with the status and the start of the answer. 30 s per fetch, 16 MiB per edit. The skill's examples fetch Natural Earth's public files; a test fails when the skill names a repository's id or `lore` |
+| VeoveoAI/veoveo-mcp-earth `7574891` | The `fetch` tests install the TLS crypto provider themselves |
+
+`e9c5341` reached `main` with two failing tests. The check failed on both machines (122 of 124: under the check's runner
+each test is its own process, and the two new `fetch` tests built a client before any test had installed the crypto
+provider, which passed locally in one process), and the command that pushed read the check's output without testing its
+result. Nothing was published from it. `7574891` passed 124 of 124 on the Mac (155 s) and the box (29 s), and the push
+now runs only when both report `check_exit=0`.
+
+Live on `7574891` (Lore `c03b6262…`), as the owner through the Hub:
+
+- `fetch` of Natural Earth's 1:110m populated places on `raw.githubusercontent.com` answered in full, 166,033 characters
+  (Rhai counts characters; the file is 166,071 bytes): the installation's policy admits that host.
+- `fetch` of `crates/earth-scene/tests/data/places-nordic.geojson` in Earth's Lore repository by its Hub URL, under the
+  caller's profile `computer`, was read as the owner, and its five capitals were put on the ground; the owner's Chrome
+  showed them labelled, 8.3 / 9.1 / 9.4 ms.
+- `fetch("file:///etc/passwd")` was refused: "fetch takes an http or https URL".
+
+The first run of that check failed to compile on the check's own script, which named a variable `public`, a reserved word
+in Rhai.
