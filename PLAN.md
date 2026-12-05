@@ -2847,9 +2847,11 @@ on 2026-12-05. `npm run dev` serves it at `127.0.0.1:8787` and rebuilds on every
 veoveo.ai serves the monolith's build of 2026-10-11.
 
 - [x] Import the site and the whitepaper; build and serve them locally; pin Wrangler 4.171.0.
-- [ ] Bring the whitepaper to the current platform. It describes the monolith (agent kernel, gateway, SurrealDB,
-      Recording Hub, Console and Workspace apps), its platform map draws the monolith, and it does not mention
-      the Hub, OpenShell, Lore, the factory, Computers or n8n. Reprint the PDF.
+- [x] Bring the whitepaper to the current platform. Version 3.0 describes the Hub, the factory, Computers, n8n and
+      the current servers, writes the services still to be ported as present, and cites no measured results. Its
+      platform map draws the current platform, the figures that named the monolith are regenerated, and
+      `whitepaper/print.mjs` reprints the PDF and checks the contents page numbers. The owner reviews it at
+      `127.0.0.1:8787/whitepaper/` before the publish below.
 - [x] Point the site at VeoveoAI: its GitHub links go to the organization, the platform map no longer links
       monolith source, and the repository and its history name only VeoveoAI.
 - [ ] Publish with `npm run deploy`, compare veoveo.ai with the build, make the repository public, add it to
