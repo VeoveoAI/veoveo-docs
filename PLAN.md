@@ -136,7 +136,7 @@ own items.
       layers searchable by path and link to the pinned repository folder (M28).
 - [ ] Qualify model, image, document, video and audio previews at both sizes, including
       textured OBJ, multi-file glTF, bound robot portraits and Artifact USDZ (M29).
-- [ ] Generate one real 3D object with Media, commit its exact Artifact bytes to private
+- [x] Generate one real 3D object with Media, commit its exact Artifact bytes to private
       Lore, read them at the committed revision and browse its two thumbnails (M30).
       Reuse the same object for subsequent checks.
 - [ ] Server-to-Hub requests appear to go out by the public name, far slower than the

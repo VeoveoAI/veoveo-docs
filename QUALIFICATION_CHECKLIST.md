@@ -250,7 +250,7 @@ sits before G because G stays last.
 | M27 | An exact preview is a browser destination | Open an item beyond the first page, navigate to a sibling, copy, reload, sign in, go Back and Forward | The selected path, grid scroll and focus restore. Access is checked on entry. | pending deployed checks |
 | M28 | Composed assets and layers are discoverable | Three compact packages, an authored cover, a standalone stage and independent roots in one folder | One card per object, searchable layers and related Files at the exact revision | pending deployed checks |
 | M29 | Shared thumbnails cover more asset formats | Both sizes for supported model, drawing, image, document, video and audio sources, glTF buffers, OBJ textures, robot portraits and a USDZ artifact | Decoded images show the intended subject. Changed or refused contributors invalidate a cached picture. | pending deployed checks |
-| M30 | A generated object is usable from Lore | One billed Media MCP task, Artifact read, Lore push, pinned readback and gallery browsing | Source hashes agree, the binary model contains geometry and both gallery thumbnails decode. Reuse this output for repeat checks. | one generation completed, storage and gallery checks in progress |
+| M30 | A generated object is usable from Lore | One billed Media MCP task, Artifact read, Lore push, pinned readback and gallery browsing | Source hashes agree, the binary model contains geometry and both gallery thumbnails decode. Reuse this output for repeat checks. | Passed. The signed-in owner opened the stored GLB from its pinned folder. The preview decoded at 1280 × 1280, and the two source types returned byte-identical thumbnails at both sizes. |
 
 ## N. First Bioma inspection mission
 
