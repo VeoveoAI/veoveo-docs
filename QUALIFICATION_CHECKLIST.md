@@ -246,6 +246,11 @@ sits before G because G stays last.
 | M23 | The galleries work in browsers | Lore, Artifact, USD: pictures, filters, list view, closer look, arrow keys, Open, in three profiles | As described, and each person sees only their own | proven |
 | M24 | An agent uses the Lore server | OpenCode asked what a repository holds | The skill loaded, sizes right, no ask | proven |
 | M25 | A repository of hundreds of objects browses by one request a screen | Chrome on a large repository: a folder, scrolling, a search, and another person | 60 cards with their pictures in about 1 s, the next page by scrolling, names found at any depth, 403 for the other person | proven on hundreds of objects, not on ten thousand |
+| M26 | Usable scene cards arrive before thumbnails | First visit and ten warm loads, with listing, access check and renderer timings | Cards within two seconds on nine warm loads. Unchanged successful previews incur zero draws. Changed or refused contributors are rechecked. | pending deployed checks |
+| M27 | An exact preview is a browser destination | Open an item beyond the first page, navigate to a sibling, copy, reload, sign in, go Back and Forward | The selected path, grid scroll and focus restore. Access is checked on entry. | pending deployed checks |
+| M28 | Composed assets and layers are discoverable | Three compact packages, an authored cover, a standalone stage and independent roots in one folder | One card per object, searchable layers and related Files at the exact revision | pending deployed checks |
+| M29 | Shared thumbnails cover more asset formats | Both sizes for supported model, drawing, image, document, video and audio sources, glTF buffers, OBJ textures, robot portraits and a USDZ artifact | Decoded images show the intended subject. Changed or refused contributors invalidate a cached picture. | pending deployed checks |
+| M30 | A generated object is usable from Lore | One billed Media MCP task, Artifact read, Lore push, pinned readback and gallery browsing | Source hashes agree, the binary model contains geometry and both gallery thumbnails decode. Reuse this output for repeat checks. | one generation completed, storage and gallery checks in progress |
 
 ## N. First Bioma inspection mission
 

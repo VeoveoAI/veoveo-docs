@@ -128,7 +128,17 @@ own items.
 - [ ] Thumbnails for DWG, a glTF with separate buffers, and an artifact that is a USD
       stage.
 - [ ] Coming back from `/view/` keeps the gallery's place.
-- [ ] A batch request for USD's gallery.
+- [ ] Show USD scene metadata before pictures. Batch visible thumbnail checks, prioritize
+      the open preview and measure cache reuse after reauthorizing every source (M26).
+- [ ] Give gallery previews a stable browser address and restore selection, scroll,
+      focus and filters through Back and Forward (M27).
+- [ ] Show composed USD assets with their authored covers or rendered roots. Keep
+      layers searchable by path and link to the pinned repository folder (M28).
+- [ ] Qualify model, image, document, video and audio previews at both sizes, including
+      textured OBJ, multi-file glTF, bound robot portraits and Artifact USDZ (M29).
+- [ ] Generate one real 3D object with Media, commit its exact Artifact bytes to private
+      Lore, read them at the committed revision and browse its two thumbnails (M30).
+      Reuse the same object for subsequent checks.
 - [ ] Server-to-Hub requests appear to go out by the public name, far slower than the
       gateway's service route. Confirm, and route them inside the cluster.
 
