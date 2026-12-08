@@ -184,6 +184,52 @@ token it forwards adds the caller's Lore actions, so the runner decides by the g
 Lore decides by
 ([linked repositories](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#linked-repositories)).
 
+## Cryptography
+
+Every connection, signature and certificate Veoveo controls uses one profile: the NSA's
+Commercial National Security Algorithm Suite 2.0
+([CNSA 2.0](https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF)),
+configured as the NSA's advisory
+[Immediate Actions to Push Toward Post-Quantum](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF)
+asks. One algorithm does each job. Veoveo adds no hybrid or composite construction that
+the NSA does not call for, and moves certificates by standing up new authorities rather
+than by composite certificates.
+
+| Job | Veoveo uses | Where the other end cannot |
+|---|---|---|
+| Transport | TLS 1.3 with `TLS_AES_256_GCM_SHA384` | — |
+| Key establishment | ML-KEM-1024 (`MLKEM1024`) | The [RFC 10024](https://www.rfc-editor.org/rfc/rfc10024) hybrid the peer has, `X25519MLKEM768`; P-384 for a peer with no ML-KEM |
+| Signatures: Hub, Lore, Apps, forwarded and OpenShell tokens, server registration, audit seals | ML-DSA-87; JWS `alg` `ML-DSA-87` with JWK `kty` `AKP` ([RFC 9964](https://www.rfc-editor.org/rfc/rfc9964)) | — |
+| Certificate authorities and certificates | P-384, with an expiry and rotation. A CA moves to ML-DSA-87 ([RFC 9881](https://www.rfc-editor.org/info/rfc9881)) once every client of it verifies ML-DSA | — |
+| Hashes and MACs Veoveo chooses | SHA-384 and HMAC-SHA-384 | SHA-256 where a protocol fixes it: S3 SigV4, OCI digests, SCRAM-SHA-256, JWK thumbprints and providers' webhook MACs |
+| Symmetric encryption Veoveo chooses | AES-256-GCM | — |
+
+**What is never offered or accepted:**
+- X25519 or P-256 alone;
+- finite-field Diffie-Hellman;
+- Ed25519 and ES256;
+- TLS 1.2.
+
+**Key-exchange groups.** Clients offer `MLKEM1024`, `X25519MLKEM768` and `secp384r1`, in
+that order, and the servers Veoveo runs accept the same. ML-KEM-1024 is negotiated
+wherever both ends have it. Where an end does not:
+
+- **Browsers and the Lore CLI** reach the edge of the public origin, which negotiates
+  `X25519MLKEM768`.
+- **Go programs** (K3s, SeaweedFS and cloudflared) offer `X25519MLKEM768` and
+  `SecP384r1MLKEM1024`; rustls has only the first.
+- **sqlx** builds its own TLS configuration, so connections to PostgreSQL negotiate
+  `X25519MLKEM768`.
+- **Programs in a sandbox** reach the egress proxy with their own TLS stack.
+- **SSH** between OpenShell's gateway and a sandbox uses russh's ML-KEM hybrid key
+  exchange.
+
+**Identity providers** sign with their own keys: Entra signs RS256 with RSA-2048. Hub and
+OpenShell accept the RSA family, ES384 and ML-DSA-87 from an identity provider.
+
+**Detection.** The egress proxy records the negotiated protocol and group of every
+outside connection, so an endpoint that lands below ML-KEM-1024 is visible.
+
 ## From A Computer To A Served Branch
 
 1. **Enter.** A person opens `/computer` on the installation's one public origin. Hub
@@ -297,6 +343,7 @@ its own repository, and reusable fixes go to the template first.
 | Server registration protocol | [SDK registration](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/registration/DESIGN.md), [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#server-registration) |
 | Authorization: roles, servers' declarations and their MCP extensions, forwarded identity, calls between servers, groups | [overview](#authorization), [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#authorization), [SDK registration](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/registration/DESIGN.md#authorization), [installation roles](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/DESIGN.md#identity), [groups](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#groups-and-sharing) |
 | Browser sign-in, sessions and Hub tokens | [Hub token and session authority](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/auth/DESIGN.md) |
+| Cryptography: the profile, TLS, token signing, audit seals, certificate authorities | [overview](#cryptography), [SDK](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md), [Hub tokens](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/auth/DESIGN.md), [audit](https://github.com/VeoveoAI/veoveo-core/blob/main/platform/audit/DESIGN.md), [installation trust roots](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/DESIGN.md#policies-and-providers), [OpenShell](https://github.com/VeoveoAI/OpenShell/blob/main/crates/openshell-crypto/CRYPTO.md) |
 | Lore credentials and repository creation | [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#native-contributed-credential-lifecycle) |
 | Selection and routing | [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#execution-composition-and-deployment-identity) |
 | Factory sandboxes and data environments | [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#factory-sandboxes) |

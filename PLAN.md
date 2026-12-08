@@ -260,6 +260,63 @@ veoveo.ai is published from [veoveo-website](https://github.com/VeoveoAI/veoveo-
 - [ ] Make the repository public, and replace the monolith's `apps/website` with a pointer
       to it, when the owner decides.
 
+## 27. Post-quantum: the NSA's six actions
+
+Veoveo moves to the [cryptography profile](ARCHITECTURE.md#cryptography) through the six
+actions of the NSA's advisory
+[PP-26-4956](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF),
+in that order. Each change is written in its owner's `DESIGN.md` first. Checklist section
+P proves each item. The rollout to the reference installation resets application state
+and restarts every Computer, so it waits for the owner's go-ahead.
+
+- [x] **1. Inventory.** Every connection, signature and certificate is listed by job and
+      owner. The findings:
+  - TLS is X25519 only, through ring, in every Veoveo binary and in Lore, and every
+    stack allows TLS 1.2.
+  - Ed25519 signs Hub, Lore, Apps, forwarded and OpenShell tokens, server registrations
+    and audit seals.
+  - Internal certificate authorities are on P-256 and Ed25519, valid until 4096 and
+    never rotated.
+  - The public origin's edge certificate chains through a P-256 CA.
+- [ ] **2. TLS 1.3 on the profile.**
+  - Veoveo's binaries:
+    - every one installs the SDK's `tls::install()`;
+    - sqlx, and Artifact's S3 client, use aws-lc-rs.
+  - The forks:
+    - Lore drops its aws-lc ban and installs the profile;
+    - OpenShell's `openshell-crypto` sets the groups and TLS 1.3.
+  - The installation:
+    - PostgreSQL sets `ssl_min_protocol_version`, `ssl_groups` and `ssl_tls13_ciphers`;
+    - cloudflared runs `--post-quantum`;
+    - K3s serves TLS 1.3 only;
+    - the edge's minimum is TLS 1.3.
+- [ ] **3. Certificate authorities on P-384,** with an expiry and rotation: OpenShell's
+      gateway, egress and sandbox CAs, PostgreSQL, SeaweedFS, Lore and K3s.
+- [ ] **The public origin's chain passes through no P-256 CA by 1 February 2027.** Chrome
+      stops trusting P-256 CA keys on 15 March 2027
+      ([Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/)).
+- [ ] **4. ML-DSA-87 signatures:**
+  - Hub, Lore, Apps, forwarded and OpenShell tokens;
+  - server registration keys;
+  - audit seals, on a SHA-384 Merkle chain;
+  - OpenShell's SSH host keys move to P-384.
+- [ ] **5. Only the profile.**
+  - Hub and OpenShell accept the RSA family, ES384 and ML-DSA-87 from identity
+    providers.
+  - `/view/` tokens use HMAC-SHA-384, and refresh envelopes use AES-256-GCM.
+  - Keycloak's realm keys are ES384.
+  - Vendors are asked the
+    [post-quantum questions](https://www.cyber.gov.au/publication/post-quantum-questions-to-ask-your-vendors):
+    Microsoft for Entra's RSA-2048, and the providers that detection finds below ML-KEM.
+- [ ] **6. Detection.** The egress proxy logs the negotiated group of every outside
+      connection. The outside endpoints below ML-KEM-1024 are listed here, each with its
+      owner and path forward.
+- [ ] **Each certificate authority moves to ML-DSA-87** once every client of it verifies
+      ML-DSA. rustls-webpki keeps ML-DSA behind an unstable feature, and the egress CA is
+      trusted by any program in a sandbox.
+- [ ] **Roll out to the reference installation** with the owner's go-ahead, then run
+      checklist P.
+
 ## Later
 
 - **High-end USD stress scenes,** chosen by the owner when the time comes: Disney's
@@ -388,6 +445,8 @@ veoveo.ai is published from [veoveo-website](https://github.com/VeoveoAI/veoveo-
 - Section 18: whether the gateway's log may hold a share link's path. The owner decides.
 - Section 23: approval, and its two questions for the owner.
 - Section 26: when the website repository becomes public.
+- Section 27: the go-ahead for the rollout, which resets application state and restarts
+  every Computer on the reference installation.
 - Six factory instances serve although their pusher holds no grant on the repository
   (`pusherHoldsGrant: false` in the Hub's factory read). Why their start still got a Lore
   credential is not examined.
