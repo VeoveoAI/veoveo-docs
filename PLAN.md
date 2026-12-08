@@ -1,0 +1,397 @@
+# Plan
+
+What is next and what is open. The design is in [ARCHITECTURE.md](ARCHITECTURE.md)
+and the `DESIGN.md` files it maps; what is proven is in the
+[qualification checklist](QUALIFICATION_CHECKLIST.md); learnings, and what not to
+repeat, are in [LEARNINGS.md](LEARNINGS.md).
+
+Delivered work leaves this plan: its design is in its owner's `DESIGN.md`. Sections keep
+their numbers, which the checklist cites.
+
+## 5. Daily use
+
+Daily work with OpenCode, a Computer and Lore runs without interruption.
+
+- [ ] A credential refresh keeps open connections (checklist B22): a day of supervisor
+      logs from Computers, services and factory instances in which no refresh fails
+      closed and no connection is closed as stale.
+
+## 7. Comprehensive manual Hub verification
+
+Checked contracts for the Hub's complete operations: the admitted caller, the
+destination, the committed state, and recovery under concurrent updates, retries and
+failures. The platform's typed MCP extension contracts, `ai.veoveo/authorization` and
+`ai.veoveo/registration`, are the shared foundation. The work is paused until Rust
+translation to Lean supports the Hub's code. The
+[proof coverage map](https://github.com/VeoveoAI/veoveo-hub/blob/main/proofs/README.md)
+holds the invariants, assumptions and remaining obligations.
+
+When it resumes:
+
+- [ ] Requalify the retained proofs against the current Hub and SDK source. A proof
+      applies to the source it was made on.
+- [ ] The SDK–Hub extension-contract chain (`HUB-CONTRACT-01`): native parsing,
+      declaration generation and validation, serialization and typed dispatch.
+- [ ] Sessions and tokens: exact family lookup, verified claims, caller freshness, the
+      concurrent refresh lifecycle, issuer and verifier continuity, and the
+      repository-grant producer.
+- [ ] Registration: removal and the wider lifecycle, complete responses and their
+      post-commit effects, and SQL refinement.
+- [ ] Routing and discovery: server-wide cache invalidation, listener and cursor
+      freshness, recipient composition and native SDK equivalence.
+- [ ] Factory and Computers: first allocation, membership effects, cross-replica
+      reconciliation, the outer timeout scheduler, browser and custody composition, and
+      native cancellation, readiness and storage.
+- [ ] Compose the contracts into broader request and lifecycle guarantees.
+
+A model-only proof is labelled as such until its correspondence to the code is
+justified. Proofs assume PostgreSQL's actual isolation and locking, and do not verify
+PostgreSQL, cryptography, Lore or OpenShell. They stay manual: no CI gate, proof service
+or runtime rule.
+
+## 11. AI security controls (NIST AI RMF)
+
+A company configures what its agents reach, which credentials they use and which tools
+they call at which risk, and keeps a signed record of all of it. Most controls are native
+to OpenShell and the Hub. This section qualifies them in an installation and closes the
+gaps configuration cannot. Checklist section H proves each item.
+
+OpenShell's native controls, configured by the installation:
+
+- [ ] Supervisor middleware: a content guard on the Computer's model endpoint (H1).
+- [ ] Gateway interceptors: an approved policy on every new sandbox, and provider or
+      policy changes that break the installation's rules refused (H2).
+- [ ] Policy prover: a boundary policy in the installation, with the Computer and
+      factory policies checked against it (H3).
+- [ ] Sandbox OCSF export into the destination of the Hub's audit export (H4).
+
+Veoveo's own controls:
+
+- [ ] Audit sealing and export qualified on the deployment: core and Hub (H5, H6).
+- [ ] Audit records written in a branch's data environment are sealed and read with the
+      Hub's audit: core and Hub (H7).
+- [ ] A role removed in the identity provider reaches a live Hub session (H8). A refresh
+      keeps the sign-in's roles for the session's seven days, because the Hub holds no
+      refresh token from the provider. An administrator can end a person's sessions at
+      once.
+- [ ] Authentication on the local registry (H9). Network policies keep factory build
+      steps away from it; any other workload the cluster admits to it can push.
+- [ ] A crosswalk to NIST AI RMF 1.0, NIST AI 600-1 and NIST SP 800-53 Rev. 5, each row
+      citing its checklist item.
+
+OpenShell upstream, as the fork's smallest coherent patches:
+
+- [ ] MCP rules that match a tool's arguments (H10).
+- [ ] Response middleware on a model's streamed response, once measured whether it counts
+      as partial (H11).
+
+The decisions this section raises are under Open.
+
+## 13. MCP Apps, server surfaces and n8n
+
+The Hub is the installation's MCP Apps host, following MCP Apps `2026-01-26`, and routes
+the HTTP a server declares besides MCP. Checklist section I.
+
+- [ ] Connecting a service: consent in the browser, the refresh material in OpenShell's
+      custody, the provider attached to the instance (I10).
+- [ ] An app's direct URL opened signed out: sign-in, then the app (I1).
+
+## 14. n8n: private editing in the Computer, team workflows through Lore links
+
+Each person edits in an n8n in their own Computer. Team workflows live in team
+repositories linked into the one n8n repository, and the factory runs a runner for each
+environment and link. Checklist section J.
+
+- [ ] Preview runners for other branches, on request.
+
+The lock-downs of n8n's node types and run permission are under Later.
+
+## 18. USD: a viewer and agent tools from `bevy_openusd`
+
+People open USD scenes and any other file in the Hub, and agents inspect and render the
+same scenes, from one Rust codebase that runs as WASM in the browser and natively on the
+GPU. Untrusted files run only on the installation's content domain. Checklist section M.
+
+- [ ] The USD viewer: the chameleon's `Camo` camouflage, scrubbing skinned animation
+      faster than 10 frames a second, and its browser memory (about 1.7 GB of WASM).
+- [ ] Measure on the deployment: a real Lore token sent straight to `RevisionTree` for
+      another repository is refused; an App's cookie at a real app origin never reaches
+      the content domain; a share link's preview ends at its expiry.
+- [ ] Previews checked in browsers other than Chrome.
+
+## 19. Galleries: seeing what is there
+
+The browser Apps are galleries with thumbnails, each piece in its lane: Thumb makes
+pictures, Repo lists Lore, `veoveo-hub-ui` draws the browser, and each server adapts its
+own items.
+
+- [ ] Thumbnails for DWG, a glTF with separate buffers, and an artifact that is a USD
+      stage.
+- [ ] Coming back from `/view/` keeps the gallery's place.
+- [ ] A batch request for USD's gallery.
+- [ ] Server-to-Hub requests appear to go out by the public name, far slower than the
+      gateway's service route. Confirm, and route them inside the cluster.
+
+## 21. Simulation: missions, matches and review
+
+An authorized team runs its compatible robot and controller through ordinary Tasks on
+the same worker image as the reference inspection mission. A reviewer follows any run to
+its sources, recording, native history and outcome. A deployed match with a compiled-in
+model proves only that model's behavior. Game development and new training wait until
+the contract work is done. Checklist section N.
+
+Contracts:
+
+- [ ] The signed-in browser check of the shared reviewer: participants, scene, an
+      authored mission event's selection and playback (N15). Then the model-driven
+      acceptance.
+- [ ] Remove superseded runtime and viewer special cases. Retire images confirmed
+      redundant, keeping unique source and evidence.
+- [ ] Find why caller-bound Lore file reads sometimes fail: during admission, before a
+      Task is returned, and during saved-run stage previews.
+- [ ] Find why one person's OpenCode session did not register the Simulation tools.
+- [ ] Find why one mixed-project scenario read returned only one participant.
+
+Operator checks:
+
+- [ ] N6 and N7 in a signed-in browser: start the mission from Hub home, monitor and
+      cancel it in the App, and reopen successful, failed and cancelled runs.
+- [ ] A physically interrupted hosted run with a playable partial recording and a
+      measured stop time (N13).
+
+Execution and presentation:
+
+- [ ] The physics input reader freezes and authorizes a selected stage's contributing
+      mounts, such as a private team layer, for execution as well as review. Then a
+      successful physical run by the private layer's owner.
+- [ ] Training admission reads only the selected model's and mission's files.
+- [ ] Visible in-simulation tag cues, Pillars occlusion and game-only recovery feedback.
+- [ ] An MCP tool result rendered inline by an external host.
+
+Deferred:
+
+- King of the Hill, four robots per team in one physics world. Both teams compete for a
+  visible fixed hill for 45 simulated seconds. A team alone on the hill earns control
+  time; a contested or empty hill earns neither. The most control time wins, and equal
+  totals draw. Occupancy comes from the simulated chassis positions. The recording needs
+  an establishing shot, a close view of a contested play, team colors, a score and a
+  clock. Team decisions and scoring intervals stay inspectable. The prototype fields two
+  four-wheel Ackermann cars and two differential-drive robots per team, reusing an
+  existing RC model and steering controller.
+- A new chassis: import a compatible pretrained locomotion policy with its source and
+  digest, and check it in an ordinary walking simulation before a match.
+- Go2W, when a mission needs it: its controllers drift on zero command. Evaluate the
+  wheel-speed-penalty weights with the 15-second walk and the 12 cm paired hold.
+
+## 23. Documents: the text inside files, searched in passages that cite their source
+
+Proposed, not approved. Media stores OCR and transcription text, but nothing makes a
+file's text searchable: Artifact indexes a file by its name and metadata only, and by
+design parses no file. Retrieval belongs to a server. Generation stays with the agent
+that holds the person's tools, OpenCode or n8n's Assistant: it searches, reads passages
+and answers citing them. No server calls a chat model to answer.
+
+Proposed decisions:
+
+1. **One server owns document text.** `veoveo-mcp-document`, slug `document`, a factory
+   server from the Rust template. Its records are documents, one per source artifact a
+   person ingested, with each page's text and the passages cut from it, in one
+   collection, `document.passages`, under the knowledge contract. It keeps no copy of the
+   file and indexes no other server's records.
+2. **A document is read by the person who ingested it, while they can still read the
+   source.** Search asks for 20 hits, reads each distinct source through Artifact as the
+   caller, eight at a time, drops hits whose source is no longer readable and keeps the
+   caller's limit. Revoking, labelling or deleting the source hides its passages at once.
+3. **Free text is extracted; models read the rest.** Extraction runs in a confined
+   process on Thumb's pattern (Landlock, no network, one job folder): text, Markdown and
+   JSON as they are, PDFs page by page with `pdftotext`, office files through LibreOffice
+   to PDF. A page without a text layer is listed as needing OCR, with its picture stored
+   as a derived artifact that carries the source's labels and is kept 7 days. OCR and
+   transcription run as the person: through `media__run` as a child Task, under a
+   Documents tool that carries the `billed` risk, or on models Documents runs itself.
+   Their outputs are ingested as renditions of the source's pages or recording.
+4. **Passages never cross a page.** The monorepo's `structure-v1` chunker is ported, with
+   page boundaries as sections. Passages start at 1,600 characters with 200 of overlap.
+   Each embedded item (name, heading path, passage) is at most 7 KiB, so eight fit one
+   Embedding request. A document holds at most 2,000 pages and 8 MiB of text.
+5. **Addresses.** `document://documents{?cursor}`, `document://documents/{document_id}`,
+   and under it `pages/{page}` and `passages/{passage_id}`. A citation is the source's
+   address with a fragment: `#page=3` ([RFC 8118](https://www.rfc-editor.org/rfc/rfc8118)),
+   or `#t=12.5,30` ([Media Fragments](https://www.w3.org/TR/media-frags/)) once a
+   transcript carries times.
+6. **Tools.** `ingest`, a Task that extracts, writes pages and passages in one
+   transaction and embeds them as the person; ingesting again replaces the pages it
+   names. `delete`, and the contract's `search_knowledge`. Declared uses: Artifact's read
+   and upload, and Embedding's; never Media's.
+7. **Retrieval is measured before it is tuned.** A fixed corpus with judged questions.
+   Recall at 10 and mean reciprocal rank for words, vectors and both fused, for passages
+   of 800, 1,600 and 3,200 characters, with and without the name and heading.
+8. **A skill, `read-documents`.** Ingest; when pages need OCR, state the cost and ask;
+   ingest the outputs; search; read the passage and its page; cite it.
+
+Work, each design change in its owner's `DESIGN.md` first:
+
+- [ ] Documents' `DESIGN.md` from these decisions; the repository from the template, on
+      the SDK revision its providers pin.
+- [ ] Free text, the chunker, the read rule and source check, the tools and resources;
+      component tests against PostgreSQL with pgvector and a fake Embedder.
+- [ ] Served by the factory, with pgvector in the instance's database.
+- [ ] Deployed probes: a phrase on a PDF's page 7 found as a passage citing `#page=7`; a
+      second person's document hidden once the share is revoked; a deleted source's
+      passages hidden; ingest and search times.
+- [ ] The evaluation (decision 7), and the settings fixed from it.
+- [ ] Text that costs: page pictures, renditions, the skill's OCR and transcription
+      steps; probes with a two-page scan and a short recording.
+- [ ] Model-driven acceptance in OpenCode, last: an invoice's due date answered from an
+      ingested PDF, with its page.
+
+Open, for the owner:
+
+- Reading: the ingester alone, or everyone who can read the source, whose searches can
+  then come back short.
+- Recordings: the current transcription model returns no times, so a transcript passage
+  cites the whole recording until a model that returns segments is measured, or
+  Documents cuts a recording into windows.
+
+## 26. The website moves to veoveo-website
+
+veoveo.ai is published from [veoveo-website](https://github.com/VeoveoAI/veoveo-website).
+
+- [ ] Make the repository public, and replace the monolith's `apps/website` with a pointer
+      to it, when the owner decides.
+
+## Later
+
+- **High-end USD stress scenes,** chosen by the owner when the time comes: Disney's
+  [Moana Island](https://disneyanimation.com/resources/moana-island-scene/) (read its
+  license first, and whether the USD package holds the Ptex terrain textures) and
+  Netflix's [ALab](https://dpel.aswf.io/alab/). Expected limits, not yet tested: the
+  browser viewer's 32-bit WASM has 4 GB of memory, and a thumbnail draw reads every file
+  a stage names into memory within 180 s. The current test case stays
+  `nvidia/USDCraft-10K`.
+- Chunking for a knowledge source with long text: a vector per chunk in a table beside
+  the records, with the `structure-v1` chunker in the SDK.
+- One fused knowledge search across servers: registration lets a server declare use of
+  an extension instead of each provider's permissions, and the Hub's exchange grants a
+  call to any server's `search_knowledge` whose permission the caller holds. Until a
+  client that is not an agent needs one fused answer, clients fan out themselves.
+- Time's knowledge: calendar and epoch versions, addressed by key and version.
+- Groups that only the identity provider gives are read at sign-in. Re-read them at
+  refresh when it matters.
+- Logout revokes a session family but does not delete it, so a running Task keeps acting
+  until it ends or the family expires (7 days). Decide whether logout stops Tasks.
+- Faster removal: a removal reaches a Computer within 240 s, the reuse of a repository's
+  token (checklist B5). Shorten the reuse or Lore's token lifetime.
+- Calls between servers: require every server of a stored chain to still be registered;
+  index a write another server made in a Task of its own; refuse a Task call up front
+  when its child would exceed eight servers.
+- Keycloak in the cluster, an installation's own identity provider
+  ([guide](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/identity/README.md#keycloak-in-the-cluster)):
+  the inputs exist and the installer's tests check them. The first installation with it
+  proves the realm import, sign-in A1–A3, the gateway's acceptance of the Hub's
+  native-control token, the operator's command-line sign-in, a Computer and a factory
+  push, and is the first fresh install from the template (checklist F6).
+- A first installation through apply's one path. `workspace-storage` needs the workspace
+  namespaces, which exist only after the `profiles` step, and images must be built and in
+  the lock before `postgres`. Qualified with checklist F6.
+- `veoveo-installer build`: build a component at its locked revision and record its
+  digest in the lock, replacing hand-run build scripts.
+- The seed Jobs other than the Hub's claim through the installer; `plan` compares them.
+- Remove the installation template's historical Linux Compose launch paths, keeping the
+  macOS fixtures.
+- Checklist D11: after a node reboot, every instance serves again with no manual step.
+- The operator's port-forward to the OpenShell gateway ends with every gateway pod
+  change, and scripts that use the `openshell` CLI fail until it restarts.
+- Factory `uses`: the service instances an instance calls, pushed in the caller's branch
+  and resolved per instance through OpenShell's named-service routing.
+- Factory GPU placement, mounts and repository-owned sandbox sizes.
+- Provider callbacks that name the instance, so the Hub routes each callback to the
+  branch instance that owns the operation.
+- The factory base policy's open internet, every binary to any host on ports 80 and 443,
+  narrowed to the branch's toolchain.
+- A runner or instance whose sandbox must be recreated is replaced without a gap: a new
+  sandbox under a per-generation name, the Hub's routing moved to it, then the old one
+  deleted.
+- Sleep and wake of factory instances through native stop and start, never with
+  unfinished Tasks except those parked on provider webhooks.
+- Hard per-person caps (`caps.enforce`).
+- Console tools to clean up instances.
+- A shared record of browser activity on the Computer row before several Hub replicas
+  serve browsers, so collection sees every replica's requests.
+- Dial-in, so a server without inbound networking joins a Hub.
+- Lore's QUIC storage transport, only for a measured benefit over gRPC with the same
+  credential custody.
+- Lore's client reports a permission denial as a missing repository.
+- Lore's refusals reach its client as a reset stream, not a denial, for a reader's push
+  and a refused link. Trace where the reset starts and report a denial as one.
+- A Lore clone through a link its person may not read fails as a whole and leaves a
+  partial tree that `lore status` and `lore sync` report as in sync. Lore's design says
+  the link stays unopened and the clone goes on.
+- OpenShell answers a strict-binding refusal over HTTP/2 with a reset stream, without
+  its refusal status or denial event.
+- OpenShell's supervisor sometimes waits out its full grace period on delete after its
+  agent has exited. A shutdown race, to fix in OpenShell.
+- Supervisor warnings logged at each factory action and instance restart, with no
+  observed effect: explain or remove them.
+- The Hub and the OpenShell crates move off `serde_yaml` 0.9, whose `unsafe-libyaml` is
+  unmaintained (RUSTSEC-2024-0449). The Hub holds a reviewed exception until then.
+- rmcp's streamable HTTP request handler takes about 670 KB of stack per inbound request
+  in a debug build. Boxing its inner future in the fork gives every request path
+  headroom.
+- `veoveo-hub-sdk-cli` polls a Task again after a transport error, such as an instance
+  restarting.
+- Build caches in the other repositories' checks, as in the Hub's.
+- Embedding's multimodal deployed acceptance: real media and options at the service
+  bounds, a real Artifact ACL refusal, a composed call, restart recovery.
+- Artifact: a derived artifact may carry fewer labels than its sources, since
+  `create_upload` checks only that the caller can read them.
+- n8n: lock down the node and credential types the parent admits. Today it admits all
+  but the always-excluded nodes.
+- n8n: lock down `n8n.workflows.run`. It declares no risk during early access, so any
+  role that grants it runs the workflows of every team its holder reaches.
+- n8n's `mcp-registry` module makes MCP client node types that `NODES_EXCLUDE` cannot
+  name; decide them with the lock-down.
+- n8n's loopback listener answers any process in its sandbox; isolate it from n8n's own
+  nodes.
+- n8n's Assistant asks to open a skill without naming the skill's server, where OpenCode
+  names both. Show the origin in the fork's confirmation.
+- The Veoveo Tool's list shows no `n8n__…` tools, and the editor once showed itself
+  offline after a restart. Not investigated.
+- `n8n.apps.{host}` asks for sign-in before saying there is no app, because a
+  registration of the slug still declares an app origin; every other name under `*.apps`
+  answers with the sandbox proxy's page. Serve the proxy on `sandbox.apps` alone and
+  trace the registration.
+- The n8n fork's image is built with n8n's development release channel, and its pages
+  say so.
+- The Veoveo Result node shows n8n's missing-icon mark on the canvas.
+- Node's `fetch` of a scoped npm path (`%2F`) over HTTP/2 fails in a Computer, where npm
+  itself works over HTTP/1.1.
+- Earth: a separate permission to feed a scene, when the people who watch one and the
+  programs that feed it need to differ; playing a model's animations; shadows.
+- Simulation: dedicated query projections, persistent project runners, resumable physics
+  and an arena editor.
+- Nexus Boxes in Linux Chrome: the 63 contact-coloring rounds per tick are the next cost
+  to cut (checklist O.12).
+- Nexus physics beyond the gallery: a hosted service, imported robots, Axionomy
+  integration, shadow qualification and large-scene culling.
+
+## Open
+
+- Section 11, decisions for the owner:
+  - Per-action human approval, which would change the architecture's principle of no
+    approval layer beside Lore's grants and OpenShell's sandbox model.
+  - OpenShell's policy advisor, an operator's approval of network rules an agent
+    proposes.
+  - A model evaluation or red-teaming server, as a new server repository.
+  - A restricted-egress profile in the installation template, for a company's
+    installation.
+- Section 18: whether the gateway's log may hold a share link's path. The owner decides.
+- Section 23: approval, and its two questions for the owner.
+- Section 26: when the website repository becomes public.
+- Six factory instances serve although their pusher holds no grant on the repository
+  (`pusherHoldsGrant: false` in the Hub's factory read). Why their start still got a Lore
+  credential is not examined.
+- After a node reboot OpenShell left some sandboxes stopped as `fresh runtime required`
+  instead of restarting them; why is not determined (checklist D11).
+- Factory instances published before the bounded start keep the old start command until
+  their next publish.
