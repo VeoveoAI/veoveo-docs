@@ -47,6 +47,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Notifications are hints: subscriptions check access only at start, so re-check every branch on each resubscription. After a cutover nothing is watched, and a watcher who loses the grant stops the instance starting; hand watches to the repository's owner.
 - Verify a publication by size and SHA-256 per path in a fresh clone of the pushed revision; a failed check means re-run, never work around.
 - After each upstream merge rerun Lore's authentication tests; a fork change silently broke stock token selection.
+- For a Hub/Lore integration fixture, start from the installation's maintained Lore image and native catalog settings. The standalone storage example can predate the Hub signer's algorithm and the catalog callbacks that assign repository ownership.
 
 ## OpenShell, sandboxes and the factory
 
