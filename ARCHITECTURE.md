@@ -231,8 +231,9 @@ wherever both ends have it. Where an end does not:
   it. A person who connects to a sandbox with `ssh` needs OpenSSH 9.9 or later; older
   clients are refused rather than given a classical exchange.
 - **Outside servers with only classical key exchange**, such as GitHub's, are reached
-  by a client that offers X25519 and then P-256 after the profile's groups:
-  OpenShell's egress proxy on a sandbox's behalf, and OpenShell's credential refresh.
+  by a client that offers X25519 and then P-256 after the profile's groups. OpenShell's
+  clients do so: its egress proxy on a sandbox's behalf, its credential refresh and
+  OAuth token grants, and the gateway's discovery of an identity provider and its keys.
   TLS 1.3 authenticates the offer, so an attacker cannot push a server that has ML-KEM
   below it. A server Veoveo runs still accepts only the profile. The SDK's and Lore's
   clients reach only Veoveo's servers and providers that take the profile, and offer
