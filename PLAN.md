@@ -303,14 +303,18 @@ server cannot register.
     - PostgreSQL sets `ssl_min_protocol_version`, `ssl_groups` and `ssl_tls13_ciphers`;
     - cloudflared runs `--post-quantum`;
     - K3s serves TLS 1.3 only;
-    - the edge's minimum is TLS 1.3.
+    - the edge's minimum is TLS 1.3 (done for the reference installation: a per-hostname
+      setting, which the zone's Advanced Certificate Manager allows, so the zone's other
+      sites keep their own minimum).
 - [ ] **3. Certificate authorities on P-384,** with an expiry and rotation: OpenShell's
       gateway, egress and sandbox CAs, PostgreSQL, SeaweedFS, Lore and K3s. Done in
       OpenShell and in the template's recipes; the reference installation's own CA is
       still P-256 and is replaced, with every certificate it signed, at the rollout.
-- [ ] **The public origin's chain passes through no P-256 CA by 1 February 2027.** Chrome
+- [x] **The public origin's chain passes through no P-256 CA by 1 February 2027.** Chrome
       stops trusting P-256 CA keys on 15 March 2027
       ([Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/)).
+      The reference installation's names carry an advanced certificate from Let's
+      Encrypt, P-384 from the leaf to ISRG Root X2, which Cloudflare renews.
 - [ ] **4. ML-DSA-87 signatures,** through core's `veoveo-jose`, the one ML-DSA-87 JWS
       implementation every Rust component shares:
   - Hub, Lore, Apps, forwarded and OpenShell tokens (done);
@@ -341,6 +345,8 @@ server cannot register.
       connection between two of them may use AES-128-GCM;
     - K3s generates its own leaf keys on P-256 under its P-384 authorities, until K3s
       lets the key type be chosen;
+    - Cloudflare's edge offers no `MLKEM1024` and still accepts X25519 alone; browsers
+      and clients that offer the hybrid get `X25519MLKEM768`. Owner: Cloudflare.
     - SSH between OpenShell's gateway and a sandbox exchanges keys with
       `mlkem768x25519-sha256`, the only post-quantum exchange OpenSSH and russh share.
 - [ ] **Digests Veoveo chooses move to SHA-384** wherever no protocol fixes SHA-256:
