@@ -197,10 +197,10 @@ than by composite certificates.
 
 | Job | Veoveo uses | Where the other end cannot |
 |---|---|---|
-| Transport | TLS 1.3 with `TLS_AES_256_GCM_SHA384` | — |
+| Transport | TLS 1.3 with `TLS_AES_256_GCM_SHA384` | A Go server (K3s, SeaweedFS) prefers `TLS_AES_128_GCM_SHA256` |
 | Key establishment | ML-KEM-1024 (`MLKEM1024`) | The [RFC 10024](https://www.rfc-editor.org/rfc/rfc10024) hybrid the peer has, `X25519MLKEM768`; P-384 for a peer with no ML-KEM; X25519 or P-256 only for an outside server that has nothing else |
 | Signatures: Hub, Lore, Apps, forwarded and OpenShell tokens, server registration, audit seals | ML-DSA-87; JWS `alg` `ML-DSA-87` with JWK `kty` `AKP` ([RFC 9964](https://www.rfc-editor.org/rfc/rfc9964)) | — |
-| Certificate authorities and certificates | P-384, with an expiry and rotation. A CA moves to ML-DSA-87 ([RFC 9881](https://www.rfc-editor.org/info/rfc9881)) once every client of it verifies ML-DSA | — |
+| Certificate authorities and certificates | P-384, with an expiry and rotation. A CA moves to ML-DSA-87 ([RFC 9881](https://www.rfc-editor.org/info/rfc9881)) once every client of it verifies ML-DSA | K3s makes its own leaf keys on P-256, and the template's recipe keeps K3s's root and intermediate on RSA-4096 |
 | Hashes and MACs Veoveo chooses | SHA-384 and HMAC-SHA-384 | SHA-256 where a protocol fixes it: S3 SigV4, OCI digests, SCRAM-SHA-256, JWK thumbprints and providers' webhook MACs |
 | Symmetric encryption Veoveo chooses | AES-256-GCM | — |
 
@@ -210,19 +210,23 @@ install the TLS profile through the SDK's `tls::install()` or, in a fork, the fo
 copy of it.
 
 **What is never offered or accepted:**
-- X25519 or P-256 alone, except as a client's last offer to an outside server (below);
+- X25519 or P-256 alone, except as an OpenShell client's last offer to an outside server, and
+  by a Go server on Go's defaults (below);
 - finite-field Diffie-Hellman;
 - Ed25519 and ES256;
 - TLS 1.2.
 
 **Key-exchange groups.** Clients offer `MLKEM1024`, `X25519MLKEM768` and `secp384r1`, in
-that order, and the servers Veoveo runs accept the same. ML-KEM-1024 is negotiated
+that order, and the Rust servers and PostgreSQL accept only those. ML-KEM-1024 is negotiated
 wherever both ends have it. Where an end does not:
 
 - **Browsers and the Lore CLI** reach the edge of the public origin, which negotiates
   `X25519MLKEM768`.
-- **Go programs** (K3s, SeaweedFS and cloudflared) offer `X25519MLKEM768` and
-  `SecP384r1MLKEM1024`; rustls has only the first.
+- **Go programs** (K3s, SeaweedFS and cloudflared) keep Go's TLS defaults, which none
+  of them lets an installation change. They offer `X25519MLKEM768` and
+  `SecP384r1MLKEM1024`, of which rustls has only the first. As servers they also accept
+  X25519 or P-256 alone, and they choose `TLS_AES_128_GCM_SHA256` when a client offers
+  it.
 - **sqlx** builds its own TLS configuration, so connections to PostgreSQL negotiate
   `X25519MLKEM768`.
 - **Programs in a sandbox** reach the egress proxy with their own TLS stack.

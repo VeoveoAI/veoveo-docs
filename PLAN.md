@@ -341,8 +341,10 @@ server cannot register.
     - sqlx builds its own TLS configuration, so PostgreSQL connections negotiate
       `X25519MLKEM768` until sqlx accepts a provider;
     - Artifact's S3 client takes AWS-LC's defaults, which prefer `X25519MLKEM768`;
-    - Go programs (K3s, SeaweedFS, cloudflared) fix their TLS 1.3 suites, so a
-      connection between two of them may use AES-128-GCM;
+    - Go programs (K3s, SeaweedFS, cloudflared) keep Go's TLS defaults, which none of
+      them exposes: as servers they accept X25519 or P-256 alone and choose AES-128-GCM
+      when a client offers it. Owner: each project; path: a setting for groups and
+      suites, or Go's;
     - K3s generates its own leaf keys on P-256 under its P-384 authorities, until K3s
       lets the key type be chosen;
     - Cloudflare's edge offers no `MLKEM1024` and still accepts X25519 alone; browsers
