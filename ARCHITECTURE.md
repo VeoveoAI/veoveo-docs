@@ -204,6 +204,11 @@ than by composite certificates.
 | Hashes and MACs Veoveo chooses | SHA-384 and HMAC-SHA-384 | SHA-256 where a protocol fixes it: S3 SigV4, OCI digests, SCRAM-SHA-256, JWK thumbprints and providers' webhook MACs |
 | Symmetric encryption Veoveo chooses | AES-256-GCM | — |
 
+Rust components sign and verify ML-DSA-87 through core's
+[`veoveo-jose`](https://github.com/VeoveoAI/veoveo-core/tree/main/platform/jose), and
+install the TLS profile through the SDK's `tls::install()` or, in a fork, the fork's own
+copy of it.
+
 **What is never offered or accepted:**
 - X25519 or P-256 alone;
 - finite-field Diffie-Hellman;

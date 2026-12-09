@@ -279,7 +279,8 @@ and restarts every Computer, so it waits for the owner's go-ahead.
     never rotated.
   - The public origin's edge certificate chains through a P-256 CA.
 - [ ] **2. TLS 1.3 on the profile.**
-  - Veoveo's binaries:
+  - Veoveo's binaries (done for the SDK and its CLI, the Hub, every server and the
+    template; the installer's change waits with the installation's):
     - every one installs the SDK's `tls::install()`;
     - sqlx, and Artifact's S3 client, use aws-lc-rs.
   - The forks:
@@ -295,22 +296,37 @@ and restarts every Computer, so it waits for the owner's go-ahead.
 - [ ] **The public origin's chain passes through no P-256 CA by 1 February 2027.** Chrome
       stops trusting P-256 CA keys on 15 March 2027
       ([Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/)).
-- [ ] **4. ML-DSA-87 signatures:**
-  - Hub, Lore, Apps, forwarded and OpenShell tokens;
-  - server registration keys;
-  - audit seals, on a SHA-384 Merkle chain;
+- [ ] **4. ML-DSA-87 signatures,** through core's `veoveo-jose`, the one ML-DSA-87 JWS
+      implementation every Rust component shares:
+  - Hub, Lore, Apps, forwarded and OpenShell tokens (done for the Hub, Apps and
+    forwarded tokens; Lore and OpenShell remain);
+  - server registration keys (done);
+  - audit seals, on a SHA-384 Merkle chain (done);
   - OpenShell's SSH host keys move to P-384.
 - [ ] **5. Only the profile.**
   - Hub and OpenShell accept the RSA family, ES384 and ML-DSA-87 from identity
-    providers.
-  - `/view/` tokens use HMAC-SHA-384, and refresh envelopes use AES-256-GCM.
+    providers (done for the Hub).
+  - `/view/` tokens use HMAC-SHA-384, and refresh envelopes use AES-256-GCM (done).
   - Keycloak's realm keys are ES384.
   - Vendors are asked the
     [post-quantum questions](https://www.cyber.gov.au/publication/post-quantum-questions-to-ask-your-vendors):
     Microsoft for Entra's RSA-2048, and the providers that detection finds below ML-KEM.
 - [ ] **6. Detection.** The egress proxy logs the negotiated group of every outside
       connection. The outside endpoints below ML-KEM-1024 are listed here, each with its
-      owner and path forward.
+      owner and path forward. Known before detection runs:
+  - GitHub's API negotiates X25519 alone, with no ML-KEM hybrid. Owner: GitHub;
+    path: the vendor questions.
+  - Inside the installation, where an end cannot take the profile:
+    - sqlx builds its own TLS configuration, so PostgreSQL connections negotiate
+      `X25519MLKEM768` until sqlx accepts a provider;
+    - Artifact's S3 client takes AWS-LC's defaults, which prefer `X25519MLKEM768`;
+    - Go programs (K3s, SeaweedFS, cloudflared) fix their TLS 1.3 suites, so a
+      connection between two of them may use AES-128-GCM;
+    - K3s generates its own leaf keys on P-256 under its P-384 authorities, until K3s
+      lets the key type be chosen.
+- [ ] **Digests Veoveo chooses move to SHA-384** wherever no protocol fixes SHA-256:
+      list the remaining SHA-256 uses in Veoveo's code and OpenShell's classified
+      exceptions, then move each or record the protocol that fixes it.
 - [ ] **Each certificate authority moves to ML-DSA-87** once every client of it verifies
       ML-DSA. rustls-webpki keeps ML-DSA behind an unstable feature, and the egress CA is
       trusted by any program in a sandbox.

@@ -420,7 +420,7 @@ reference installation. The section sits before G because G stays last.
 
 | # | Check | How | Expect | Status |
 |---|---|---|---|---|
-| P1 | Veoveo's TLS offers only the profile | Component test of the SDK's `tls::install()` | TLS 1.3 only; the groups `MLKEM1024`, `X25519MLKEM768` and `secp384r1`, in order; the one suite `TLS_AES_256_GCM_SHA384` | pending |
+| P1 | Veoveo's TLS offers only the profile | Component test of the SDK's `tls::install()` | TLS 1.3 only; the groups `MLKEM1024`, `X25519MLKEM768` and `secp384r1`, in order; the one suite `TLS_AES_256_GCM_SHA384` | component |
 | P2 | Every TLS endpoint Veoveo runs refuses the rest | OpenSSL `s_client` against each endpoint (`-starttls postgres` for PostgreSQL) with `-groups MLKEM1024`, then `-groups X25519:P-256`, then `-tls1_2` | ML-KEM-1024 where both ends are Veoveo's, and the profile's hybrid where the architecture names another end; classical groups and TLS 1.2 refused | pending |
 | P3 | Internal certificates are on P-384 and expire | Read every certificate in each internal chain | P-384 keys, each with a `Not After` within its rotation period | pending |
 | P4 | The public chain passes through no P-256 CA | Read the public origin's chain | No CA key on P-256, before 15 March 2027 | pending |
