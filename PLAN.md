@@ -406,6 +406,9 @@ server cannot register.
 - `veoveo-installer build`: build a component at its locked revision and record its
   digest in the lock, replacing hand-run build scripts.
 - The seed Jobs other than the Hub's claim through the installer; `plan` compares them.
+- Hub refuses a control-plane document whose `accessTokenKeyId` is not its signing key's
+  thumbprint. Today it admits one, and then refuses every admin route, the one that
+  would publish a correction included.
 - Remove the installation template's historical Linux Compose launch paths, keeping the
   macOS fixtures.
 - Checklist D11: after a node reboot, every instance serves again with no manual step.
