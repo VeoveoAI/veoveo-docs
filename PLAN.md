@@ -276,7 +276,11 @@ actions of the NSA's advisory
 [PP-26-4956](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF),
 in that order. Each change is written in its owner's `DESIGN.md` first. Checklist section
 P proves each item. The rollout to the reference installation resets application state
-and restarts every Computer, so it waits for the owner's go-ahead.
+and restarts every Computer, so it waits for the owner's go-ahead. Until then the
+installation runs the earlier stack, whose Hub verifies only Ed25519 server keys, while
+`main` of the Hub, the SDK, core and every server already signs with ML-DSA-87: publish to
+the installation from the revision before each repository's post-quantum change, or the
+server cannot register.
 
 - [x] **1. Inventory.** Every connection, signature and certificate is listed by job and
       owner. The findings:
