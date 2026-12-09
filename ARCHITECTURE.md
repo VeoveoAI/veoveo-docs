@@ -174,6 +174,15 @@ server checks the route's permission again. A call to another server carries onl
 permissions the calling server declares it uses and the caller holds
 ([calls between servers](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#calls-between-servers)).
 
+Discovery follows the same authority as reading. A server publishing private skills
+checks the caller's source grants before disclosing even a name or description, and
+checks again when the caller requests a manifest or file. Hub applies the caller's
+effective permissions and honors the publisher's cache lifetime across pages.
+A publisher whose grants can change independently of Hub can require a fresh check
+on every request. A server discovering skills on a person's behalf is subject to
+that person's grants and its own declared permissions. [SDK skills](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#skills)
+and [Hub skills](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#skills).
+
 A group is one group for all three decisions: Lore assignments and a server's grants
 name it, and Hub forwards a person's groups with every request
 ([groups and sharing](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#groups-and-sharing)).
