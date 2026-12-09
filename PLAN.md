@@ -363,6 +363,32 @@ P proves each item. The reference installation runs the profile.
 - [ ] **Requalify the gallery checks M26–M30** on the new stack; they passed on the
       earlier one.
 
+## 28. Earth: tiles from several providers
+
+The globe draws the tiles of several providers at once, from a configuration in which
+Google is one provider, and a scene adds tilesets read as each viewer. Each source's cache
+headers decide how long its tiles are kept. The design is
+[Earth's tile providers](https://github.com/VeoveoAI/veoveo-mcp-earth/blob/main/crates/veoveo-mcp-earth/DESIGN.md#tile-providers),
+on Earth's `tile-providers` branch until the code merges with it.
+
+- [x] Design: providers, the ground, forwarding with conditional requests, a scene's
+      tilesets, and caching by each source's headers.
+- [ ] The tile crate's fork:
+  - one budget of kept tiles across every tileset;
+  - every file a tileset names resolved and mapped by the host;
+  - its content store off for a tileset the host asks.
+- [ ] The server:
+  - the providers' configuration, with `google` and `static` kinds;
+  - `/tiles/{provider}/…` passing conditional requests and 304;
+  - `/tiles/` and `/tilesets/{url}/{name}`.
+- [ ] The globe and the scene:
+  - the ground from `tiles` or the default;
+  - a scene entity's `tileset`, in Rhai too;
+  - `open_view`'s `tiles`.
+- [ ] Qualify a second provider beside Google, and a scene's tileset from a repository,
+      on the reference installation.
+- [ ] Cut one provider's tiles away where another's replace them.
+
 ## Later
 
 - **High-end USD stress scenes,** chosen by the owner when the time comes: Disney's
