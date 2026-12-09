@@ -112,6 +112,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Stop is not for casual probes: a stopped Computer starts only from its owner's browser. Restart a Computer to take a new version, and read its policy file before probing.
 - Cloudflare: Browser Integrity Check blocks non-browser clients, wildcard routes need the API, HTML gets a beacon unless answered `no-transform`, and content zones need cache bypass.
 - New Hub keys and the identity seed's `accessTokenKeyId` change in one commit: apply published a seed that still named the old key over Hub's correct one, and every admin route refused until the active revision was restored in the database.
+- `identity hub` writes Hub's seed without the people's grants, and a Hub whose database was reset starts from that seed, so nobody holds a role: carry the grants into the new seed, or restore them through the control-plane route, before people sign in. `plan` does not compare grants, so it still shows every step matching.
 
 ## Browsers, Apps and content
 
