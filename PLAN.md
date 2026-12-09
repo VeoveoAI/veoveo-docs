@@ -98,15 +98,17 @@ the HTTP a server declares besides MCP. Checklist section I.
 
 ### Caller-scoped skill discovery
 
-- [ ] Let any MCP server serve skills from a caller-readable source through the
-      SDK. The server applies its source grants when listing a skill, returning
-      its manifest, and reading its files. Use the platform's existing skill
-      addresses, the Agent Skills format and MCP's native discovery and read methods.
-- [ ] Honor the provider's cache policy across Hub aggregation and pagination.
-      A grant change at the provider must take effect on the next request for a
-      catalog marked private with zero lifetime, including a request by the same
-      caller through the same connection. Check the behavior with a generic
-      provider and with independently published vehicle guidance. See checklist K9.
+- [x] Implement a reusable caller-scoped Skills provider in the SDK. A server
+      checks source grants when listing a skill, returning its manifest and
+      reading its files. Separate packages can use the same authored name.
+      [SDK candidate](https://github.com/VeoveoAI/veoveo-hub-sdk/tree/caller-scoped-skills)
+- [x] Honor the provider's cache lifetime across Hub aggregation and pagination.
+      Qualify the next request after a source-side revocation through a local Hub,
+      including same-session reads, paged results and delegated calls.
+      [Hub candidate](https://github.com/VeoveoAI/veoveo-hub/tree/caller-scoped-skills)
+- [ ] Qualify these behaviors on an installation with independently published
+      vehicle guidance and native repository grants. Exercise both authorized and
+      refused discovery and file reads before promoting. See checklist K9.
 
 ## 14. n8n: private editing in the Computer, team workflows through Lore links
 
