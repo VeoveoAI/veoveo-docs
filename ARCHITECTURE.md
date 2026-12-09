@@ -227,7 +227,9 @@ wherever both ends have it. Where an end does not:
   `X25519MLKEM768`.
 - **Programs in a sandbox** reach the egress proxy with their own TLS stack.
 - **SSH** between OpenShell's gateway and a sandbox uses russh's ML-KEM hybrid key
-  exchange.
+  exchange, `mlkem768x25519-sha256`, the only post-quantum exchange OpenSSH shares with
+  it. A person who connects to a sandbox with `ssh` needs OpenSSH 9.9 or later; older
+  clients are refused rather than given a classical exchange.
 
 **Identity providers** sign with their own keys: Entra signs RS256 with RSA-2048. Hub and
 OpenShell accept the RSA family, ES384 and ML-DSA-87 from an identity provider.
