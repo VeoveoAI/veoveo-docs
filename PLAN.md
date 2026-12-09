@@ -275,12 +275,7 @@ Veoveo moves to the [cryptography profile](ARCHITECTURE.md#cryptography) through
 actions of the NSA's advisory
 [PP-26-4956](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF),
 in that order. Each change is written in its owner's `DESIGN.md` first. Checklist section
-P proves each item. The rollout to the reference installation resets application state
-and restarts every Computer, so it waits for the owner's go-ahead. Until then the
-installation runs the earlier stack, whose Hub verifies only Ed25519 server keys, while
-`main` of the Hub, the SDK, core and every server already signs with ML-DSA-87: publish to
-the installation from the revision before each repository's post-quantum change, or the
-server cannot register.
+P proves each item. The reference installation runs the profile.
 
 - [x] **1. Inventory.** Every connection, signature and certificate is listed by job and
       owner. The findings:
@@ -291,31 +286,33 @@ server cannot register.
   - Internal certificate authorities are on P-256 and Ed25519, valid until 4096 and
     never rotated.
   - The public origin's edge certificate chains through a P-256 CA.
-- [ ] **2. TLS 1.3 on the profile.**
+- [x] **2. TLS 1.3 on the profile.**
   - Veoveo's binaries (done):
     - every one installs the SDK's `tls::install()`;
     - sqlx, and Artifact's S3 client, use aws-lc-rs.
   - The forks (done):
     - Lore drops its aws-lc ban and installs the profile;
     - OpenShell's `openshell-crypto` sets the groups and TLS 1.3.
-  - The installation (done in the template; the reference installation takes it at the
-    rollout):
+  - The installation (done, the reference installation included):
     - PostgreSQL sets `ssl_min_protocol_version`, `ssl_groups` and `ssl_tls13_ciphers`;
     - cloudflared runs `--post-quantum`;
     - K3s serves TLS 1.3 only;
     - the edge's minimum is TLS 1.3 (done for the reference installation: a per-hostname
       setting, which the zone's Advanced Certificate Manager allows, so the zone's other
       sites keep their own minimum).
-- [ ] **3. Certificate authorities on P-384,** with an expiry and rotation: OpenShell's
-      gateway, egress and sandbox CAs, PostgreSQL, SeaweedFS, Lore and K3s. Done in
-      OpenShell and in the template's recipes; the reference installation's own CA is
-      still P-256 and is replaced, with every certificate it signed, at the rollout.
+- [x] **3. Certificate authorities on P-384,** with an expiry and rotation: OpenShell's
+      gateway, egress and sandbox CAs, PostgreSQL, SeaweedFS, Lore and K3s, in OpenShell,
+      the template's recipes and the reference installation.
+- [ ] **K3s's chain drops its earlier P-256 intermediate.** The reference installation's
+      K3s authorities were rotated in place, and the rotation cross-signs, so the API
+      server's chain still carries the old intermediate. A rotation without
+      cross-signing removes it; it invalidates K3s's tokens, so it needs a window.
 - [x] **The public origin's chain passes through no P-256 CA by 1 February 2027.** Chrome
       stops trusting P-256 CA keys on 15 March 2027
       ([Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/)).
       The reference installation's names carry an advanced certificate from Let's
       Encrypt, P-384 from the leaf to ISRG Root X2, which Cloudflare renews.
-- [ ] **4. ML-DSA-87 signatures,** through core's `veoveo-jose`, the one ML-DSA-87 JWS
+- [x] **4. ML-DSA-87 signatures,** through core's `veoveo-jose`, the one ML-DSA-87 JWS
       implementation every Rust component shares:
   - Hub, Lore, Apps, forwarded and OpenShell tokens (done);
   - server registration keys (done);
@@ -331,8 +328,12 @@ server cannot register.
     Microsoft for Entra's RSA-2048, and the providers that detection finds below ML-KEM.
 - [ ] **6. Detection.** The egress proxy logs the negotiated group of every outside
       connection (done: each connection's record carries both legs' version and group).
-      The outside endpoints below ML-KEM-1024 are listed here, each with its owner and
-      path forward. Known before detection runs:
+      On the reference installation nobody can read that record yet (checklist P8): the
+      gateway's log stream carries the proxy's short form without the groups, the
+      supervisor writes no OCSF JSON file even with `ocsf_json_enabled`, and VictoriaLogs
+      does not collect personal workspaces. The record has to reach a store an operator
+      queries. The outside endpoints below ML-KEM-1024 are listed here, each with its
+      owner and path forward. Known before detection runs:
   - GitHub (`github.com`, its API, `codeload.github.com` and `ghcr.io`) accepts only
     X25519 and P-256, with no ML-KEM and no P-384. OpenShell's egress proxy and
     credential refresh offer those two after the profile, so Computers keep Git and
@@ -357,9 +358,10 @@ server cannot register.
 - [ ] **Each certificate authority moves to ML-DSA-87** once every client of it verifies
       ML-DSA. rustls-webpki keeps ML-DSA behind an unstable feature, and the egress CA is
       trusted by any program in a sandbox.
-- [ ] **Roll out to the reference installation** with the owner's go-ahead, then run
-      checklist P and requalify the gallery checks M26–M30, which passed on the earlier
-      stack.
+- [x] **Roll out to the reference installation.** It reset application state, so the
+      factory's servers were pushed to Lore again.
+- [ ] **Requalify the gallery checks M26–M30** on the new stack; they passed on the
+      earlier one.
 
 ## Later
 
