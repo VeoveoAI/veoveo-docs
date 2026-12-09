@@ -96,6 +96,18 @@ the HTTP a server declares besides MCP. Checklist section I.
       custody, the provider attached to the instance (I10).
 - [ ] An app's direct URL opened signed out: sign-in, then the app (I1).
 
+### Caller-scoped skill discovery
+
+- [ ] Let any MCP server serve skills from a caller-readable source through the
+      SDK. The server applies its source grants when listing a skill, returning
+      its manifest, and reading its files. Use the platform's existing skill
+      addresses, the Agent Skills format and MCP's native discovery and read methods.
+- [ ] Honor the provider's cache policy across Hub aggregation and pagination.
+      A grant change at the provider must take effect on the next request for a
+      catalog marked private with zero lifetime, including a request by the same
+      caller through the same connection. Check the behavior with a generic
+      provider and with independently published vehicle guidance. See checklist K9.
+
 ## 14. n8n: private editing in the Computer, team workflows through Lore links
 
 Each person edits in an n8n in their own Computer. Team workflows live in team
@@ -449,8 +461,8 @@ Rhai and MCP expose the same description. A script can inspect a model URL befor
 spawning it; a caller can list the models declared by a selected scenario before
 running it. Register models in the caller's scenario context. Keep private model
 names out of shared tool descriptions. Read referenced documentation or skills
-under their own source grants; use the platform's Agent Skills format and MCP
-Skills surface for published skills.
+under their own source grants. Publish team-authored vehicle skills through
+[caller-scoped skill discovery](#caller-scoped-skill-discovery).
 
 A scenario repository may link to a vehicle repository or a directory inside it.
 Read each selected module through Hub as the caller, pin the bytes used for that
