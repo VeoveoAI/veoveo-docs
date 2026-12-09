@@ -348,7 +348,8 @@ server cannot register.
       ML-DSA. rustls-webpki keeps ML-DSA behind an unstable feature, and the egress CA is
       trusted by any program in a sandbox.
 - [ ] **Roll out to the reference installation** with the owner's go-ahead, then run
-      checklist P.
+      checklist P and requalify the gallery checks M26–M30, which passed on the earlier
+      stack.
 
 ## Later
 
