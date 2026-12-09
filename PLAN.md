@@ -441,6 +441,17 @@ versioned interface. The scenario names the published module by URL. Load separa
 vehicles into the same world, isolate their module state, and measure execution cost
 as the fleet grows. The team chooses its source layout and package name.
 
+Make the published module self-describing. Its versioned descriptor supplies a
+model name and version, a description, configurable properties with types, units,
+defaults and bounds, supported controls and observations, and documentation and
+optional skill references. Inspect the descriptor without executing vehicle code.
+Rhai and MCP expose the same description. A script can inspect a model URL before
+spawning it; a caller can list the models declared by a selected scenario before
+running it. Register models in the caller's scenario context. Keep private model
+names out of shared tool descriptions. Read referenced documentation or skills
+under their own source grants; use the platform's Agent Skills format and MCP
+Skills surface for published skills.
+
 A scenario repository may link to a vehicle repository or a directory inside it.
 Read each selected module through Hub as the caller, pin the bytes used for that
 run and apply the same admission on a cache hit. A factory deployment of Sim serves
@@ -493,6 +504,9 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       can read both targets, one with access to only one target, and a target grant
       removed after a previous success. Confirm that the private scenario, live data,
       retained results and module details reach only their intended audiences.
+- [ ] Compare model discovery from Rhai and MCP before starting physics. Change a
+      declared property and observe its effect; reject an invalid value. Verify
+      discovery, documentation and skill reads under allowed and removed grants.
 - [ ] Follow one run live in Earth and the local Bevy viewer. From a second App, send
       a permitted reroute and verify the effective tick. Check refusal for a caller
       lacking that permission. Pause, reconnect and seek a viewer while physics proceeds.
