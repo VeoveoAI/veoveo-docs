@@ -94,6 +94,8 @@ is a lesson, not history: change or remove it when it stops being true.
 ## Installation and operations
 
 - Never publish or restart a running service while someone is using it for a demo or test: publishing a factory server restarts it, and it rebuilds before it serves again. Do not change shared services while another team qualifies on them.
+- Before publishing a server's `main`, check that the installation already runs what `main` depends on: a change waiting for a rollout can stop the server from starting.
+- After an outage, confirm that a factory push was applied: a watch the Hub resumed delivered nothing until it was watched again.
 - Hub state lives in its database: deploys publish to the live control plane and never reset and reseed it from a saved document, which dropped a repository's owner. Editing a mounted file publishes nothing.
 - Plan, apply, then plan again until every step matches, holding a lock across them; another agent moved the shared mirror in between. A matching plan proves declared state, not behaviour.
 - Apply the Hub first when the control plane or a profile uses something the running Hub does not know; the old Hub refuses it.
@@ -134,6 +136,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Pose feeds arrive in bursts: keep a refilling rate allowance instead of spacing by arrival, show each entity slightly behind its newest pose, and have camera mounts read the same frame's pose.
 - Check a model's orientation by measuring its mesh, not from a render; a model prepared from a screenshot faced backwards.
 - Factory server scenes live in memory, and every publish restarts the server: re-apply saved scenes.
+- Count a tile cache's window in time, not frames: a frame count lasts a few seconds on a fast display. The browser cache spares the network, not the decode and the upload.
 
 ## Simulation and robotics
 
