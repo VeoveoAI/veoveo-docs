@@ -134,7 +134,7 @@ assessment against the NIST AI RMF. The section sits before G because G stays la
 | H2 | Interceptors hold sandboxes to the installation's rules | Register a gateway interceptor; create a sandbox with a policy outside the approved one; attach a provider that breaks a rule | The approved policy is applied, or the operation refused with its reason; the refused change is not committed; `post_commit` observes the committed ones | pending |
 | H3 | Policies stay within the installation's boundary | `openshell-prover` boundary check of the Computer and factory policies against the installation's boundary policy; then a policy widened past it | The installation's policies pass; the widened one is reported with the access it adds | pending |
 | H4 | Sandbox events reach the audit destination | Enable OCSF JSON export on a Computer and an instance; make a request their policy denies | The denial arrives at the destination of Hub's audit export as an OCSF event naming the sandbox, the program and the endpoint | pending |
-| H5 | Audit records are sealed | Make an administrative change and a tool call; read their records and blocks through Hub's audit routes | Both records in a signed block whose Merkle root and Ed25519 signature verify; an `UPDATE` of a record refused | pending |
+| H5 | Audit records are sealed | Make an administrative change and a tool call; read their records and blocks through Hub's audit routes | Both records in a signed block whose Merkle root and ML-DSA-87 signature verify; an `UPDATE` of a record refused | pending |
 | H6 | Sealed blocks are exported | Configure S3 export with Object Lock, and OTLP; seal a block | The block delivered to both, with receipts; the downloaded bytes reconcile with the block's SHA-256; the S3 object cannot be overwritten | pending |
 | H7 | A branch's audit records are sealed | A server served from a branch writes audit records in its data environment | The records sealed and read with Hub's audit | pending (design) |
 | H8 | A role removed in Entra stops a live session | Remove a person's role in Entra while their session lives; call an administrative route | Refused within a bound the design states, without a new sign-in | pending (design) |
@@ -417,6 +417,22 @@ resulting interval in the run evidence. Distances use the authored world units
 - [x] Compare the public and upstream demos with validation enabled and identify the independent effects of dispatch feedback and pacing.
 - [x] Verify fixed-capacity dense-contact health and distinguish browser frames, submitted physics ticks and GPU dispatch counts.
 - [x] Match every public gallery file to the release manifest and exercise the ordinary 3D, explicit one-tick and 2D Boxes routes in Linux Chrome.
+
+## P. Post-quantum cryptography
+
+Plan section 27. The [cryptography profile](ARCHITECTURE.md#cryptography) on the
+reference installation. The section sits before G because G stays last.
+
+| # | Check | How | Expect | Status |
+|---|---|---|---|---|
+| P1 | Veoveo's TLS offers only the profile | Component test of the SDK's `tls::install()` | TLS 1.3 only; the groups `MLKEM1024`, `X25519MLKEM768` and `secp384r1`, in order; the one suite `TLS_AES_256_GCM_SHA384` | component |
+| P2 | Every TLS endpoint Veoveo runs refuses the rest | OpenSSL `s_client` against each endpoint (`-starttls postgres` for PostgreSQL) with `-groups MLKEM1024`, then `-groups X25519:P-256`, then `-tls1_2` | ML-KEM-1024 where both ends are Veoveo's, and the profile's hybrid where the architecture names another end; classical groups and TLS 1.2 refused | pending |
+| P3 | Internal certificates are on P-384 and expire | Read every certificate in each internal chain | P-384 keys, each with a `Not After` within its rotation period | pending |
+| P4 | The public chain passes through no P-256 CA | Read the public origin's chain | No CA key on P-256, before 15 March 2027 | pending |
+| P5 | Tokens are ML-DSA-87 | Read the Hub's and the registration JWKS; then a sign-in, a forwarded call, a Lore push and a sandbox start | Only `AKP` keys for `ML-DSA-87`; every flow works; an EdDSA or ES256 token refused | pending |
+| P6 | The largest token fits every hop | Send the largest Hub token through n8n and OpenCode | Accepted under Node's 16 KiB header limit | pending |
+| P7 | Audit seals are ML-DSA-87 | Seal a block; `hub audit verify` with the ML-DSA-87 key; change a sealed record's bytes and verify again | The first verifies and the second fails; the S3 and OTLP exports carry the block | pending |
+| P8 | Outside endpoints below ML-KEM-1024 are visible | A model call from a Computer; query the egress proxy's events | The negotiated group of each outside connection; the list in plan section 27 matches | pending |
 
 ## G. Model-driven acceptance (last)
 
