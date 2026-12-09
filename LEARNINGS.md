@@ -169,6 +169,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## n8n and OpenCode
 
+- Qualify Hub MCP through the supervised OpenCode service that the Computer starts. Inspect its connection state and verify a native Hub tool result from that same service.
 - Stock n8n runs `CREATE SCHEMA IF NOT EXISTS` and creates tables as the login; set the schema-owning role through `PGOPTIONS`.
 - `N8N_PATH` moves only editor pages, so the editor needs its own origin; `/healthz` answers before readiness, so wait on `/healthz/readiness`.
 - n8n credential overwrites fill only empty fields, so import credentials with placeholders; its OAuth2 refreshes only on a 401, which policy refuses.
