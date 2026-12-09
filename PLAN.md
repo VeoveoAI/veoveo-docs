@@ -329,8 +329,10 @@ server cannot register.
       connection (done: each connection's record carries both legs' version and group).
       The outside endpoints below ML-KEM-1024 are listed here, each with its owner and
       path forward. Known before detection runs:
-  - GitHub's API negotiates X25519 alone, with no ML-KEM hybrid. Owner: GitHub;
-    path: the vendor questions.
+  - GitHub (`github.com`, its API, `codeload.github.com` and `ghcr.io`) accepts only
+    X25519 and P-256, with no ML-KEM and no P-384. OpenShell's egress proxy and
+    credential refresh offer those two after the profile, so Computers keep Git and
+    Cargo access over a classical exchange. Owner: GitHub; path: the vendor questions.
   - Inside the installation, where an end cannot take the profile:
     - sqlx builds its own TLS configuration, so PostgreSQL connections negotiate
       `X25519MLKEM768` until sqlx accepts a provider;

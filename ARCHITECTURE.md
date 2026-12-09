@@ -198,7 +198,7 @@ than by composite certificates.
 | Job | Veoveo uses | Where the other end cannot |
 |---|---|---|
 | Transport | TLS 1.3 with `TLS_AES_256_GCM_SHA384` | — |
-| Key establishment | ML-KEM-1024 (`MLKEM1024`) | The [RFC 10024](https://www.rfc-editor.org/rfc/rfc10024) hybrid the peer has, `X25519MLKEM768`; P-384 for a peer with no ML-KEM |
+| Key establishment | ML-KEM-1024 (`MLKEM1024`) | The [RFC 10024](https://www.rfc-editor.org/rfc/rfc10024) hybrid the peer has, `X25519MLKEM768`; P-384 for a peer with no ML-KEM; X25519 or P-256 only for an outside server that has nothing else |
 | Signatures: Hub, Lore, Apps, forwarded and OpenShell tokens, server registration, audit seals | ML-DSA-87; JWS `alg` `ML-DSA-87` with JWK `kty` `AKP` ([RFC 9964](https://www.rfc-editor.org/rfc/rfc9964)) | — |
 | Certificate authorities and certificates | P-384, with an expiry and rotation. A CA moves to ML-DSA-87 ([RFC 9881](https://www.rfc-editor.org/info/rfc9881)) once every client of it verifies ML-DSA | — |
 | Hashes and MACs Veoveo chooses | SHA-384 and HMAC-SHA-384 | SHA-256 where a protocol fixes it: S3 SigV4, OCI digests, SCRAM-SHA-256, JWK thumbprints and providers' webhook MACs |
@@ -210,7 +210,7 @@ install the TLS profile through the SDK's `tls::install()` or, in a fork, the fo
 copy of it.
 
 **What is never offered or accepted:**
-- X25519 or P-256 alone;
+- X25519 or P-256 alone, except as a client's last offer to an outside server (below);
 - finite-field Diffie-Hellman;
 - Ed25519 and ES256;
 - TLS 1.2.
@@ -230,6 +230,13 @@ wherever both ends have it. Where an end does not:
   exchange, `mlkem768x25519-sha256`, the only post-quantum exchange OpenSSH shares with
   it. A person who connects to a sandbox with `ssh` needs OpenSSH 9.9 or later; older
   clients are refused rather than given a classical exchange.
+- **Outside servers with only classical key exchange**, such as GitHub's, are reached
+  by a client that offers X25519 and then P-256 after the profile's groups:
+  OpenShell's egress proxy on a sandbox's behalf, and OpenShell's credential refresh.
+  TLS 1.3 authenticates the offer, so an attacker cannot push a server that has ML-KEM
+  below it. A server Veoveo runs still accepts only the profile. The SDK's and Lore's
+  clients reach only Veoveo's servers and providers that take the profile, and offer
+  the profile alone.
 
 **Identity providers** sign with their own keys: Entra signs RS256 with RSA-2048. Hub and
 OpenShell accept the RSA family, ES384 and ML-DSA-87 from an identity provider.

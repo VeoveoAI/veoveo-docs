@@ -433,6 +433,7 @@ reference installation. The section sits before G because G stays last.
 | P6 | The largest token fits every hop | Send the largest Hub token through n8n and OpenCode | Accepted under Node's 16 KiB header limit | pending |
 | P7 | Audit seals are ML-DSA-87 | Seal a block; `hub audit verify` with the ML-DSA-87 key; change a sealed record's bytes and verify again | The first verifies and the second fails; the S3 and OTLP exports carry the block | pending |
 | P8 | Outside endpoints below ML-KEM-1024 are visible | A model call from a Computer; query the egress proxy's events | The negotiated group of each outside connection; the list in plan section 27 matches | pending |
+| P9 | A classical-only outside server is still reached | From a Computer, `git ls-remote` and a Cargo Git dependency against GitHub; query the egress proxy's events | Both succeed; the upstream leg records X25519 or P-256, and the sandbox leg a profile group | pending |
 
 ## G. Model-driven acceptance (last)
 
