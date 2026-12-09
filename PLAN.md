@@ -292,41 +292,43 @@ server cannot register.
     never rotated.
   - The public origin's edge certificate chains through a P-256 CA.
 - [ ] **2. TLS 1.3 on the profile.**
-  - Veoveo's binaries (done for the SDK and its CLI, the Hub, every server and the
-    template; the installer's change waits with the installation's):
+  - Veoveo's binaries (done):
     - every one installs the SDK's `tls::install()`;
     - sqlx, and Artifact's S3 client, use aws-lc-rs.
-  - The forks:
+  - The forks (done):
     - Lore drops its aws-lc ban and installs the profile;
     - OpenShell's `openshell-crypto` sets the groups and TLS 1.3.
-  - The installation:
+  - The installation (done in the template; the reference installation takes it at the
+    rollout):
     - PostgreSQL sets `ssl_min_protocol_version`, `ssl_groups` and `ssl_tls13_ciphers`;
     - cloudflared runs `--post-quantum`;
     - K3s serves TLS 1.3 only;
     - the edge's minimum is TLS 1.3.
 - [ ] **3. Certificate authorities on P-384,** with an expiry and rotation: OpenShell's
-      gateway, egress and sandbox CAs, PostgreSQL, SeaweedFS, Lore and K3s.
+      gateway, egress and sandbox CAs, PostgreSQL, SeaweedFS, Lore and K3s. Done in
+      OpenShell and in the template's recipes; the reference installation's own CA is
+      still P-256 and is replaced, with every certificate it signed, at the rollout.
 - [ ] **The public origin's chain passes through no P-256 CA by 1 February 2027.** Chrome
       stops trusting P-256 CA keys on 15 March 2027
       ([Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/)).
 - [ ] **4. ML-DSA-87 signatures,** through core's `veoveo-jose`, the one ML-DSA-87 JWS
       implementation every Rust component shares:
-  - Hub, Lore, Apps, forwarded and OpenShell tokens (done for the Hub, Apps and
-    forwarded tokens; Lore and OpenShell remain);
+  - Hub, Lore, Apps, forwarded and OpenShell tokens (done);
   - server registration keys (done);
   - audit seals, on a SHA-384 Merkle chain (done);
-  - OpenShell's SSH host keys move to P-384.
+  - OpenShell's SSH host keys move to P-384 (done).
 - [ ] **5. Only the profile.**
   - Hub and OpenShell accept the RSA family, ES384 and ML-DSA-87 from identity
-    providers (done for the Hub).
+    providers (done).
   - `/view/` tokens use HMAC-SHA-384, and refresh envelopes use AES-256-GCM (done).
-  - Keycloak's realm keys are ES384.
+  - Keycloak's realm keys are ES384 (done in the template).
   - Vendors are asked the
     [post-quantum questions](https://www.cyber.gov.au/publication/post-quantum-questions-to-ask-your-vendors):
     Microsoft for Entra's RSA-2048, and the providers that detection finds below ML-KEM.
 - [ ] **6. Detection.** The egress proxy logs the negotiated group of every outside
-      connection. The outside endpoints below ML-KEM-1024 are listed here, each with its
-      owner and path forward. Known before detection runs:
+      connection (done: each connection's record carries both legs' version and group).
+      The outside endpoints below ML-KEM-1024 are listed here, each with its owner and
+      path forward. Known before detection runs:
   - GitHub's API negotiates X25519 alone, with no ML-KEM hybrid. Owner: GitHub;
     path: the vendor questions.
   - Inside the installation, where an end cannot take the profile:
@@ -336,7 +338,9 @@ server cannot register.
     - Go programs (K3s, SeaweedFS, cloudflared) fix their TLS 1.3 suites, so a
       connection between two of them may use AES-128-GCM;
     - K3s generates its own leaf keys on P-256 under its P-384 authorities, until K3s
-      lets the key type be chosen.
+      lets the key type be chosen;
+    - SSH between OpenShell's gateway and a sandbox exchanges keys with
+      `mlkem768x25519-sha256`, the only post-quantum exchange OpenSSH and russh share.
 - [ ] **Digests Veoveo chooses move to SHA-384** wherever no protocol fixes SHA-256:
       list the remaining SHA-256 uses in Veoveo's code and OpenShell's classified
       exceptions, then move each or record the protocol that fixes it.
@@ -386,6 +390,12 @@ server cannot register.
 - Remove the installation template's historical Linux Compose launch paths, keeping the
   macOS fixtures.
 - Checklist D11: after a node reboot, every instance serves again with no manual step.
+- OpenShell's gateway CA, where the chart's setup job creates it, is replaced with its
+  leaves each year, because its Secrets keep no CA key; command-line clients then fetch
+  new certificates. Move the gateway's PKI to cert-manager, or keep its CA key.
+- A supervisor whose main process has exited retries `ReportMainProcessExit` every 2 s
+  without end when the gateway answers `FAILED_PRECONDITION`
+  (`openshell-supervisor-process`, `delegated.rs`). Stop on a status that cannot change.
 - The operator's port-forward to the OpenShell gateway ends with every gateway pod
   change, and scripts that use the `openshell` CLI fail until it restarts.
 - Factory `uses`: the service instances an instance calls, pushed in the caller's branch

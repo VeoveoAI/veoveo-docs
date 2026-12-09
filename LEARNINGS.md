@@ -229,3 +229,4 @@ is a lesson, not history: change or remove it when it stops being true.
 - Give each probe its own names and directory, and delete throwaway repositories, artifacts and links afterwards.
 - A build host that also runs an installation needs a free-space floor checked before every build: parallel Docker checks filled its disk, and the kubelet evicted the installation's services and dropped their images.
 - jsonwebtoken refuses an `ML-DSA-87` header even when it only peeks at a token's claims; read an unverified token's header and claims with an algorithm-blind decoder before choosing its verifier.
+- ML-DSA signatures are randomized: compare a re-signed token's header and claims, never its bytes.
