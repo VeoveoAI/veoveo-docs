@@ -118,6 +118,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Browsers, Apps and content
 
+- Measure gallery reloads and first-time scrolls to the last visible decoded thumbnail. A clickable card or a scroll back to images already in the document measures a different part of the experience.
 - A composed asset can draw on files in several repositories. Recheck access to each contributing file before serving a cached thumbnail, even when the root file is still readable.
 - Do not add a framework to the shared App UI: an App is one sandboxed document with nothing else to load, so React or Next.js add a build step and generated files for no gain. Use plain CSS and JavaScript.
 - A view in a sandboxed App frame inherits its opaque origin, with no session or storage. A full web application opens its app origin top-level (`ui/open-link`) and is never framed.
@@ -176,7 +177,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## n8n and OpenCode
 
-- Qualify Hub MCP through the supervised OpenCode service that the Computer starts. Inspect its connection state and verify a native Hub tool result from that same service.
+- Qualify Hub MCP through the supervised OpenCode service that the Computer starts. Allow initial discovery to finish, inspect the connection state in the session’s working directory and verify a native Hub tool result from that same service.
 - Stock n8n runs `CREATE SCHEMA IF NOT EXISTS` and creates tables as the login; set the schema-owning role through `PGOPTIONS`.
 - `N8N_PATH` moves only editor pages, so the editor needs its own origin; `/healthz` answers before readiness, so wait on `/healthz/readiness`.
 - n8n credential overwrites fill only empty fields, so import credentials with placeholders; its OAuth2 refreshes only on a 401, which policy refuses.

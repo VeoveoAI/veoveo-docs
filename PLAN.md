@@ -129,6 +129,9 @@ own items.
 - [ ] Coming back from `/view/` keeps the gallery's place.
 - [x] Show USD scene metadata before pictures. Batch visible thumbnail checks, prioritize
       the open preview and measure cache reuse after reauthorizing every source (M26).
+- [x] Measure and shorten the wait for the last visible cached thumbnail on scroll
+      and reload. Recheck current access to every contributing repository before
+      returning a picture (M31).
 - [x] Give gallery previews a stable browser address and restore selection, scroll,
       focus and filters through Back and Forward (M27).
 - [x] Show composed USD assets with their authored covers or rendered roots. Keep
