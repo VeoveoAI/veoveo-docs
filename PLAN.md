@@ -394,7 +394,15 @@ server cannot register.
   push, and is the first fresh install from the template (checklist F6).
 - A first installation through apply's one path. `workspace-storage` needs the workspace
   namespaces, which exist only after the `profiles` step, and images must be built and in
-  the lock before `postgres`. Qualified with checklist F6.
+  the lock before `postgres`. Two more steps cannot complete before Hub runs:
+  - Lore fetches its issuer's keys from Hub at startup and exits without them, and the
+    `lore` step comes before `hub`. Either Lore retries in place, or the step order puts
+    `hub` first.
+  - `hub-claim` checks the claim it wrote by reading it through Hub's sandbox, which
+    does not exist yet. Either it reads the claim another way, or a missing Hub defers
+    the check to the `hub` step.
+
+  Qualified with checklist F6.
 - `veoveo-installer build`: build a component at its locked revision and record its
   digest in the lock, replacing hand-run build scripts.
 - The seed Jobs other than the Hub's claim through the installer; `plan` compares them.
