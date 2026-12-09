@@ -112,6 +112,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Browsers, Apps and content
 
+- A composed asset can draw on files in several repositories. Recheck access to each contributing file before serving a cached thumbnail, even when the root file is still readable.
 - Do not add a framework to the shared App UI: an App is one sandboxed document with nothing else to load, so React or Next.js add a build step and generated files for no gain. Use plain CSS and JavaScript.
 - A view in a sandboxed App frame inherits its opaque origin, with no session or storage. A full web application opens its app origin top-level (`ui/open-link`) and is never framed.
 - Never serve repository or object-store content inline on an origin holding a session: HTML with only `nosniff` ran script and read the session. Use `Content-Security-Policy: sandbox` on a separate registrable domain.
@@ -204,6 +205,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Most verifier failures were verifier mistakes: prove a parser on a known-good run, read raw output first, follow cursors to the end, and rerun the whole suite after fixing a probe.
 - A "no failures" run can be vacuous: no frames, a single-color screenshot or already-frozen entities prove nothing. Compare what is shown with what was fed for the whole run.
 - Run viewers against real retained data and look at the pictures; synthetic fixtures and file sizes hid an undefined function and placeholder images.
+- For a billed generation check, prove storage and thumbnail routing with a fixture first. Submit once, reconcile the provider result and task usage, then use the same immutable output for every browser and renderer check.
 - Derive a hosted result from independent data: decode the video, join frame maps to physics steps and match digests rather than trust report fields.
 - Qualify a webhook only by a signature-verified callback with no polling; a PID, an idle socket or polling success is not evidence.
 - A tool reported as rejected may have run, and a test the agent edited returning zero is not a verdict; read the state. Keep secrets out of diagnostics.

@@ -125,10 +125,19 @@ The browser Apps are galleries with thumbnails, each piece in its lane: Thumb ma
 pictures, Repo lists Lore, `veoveo-hub-ui` draws the browser, and each server adapts its
 own items.
 
-- [ ] Thumbnails for DWG, a glTF with separate buffers, and an artifact that is a USD
-      stage.
+- [ ] Add thumbnails for DWG drawings and for loose USD stages stored as Artifacts.
 - [ ] Coming back from `/view/` keeps the gallery's place.
-- [ ] A batch request for USD's gallery.
+- [x] Show USD scene metadata before pictures. Batch visible thumbnail checks, prioritize
+      the open preview and measure cache reuse after reauthorizing every source (M26).
+- [x] Give gallery previews a stable browser address and restore selection, scroll,
+      focus and filters through Back and Forward (M27).
+- [x] Show composed USD assets with their authored covers or rendered roots. Keep
+      layers searchable by path and link to the pinned repository folder (M28).
+- [x] Qualify model, image, document, video and audio previews at both sizes, including
+      textured OBJ, multi-file glTF, bound robot portraits and Artifact USDZ (M29).
+- [x] Generate one real 3D object with Media, commit its exact Artifact bytes to private
+      Lore, read them at the committed revision and browse its two thumbnails (M30).
+      Reuse the same object for subsequent checks.
 - [ ] Server-to-Hub requests appear to go out by the public name, far slower than the
       gateway's service route. Confirm, and route them inside the cluster.
 
