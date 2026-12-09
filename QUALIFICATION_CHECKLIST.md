@@ -287,11 +287,12 @@ sits before G because G stays last.
 
 | Scenario | Acceptance | Status |
 |---|---|---|
-| Start a finite delivery run from an external scenario URL and a Hub-served URL. | Both use `sim__run`. Only the Hub origin receives the caller's Hub credential. A refused model stops the run before physics. Record digests for the actual inputs. | Pending |
+| Start a finite delivery run from an external scenario URL and a Hub-served URL. | Both use `sim__run`. Only the Hub origin receives the caller's Hub credential. A refused model stops the run before physics. Record digests for the actual inputs. | The production loader admitted an HTTP-served scenario and model and ran the physical world. Authenticated Tasks and linked Hub sources are pending. |
 | Load separately authored vehicle packages in one world. | A joint-team caller loads both. A caller with one grant can run their own scenario. A refused target stays refused after another caller warmed the cache and after a grant is revoked. Restricted scenario names, live observations and retained results stay within their intended audiences. | Pending |
+| Discover a team's model before starting a run. | Rhai and MCP return the same model name, properties, controls, observations, documentation and skill references. An authorized caller reads the authored guide. With a removed source grant the same caller cannot discover or read the private package. See K9. | Sim's provider passed component checks for authorized, refused and revoked skill reads. Native Lore and the Rhai/MCP comparison are pending. |
 | Change a downstream rover's traction and repeat the same route. | The measured Nexus trajectory changes. An arrival posts exactly one Axionomy delivery at the observed tick through retry and restart. A missed destination produces no delivery. | Component checks passed for changes in measured trajectory, arrival, missed delivery and reopening a native receipt. Hosted qualification is pending. |
 | Observe the same run from Earth and a local Bevy viewer, then send a reroute from another App. | Entity, frame, route and delivery tick agree with the recording. An authorized reroute reports its effective tick. A denied caller cannot control the run. Reconnecting or seeking a viewer leaves physics advancing. | Pending |
-| Start and observe overlapping runs. | Record simultaneous runs, bodies, subscribers, tick throughput and observation latency. Cancel one while a second run advances. | Pending |
+| Start and observe overlapping runs. | Record simultaneous runs, bodies, subscribers, tick throughput and observation latency. Cancel one while a second run advances. | Two GPU worlds advanced concurrently in a component test. Cancelling one left the other advancing, and a reroute returned its effective tick. Hosted Task concurrency and load measurements are pending. |
 
 ## O. Nexus/Bevy adapter
 
