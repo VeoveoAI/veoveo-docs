@@ -112,6 +112,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Browsers, Apps and content
 
+- A composed asset can draw on files in several repositories. Recheck access to each contributing file before serving a cached thumbnail, even when the root file is still readable.
 - Do not add a framework to the shared App UI: an App is one sandboxed document with nothing else to load, so React or Next.js add a build step and generated files for no gain. Use plain CSS and JavaScript.
 - A view in a sandboxed App frame inherits its opaque origin, with no session or storage. A full web application opens its app origin top-level (`ui/open-link`) and is never framed.
 - Never serve repository or object-store content inline on an origin holding a session: HTML with only `nosniff` ran script and read the session. Use `Content-Security-Policy: sandbox` on a separate registrable domain.
