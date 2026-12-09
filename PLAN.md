@@ -143,6 +143,9 @@ own items.
 
 ## 21. Simulation: missions, matches and review
 
+These items concern the Isaac implementation. The successor in the same service is
+planned in [Simulation with Bevy and Nexus](#29-simulation-with-bevy-and-nexus).
+
 An authorized team runs its compatible robot and controller through ordinary Tasks on
 the same worker image as the reference inspection mission. A reviewer follows any run to
 its sources, recording, native history and outcome. A deployed match with a compiled-in
@@ -389,6 +392,108 @@ on Earth's `tile-providers` branch until the code merges with it.
       on the reference installation.
 - [ ] Cut one provider's tiles away where another's replace them.
 
+## 29. Simulation with Bevy and Nexus
+
+Evolve `veoveo-mcp-sim` on a selectable factory branch. Keep the `sim` service identity
+and `sim__run` entry point. The Bevy host and its Nexus integration belong in that
+repository. After the Nexus branch passes qualification and becomes the base, retire
+the Isaac execution path, its image and the separate `veoveo-runtime-sim` component.
+The [current Sim design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md)
+describes the starting point. Write each implementation change in its owner's design first.
+
+### The contract for a run
+
+- A caller starts a finite Veoveo Task through Hub. Accept any HTTP(S) URL for scenario
+  source or data. Follow Earth's Rhai `fetch(url)` behavior for URLs read by a script.
+  Only the Hub origin receives the caller's Hub credential. The origin decides access
+  and OpenShell enforces network policy. A URL served by Hub can resolve to a Lore file
+  transparently. Record the digest of the bytes used. Keep credentials and signed URLs
+  out of reports. [Earth fetch contract](https://github.com/VeoveoAI/veoveo-mcp-earth/blob/main/crates/veoveo-mcp-earth/DESIGN.md#editing-a-scene)
+- Bevy owns the fixed clock, Nexus advances the physical state, and Rhai configures
+  the scenario and reacts to events. Axionomy owns economic facts, including cargo,
+  capacity and delivery. Tie each accepted exchange and receipt to its run, event and
+  physics tick. Artifact retains recordings and results.
+- Sim publishes live observations and controls for other MCP servers and Apps. An App
+  uses its own bridge. Its server declares the Sim permissions it uses and calls
+  through Hub for the person. Use MCP resource subscriptions to signal a change and
+  resource reads for current state. Identify the run, entity, frame and sampled tick.
+  A viewer joining late or reconnecting can resume from the latest observation.
+  A recorder can account for every requested sample or identify a gap. Report when a
+  command took effect or why it was refused. [SDK calls between servers](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#calls-to-other-servers)
+- Viewers choose their own presentation and cadence. A local Bevy viewer draws in
+  metres. A geographic scenario supplies a WGS84 anchor for Earth. Both viewers can
+  follow the same run or seek its recording. Moving a camera, pausing playback or
+  disconnecting leaves the simulation clock under Sim's control.
+- Independent runs can advance concurrently. Each has its own commands, tick, model
+  state, Axionomy history, Task cancellation and outputs. Measure active runs, bodies
+  per run and observers per run separately. Sim currently admits one GPU job per
+  process. Evaluate Nexus's batched rigid worlds for compatible workloads and measure
+  other workloads separately.
+
+### Downstream vehicle authors and Rhai hosts
+
+Teams own their Rust vehicle models, parameters, controllers and regression scenes.
+The proposed Sim interface lets an author build a vehicle from bodies, colliders,
+joints and actuators, then compute forces, torques or motor targets at a fixed step.
+Specify units, coordinate frames, supported observations and when inputs take effect.
+The first candidate is a downstream Rust crate included in a team's selectable factory
+build. Loading a new executable model by URL into a stock Sim instance is an open
+decision. If independently published models must share one world without a new build,
+prototype a sandboxed component interface and measure its cost on a fleet.
+
+Pilot an optional MCP discovery convention, provisionally `ai.veoveo/rhai`, with Earth
+scene editing and Sim scenario setup. A script-taking tool's namespaced `_meta` links
+to an ordinary resource describing its actual Rhai context. Generate types and
+signatures from the registered engine. Describe entry points, namespaces, import
+resolution, available effects such as `fetch`, and an optional validation tool.
+Validation reports compilation, entry-point checks and source positions without
+editing a scene or starting a run. Each server owns its bindings and permissions.
+Use the pilot to decide which parts belong in the SDK. The existing
+[knowledge extension](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#knowledge)
+provides a precedent for discovery through Hub.
+
+### Requests from downstream users
+
+Nexus is an independent Bevy physics project. Propose a Nexus change only when a
+standalone Bevy program can explain, exercise and test it. Vehicle packaging, Rhai
+hosts, MCP contracts and viewer cooperation are downstream responsibilities.
+
+| Original request | Topic | Disposition |
+|---|---|---|
+| Nexus 1 | Tick-stamped commands | Start with the existing velocity and motor setters. Define force accumulation, duration, late commands and missing or despawned entities. Check the measured response. |
+| Nexus 2 | Bulk observations | Keep exact single requests. Add opt-in pose and velocity observations for selected bodies. Benchmark 5,000 bodies per tick on native GPU and browser WebGPU, including readback bytes, throughput and latency. |
+| Nexus 3 | Vehicle dynamics | Sim owns the interface. Prove it with an independently authored ground rover. Other civilian vehicle families can supply their own models and reference scenes. |
+| Nexus 4 | Geographic scale | Exercise rigid contact on an elevation-derived triangle mesh. Treat curvature, gravity and centimetre-level local precision over 400 km as a later qualification across region boundaries. |
+| Nexus 5 | Batched scene queries | Define the workload before promising 10,000 rays per tick. Compare rays against a CPU reference and qualify swept shapes separately. |
+| Nexus 6 | Repeatability and checkpoints | Compare every body in repeat runs on the same build and device. Document cross-device limits. Prove checkpoint continuation against an uninterrupted run before offering physical resume. |
+| Nexus 7 | Native headless execution | Qualify the Bevy adapter with no window or surface. Compare tick-matched observations with a windowed run. |
+| Nexus 8 | Typed Rhai setup | Bind spawning and scheduled commands in Sim first. Keep dynamics in Rust. Revisit reusable bindings when another consumer demonstrates the same need. |
+| Earth 1 | Rhai discovery and validation | List and validate the functions available in each context, including scene edits and cameras. |
+| Earth 2 | Larger live and replay scenes | Benchmark 5,000 entities at 1–10 poses per second each. Measure frame time, memory and seek latency. The 256-entity cap applies to the shared channel. Embedded scene input already bypasses it. |
+| Earth 3 | Geographic frames | Reuse Earth's anchors, conversions and floating origin. Check that a stationary physical body holds its geographic position across a camera rebase. Add shift notification only if the resource's ordering is insufficient. |
+| Earth 4 | Picks for the host | Expose the picked entity and displayed time so a host can identify the run and tick, including during paused replay. |
+| Axionomy 1 | External events and time | Associate a run-scoped event identity and host tick with a durable point and receipt. Recover the original receipt after retry or restart, reject conflicting reuse and allow ordered events at the same tick. |
+| Axionomy 2 | Rhai interoperability | Exercise a composed engine, qualified names, generated signatures and an import from a pinned package. Remove the requesting host's conflicting `no_module` feature. A package import and a data fetch have different semantics. |
+| Axionomy 3 | External trials | A request/result asset covers one outcome on a timeline. Run trials in Sim, preserve seeded random draws by named event across branches, and compare recorded endpoints with Axionomy. Native experiment arms for externally run trials remain an open requirement. |
+
+### First qualification and cutover
+
+- [ ] Start a delivery rover through `sim__run` from both an external scenario URL and
+      a caller-authorized Hub URL. Exercise a refused read. Change the rover's traction
+      in the downstream crate and measure the trajectory change on the same course.
+- [ ] Follow one run live in Earth and the local Bevy viewer. From a second App, send
+      a permitted reroute and verify the effective tick. Check refusal for a caller
+      lacking that permission. Pause, reconnect and seek a viewer while physics proceeds.
+- [ ] Match the rover and delivery tick across both viewers, the retained recording
+      and Axionomy's receipt. Retry the delivery event after restart. A run that
+      misses its destination must finish without a delivery receipt.
+- [ ] Show several independent runs' ticks advancing over the same wall-clock interval.
+      Cancel one while the others advance. Record workload, hardware, simultaneous
+      active runs, ticks per second per run and observation latency as load increases.
+- [ ] Qualify the selected factory branch through component tests, deployed Hub and
+      browser probes, then final model-driven acceptance. Promote it and retire the
+      previous execution path after those checks pass.
+
 ## Later
 
 - **High-end USD stress scenes,** chosen by the owner when the time comes: Disney's
@@ -518,8 +623,8 @@ on Earth's `tile-providers` branch until the code merges with it.
   and an arena editor.
 - Nexus Boxes in Linux Chrome: the 63 contact-coloring rounds per tick are the next cost
   to cut (checklist O.12).
-- Nexus physics beyond the gallery: a hosted service, imported robots, Axionomy
-  integration, shadow qualification and large-scene culling.
+- Nexus gallery follow-ups include imported robots, shadow qualification and
+  large-scene culling. The hosted Veoveo simulator is planned in section 29.
 
 ## Open
 
