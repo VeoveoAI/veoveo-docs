@@ -30,6 +30,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - A role holds a permission only if it allows every declared risk, and an override can add a risk but never remove one. A tool a role cannot hold is absent from `tools/list`; skills must say why.
 - A second sign-in joins the existing credential family instead of handing off custody; a new authorization epoch invalidated the placeholders of every running process.
 - A client keeps its refresh token until the Hub explicitly refuses it. Dropping it on DNS errors or a restarting Hub's 404 ended valid sign-ins; retry within the delivery window.
+- Lore answers `PermissionDenied` to any token it cannot verify, as while it cannot reach the Hub's keys after a restart, so a follower that stops on Lore's refusal stays stopped after an outage. Retry it with a growing wait; only the Hub declining to issue the token is final.
 - Identify by trusted issuer plus subject, never by subject, email or a browser-profile label alone.
 - Keep secrets out of request paths: the gateway logs paths, and a span recording whole URIs leaked share-link secrets into the Hub log.
 - Never issue Lore's `is_service_account` claim to factories or automated clients; it bypasses branch protection.
