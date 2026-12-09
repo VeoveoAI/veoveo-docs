@@ -436,10 +436,18 @@ Teams own their Rust vehicle models, parameters, controllers and regression scen
 The proposed Sim interface lets an author build a vehicle from bodies, colliders,
 joints and actuators, then compute forces, torques or motor targets at a fixed step.
 Specify units, coordinate frames, supported observations and when inputs take effect.
-The first candidate is a downstream Rust crate included in a team's selectable factory
-build. Loading a new executable model by URL into a stock Sim instance is an open
-decision. If independently published models must share one world without a new build,
-prototype a sandboxed component interface and measure its cost on a fleet.
+A team publishes its Rust dynamics crate as a sandboxed module implementing Sim's
+versioned interface. The scenario names the published module by URL. Load separate
+vehicles into the same world, isolate their module state, and measure execution cost
+as the fleet grows. The team chooses its source layout and package name.
+
+A scenario repository may link to a vehicle repository or a directory inside it.
+Read each selected module through Hub as the caller, pin the bytes used for that
+run and apply the same admission on a cache hit. A factory deployment of Sim serves
+many scenarios. Put the vehicle links in the scenario repository so adding a
+vehicle leaves the service deployment alone. A reader of the parent tree can see a
+link name. Keep scenarios that name sensitive vehicles within their intended audience
+and use separate target repositories when vehicle audiences differ.
 
 Pilot an optional MCP discovery convention, provisionally `ai.veoveo/rhai`, with Earth
 scene editing and Sim scenario setup. A script-taking tool's namespaced `_meta` links
@@ -481,6 +489,10 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [ ] Start a delivery rover through `sim__run` from both an external scenario URL and
       a caller-authorized Hub URL. Exercise a refused read. Change the rover's traction
       in the downstream crate and measure the trajectory change on the same course.
+- [ ] Run two independently published vehicles in one world. Exercise a caller who
+      can read both targets, one with access to only one target, and a target grant
+      removed after a previous success. Confirm that the private scenario, live data,
+      retained results and module details reach only their intended audiences.
 - [ ] Follow one run live in Earth and the local Bevy viewer. From a second App, send
       a permitted reroute and verify the effective tick. Check refusal for a caller
       lacking that permission. Pause, reconnect and seek a viewer while physics proceeds.

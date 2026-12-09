@@ -282,6 +282,16 @@ sits before G because G stays last.
 | N14 | Follow a shared simulation into its ontology, source variation and runs. | A second person reads the shared original, owns a source variation, and runs it under their own grants. The reviewer can trace its real source link and compare observed events and both native histories. Unreadable sources, Tasks and evidence stay protected. | proven: a second person ran their own fork, and both people compared it with the original at the first differing outcome, with recordings and native histories, in their browsers |
 | N15 | Run another team’s compatible robot and existing controller on the same worker as the Warehouse inspection. | Two caller-owned Tasks report one image digest. A one-joint mismatch stops before physics. A pinned repeat and in-motion cancellation retain their evidence. The shared reviewer opens the correct sources, native event point and original camera time. | partial: both teams' robots completed on one image, the mismatch stopped before the first step, and a pinned repeat and a cancellation kept their evidence; signed-in source navigation, event selection and playback are pending |
 
+### N.1 Bevy and Nexus simulation branch
+
+| Scenario | Acceptance | Status |
+|---|---|---|
+| Start a finite delivery run from an external scenario URL and a Hub-served URL. | Both use `sim__run`. Only the Hub origin receives the caller's Hub credential. A refused model stops the run before physics. Record digests for the actual inputs. | Pending |
+| Load separately authored vehicle packages in one world. | A joint-team caller loads both. A caller with one grant can run their own scenario. A refused target stays refused after another caller warmed the cache and after a grant is revoked. Restricted scenario names, live observations and retained results stay within their intended audiences. | Pending |
+| Change a downstream rover's traction and repeat the same route. | The measured Nexus trajectory changes. An arrival posts exactly one Axionomy delivery at the observed tick through retry and restart. A missed destination produces no delivery. | Pending |
+| Observe the same run from Earth and a local Bevy viewer, then send a reroute from another App. | Entity, frame, route and delivery tick agree with the recording. An authorized reroute reports its effective tick. A denied caller cannot control the run. Reconnecting or seeking a viewer leaves physics advancing. | Pending |
+| Start and observe overlapping runs. | Record simultaneous runs, bodies, subscribers, tick throughput and observation latency. Cancel one while a second run advances. | Pending |
+
 ## O. Nexus/Bevy adapter
 
 Scope: optional `bevy_nexus3d` in the Nexus fork, pinned to **Bevy =0.20.1** with
