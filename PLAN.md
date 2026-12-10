@@ -499,7 +499,9 @@ local physical run, an authored warehouse cart with a passive caster towed its
 trailer through a turn and delivered when the measured cargo link reached the
 destination. A run with idle motors produced no receipt. Qualify both interfaces
 together under independent source grants and check the articulated recording in
-the two viewers.
+the two viewers. Earth's browser Wasm builds with the same articulated Sim contract.
+Its native server tests cover the authorized Rhai context and its omission from
+an ungranted caller's resource list. The paired graphical replay is still open.
 
 Make the published module self-describing. Its versioned descriptor supplies a
 model name and version, a description, configurable properties with types, units,
