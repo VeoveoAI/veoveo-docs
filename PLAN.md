@@ -438,7 +438,11 @@ passed the repository Docker check on both builders. The subsequent
 [integrated feature revision](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/4562eefdf56ae1b9b35df3ffe88bd90c8500e038)
 passed both repository checks. The private Git feature branch now includes the
 [native TimelineTree, run family and move controls](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/b581acc22e47adc8ecbe626e020d58f50dbd1005).
-That revision also passed the repository Docker check on macOS and Linux.
+That revision passed the repository Docker check on macOS and Linux. The
+[retained run family update](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/a0da75436fb3411e595ab7287becb3157aafb673)
+also passed on both builders. On the isolated deployment, opening the parent
+identified one rerun and two forks. Both fork origins reopened at their recorded
+points on the parent.
 The reference installation has a separate private native `bevy-nexus` branch.
 A fresh Lore clone of the earlier integrated revision matched its qualified Git
 source, including executable modes. The signed Factory inventory
