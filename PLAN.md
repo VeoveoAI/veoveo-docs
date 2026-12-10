@@ -431,7 +431,10 @@ describes the current base. Write each implementation change in its owner's desi
 - Bevy owns the fixed clock, Nexus advances the physical state, and Rhai configures
   the scenario and reacts to events. Axionomy owns economic facts, including cargo,
   capacity and delivery. Tie each accepted exchange and receipt to its run, event and
-  physics tick. Artifact retains recordings and results.
+  physics tick. Qualify an optional Rhai tick hook that can observe a particular
+  entity's delivery and schedule a reroute. Exercise a simultaneous external
+  command and verify the recorded effective tick for each applied change.
+  Artifact retains recordings and results.
 - Sim publishes live observations and controls for other MCP servers and Apps. An App
   uses its own bridge. Its server declares the Sim permissions it uses and calls
   through Hub for the person. Use MCP resource subscriptions to signal a change and
