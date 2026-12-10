@@ -449,10 +449,12 @@ private test build's native Cargo cache compiled the checked-out server in
 An independent build using only public dependencies produced the same modules.
 A fresh 8 GiB sandbox consumed its cache and built the integrated Sim in 1,241
 seconds, peaking at 7,654,522,880 bytes. The compressed experimental cache was
-749,801,334 bytes for 4,771,844 bytes of shaders. The next cold-build check
-uses the installation's ordinary Factory template with a higher memory ceiling
-and zero memory request. The installer plan for this change has been checked.
-A serving revision on the caller's selected route still needs qualification.
+749,801,334 bytes for 4,771,844 bytes of shaders. A cold build of the integrated
+source in the pinned Factory image then succeeded with an empty Cargo home and
+target directory. With a 16 GiB ceiling and zero memory reservation it took
+1,381 seconds and peaked at 16,169,324,544 bytes. The installation's template
+change has passed its installer plan. The selected reference branch still needs
+to serve a run owned by the signed-in person.
 A physical test in the Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
 In a signed hosted run, the first rover's committed delivery triggered a Rhai
@@ -602,6 +604,9 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [ ] Follow one run live in Earth and the local Bevy viewer. From a second App, send
       a permitted reroute and verify the effective tick. Check refusal for a caller
       lacking that permission. Pause, reconnect and seek a viewer while physics proceeds.
+- [ ] Open the Simulation App as a person with no retained runs, start a Nexus run
+      from a scenario URL, and reopen its exact report from Recent runs. Open the
+      recording from that report in Earth and check the displayed delivery tick.
 - [ ] Match the rover and delivery tick across both viewers, the retained recording
       and Axionomy's receipt. Retry the delivery event after restart. A run that
       misses its destination must finish without a delivery receipt.
