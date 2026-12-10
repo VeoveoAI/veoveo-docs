@@ -494,6 +494,11 @@ Use the pilot to decide which parts belong in the SDK. The existing
 [knowledge extension](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#knowledge)
 provides a precedent for discovery through Hub.
 
+The [SDK candidate](https://github.com/VeoveoAI/veoveo-hub-sdk/commit/8c9e3dbff2a8ecc2dda53217d63cd2813480208a)
+lets a server link a tool to its own fixed resource under a namespaced MCP
+extension. The caller must have access to both. Hub routing of those links
+and discovery through the two hosted Rhai tools are the remaining pilot checks.
+
 ### Requests from downstream users
 
 Nexus is an independent Bevy physics project. Propose a Nexus change only when a
