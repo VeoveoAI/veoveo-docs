@@ -73,7 +73,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Bound every Lore step of a factory start so it exits and OpenShell retries; an unbounded sync hung forever when Lore came up after the sandboxes. Start only the revision the Hub applied, never `@LATEST`.
 - A Computer needs a real toolchain (clang, cmake, pkg-config, Clippy, rustfmt, ripgrep and a writable `CARGO_HOME`); without ripgrep, OpenCode's file search tried to download it and failed.
 - A GPU needs the NVIDIA variables set in the image, not only a runtime class, and Vulkan needs libglvnd and EGL libraries. A shared card gives no memory isolation.
-- Cargo spawns a job per host core inside a sandbox and fills its memory: set `CARGO_BUILD_JOBS`, and judge memory by `anon`, not `memory.peak`.
+- Cargo can start one job per host core inside a sandbox. Check the killed process and cgroup anonymous memory before choosing a job limit. A single Rust-GPU shader compiler can exhaust the sandbox even with one Cargo job.
 - A workload gets no process-group signals and only the network its policy names: signal and reap the owned child, and bundle assets in the image. Confined helpers run as another user that must own their scratch.
 - Adopt an OpenShell revision only after its suite passes on macOS and a Linux GPU host; 0.1.11 needs `enable_gateway_service_routing: true`.
 
