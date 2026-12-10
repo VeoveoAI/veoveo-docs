@@ -449,9 +449,11 @@ private test build's native Cargo cache compiled the checked-out server in
 An independent build using only public dependencies produced the same modules.
 A fresh 8 GiB sandbox consumed its cache and built the integrated Sim in 1,241
 seconds, peaking at 7,654,522,880 bytes. The compressed experimental cache was
-749,801,334 bytes for 4,771,844 bytes of shaders. A practical distribution path
-and a serving revision on the caller's selected route still need qualification. A physical test in the
-Linux factory image applied caller and script reroutes on the same tick for
+749,801,334 bytes for 4,771,844 bytes of shaders. The next cold-build check
+uses the installation's ordinary Factory template with a higher memory ceiling
+and zero memory request. The installer plan for this change has been checked.
+A serving revision on the caller's selected route still needs qualification.
+A physical test in the Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
 In a signed hosted run, the first rover's committed delivery triggered a Rhai
 reroute for the second rover at the next tick. The recording also identified
@@ -556,7 +558,10 @@ lets a server link a tool to its own fixed resource under a namespaced MCP
 extension. The caller must have access to both. A routed Hub test exercised
 two callers who could use the same linked tool. Both saw and read its guide.
 Only the caller with the additional permission saw and read the restricted
-resource. Qualify the two hosted Rhai tools against the same published contracts.
+resource. A signed caller read both deployed contexts and ran their advertised
+validators. Both located a syntax error in the supplied source. Sim also checked
+hook arity. Neither deployed script-taking tool yet advertises its typed link.
+Qualify discovery and refusal on both hosts through the same Hub.
 
 ### Requests from downstream users
 
