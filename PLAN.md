@@ -446,8 +446,10 @@ points on the parent.
 The reference installation's private native `bevy-nexus` branch now contains
 the checked retained family update. A fresh Lore clone matched all 145 files
 and their executable modes, and the base branch kept its previous head.
-Factory reported the preview revision applied. The signed health check still
-had no serving revision.
+Factory applied the preview revision. Its agent had an 8 GiB limit and
+zero memory request. The node kernel identified that container in a memory
+cgroup out-of-memory event. The agent exited with status 137 before Sim
+registered, and the signed health check returned no serving revision.
 A fresh Lore clone of the earlier integrated revision matched its qualified Git
 source, including executable modes. The signed Factory inventory
 reported the new head and the instance applied it. The initial preview stopped
