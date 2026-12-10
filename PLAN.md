@@ -429,10 +429,11 @@ describes its run, package and observation contracts. The
 passed the repository Docker check on both builders. The reference installation
 now has a private native `bevy-nexus` branch. A fresh Lore clone matched the
 qualified Git source, including executable modes. The signed Factory inventory
-reported the new head and the instance applied it. The preview stopped before
-registration when Rustup tried to write to the installed toolchain directory.
-Qualify the toolchain supplied by the branch image under the normal Factory
-filesystem policy. A physical test in the
+reported the new head and the instance applied it. The initial preview stopped
+when Rustup tried to write to the installed toolchain directory. The corrected
+image built the locked server and started its executable under a read-only
+toolchain. The private branch now contains this image correction. Verify the
+serving revision and the caller's selected route in Factory. A physical test in the
 Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
 In a signed hosted run, the first rover's committed delivery triggered a Rhai
