@@ -440,8 +440,10 @@ image built the locked server and started its executable under a read-only
 toolchain. Factory applied the corrected private branch. The sandbox reported an
 out-of-memory kill during the cold build. A controlled run with one Cargo job
 identified the Nexus rigid-body shader compiler as the process that exhausted
-the memory limit. Qualify that shader and the full release within the limit,
-then verify the serving revision and the caller's selected route. A physical test in the
+the memory limit. A separate 16 GiB build produced the Sim executable and all
+157 Nexus and 24 Vortx shader modules. A fresh 8 GiB consumer must reproduce
+those module sets and start the checked-out server before the preview can be
+qualified. Verify the serving revision and the caller's selected route. A physical test in the
 Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
 In a signed hosted run, the first rover's committed delivery triggered a Rhai
