@@ -471,6 +471,11 @@ versioned interface. The scenario names the published module by URL. Load separa
 vehicles into the same world, isolate their module state, and measure execution cost
 as the fleet grows. The team chooses its source layout and package name.
 
+The qualified ground-vehicle interface lets the package set chassis dimensions
+and mass and compute traction and yaw torque. The host supplies the ground,
+chassis collider and fixed cargo joint. Package-defined assemblies of bodies,
+colliders, joints and actuators remain open.
+
 Make the published module self-describing. Its versioned descriptor supplies a
 model name and version, a description, configurable properties with types, units,
 defaults and bounds, supported controls and observations, and documentation and
