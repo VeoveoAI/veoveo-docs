@@ -497,9 +497,12 @@ chassis collider and fixed cargo joint. A second interface on a private candidat
 accepts a URDF assembly and wheel-motor bindings from the package itself. In a
 local physical run, an authored warehouse cart with a passive caster towed its
 trailer through a turn and delivered when the measured cargo link reached the
-destination. A run with idle motors produced no receipt. Qualify both interfaces
-together under independent source grants and check the articulated recording in
-the two viewers. Earth's browser Wasm builds with the same articulated Sim contract.
+destination. A run with idle motors produced no receipt. A signed hosted run
+then used both interfaces together under independent publisher grants. An
+external reroute took effect at the recorded tick. The rover and the cart's
+cargo each produced one Axionomy receipt, and an outside caller was refused
+the Task and its recording. Verify the articulated recording in both viewers.
+Earth's browser Wasm builds with the same articulated Sim contract.
 Its native server tests cover the authorized Rhai context and its omission from
 an ungranted caller's resource list. The paired graphical replay is still open.
 
