@@ -520,7 +520,7 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 
 ### First qualification and cutover
 
-- [ ] Start a delivery rover through `sim__run` from both an external scenario URL and
+- [x] Start a delivery rover through `sim__run` from both an external scenario URL and
       a caller-authorized Hub URL. Exercise a refused read. Change the rover's traction
       in the downstream crate and measure the trajectory change on the same course.
 - [x] Run two independently published vehicles in one world. Exercise a caller who
