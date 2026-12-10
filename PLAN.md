@@ -114,10 +114,11 @@ the HTTP a server declares besides MCP. Checklist section I.
 - [x] Deploy the qualified Hub to the reference installation. The running image
       matches the declared digest, the service is ready, and the native
       installer finds no outstanding Hub change. [Hub revision](https://github.com/VeoveoAI/veoveo-hub/commit/77930e53a0c87b9f29dd208a49c7c58a9b2ad4a0)
-- [ ] Publish a Computer version with the updated SDK CLI. From the same
-      signed-in Computer, list two independently owned packages, open their
-      manifests with `skill`, and read a nested file. Remove one source grant
-      and repeat. Verify the other package remains readable and restore the grant.
+- [x] Publish the updated SDK CLI in the reference Computer template. Existing
+      Computers take the version on owner restart. [SDK revision](https://github.com/VeoveoAI/veoveo-hub-sdk/commit/ed2a4f420b88c1eef89ed3b2fc7f730efcb48316)
+- [ ] From a signed-in Computer on that version, list an authorized package,
+      open its manifest with `skill`, and read a nested file. Remove its source
+      grant and repeat. Verify another guide remains readable and restore the grant.
 
 ## 14. n8n: private editing in the Computer, team workflows through Lore links
 
