@@ -432,8 +432,9 @@ qualified Git source, including executable modes. The signed Factory inventory
 reported the new head and the instance applied it. The initial preview stopped
 when Rustup tried to write to the installed toolchain directory. The corrected
 image built the locked server and started its executable under a read-only
-toolchain. The private branch now contains this image correction. Verify the
-serving revision and the caller's selected route in Factory. A physical test in the
+toolchain. Factory applied the corrected private branch. Its cold build exceeded
+the sandbox memory limit. Qualify the release build within the existing limit,
+then verify the serving revision and the caller's selected route. A physical test in the
 Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
 In a signed hosted run, the first rover's committed delivery triggered a Rhai
