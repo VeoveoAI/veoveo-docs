@@ -112,7 +112,10 @@ the HTTP a server declares besides MCP. Checklist section I.
       owner revoked access, and retained reads of the other package in the same
       session. A caller outside both repositories saw neither. The stock CLI
       also listed the two guides, verified their manifests and nested files, and
-      repeated those checks after one grant was revoked and restored. See checklist K9.
+      repeated those checks after one grant was revoked and restored. A separate
+      signed-in person verified both grants, revocation, and restoration in one
+      open session. Both fixture owners removed the temporary shares and verified
+      their original owner-only access. See checklist K9.
 - [x] Deploy the qualified Hub to the reference installation. The running image
       matches the declared digest, the service is ready, and the native
       installer finds no outstanding Hub change. [Hub revision](https://github.com/VeoveoAI/veoveo-hub/commit/77930e53a0c87b9f29dd208a49c7c58a9b2ad4a0)
@@ -501,7 +504,10 @@ destination. A run with idle motors produced no receipt. A signed hosted run
 then used both interfaces together under independent publisher grants. An
 external reroute took effect at the recorded tick. The rover and the cart's
 cargo each produced one Axionomy receipt, and an outside caller was refused
-the Task and its recording. Verify the articulated recording in both viewers.
+the Task and its recording. A fresh native process reopened the retained Axionomy
+store and recovered both original receipts. It rejected the cart chassis pose
+when supplied in place of the delivered cargo link. Verify the articulated
+recording in both viewers.
 Earth's browser Wasm builds with the same articulated Sim contract.
 Its native server tests cover the authorized Rhai context and its omission from
 an ungranted caller's resource list. The paired graphical replay is still open.
