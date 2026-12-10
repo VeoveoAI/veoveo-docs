@@ -606,8 +606,11 @@ context link on the script-taking tool of each host, read both contexts and
 ran their advertised validators. Both located a syntax error. Sim also checked
 hook arity. A caller with only administrative read access saw neither host's
 tools or contexts, and Hub refused direct context reads and validation calls.
-Qualify both deployed hosts with a caller who can use the script-taking tool
-and lacks access to the linked context.
+A signed service with write access alone discovered Sim's run tool and its
+scenario URL input. Hub omitted the context link and validator from discovery
+and refused a direct context read. Earth uses its globe view permission for
+both scene editing and context discovery. The same service saw neither Earth
+tool nor context, and its direct read was refused.
 
 ### Requests from downstream users
 
