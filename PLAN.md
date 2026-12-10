@@ -415,8 +415,10 @@ Evolve `veoveo-mcp-sim` on a selectable factory branch. Keep the `sim` service i
 and `sim__run` entry point. The Bevy host and its Nexus integration belong in that
 repository. After the Nexus branch passes qualification and becomes the base, retire
 the Isaac execution path, its image and the separate `veoveo-runtime-sim` component.
-The [current Sim design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md)
-describes the starting point. Write each implementation change in its owner's design first.
+The [selectable branch design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/bevy-nexus/crates/veoveo-mcp-sim/DESIGN.md#bevy-and-nexus-delivery-runs)
+describes its run, package and observation contracts. The branch passed the repository
+Docker check on both builders. The [default branch design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md)
+describes the current base. Write each implementation change in its owner's design first.
 
 ### The contract for a run
 
