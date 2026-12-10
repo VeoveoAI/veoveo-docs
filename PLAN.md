@@ -428,6 +428,9 @@ Evolve `veoveo-mcp-sim` on a selectable factory branch. Keep the `sim` service i
 and `sim__run` entry point. The Bevy host and its Nexus integration belong in that
 repository. After the Nexus branch passes qualification and becomes the base, retire
 the Isaac execution path, its image and the separate `veoveo-runtime-sim` component.
+Release requires a signed-in person to manage runs through
+[Axionomy's TimelineTree](#manage-simulation-runs-with-axionomys-timelinetree)
+on the selectable branch.
 The [selectable branch design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/bevy-nexus/crates/veoveo-mcp-sim/DESIGN.md#bevy-and-nexus-delivery-runs)
 describes its run, package and observation contracts. The
 [tick-hook and live playback revision](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/c98c8e29b613d88ea0fe8f9a4c5dac7897f2c4d2)
@@ -520,6 +523,10 @@ vehicle, Sim records the corresponding control and the tick when it took
 effect. A physical delivery still requires the measured arrival. Viewing
 history, starting a Task and controlling a run each use their existing
 authority. Following a parent or child link rechecks access to that run.
+From the parent, the person can find their reruns and forks again after
+reopening the App, including children still running. Show where each fork
+began and which Tasks restarted at tick zero. Only show runs the caller can
+discover through the platform.
 
 Qualify physical continuation against an uninterrupted run. A native economic
 point identifies the exchange history. To resume physics, Sim must also restore
@@ -648,6 +655,11 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       to the uninterrupted parent, confirm the action's effective tick and its
       subsequent physical and economic outcome, then reopen both histories.
       Verify the parent is unchanged and a read-only caller cannot fork or act.
+- [ ] Open the parent again in a fresh App view while two children are running.
+      Find both children, select either one, and follow its status through
+      completion. Reopen the completed children and distinguish a rerun from a
+      fork at a recorded point. A caller with access to only the parent sees no
+      private child names, points or links.
 - [ ] Match the rover and delivery tick across both viewers, the retained recording
       and Axionomy's receipt. Retry the delivery event after restart. A run that
       misses its destination must finish without a delivery receipt.
