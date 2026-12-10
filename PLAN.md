@@ -111,7 +111,10 @@ the HTTP a server declares besides MCP. Checklist section I.
       signed caller lost discovery and exact reads for one package after its
       owner revoked access, and retained reads of the other package in the same
       session. A caller outside both repositories saw neither. See checklist K9.
-- [ ] Promote the qualified SDK and Hub release to the shared installation.
+- [ ] Promote the qualified Hub and SDK CLI images to the shared installation.
+      Hub admits the package skill template. A Computer with the updated CLI
+      can use its ordinary `skill` command to read an authorized package manifest.
+      Check an allowed and a revoked package from the same signed-in Computer.
 
 ## 14. n8n: private editing in the Computer, team workflows through Lore links
 
