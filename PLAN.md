@@ -504,8 +504,7 @@ its exchange, receipt and changed accounts, and seek the recording to the
 associated physics tick. A physical run that reaches its tick limit without a
 delivery still has an initial state and a recording to inspect. Sim owns the
 connection between a Task, its Axionomy history and its physics recording.
-Other viewers can follow that
-same run and tick through Hub.
+Other viewers can follow that same run and tick through Hub.
 
 The tree is also where a person reruns a scenario, forks at a selected point
 and acts on a running simulation. A rerun starts a new Task from the original
@@ -514,9 +513,11 @@ at the selected point's physical state, preserves the parent's history and
 recording, and records the parent Task, native point and physics tick. The
 person can issue a control such as a reroute, see its effective tick or
 refusal, and compare the original and child trajectories, exchanges and
-receipts. Sim applies actions through its existing control contract. A
-control is linked to the selected run and point. An economic receipt comes
-from the exchange Axionomy actually commits. Viewing
+receipts. At a selected point, a scenario that offers economic moves uses
+Axionomy's native move assessment and **Apply** interaction. The child
+retains the accepted exchange and its receipt. For a move that drives a
+vehicle, Sim records the corresponding control and the tick when it took
+effect. A physical delivery still requires the measured arrival. Viewing
 history, starting a Task and controlling a run each use their existing
 authority. Following a parent or child link rechecks access to that run.
 
@@ -642,7 +643,8 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       matching recorded tick. Reopen the same point by link. Exercise a run with
       no deliveries and a caller whose snapshot or recording access is removed.
 - [ ] From the tree, rerun the pinned scenario, fork at an earlier point, and
-      apply an authorized action on the child. Compare the state at the fork
+      select and apply an authorized scenario move on the child. Inspect
+      the actual exchange and receipt. Compare the state at the fork
       to the uninterrupted parent, confirm the action's effective tick and its
       subsequent physical and economic outcome, then reopen both histories.
       Verify the parent is unchanged and a read-only caller cannot fork or act.
