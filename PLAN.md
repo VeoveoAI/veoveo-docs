@@ -524,7 +524,7 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       can read both targets, one with access to only one target, and a target grant
       removed after a previous success. Confirm that the private scenario, live data,
       retained results and module details reach only their intended audiences.
-- [ ] Compare model discovery from Rhai and MCP before starting physics. Change a
+- [x] Compare model discovery from Rhai and MCP before starting physics. Change a
       declared property and observe its effect; reject an invalid value. Verify
       discovery, documentation and skill reads under allowed and removed grants.
 - [ ] Follow one run live in Earth and the local Bevy viewer. From a second App, send
