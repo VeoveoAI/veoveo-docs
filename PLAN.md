@@ -421,6 +421,9 @@ describes its run, package and observation contracts. The
 passed the repository Docker check on both builders. A physical test in the
 Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
+In a signed hosted run, the first rover's committed delivery triggered a Rhai
+reroute for the second rover at the next tick. The recording also identified
+the final hook action that could not take effect after the run ended.
 The [default branch design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md)
 describes the current base. Write each implementation change in its owner's design first.
 
