@@ -443,7 +443,11 @@ That revision passed the repository Docker check on macOS and Linux. The
 also passed on both builders. On the isolated deployment, opening the parent
 identified one rerun and two forks. Both fork origins reopened at their recorded
 points on the parent.
-The reference installation has a separate private native `bevy-nexus` branch.
+The reference installation's private native `bevy-nexus` branch now contains
+the checked retained family update. A fresh Lore clone matched all 145 files
+and their executable modes, and the base branch kept its previous head.
+Factory reported the preview revision applied. The signed health check still
+had no serving revision.
 A fresh Lore clone of the earlier integrated revision matched its qualified Git
 source, including executable modes. The signed Factory inventory
 reported the new head and the instance applied it. The initial preview stopped
