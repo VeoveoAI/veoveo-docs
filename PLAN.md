@@ -520,7 +520,7 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [ ] Start a delivery rover through `sim__run` from both an external scenario URL and
       a caller-authorized Hub URL. Exercise a refused read. Change the rover's traction
       in the downstream crate and measure the trajectory change on the same course.
-- [ ] Run two independently published vehicles in one world. Exercise a caller who
+- [x] Run two independently published vehicles in one world. Exercise a caller who
       can read both targets, one with access to only one target, and a target grant
       removed after a previous success. Confirm that the private scenario, live data,
       retained results and module details reach only their intended audiences.
