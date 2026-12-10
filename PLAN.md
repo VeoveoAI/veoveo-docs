@@ -443,9 +443,10 @@ describes the starting point. Write each implementation change in its owner's de
   disconnecting leaves the simulation clock under Sim's control.
 - Independent runs can advance concurrently. Each has its own commands, tick, model
   state, Axionomy history, Task cancellation and outputs. Measure active runs, bodies
-  per run and observers per run separately. Sim currently admits one GPU job per
-  process. Evaluate Nexus's batched rigid worlds for compatible workloads and measure
-  other workloads separately.
+  per run and observers per run separately. The Nexus candidate admits two GPU runs
+  per process by default and can be configured for one to four. Measure throughput
+  at each load before choosing an installation setting. Evaluate Nexus's batched
+  rigid worlds for compatible workloads.
 
 ### Downstream vehicle authors and Rhai hosts
 
