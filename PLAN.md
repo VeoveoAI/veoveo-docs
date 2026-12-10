@@ -106,9 +106,12 @@ the HTTP a server declares besides MCP. Checklist section I.
       Qualify the next request after a source-side revocation through a local Hub,
       including same-session reads, paged results and delegated calls.
       [Hub candidate](https://github.com/VeoveoAI/veoveo-hub/tree/caller-scoped-skills)
-- [ ] Qualify these behaviors on an installation with independently published
-      vehicle guidance and native repository grants. Exercise both authorized and
-      refused discovery and file reads before promoting. See checklist K9.
+- [x] Qualify independently published vehicle guidance in an isolated installation.
+      Two native repository owners published the same authored skill name. A
+      signed caller lost discovery and exact reads for one package after its
+      owner revoked access, and retained reads of the other package in the same
+      session. A caller outside both repositories saw neither. See checklist K9.
+- [ ] Promote the qualified SDK and Hub release to the shared installation.
 
 ## 14. n8n: private editing in the Computer, team workflows through Lore links
 
