@@ -426,7 +426,13 @@ the Isaac execution path, its image and the separate `veoveo-runtime-sim` compon
 The [selectable branch design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/bevy-nexus/crates/veoveo-mcp-sim/DESIGN.md#bevy-and-nexus-delivery-runs)
 describes its run, package and observation contracts. The
 [tick-hook and live playback revision](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/c98c8e29b613d88ea0fe8f9a4c5dac7897f2c4d2)
-passed the repository Docker check on both builders. A physical test in the
+passed the repository Docker check on both builders. The reference installation
+now has a private native `bevy-nexus` branch. A fresh Lore clone matched the
+qualified Git source, including executable modes. The signed Factory inventory
+reported the new head and the instance applied it. The preview stopped before
+registration when Rustup tried to write to the installed toolchain directory.
+Qualify the toolchain supplied by the branch image under the normal Factory
+filesystem policy. A physical test in the
 Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
 In a signed hosted run, the first rover's committed delivery triggered a Rhai
