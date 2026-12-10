@@ -496,6 +496,36 @@ describes the current base. Write each implementation change in its owner's desi
   at each load before choosing an installation setting. Evaluate Nexus's batched
   rigid worlds for compatible workloads.
 
+### Manage simulation runs with Axionomy's TimelineTree
+
+The Simulation App must expose Axionomy Studio's native `TimelineTree` from a
+Bevy/Nexus run and its retained report. A person can select a point, inspect
+its exchange, receipt and changed accounts, and seek the recording to the
+associated physics tick. A physical run that reaches its tick limit without a
+delivery still has an initial state and a recording to inspect. Sim owns the
+connection between a Task, its Axionomy history and its physics recording.
+Other viewers can follow that
+same run and tick through Hub.
+
+The tree is also where a person reruns a scenario, forks at a selected point
+and acts on a running simulation. A rerun starts a new Task from the original
+inputs and rechecks access to their pinned bytes. A fork starts a child Task
+at the selected point's physical state, preserves the parent's history and
+recording, and records the parent Task, native point and physics tick. The
+person can issue a control such as a reroute, see its effective tick or
+refusal, and compare the original and child trajectories, exchanges and
+receipts. Sim applies actions through its existing control contract. A
+control is linked to the selected run and point. An economic receipt comes
+from the exchange Axionomy actually commits. Viewing
+history, starting a Task and controlling a run each use their existing
+authority. Following a parent or child link rechecks access to that run.
+
+Qualify physical continuation against an uninterrupted run. A native economic
+point identifies the exchange history. To resume physics, Sim must also restore
+or reconstruct the physical world, vehicle module state and script state at the
+chosen tick. Keep recorded playback, economic exploration and physically
+executed child results identifiable in the UI.
+
 ### Downstream vehicle authors and Rhai hosts
 
 Teams own their Rust vehicle models, parameters, controllers and regression scenes.
@@ -607,6 +637,15 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [ ] Open the Simulation App as a person with no retained runs, start a Nexus run
       from a scenario URL, and reopen its exact report from Recent runs. Open the
       recording from that report in Earth and check the displayed delivery tick.
+- [ ] In the signed-in Sim App, open that run's native TimelineTree. Select a
+      delivery, inspect its actual Axionomy exchange and receipt, and seek to the
+      matching recorded tick. Reopen the same point by link. Exercise a run with
+      no deliveries and a caller whose snapshot or recording access is removed.
+- [ ] From the tree, rerun the pinned scenario, fork at an earlier point, and
+      apply an authorized action on the child. Compare the state at the fork
+      to the uninterrupted parent, confirm the action's effective tick and its
+      subsequent physical and economic outcome, then reopen both histories.
+      Verify the parent is unchanged and a read-only caller cannot fork or act.
 - [ ] Match the rover and delivery tick across both viewers, the retained recording
       and Axionomy's receipt. Retry the delivery event after restart. A run that
       misses its destination must finish without a delivery receipt.
