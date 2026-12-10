@@ -601,10 +601,13 @@ lets a server link a tool to its own fixed resource under a namespaced MCP
 extension. The caller must have access to both. A routed Hub test exercised
 two callers who could use the same linked tool. Both saw and read its guide.
 Only the caller with the additional permission saw and read the restricted
-resource. A signed caller read both deployed contexts and ran their advertised
-validators. Both located a syntax error in the supplied source. Sim also checked
-hook arity. Neither deployed script-taking tool yet advertises its typed link.
-Qualify discovery and refusal on both hosts through the same Hub.
+resource. On the isolated deployment, a signed caller discovered the typed
+context link on the script-taking tool of each host, read both contexts and
+ran their advertised validators. Both located a syntax error. Sim also checked
+hook arity. A caller with only administrative read access saw neither host's
+tools or contexts, and Hub refused direct context reads and validation calls.
+Qualify both deployed hosts with a caller who can use the script-taking tool
+and lacks access to the linked context.
 
 ### Requests from downstream users
 
