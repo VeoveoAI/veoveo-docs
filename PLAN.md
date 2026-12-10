@@ -444,8 +444,11 @@ the memory limit. A separate 16 GiB build produced the Sim executable and all
 157 Nexus and 24 Vortx shader modules. A fresh 8 GiB sandbox using that
 private test build's native Cargo cache compiled the checked-out server in
 1,210 seconds, reproduced both shader sets, and exercised its startup argument checks.
-Qualify a distributable dependency-only input through ordinary Factory clone
-and sync. Verify the serving revision and the caller's selected route. A physical test in the
+An independent build using only public dependencies produced the same modules.
+A fresh 8 GiB sandbox consumed its cache and built the integrated Sim in 1,241
+seconds, peaking at 7,654,522,880 bytes. The compressed experimental cache was
+749,801,334 bytes for 4,771,844 bytes of shaders. A practical distribution path
+and a serving revision on the caller's selected route still need qualification. A physical test in the
 Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
 In a signed hosted run, the first rover's committed delivery triggered a Rhai
