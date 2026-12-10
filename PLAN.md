@@ -543,6 +543,15 @@ scenario name and outcome. A fork shows its starting tick and lets the person
 select that point on the parent's TimelineTree or open the child. A rerun
 starts at tick zero. Only show runs the caller can discover through the platform.
 
+The Nexus server's MCP instructions point agents to the embedded
+[`run-delivery` guide](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/bevy-nexus/crates/veoveo-mcp-sim/skills/run-delivery/SKILL.md).
+It covers starting from a scenario
+URL, finding the physics tick at a selected point, applying a move to an
+advancing child, and reopening the family through Hub. On the isolated
+installation a signed caller listed the guide, obtained its manifest and
+read the matching Markdown through Hub. Team-published model guides use
+their publishers' existing grants.
+
 Qualify physical continuation against an uninterrupted run. A native economic
 point identifies the exchange history. To resume physics, Sim must also restore
 or reconstruct the physical world, vehicle module state and script state at the
