@@ -111,10 +111,13 @@ the HTTP a server declares besides MCP. Checklist section I.
       signed caller lost discovery and exact reads for one package after its
       owner revoked access, and retained reads of the other package in the same
       session. A caller outside both repositories saw neither. See checklist K9.
-- [ ] Promote the qualified Hub and SDK CLI images to the shared installation.
-      Hub admits the package skill template. A Computer with the updated CLI
-      can use its ordinary `skill` command to read an authorized package manifest.
-      Check an allowed and a revoked package from the same signed-in Computer.
+- [x] Deploy the qualified Hub to the reference installation. The running image
+      matches the declared digest, the service is ready, and the native
+      installer finds no outstanding Hub change. [Hub revision](https://github.com/VeoveoAI/veoveo-hub/commit/77930e53a0c87b9f29dd208a49c7c58a9b2ad4a0)
+- [ ] Publish a Computer version with the updated SDK CLI. From the same
+      signed-in Computer, list two independently owned packages, open their
+      manifests with `skill`, and read a nested file. Remove one source grant
+      and repeat. Verify the other package remains readable and restore the grant.
 
 ## 14. n8n: private editing in the Computer, team workflows through Lore links
 
