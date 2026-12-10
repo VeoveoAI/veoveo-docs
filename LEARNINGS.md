@@ -32,6 +32,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - A client keeps its refresh token until the Hub explicitly refuses it. Dropping it on DNS errors or a restarting Hub's 404 ended valid sign-ins; retry within the delivery window.
 - Identify by trusted issuer plus subject, never by subject, email or a browser-profile label alone.
 - Keep secrets out of request paths: the gateway logs paths, and a span recording whole URIs leaked share-link secrets into the Hub log.
+- Select the fields needed for a container diagnostic before collecting its output. Full container inspection includes environment values and command arguments, both of which can contain credentials.
 - Never issue Lore's `is_service_account` claim to factories or automated clients; it bypasses branch protection.
 
 ## Lore
