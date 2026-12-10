@@ -9,6 +9,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 - Use what Lore, OpenShell and Kubernetes already do before building: native configuration first, then a supported extension, then a narrow upstreamable patch. No separate console, supervisor, approval queue or credential broker.
 - A multi-worker runtime inside one sandbox was built and replaced by one factory sandbox per instance that fetches, builds and `exec`s its server; a short restart per push buys a much simpler model.
+- Exercise a Factory branch's startup command from a fresh checkout under its actual filesystem policy. Install the compiler components the checkout requests when building the image, because Rustup cannot add them to a read-only toolchain at startup.
 - Names carry no authority: branch, slug and display names are never authorization or ownership keys, and reusing a name must not adopt the previous holder's resources.
 - Route selection is not data isolation: branch instances of one server need separate databases, and a shared instance never switches its pool per caller.
 - The Hub refuses its administrative routes to a server acting for a caller, so a tool that proxies an admin action can never work; do not build one.
