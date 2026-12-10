@@ -527,9 +527,11 @@ effect. A physical delivery still requires the measured arrival. Viewing
 history, starting a Task and controlling a run each use their existing
 authority. Following a parent or child link rechecks access to that run.
 From the parent, the person can find their reruns and forks again after
-reopening the App, including children still running. Show where each fork
-began and which Tasks restarted at tick zero. Only show runs the caller can
-discover through the platform.
+reopening the App, including children still running. Label each rerun and
+fork before the person opens it, even when both have finished with the same
+scenario name and outcome. A fork shows its starting tick and lets the person
+select that point on the parent's TimelineTree or open the child. A rerun
+starts at tick zero. Only show runs the caller can discover through the platform.
 
 Qualify physical continuation against an uninterrupted run. A native economic
 point identifies the exchange history. To resume physics, Sim must also restore
