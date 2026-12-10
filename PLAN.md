@@ -436,9 +436,12 @@ describes its run, package and observation contracts. The
 [tick-hook and live playback revision](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/c98c8e29b613d88ea0fe8f9a4c5dac7897f2c4d2)
 passed the repository Docker check on both builders. The subsequent
 [integrated feature revision](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/4562eefdf56ae1b9b35df3ffe88bd90c8500e038)
-also passed both repository checks and is published on the private Git feature
-branch. The reference installation has a separate private native `bevy-nexus` branch. A fresh Lore clone matched the
-qualified Git source, including executable modes. The signed Factory inventory
+passed both repository checks. The private Git feature branch now includes the
+[native TimelineTree, run family and move controls](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/b581acc22e47adc8ecbe626e020d58f50dbd1005).
+That revision also passed the repository Docker check on macOS and Linux.
+The reference installation has a separate private native `bevy-nexus` branch.
+A fresh Lore clone of the earlier integrated revision matched its qualified Git
+source, including executable modes. The signed Factory inventory
 reported the new head and the instance applied it. The initial preview stopped
 when Rustup tried to write to the installed toolchain directory. The corrected
 image built the locked server and started its executable under a read-only
