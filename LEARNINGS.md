@@ -122,6 +122,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Browsers, Apps and content
 
+- Exercise links to active Tasks from a fresh App page. The Hub bridge forwards Task methods for Tasks created by that page. Reopening a run by ID requires a caller-authorized read from its owning server.
 - A composed asset can draw on files in several repositories. Recheck access to each contributing file before serving a cached thumbnail, even when the root file is still readable.
 - Do not add a framework to the shared App UI: an App is one sandboxed document with nothing else to load, so React or Next.js add a build step and generated files for no gain. Use plain CSS and JavaScript.
 - A view in a sandboxed App frame inherits its opaque origin, with no session or storage. A full web application opens its app origin top-level (`ui/open-link`) and is never framed.
