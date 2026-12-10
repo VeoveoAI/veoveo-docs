@@ -110,7 +110,9 @@ the HTTP a server declares besides MCP. Checklist section I.
       Two native repository owners published the same authored skill name. A
       signed caller lost discovery and exact reads for one package after its
       owner revoked access, and retained reads of the other package in the same
-      session. A caller outside both repositories saw neither. See checklist K9.
+      session. A caller outside both repositories saw neither. The stock CLI
+      also listed the two guides, verified their manifests and nested files, and
+      repeated those checks after one grant was revoked and restored. See checklist K9.
 - [x] Deploy the qualified Hub to the reference installation. The running image
       matches the declared digest, the service is ready, and the native
       installer finds no outstanding Hub change. [Hub revision](https://github.com/VeoveoAI/veoveo-hub/commit/77930e53a0c87b9f29dd208a49c7c58a9b2ad4a0)
