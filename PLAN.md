@@ -533,7 +533,7 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [ ] Match the rover and delivery tick across both viewers, the retained recording
       and Axionomy's receipt. Retry the delivery event after restart. A run that
       misses its destination must finish without a delivery receipt.
-- [ ] Show several independent runs' ticks advancing over the same wall-clock interval.
+- [x] Show several independent runs' ticks advancing over the same wall-clock interval.
       Cancel one while the others advance. Record workload, hardware, simultaneous
       active runs, ticks per second per run and observation latency as load increases.
 - [ ] Qualify the selected factory branch through component tests, deployed Hub and
