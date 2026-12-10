@@ -416,8 +416,12 @@ and `sim__run` entry point. The Bevy host and its Nexus integration belong in th
 repository. After the Nexus branch passes qualification and becomes the base, retire
 the Isaac execution path, its image and the separate `veoveo-runtime-sim` component.
 The [selectable branch design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/bevy-nexus/crates/veoveo-mcp-sim/DESIGN.md#bevy-and-nexus-delivery-runs)
-describes its run, package and observation contracts. The branch passed the repository
-Docker check on both builders. The [default branch design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md)
+describes its run, package and observation contracts. The
+[tick-hook and live playback revision](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/c98c8e29b613d88ea0fe8f9a4c5dac7897f2c4d2)
+passed the repository Docker check on both builders. A physical test in the
+Linux factory image applied caller and script reroutes on the same tick for
+different vehicles and gave the caller precedence when both addressed one vehicle.
+The [default branch design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md)
 describes the current base. Write each implementation change in its owner's design first.
 
 ### The contract for a run
