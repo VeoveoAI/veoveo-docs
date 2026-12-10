@@ -34,6 +34,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Identify by trusted issuer plus subject, never by subject, email or a browser-profile label alone.
 - Keep secrets out of request paths: the gateway logs paths, and a span recording whole URIs leaked share-link secrets into the Hub log.
 - Select the fields needed for a container diagnostic before collecting its output. Full container inspection includes environment values and command arguments, both of which can contain credentials.
+- Search source files separately from runtime state. Registration documents contain bearer credentials. For runtime diagnostics, parse the needed fields before sending any output to the terminal or tools.
 - Never issue Lore's `is_service_account` claim to factories or automated clients; it bypasses branch protection.
 
 ## Lore
