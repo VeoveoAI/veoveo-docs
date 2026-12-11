@@ -591,6 +591,31 @@ Write each implementation change in its owner's design first.
   at each load before choosing an installation setting. Evaluate Nexus's batched
   rigid worlds for compatible workloads.
 
+### Choose where the simulation runs
+
+Give each new run, rerun, fork and fork with an action the same choice from
+Projects, a scenario URL and the TimelineTree.
+
+- **Run in browser** runs Bevy's fixed clock, the vehicle controllers and
+  Nexus physics in WebAssembly on the person's WebGPU device. It works with a
+  GPU-free Sim service. Explain that the executing tab must stay open. A
+  separate observer can disconnect without ending the run.
+- **Run in background** submits the run to Sim's hosted executor. It keeps
+  running after all browser tabs close. Show when that executor lacks a
+  suitable device and distinguish this from a busy executor. Never switch
+  the selected location silently.
+
+Use the existing finite Sim Task, current caller grants, source digests,
+bounded vehicle packages, Rhai rules, live observation and control, native
+Axionomy history and Artifact retention for both choices. Identify the
+execution location in live and retained results. Treat observations from
+the browser as caller-supplied measurements. Sim owns the economic history
+and its receipts. Viewing a recording confers no right to run the model.
+
+Verify the physical prefix before forking. Explain incompatibilities before
+offering a fresh rerun from tick zero. A live transfer between devices needs
+separate proof of checkpoint continuation against an uninterrupted run.
+
 ### Manage simulation runs with Axionomy's TimelineTree
 
 The Simulation App must expose Axionomy Studio's native `TimelineTree` from a
@@ -747,6 +772,19 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 
 ### First qualification and cutover
 
+- [ ] On a deployment without a GPU, start a new simulation from the signed
+      App. Measure actual browser Nexus dispatches, readbacks and advancing
+      ticks. Observe and control the run from another App. Verify the
+      retained trajectory, delivery tick, receipt and execution location.
+      Test missing browser WebGPU and unavailable background execution.
+- [ ] Start a background run, close the launching tab, then find the same
+      advancing Task and its completed report. Exercise concurrent browser
+      and background runs, cancellation and loss of the executing tab.
+- [ ] In each location, rerun, fork at a selected point and fork with an
+      action. Compare the prefix, effective tick, receipt and unchanged
+      parent. Reject an incompatible continuation without starting over.
+      Refuse a second executor, unauthorized or revoked reads, and invalid
+      or stale browser observations. Verify a client cannot supply receipts.
 - [x] Start a delivery rover through `sim__run` from both an external scenario URL and
       a caller-authorized Hub URL. Exercise a refused read. Change the rover's traction
       in the downstream crate and measure the trajectory change on the same course.
