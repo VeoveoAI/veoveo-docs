@@ -612,9 +612,9 @@ execution location in live and retained results. Treat observations from
 the browser as caller-supplied measurements. Sim owns the economic history
 and its receipts. Viewing a recording confers no right to run the model.
 
+Choose the execution location at launch and keep it fixed for that run.
 Verify the physical prefix before forking. Explain incompatibilities before
-offering a fresh rerun from tick zero. A live transfer between devices needs
-separate proof of checkpoint continuation against an uninterrupted run.
+offering a fresh rerun from tick zero.
 
 ### Manage simulation runs with Axionomy's TimelineTree
 
