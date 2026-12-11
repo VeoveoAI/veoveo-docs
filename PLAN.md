@@ -424,11 +424,10 @@ on Earth's `tile-providers` branch until the code merges with it.
 
 ## 29. Simulation with Bevy and Nexus
 
-Make Bevy and Nexus the implementation on canonical `veoveo-mcp-sim` Git
+Bevy and Nexus are the implementation on canonical `veoveo-mcp-sim` Git
 `main`, with the same `sim` service identity and `sim__run` entry point.
-Publish that source to the existing Sim repository's native Lore `main` with
-the Sim Factory's memory setting. Verify the default serves the new revision
-and a signed-in person can manage its runs through
+The existing Sim repository's native Lore `main` serves that source by default.
+Verify that a signed-in person can manage its runs through
 [Axionomy's TimelineTree](#manage-simulation-runs-with-axionomys-timelinetree).
 Retire the Isaac execution service, its image and the separate
 `veoveo-runtime-sim` component as part of the replacement.
@@ -444,39 +443,17 @@ passed the repository Docker check on macOS and Linux. The
 also passed on both builders. On the isolated deployment, opening the parent
 identified one rerun and two forks. Both fork origins reopened at their recorded
 points on the parent. The [Projects inspection and delivery guide revision](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/bc6b08ff4743a9099d4b6b3070ae744a46c2988c)
-is the source baseline for promotion.
-The reference installation's private native `bevy-nexus` branch now contains
-the checked retained family update. A fresh Lore clone matched all 145 files
-and their executable modes, and the base branch kept its previous head.
-Factory applied the preview revision. Its agent had an 8 GiB limit and
-zero memory request. The node kernel identified that container in a memory
-cgroup out-of-memory event. The agent exited with status 137 before Sim
-registered, and the signed health check returned no serving revision.
-A fresh Lore clone of the earlier integrated revision matched its qualified Git
-source, including executable modes. The signed Factory inventory
-reported the new head and the instance applied it. The initial preview stopped
-when Rustup tried to write to the installed toolchain directory. The corrected
-image built the locked server and started its executable under a read-only
-toolchain. Factory applied the corrected private branch. The sandbox reported an
-out-of-memory kill during the cold build. A controlled run with one Cargo job
-identified the Nexus rigid-body shader compiler as the process that exhausted
-the memory limit. A separate 16 GiB build produced the Sim executable and all
-157 Nexus and 24 Vortx shader modules. A fresh 8 GiB sandbox using that
-private test build's native Cargo cache compiled the checked-out server in
-1,210 seconds, reproduced both shader sets, and exercised its startup argument checks.
-An independent build using only public dependencies produced the same modules.
-A fresh 8 GiB sandbox consumed its cache and built the integrated Sim in 1,241
-seconds, peaking at 7,654,522,880 bytes. The compressed experimental cache was
-749,801,334 bytes for 4,771,844 bytes of shaders. A cold build of the integrated
-source in the pinned Factory image then succeeded with an empty Cargo home and
-target directory. With a 16 GiB ceiling and zero memory reservation it took
-1,381 seconds and peaked at 16,169,324,544 bytes.
+passed both repository checks before promotion. A fresh native Lore readback
+matched the canonical Git tree, including executable modes. Signed Factory
+status verified that the default serves the published native revision.
 
-The installation target keeps
-the default Factory memory limit at 8 GiB and selects a 16 GiB limit for Sim,
-with zero CPU and memory requests. Qualify the selectable preview under that
-sizing and use it for Sim's native Lore `main` on cutover. The selected reference
-branch still needs to serve a run owned by the signed-in person.
+The reference installation uses one shared Factory template. A sparse memory
+override gives Sim `main` a 16 GiB ceiling. The default stays at 8 GiB, with a
+four-CPU limit and zero CPU and memory requests for both. The installation
+readback verified the live override and the shared template. A controlled cold
+build in the pinned Factory image succeeded with an empty Cargo home and target
+directory under the 16 GiB ceiling. Opening a retained owner run in the signed
+App remains a separate release gate.
 A physical test in the Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
 In a signed hosted run, the first rover's committed delivery triggered a Rhai
@@ -706,10 +683,11 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [x] Show several independent runs' ticks advancing over the same wall-clock interval.
       Cancel one while the others advance. Record workload, hardware, simultaneous
       active runs, ticks per second per run and observation latency as load increases.
-- [ ] Publish the component-tested Bevy and Nexus source to native Lore `main`
-      with the Sim Factory sizing. Verify the default serves that revision,
-      run the deployed Hub and browser probes, then final model-driven
-      acceptance, and verify retirement of the Isaac service.
+- [x] Publish the component-tested Bevy and Nexus source to native Lore `main`
+      and verify the live per-instance memory setting for the Sim Factory.
+- [x] Verify the default serves the published revision.
+- [ ] Run the deployed Hub and signed browser probes, then final model-driven
+      acceptance. Verify retirement of the Isaac service.
 
 ## Later
 
