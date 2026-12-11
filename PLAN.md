@@ -543,6 +543,11 @@ scenario name and outcome. A fork shows its starting tick and lets the person
 select that point on the parent's TimelineTree or open the child. A rerun
 starts at tick zero. Only show runs the caller can discover through the platform.
 
+For a first run, the Nexus Projects view can inspect a pinned scenario using
+the same caller-authorized vehicle listing an agent uses. Selecting a project
+does not start a run. A reader can inspect its entities, model names and
+effective properties. Starting the simulation requires the run permission.
+
 The Nexus server's MCP instructions point agents to the embedded
 [`run-delivery` guide](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/bevy-nexus/crates/veoveo-mcp-sim/skills/run-delivery/SKILL.md).
 It covers starting from a scenario
