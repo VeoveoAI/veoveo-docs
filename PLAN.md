@@ -581,8 +581,9 @@ Write each implementation change in its owner's design first.
   metres. A geographic scenario supplies a WGS84 anchor for Earth. Both viewers can
   follow the same live run or seek its retained recording. Moving a camera, pausing
   playback or disconnecting leaves the simulation clock under Sim's control.
-  Interactive 3D in the signed web App is the primary replay. Open it at the
-  selected tick with one action. Desktop use and media exports are optional.
+  The interactive Bevy viewer in the signed web App is the primary replay.
+  One action opens it at the selected tick. Desktop use and media exports are
+  optional.
 - Independent runs can advance concurrently. Each has its own commands, tick, model
   state, Axionomy history, Task cancellation and outputs. Measure active runs, bodies
   per run and observers per run separately. The Nexus candidate admits two GPU runs
@@ -594,8 +595,9 @@ Write each implementation change in its owner's design first.
 
 The Simulation App must expose Axionomy Studio's native `TimelineTree` from a
 Bevy/Nexus run and its retained report. A person can select a point, inspect
-its exchange, receipt and changed accounts, and open interactive 3D replay held
-at the associated physics tick with one action. A physical run that reaches its tick limit without a
+its exchange, receipt and changed accounts, and open the interactive browser
+Bevy replay held at the associated physics tick with one action. A physical run
+that reaches its tick limit without a
 delivery still has an initial state and a recording to inspect. Sim owns the
 connection between a Task, its Axionomy history and its physics recording.
 Other viewers can follow that same run and tick through Hub.
@@ -764,13 +766,16 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [x] Launch a pinned Nexus scenario from the signed Projects view on the reference
       default and reopen its exact report from a fresh Recent runs view.
 - [ ] Launch a Nexus scenario in the signed App as a person with no retained runs.
-      Reopen the retained report and verify the delivery in its interactive 3D
+      Reopen the retained report and verify the delivery in its interactive Bevy
       browser replay at the recorded tick. Open its recording in Earth and
       verify the displayed delivery tick.
-- [x] In the signed-in Sim App, open a retained run's native TimelineTree. Select a
-      delivery, inspect its actual Axionomy exchange and receipt, and open 3D
-      replay with one action at the matching recorded tick. Verify orbit, zoom,
-      play, pause and exact seek without map data. Reopen the same point by link.
+- [x] The signed browser check opened the JavaScript WebGL2 replay with one
+      action at the selected TimelineTree tick. The replay displayed the matching
+      delivery and browser Back returned to the report.
+- [ ] In the signed-in Sim App, open the Bevy browser viewer with one action at
+      a selected native delivery point. Match the rendered pose and delivery to
+      the recorded physics tick and Axionomy receipt. Verify orbit, zoom, play,
+      pause and exact seek without map data. Reopen the same point by link.
 - [ ] Repeat web replay for a run with no deliveries and for a caller whose
       snapshot or recording access is removed.
 - [x] From the same signed report, choose the separate Earth view and reach
