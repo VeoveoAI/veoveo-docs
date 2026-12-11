@@ -460,10 +460,11 @@ before Task creation. A new signed Task completed its pinned scenario in
 29 seconds. The owner reopened the retained result and selected the first
 delivery in the browser. The TimelineTree showed the west rover's native
 receipt at tick 309 and the run ended at tick 348. The signed Computer
-listed the delivery guide with its file manifest and read the matching bytes
-and Rhai context. Direct `skills/get` still requires an exact allowance in
-the Computer transport policy. The installation configuration and the
-signed caller's service inventory show no separate Isaac service.
+listed the delivery guide, fetched the matching manifest through
+`skills/get`, and read the exact Markdown and Rhai context. The reference
+check for private publisher packages and reader revocation remains open.
+The installation configuration and the signed caller's service inventory
+show no separate Isaac service.
 
 The reference installation uses one shared Factory template. A sparse memory
 override gives Sim `main` a 16 GiB ceiling. The default stays at 8 GiB, with a
