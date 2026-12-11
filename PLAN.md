@@ -452,8 +452,16 @@ override gives Sim `main` a 16 GiB ceiling. The default stays at 8 GiB, with a
 four-CPU limit and zero CPU and memory requests for both. The installation
 readback verified the live override and the shared template. A controlled cold
 build in the pinned Factory image succeeded with an empty Cargo home and target
-directory under the 16 GiB ceiling. Opening a retained owner run in the signed
-App remains a separate release gate.
+directory under the 16 GiB ceiling.
+
+A signed owner started the pinned two-rover scenario with the installed Hub CLI on
+the default service. The run retained a 106,496-byte native snapshot and deliveries at
+ticks 309 and 348. The owner reopened its report by link in the signed App and selected
+tick 309 in the native TimelineTree. The view showed one cargo consumed and one delivery
+credited. Launching from the App and opening its run family and Earth replay remain
+separate checks. The App's button and keyboard action fix passed both repository checks
+and was published to native `main`.
+
 A physical test in the Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
 In a signed hosted run, the first rover's committed delivery triggered a Rhai
@@ -659,6 +667,9 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [ ] Follow one run live in Earth and the local Bevy viewer. From a second App, send
       a permitted reroute and verify the effective tick. Check refusal for a caller
       lacking that permission. Pause, reconnect and seek a viewer while physics proceeds.
+- [x] Start a caller-owned run on the reference default through the installed Hub CLI.
+      Reopen its exact retained report in the signed Sim App, select the first native
+      delivery point, and inspect its displayed tick and economic effects.
 - [ ] Open the Simulation App as a person with no retained runs, start a Nexus run
       from a scenario URL, and reopen its exact report from Recent runs. Open the
       recording from that report in Earth and check the displayed delivery tick.
