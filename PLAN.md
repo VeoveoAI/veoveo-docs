@@ -529,9 +529,9 @@ The parent showed east delivered while the fork showed east still in transit,
 reference installation's signed owner-only Artifact viewer.
 
 The [Earth replay revision](https://github.com/VeoveoAI/veoveo-mcp-earth/commit/7dd9411833e153dbc04f86c9424479fa3519c24e)
-is on public Git `main` and passed all 145 Docker checks on both macOS and Linux.
-An anonymous Git fetch verified current Sim `main` and the exact contract revision
-Earth uses. Scenario and recording access still follows each caller's grants. On
+passed all 145 Docker checks on both macOS and Linux and serves on native `main`.
+A signed browser received the original recording and showed the delivery at
+tick 309 after opening the viewer. Production map tiles were unavailable. On
 the isolated deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
 reroute at tick 12 and received the same acknowledgement when it retried the
 command ID. Stock Earth WebGPU on synthetic geographic tiles and local Bevy's
@@ -539,9 +539,8 @@ offscreen Metal renderer both showed ticks 12 and 214 from the same retained
 recording. It retained the original route acknowledgement and the native
 receipt for delivery at tick 214. A fresh native process returned that full
 receipt from the retained store, refused a changed tick and pose, and left
-the native head and facts unchanged. Production HTTPS Earth replay with a map
-source, signed framed live control and an Earth native Factory build from the
-public pin remain open.
+the native head and facts unchanged. One-click Earth replay with a production
+map source and signed framed live control remain open.
 
 A physical test in the Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
@@ -572,10 +571,11 @@ Write each implementation change in its owner's design first.
   A viewer joining late or reconnecting can resume from the latest observation.
   A recorder can account for every requested sample or identify a gap. Report when a
   command took effect or why it was refused. [SDK calls between servers](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#calls-to-other-servers)
-- Viewers choose their own presentation and cadence. A local Bevy viewer draws in
-  metres. A geographic scenario supplies a WGS84 anchor for Earth. Both viewers can
-  follow the same run or seek its recording. Moving a camera, pausing playback or
-  disconnecting leaves the simulation clock under Sim's control.
+- Interactive 3D in the signed web App is the primary replay. It draws in local
+  metres using the recording's measured poses and works without map data. A
+  geographic scenario supplies a WGS84 anchor for the separate Earth view.
+  Desktop viewers and media exports are optional. Moving a camera, pausing
+  playback or disconnecting leaves the simulation clock under Sim's control.
 - Independent runs can advance concurrently. Each has its own commands, tick, model
   state, Axionomy history, Task cancellation and outputs. Measure active runs, bodies
   per run and observers per run separately. The Nexus candidate admits two GPU runs
@@ -587,8 +587,8 @@ Write each implementation change in its owner's design first.
 
 The Simulation App must expose Axionomy Studio's native `TimelineTree` from a
 Bevy/Nexus run and its retained report. A person can select a point, inspect
-its exchange, receipt and changed accounts, and seek the recording to the
-associated physics tick. A physical run that reaches its tick limit without a
+its exchange, receipt and changed accounts, and open interactive 3D replay held
+at the associated physics tick with one action. A physical run that reaches its tick limit without a
 delivery still has an initial state and a recording to inspect. Sim owns the
 connection between a Task, its Axionomy history and its physics recording.
 Other viewers can follow that same run and tick through Hub.
@@ -757,11 +757,17 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [x] Launch a pinned Nexus scenario from the signed Projects view on the reference
       default and reopen its exact report from a fresh Recent runs view.
 - [ ] Launch a Nexus scenario in the signed App as a person with no retained runs.
-      Open its recording in Earth and verify the displayed delivery tick.
+      Reopen the retained report and verify the delivery in its interactive 3D
+      browser replay at the recorded tick.
 - [ ] In the signed-in Sim App, open that run's native TimelineTree. Select a
-      delivery, inspect its actual Axionomy exchange and receipt, and seek to the
-      matching recorded tick. Reopen the same point by link. Exercise a run with
-      no deliveries and a caller whose snapshot or recording access is removed.
+      delivery, inspect its actual Axionomy exchange and receipt, and open 3D
+      replay with one action at the matching recorded tick. Verify orbit, zoom,
+      play, pause and exact seek without map data. Reopen the same point by link.
+      Exercise a run with no deliveries and a caller whose snapshot or recording
+      access is removed.
+- [ ] From the same signed report, choose the separate Earth view and reach
+      the recording at the selected tick without a second launch click. Verify
+      mapped replay when the installation provides map data.
 - [x] From the tree, rerun the pinned scenario, fork at an earlier point, and
       select and apply an authorized scenario move on the child. Inspect
       the actual exchange and receipt. Compare the state at the fork
