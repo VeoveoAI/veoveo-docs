@@ -31,6 +31,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - A role holds a permission only if it allows every declared risk, and an override can add a risk but never remove one. A tool a role cannot hold is absent from `tools/list`; skills must say why.
 - A second sign-in joins the existing credential family instead of handing off custody; a new authorization epoch invalidated the placeholders of every running process.
 - A client keeps its refresh token until the Hub explicitly refuses it. Dropping it on DNS errors or a restarting Hub's 404 ended valid sign-ins; retry within the delivery window.
+- Lore answers `PermissionDenied` to any token it cannot verify, as while it cannot reach the Hub's keys after a restart, so a follower that stops on Lore's refusal stays stopped after an outage. Retry it with a growing wait; only the Hub declining to issue the token is final.
 - Identify by trusted issuer plus subject, never by subject, email or a browser-profile label alone.
 - Keep secrets out of request paths: the gateway logs paths, and a span recording whole URIs leaked share-link secrets into the Hub log.
 - Select the fields needed for a container diagnostic before collecting its output. Full container inspection includes environment values and command arguments, both of which can contain credentials.
@@ -124,6 +125,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 - Wire MCP App actions to buttons and Enter through the Hub App bridge because the standard sandboxed iframe blocks native form submission.
 - Exercise links to active Tasks from a fresh App page. The Hub bridge forwards Task methods for Tasks created by that page. Reopening a run by ID requires a caller-authorized read from its owning server.
+- Measure gallery reloads and first-time scrolls to the last visible decoded thumbnail. A clickable card or a scroll back to images already in the document measures a different part of the experience.
 - A composed asset can draw on files in several repositories. Recheck access to each contributing file before serving a cached thumbnail, even when the root file is still readable.
 - Do not add a framework to the shared App UI: an App is one sandboxed document with nothing else to load, so React or Next.js add a build step and generated files for no gain. Use plain CSS and JavaScript.
 - A view in a sandboxed App frame inherits its opaque origin, with no session or storage. A full web application opens its app origin top-level (`ui/open-link`) and is never framed.
@@ -182,7 +184,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## n8n and OpenCode
 
-- Qualify Hub MCP through the supervised OpenCode service that the Computer starts. Inspect its connection state and verify a native Hub tool result from that same service.
+- Qualify Hub MCP through the supervised OpenCode service that the Computer starts. Allow initial discovery to finish, inspect the connection state in the session’s working directory and verify a native Hub tool result from that same service.
 - Stock n8n runs `CREATE SCHEMA IF NOT EXISTS` and creates tables as the login; set the schema-owning role through `PGOPTIONS`.
 - `N8N_PATH` moves only editor pages, so the editor needs its own origin; `/healthz` answers before readiness, so wait on `/healthz/readiness`.
 - n8n credential overwrites fill only empty fields, so import credentials with placeholders; its OAuth2 refreshes only on a 401, which policy refuses.
