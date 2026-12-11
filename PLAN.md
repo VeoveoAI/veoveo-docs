@@ -465,8 +465,15 @@ report in the browser. From that report the owner started a rerun and forked at
 tick 309 with the authored east detour. The rerun reopened at tick zero. The fork's
 native receipt consumed one route permit at tick 310, when the trajectories first
 diverged. In the browser comparison, the east rover was 0.567 metres from the
-parent's recorded pose at tick 348. Acting on an already advancing child and
-reopening two concurrent children through the signed App are separate checks.
+parent's recorded pose at tick 348.
+
+The longer Live Dispatch scenario let the owner reopen the successful parent from a
+fresh Recent runs view. Both rovers delivered at ticks 1918 and 2072. On a fresh view
+of that parent, the signed App showed the rerun and root fork advancing over a shared
+0.624-second interval. The owner opened both live links and then their distinct
+completed reports. In a separate physical fork, the signed App observed ticks 64
+and 142 before Apply, then acknowledged the authored east reroute at tick 163.
+The retained receipt and physical outcome of that live action remain open.
 
 The contract-pinned Earth candidate returned signed replay links for selected ticks.
 Graphical replay still needs the replay-capable Earth revision, the standard signed
@@ -680,9 +687,10 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [x] Start a caller-owned run on the reference default through the installed Hub CLI.
       Reopen its exact retained report in the signed Sim App, select the first native
       delivery point, and inspect its displayed tick and economic effects.
-- [ ] Open the Simulation App as a person with no retained runs, start a Nexus run
-      from a scenario URL, and reopen its exact report from Recent runs. Open the
-      recording from that report in Earth and check the displayed delivery tick.
+- [x] Launch a pinned Nexus scenario from the signed Projects view on the reference
+      default and reopen its exact report from a fresh Recent runs view.
+- [ ] Launch a Nexus scenario in the signed App as a person with no retained runs.
+      Open its recording in Earth and verify the displayed delivery tick.
 - [ ] In the signed-in Sim App, open that run's native TimelineTree. Select a
       delivery, inspect its actual Axionomy exchange and receipt, and seek to the
       matching recorded tick. Reopen the same point by link. Exercise a run with
@@ -693,11 +701,11 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       to the uninterrupted parent, confirm the action's effective tick and its
       subsequent physical and economic outcome, then reopen both histories.
       Verify the parent is unchanged and a read-only caller cannot fork or act.
-- [ ] Open the parent again in a fresh App view while two children are running.
-      Find both children, select either one, and follow its status through
-      completion. Reopen the completed children and distinguish a rerun from a
-      fork at a recorded point. A caller with access to only the parent sees no
-      private child names, points or links.
+- [x] On the reference default, reopen the parent in a fresh App view and select
+      both concurrently advancing children. Follow each to its distinct retained
+      report and distinguish the rerun from the fork at the recorded parent point.
+- [x] On the isolated installation, verify that a caller with access to only the
+      parent sees no private child names, points or links.
 - [ ] Match the rover and delivery tick across both viewers, the retained recording
       and Axionomy's receipt. Retry the delivery event after restart. A run that
       misses its destination must finish without a delivery receipt.
