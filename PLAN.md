@@ -467,6 +467,13 @@ native receipt consumed one route permit at tick 310, when the trajectories firs
 diverged. In the browser comparison, the east rover was 0.567 metres from the
 parent's recorded pose at tick 348.
 
+The [first-run view correction](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/d8b49b4a79bf933ca24b2cf898249bc8e7f87cf5)
+is applied and serving on native Lore `main`. The component tests launched by
+URL with no marked project or retained report and followed an empty filtered
+page's cursor to the first report. Recent runs gives separate feedback when
+earlier pages exist, when the collection is exhausted, and when a read fails.
+A signed browser run from a first-use account remains open.
+
 The longer Live Dispatch scenario let the owner reopen the successful parent from a
 fresh Recent runs view. Both rovers delivered at ticks 1918 and 2072. On a fresh view
 of that parent, the signed App showed the rerun and root fork advancing over a shared
@@ -490,10 +497,11 @@ The private Earth candidate passed the Docker checks on macOS and Linux using
 its pinned Sim contract in an authenticated operator build cache. On the isolated
 deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
 reroute at tick 12 and received the same acknowledgement when it retried the
-command ID. The delivery at tick 214 and the applied route matched the retained
-recording. Graphical Earth playback still needs the replay-capable revision,
-standard signed App ingress and a working map source on the same installation.
-Native Factory access to the private pin remains unqualified.
+command ID. Stock Earth WebGPU on synthetic geographic tiles and local Bevy's
+offscreen Metal renderer both showed ticks 12 and 214 from the same retained
+recording. It retained the original route acknowledgement and the native
+receipt for delivery at tick 214. Production HTTPS Earth replay with a map source, the signed
+framed live control and native Factory access to the private pin remain open.
 
 A physical test in the Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
@@ -613,7 +621,8 @@ when supplied in place of the delivered cargo link. Verify the articulated
 recording in both viewers.
 Earth's browser Wasm builds with the same articulated Sim contract.
 Its native server tests cover the authorized Rhai context and its omission from
-an ungranted caller's resource list. The paired graphical replay is still open.
+an ungranted caller's resource list. The mixed-vehicle Earth rendering check
+remains open.
 
 Make the published module self-describing. Its versioned descriptor supplies a
 model name and version, a description, configurable properties with types, units,
