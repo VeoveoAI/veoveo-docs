@@ -426,12 +426,12 @@ on Earth's `tile-providers` branch until the code merges with it.
 
 Make Bevy and Nexus the implementation on canonical `veoveo-mcp-sim` Git
 `main`, with the same `sim` service identity and `sim__run` entry point.
-Qualify the release on a separately selectable native Lore preview, including
-a signed-in person managing runs through
+Publish that source to the existing Sim repository's native Lore `main` with
+the Sim Factory's memory setting. Verify the default serves the new revision
+and a signed-in person can manage its runs through
 [Axionomy's TimelineTree](#manage-simulation-runs-with-axionomys-timelinetree).
-After the deployed checks pass, publish that source to native Lore `main` as
-the default, verify it serves, and retire the Isaac execution service, its image
-and the separate `veoveo-runtime-sim` component.
+Retire the Isaac execution service, its image and the separate
+`veoveo-runtime-sim` component as part of the replacement.
 The [Sim design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#bevy-and-nexus-delivery-runs)
 describes its run, package and observation contracts. The
 [tick-hook and live playback revision](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/c98c8e29b613d88ea0fe8f9a4c5dac7897f2c4d2)
@@ -706,10 +706,10 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [x] Show several independent runs' ticks advancing over the same wall-clock interval.
       Cancel one while the others advance. Record workload, hardware, simultaneous
       active runs, ticks per second per run and observation latency as load increases.
-- [ ] Qualify the separately selectable native Lore preview through component tests,
-      deployed Hub and browser probes, then final model-driven acceptance. Publish the
-      checked Bevy and Nexus source to native Lore `main` with the Sim Factory sizing,
-      verify the default serves that revision, and retire the Isaac execution service.
+- [ ] Publish the component-tested Bevy and Nexus source to native Lore `main`
+      with the Sim Factory sizing. Verify the default serves that revision,
+      run the deployed Hub and browser probes, then final model-driven
+      acceptance, and verify retirement of the Isaac service.
 
 ## Later
 
