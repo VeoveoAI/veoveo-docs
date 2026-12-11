@@ -426,7 +426,7 @@ on Earth's `tile-providers` branch until the code merges with it.
 
 Bevy and Nexus are the implementation on canonical `veoveo-mcp-sim` Git
 `main`, with the same `sim` service identity and `sim__run` entry point.
-The existing Sim repository's native Lore `main` serves that source by default.
+The existing Sim repository's native Lore `main` serves Bevy and Nexus by default.
 Verify that a signed-in person can manage its runs through
 [Axionomy's TimelineTree](#manage-simulation-runs-with-axionomys-timelinetree).
 Retire the Isaac execution service, its image and the separate
@@ -446,6 +446,24 @@ points on the parent. The [Projects inspection and delivery guide revision](http
 passed both repository checks before promotion. A fresh native Lore readback
 matched the canonical Git tree, including executable modes. Signed Factory
 status verified that the default serves the published native revision.
+
+Canonical Git `main` now uses one `server` executable for normal startup and
+Factory. The hosted service and contract clients use the same Nexus run schema
+through the Hub SDK. Native registration starts without an Isaac worker. The
+hosted catalog exposes the delivery guide and caller-scoped package guides.
+Historical outputs remain readable under their existing grants. The release
+passed the macOS and Linux Docker checks. A fresh native checkout matched the
+release files and modes, and signed Factory status confirmed the exact
+revision serving on native `main`. The signed server advertised only the
+four Nexus run fields and refused the former project and controller arguments
+before Task creation. A new signed Task completed its pinned scenario in
+29 seconds. The owner reopened the retained result and selected the first
+delivery in the browser. The TimelineTree showed the west rover's native
+receipt at tick 309 and the run ended at tick 348. The signed Computer
+listed the delivery guide with its file manifest and read the matching bytes
+and Rhai context. Direct `skills/get` still requires an exact allowance in
+the Computer transport policy. The installation configuration and the
+signed caller's service inventory show no separate Isaac service.
 
 The reference installation uses one shared Factory template. A sparse memory
 override gives Sim `main` a 16 GiB ceiling. The default stays at 8 GiB, with a
