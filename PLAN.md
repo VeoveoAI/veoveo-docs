@@ -101,11 +101,11 @@ the HTTP a server declares besides MCP. Checklist section I.
 - [x] Implement a reusable caller-scoped Skills provider in the SDK. A server
       checks source grants when listing a skill, returning its manifest and
       reading its files. Separate packages can use the same authored name.
-      [SDK candidate](https://github.com/VeoveoAI/veoveo-hub-sdk/tree/caller-scoped-skills)
+      [SDK implementation](https://github.com/VeoveoAI/veoveo-hub-sdk/commit/ed2a4f420b88c1eef89ed3b2fc7f730efcb48316)
 - [x] Honor the provider's cache lifetime across Hub aggregation and pagination.
       Qualify the next request after a source-side revocation through a local Hub,
       including same-session reads, paged results and delegated calls.
-      [Hub candidate](https://github.com/VeoveoAI/veoveo-hub/tree/caller-scoped-skills)
+      [Hub implementation](https://github.com/VeoveoAI/veoveo-hub/commit/31ecbff3f69411280ed8a769a31a5f7051726a10)
 - [x] Qualify independently published vehicle guidance in an isolated installation.
       Two native repository owners published the same authored skill name. A
       signed caller lost discovery and exact reads for one package after its
@@ -427,7 +427,7 @@ on Earth's `tile-providers` branch until the code merges with it.
 
 ## 29. Simulation with Bevy and Nexus
 
-Bevy and Nexus are the implementation on canonical `veoveo-mcp-sim` Git
+Bevy and Nexus are the implementation on public `veoveo-mcp-sim` Git
 `main`, with the same `sim` service identity and `sim__run` entry point.
 The existing Sim repository's native Lore `main` serves Bevy and Nexus by default.
 Verify that a signed-in person can manage its runs through
@@ -524,8 +524,10 @@ The parent showed east delivered while the fork showed east still in transit,
 0.413 metres from the parent's pose. Both frames are available from the
 reference installation's signed owner-only Artifact viewer.
 
-The private Earth candidate passed the Docker checks on macOS and Linux using
-its pinned Sim contract in an authenticated operator build cache. On the isolated
+The Earth candidate passed the Docker checks on macOS and Linux using its pinned
+Sim contract in an authenticated operator build cache. An anonymous Git fetch
+since verified access to current Sim `main` and the exact contract revision Earth
+uses. Scenario and recording access still follows each caller's grants. On the isolated
 deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
 reroute at tick 12 and received the same acknowledgement when it retried the
 command ID. Stock Earth WebGPU on synthetic geographic tiles and local Bevy's
@@ -534,8 +536,8 @@ recording. It retained the original route acknowledgement and the native
 receipt for delivery at tick 214. A fresh native process returned that full
 receipt from the retained store, refused a changed tick and pose, and left
 the native head and facts unchanged. Production HTTPS Earth replay with a map
-source, signed framed live control and native Factory access to the private
-pin remain open.
+source, signed framed live control and an Earth native Factory build from the
+public pin remain open.
 
 A physical test in the Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
@@ -641,7 +643,7 @@ as the fleet grows. The team chooses its source layout and package name.
 
 The published ground-vehicle interface lets the package set chassis dimensions
 and mass and compute traction and yaw torque. The host supplies the ground,
-chassis collider and fixed cargo joint. A second interface on a private candidate
+chassis collider and fixed cargo joint. The ABI 2 interface on Sim `main`
 accepts a URDF assembly and wheel-motor bindings from the package itself. In a
 local physical run, an authored warehouse cart with a passive caster towed its
 trailer through a turn and delivered when the measured cargo link reached the
