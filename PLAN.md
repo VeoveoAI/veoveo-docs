@@ -530,13 +530,14 @@ reference installation's signed owner-only Artifact viewer.
 
 The Sim web replay and Earth direct-open revisions passed their Docker checks
 on macOS and Linux and were deployed for signed browser checks. One click
-from the selected report opened Sim 3D replay at tick 309. The owner orbited,
+from the selected report opened the JavaScript WebGL2 Sim replay at tick 309. The owner orbited,
 zoomed, sought tick zero, played to tick 65 and paused at 66, then used the
 delivery controls at ticks 309 and 348. The viewer read the original 349 frames
 with the same SHA-256, and the server refused tick 349. A separate click opened
 Earth at tick 309 with the same recording and delivery label. Browser Back
-returned to the report from either view. Mapped Earth rendering remains open
-because production map tiles were unavailable. [Sim replay](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/f682451c650b276682ea8abfa64cf37c7bd102dd) · [Earth direct open](https://github.com/VeoveoAI/veoveo-mcp-earth/commit/29dc62f36264351799232548032d876caff2bba6)
+returned to the report from either view. A web build of the Bevy viewer remains
+unqualified. Mapped Earth rendering remains open because production map tiles
+were unavailable. [Sim replay](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/f682451c650b276682ea8abfa64cf37c7bd102dd) · [Earth direct open](https://github.com/VeoveoAI/veoveo-mcp-earth/commit/29dc62f36264351799232548032d876caff2bba6)
 
 On the isolated deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
 reroute at tick 12 and received the same acknowledgement when it retried the
@@ -576,11 +577,12 @@ Write each implementation change in its owner's design first.
   A viewer joining late or reconnecting can resume from the latest observation.
   A recorder can account for every requested sample or identify a gap. Report when a
   command took effect or why it was refused. [SDK calls between servers](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#calls-to-other-servers)
-- Interactive 3D in the signed web App is the primary replay. It draws in local
-  metres using the recording's measured poses and works without map data. A
-  geographic scenario supplies a WGS84 anchor for the separate Earth view.
-  Desktop viewers and media exports are optional. Moving a camera, pausing
+- Viewers choose their own presentation and cadence. A local Bevy viewer draws in
+  metres. A geographic scenario supplies a WGS84 anchor for Earth. Both viewers can
+  follow the same live run or seek its retained recording. Moving a camera, pausing
   playback or disconnecting leaves the simulation clock under Sim's control.
+  Interactive 3D in the signed web App is the primary replay. Open it at the
+  selected tick with one action. Desktop use and media exports are optional.
 - Independent runs can advance concurrently. Each has its own commands, tick, model
   state, Axionomy history, Task cancellation and outputs. Measure active runs, bodies
   per run and observers per run separately. The Nexus candidate admits two GPU runs
@@ -763,7 +765,8 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       default and reopen its exact report from a fresh Recent runs view.
 - [ ] Launch a Nexus scenario in the signed App as a person with no retained runs.
       Reopen the retained report and verify the delivery in its interactive 3D
-      browser replay at the recorded tick.
+      browser replay at the recorded tick. Open its recording in Earth and
+      verify the displayed delivery tick.
 - [x] In the signed-in Sim App, open a retained run's native TimelineTree. Select a
       delivery, inspect its actual Axionomy exchange and receipt, and open 3D
       replay with one action at the matching recorded tick. Verify orbit, zoom,
