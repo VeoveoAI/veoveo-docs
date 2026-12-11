@@ -528,19 +528,24 @@ The parent showed east delivered while the fork showed east still in transit,
 0.413 metres from the parent's pose. Both frames are available from the
 reference installation's signed owner-only Artifact viewer.
 
-The [Earth replay revision](https://github.com/VeoveoAI/veoveo-mcp-earth/commit/7dd9411833e153dbc04f86c9424479fa3519c24e)
-passed all 145 Docker checks on both macOS and Linux and serves on native `main`.
-A signed browser received the original recording and showed the delivery at
-tick 309 after opening the viewer. Production map tiles were unavailable. On
-the isolated deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
+The Sim web replay and Earth direct-open revisions passed their Docker checks
+on macOS and Linux and were deployed for signed browser checks. One click
+from the selected report opened Sim 3D replay at tick 309. The owner orbited,
+zoomed, sought tick zero, played to tick 65 and paused at 66, then used the
+delivery controls at ticks 309 and 348. The viewer read the original 349 frames
+with the same SHA-256, and the server refused tick 349. A separate click opened
+Earth at tick 309 with the same recording and delivery label. Browser Back
+returned to the report from either view. Mapped Earth rendering remains open
+because production map tiles were unavailable. [Sim replay](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/f682451c650b276682ea8abfa64cf37c7bd102dd) · [Earth direct open](https://github.com/VeoveoAI/veoveo-mcp-earth/commit/29dc62f36264351799232548032d876caff2bba6)
+
+On the isolated deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
 reroute at tick 12 and received the same acknowledgement when it retried the
 command ID. Stock Earth WebGPU on synthetic geographic tiles and local Bevy's
 offscreen Metal renderer both showed ticks 12 and 214 from the same retained
 recording. It retained the original route acknowledgement and the native
 receipt for delivery at tick 214. A fresh native process returned that full
 receipt from the retained store, refused a changed tick and pose, and left
-the native head and facts unchanged. One-click Earth replay with a production
-map source and signed framed live control remain open.
+the native head and facts unchanged. Signed framed live control remains open.
 
 A physical test in the Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
@@ -759,15 +764,15 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [ ] Launch a Nexus scenario in the signed App as a person with no retained runs.
       Reopen the retained report and verify the delivery in its interactive 3D
       browser replay at the recorded tick.
-- [ ] In the signed-in Sim App, open that run's native TimelineTree. Select a
+- [x] In the signed-in Sim App, open a retained run's native TimelineTree. Select a
       delivery, inspect its actual Axionomy exchange and receipt, and open 3D
       replay with one action at the matching recorded tick. Verify orbit, zoom,
       play, pause and exact seek without map data. Reopen the same point by link.
-      Exercise a run with no deliveries and a caller whose snapshot or recording
-      access is removed.
-- [ ] From the same signed report, choose the separate Earth view and reach
-      the recording at the selected tick without a second launch click. Verify
-      mapped replay when the installation provides map data.
+- [ ] Repeat web replay for a run with no deliveries and for a caller whose
+      snapshot or recording access is removed.
+- [x] From the same signed report, choose the separate Earth view and reach
+      the recording at the selected tick without a second launch click.
+- [ ] Verify mapped Earth replay when the installation provides map data.
 - [x] From the tree, rerun the pinned scenario, fork at an earlier point, and
       select and apply an authorized scenario move on the child. Inspect
       the actual exchange and receipt. Compare the state at the fork
