@@ -472,7 +472,9 @@ is applied and serving on native Lore `main`. The component tests launched by
 URL with no marked project or retained report and followed an empty filtered
 page's cursor to the first report. Recent runs gives separate feedback when
 earlier pages exist, when the collection is exhausted, and when a read fails.
-A signed browser run from a first-use account remains open.
+The signed App on the default showed 13 readable reports, the URL launcher and
+the selected native TimelineTree. A signed browser run from a first-use
+account remains open.
 
 The longer Live Dispatch scenario let the owner reopen the successful parent from a
 fresh Recent runs view. Both rovers delivered at ticks 1918 and 2072. On a fresh view
@@ -500,8 +502,11 @@ reroute at tick 12 and received the same acknowledgement when it retried the
 command ID. Stock Earth WebGPU on synthetic geographic tiles and local Bevy's
 offscreen Metal renderer both showed ticks 12 and 214 from the same retained
 recording. It retained the original route acknowledgement and the native
-receipt for delivery at tick 214. Production HTTPS Earth replay with a map source, the signed
-framed live control and native Factory access to the private pin remain open.
+receipt for delivery at tick 214. A fresh native process returned that full
+receipt from the retained store, refused a changed tick and pose, and left
+the native head and facts unchanged. Production HTTPS Earth replay with a map
+source, signed framed live control and native Factory access to the private
+pin remain open.
 
 A physical test in the Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
@@ -621,8 +626,10 @@ when supplied in place of the delivered cargo link. Verify the articulated
 recording in both viewers.
 Earth's browser Wasm builds with the same articulated Sim contract.
 Its native server tests cover the authorized Rhai context and its omission from
-an ungranted caller's resource list. The mixed-vehicle Earth rendering check
-remains open.
+an ungranted caller's resource list. Earth WebGPU on synthetic geographic tiles
+and local Bevy Metal rendered the same retained mixed recording at the rover
+delivery on tick 299 and the cart cargo delivery on tick 551. Bevy verified all
+nine articulated link transforms against the recording.
 
 Make the published module self-describing. Its versioned descriptor supplies a
 model name and version, a description, configurable properties with types, units,
