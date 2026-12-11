@@ -495,6 +495,13 @@ systems rendered tick 163 and final delivery tick 2434 from those exact
 bytes in an app-owned Metal target. Both vehicle poses and delivery labels
 matched the recording.
 
+The owner reopened the reference parent and acted fork and read both original
+recordings through Artifact. At the shared tick 2072, stock Earth WebGPU held
+both recordings at the same camera and geographic anchor over synthetic terrain.
+The parent showed east delivered while the fork showed east still in transit,
+0.413 metres from the parent's pose. Both frames are available from the
+reference installation's signed owner-only Artifact viewer.
+
 The private Earth candidate passed the Docker checks on macOS and Linux using
 its pinned Sim contract in an authenticated operator build cache. On the isolated
 deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
@@ -727,20 +734,27 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       delivery, inspect its actual Axionomy exchange and receipt, and seek to the
       matching recorded tick. Reopen the same point by link. Exercise a run with
       no deliveries and a caller whose snapshot or recording access is removed.
-- [ ] From the tree, rerun the pinned scenario, fork at an earlier point, and
+- [x] From the tree, rerun the pinned scenario, fork at an earlier point, and
       select and apply an authorized scenario move on the child. Inspect
       the actual exchange and receipt. Compare the state at the fork
       to the uninterrupted parent, confirm the action's effective tick and its
       subsequent physical and economic outcome, then reopen both histories.
       Verify the parent is unchanged and a read-only caller cannot fork or act.
+      The signed owner workflow ran on the reference default. Physical
+      reconstruction, parent evidence equality and the reader's refusals were
+      checked on the isolated installation.
 - [x] On the reference default, reopen the parent in a fresh App view and select
       both concurrently advancing children. Follow each to its distinct retained
       report and distinguish the rerun from the fork at the recorded parent point.
 - [x] On the isolated installation, verify that a caller with access to only the
       parent sees no private child names, points or links.
-- [ ] Match the rover and delivery tick across both viewers, the retained recording
+- [x] Match the rover and delivery tick across both viewers, the retained recording
       and Axionomy's receipt. Retry the delivery event after restart. A run that
       misses its destination must finish without a delivery receipt.
+      The stock Earth renderer used synthetic geographic tiles and local Bevy
+      used an app-owned Metal target. Both displayed the same staged rover's
+      delivery at tick 214. A fresh native process recovered the original
+      receipt, and separate signed misses returned zero receipts.
 - [x] Show several independent runs' ticks advancing over the same wall-clock interval.
       Cancel one while the others advance. Record workload, hardware, simultaneous
       active runs, ticks per second per run and observation latency as load increases.
