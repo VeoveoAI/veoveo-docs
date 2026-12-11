@@ -122,9 +122,12 @@ the HTTP a server declares besides MCP. Checklist section I.
 - [x] Publish the updated SDK CLI in the reference Computer template. An owner
       restarted their Computer, reached the new version, and listed installed
       skills using the mounted CLI. [SDK revision](https://github.com/VeoveoAI/veoveo-hub-sdk/commit/ed2a4f420b88c1eef89ed3b2fc7f730efcb48316)
-- [ ] From a signed-in Computer on that version, list an authorized package,
-      open its manifest with `skill`, and read a nested file. Remove its source
-      grant and repeat. Verify another guide remains readable and restore the grant.
+- [x] From a signed-in Computer on the reference installation, `skills` listed
+      28 entries, including one authorized private package. `skill` returned its
+      matching manifest, and both `read` results matched the files at the pinned
+      repository revision.
+- [ ] Repeat discovery and file reads after removing a reference reader's source
+      grant. Verify another guide remains readable and restore the grant.
 
 ## 14. n8n: private editing in the Computer, team workflows through Lore links
 
@@ -465,7 +468,8 @@ delivery in the browser. The TimelineTree showed the west rover's native
 receipt at tick 309 and the run ended at tick 348. The signed Computer
 listed the delivery guide, fetched the matching manifest through
 `skills/get`, and read the exact Markdown and Rhai context. The reference
-check for private publisher packages and reader revocation remains open.
+Computer also listed and read an authorized private publisher package. Its
+reader-revocation check remains open (K9).
 The installation configuration and the signed caller's service inventory
 show no separate Isaac service.
 
@@ -524,11 +528,11 @@ The parent showed east delivered while the fork showed east still in transit,
 0.413 metres from the parent's pose. Both frames are available from the
 reference installation's signed owner-only Artifact viewer.
 
-The Earth candidate passed the Docker checks on macOS and Linux using its pinned
-Sim contract in an authenticated operator build cache. An anonymous Git fetch
-since verified access to current Sim `main` and the exact contract revision Earth
-uses. Scenario and recording access still follows each caller's grants. On the isolated
-deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
+The [Earth replay revision](https://github.com/VeoveoAI/veoveo-mcp-earth/commit/7dd9411833e153dbc04f86c9424479fa3519c24e)
+is on public Git `main` and passed all 145 Docker checks on both macOS and Linux.
+An anonymous Git fetch verified current Sim `main` and the exact contract revision
+Earth uses. Scenario and recording access still follows each caller's grants. On
+the isolated deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
 reroute at tick 12 and received the same acknowledgement when it retried the
 command ID. Stock Earth WebGPU on synthetic geographic tiles and local Bevy's
 offscreen Metal renderer both showed ticks 12 and 214 from the same retained
