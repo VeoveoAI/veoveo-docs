@@ -473,7 +473,12 @@ of that parent, the signed App showed the rerun and root fork advancing over a s
 0.624-second interval. The owner opened both live links and then their distinct
 completed reports. In a separate physical fork, the signed App observed ticks 64
 and 142 before Apply, then acknowledged the authored east reroute at tick 163.
-The retained receipt and physical outcome of that live action remain open.
+The owner reopened that failed Task and used **Retry report publication** to
+retain its stopped evidence without starting another simulation. The Task
+remained failed and its report showed completed physics. Reopening the exact
+TimelineTree point showed one route permit consumed at tick 163. West delivered
+at tick 1918 in both runs. East delivered at tick 2072 in the parent and tick
+2434 in the acted fork.
 
 The contract-pinned Earth candidate returned signed replay links for selected ticks.
 Graphical replay still needs the replay-capable Earth revision, the standard signed
