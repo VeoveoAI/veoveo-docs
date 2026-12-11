@@ -424,25 +424,27 @@ on Earth's `tile-providers` branch until the code merges with it.
 
 ## 29. Simulation with Bevy and Nexus
 
-Evolve `veoveo-mcp-sim` on a selectable factory branch. Keep the `sim` service identity
-and `sim__run` entry point. The Bevy host and its Nexus integration belong in that
-repository. After the Nexus branch passes qualification and becomes the base, retire
-the Isaac execution path, its image and the separate `veoveo-runtime-sim` component.
-Release requires a signed-in person to manage runs through
-[Axionomy's TimelineTree](#manage-simulation-runs-with-axionomys-timelinetree)
-on the selectable branch.
-The [selectable branch design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/bevy-nexus/crates/veoveo-mcp-sim/DESIGN.md#bevy-and-nexus-delivery-runs)
+Make Bevy and Nexus the implementation on canonical `veoveo-mcp-sim` Git
+`main`, with the same `sim` service identity and `sim__run` entry point.
+Qualify the release on a separately selectable native Lore preview, including
+a signed-in person managing runs through
+[Axionomy's TimelineTree](#manage-simulation-runs-with-axionomys-timelinetree).
+After the deployed checks pass, publish that source to native Lore `main` as
+the default, verify it serves, and retire the Isaac execution service, its image
+and the separate `veoveo-runtime-sim` component.
+The [Sim design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#bevy-and-nexus-delivery-runs)
 describes its run, package and observation contracts. The
 [tick-hook and live playback revision](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/c98c8e29b613d88ea0fe8f9a4c5dac7897f2c4d2)
 passed the repository Docker check on both builders. The subsequent
 [integrated feature revision](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/4562eefdf56ae1b9b35df3ffe88bd90c8500e038)
-passed both repository checks. The private Git feature branch now includes the
-[native TimelineTree, run family and move controls](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/b581acc22e47adc8ecbe626e020d58f50dbd1005).
-That revision passed the repository Docker check on macOS and Linux. The
+passed both repository checks. The revision with the
+[native TimelineTree, run family and move controls](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/b581acc22e47adc8ecbe626e020d58f50dbd1005)
+passed the repository Docker check on macOS and Linux. The
 [retained run family update](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/a0da75436fb3411e595ab7287becb3157aafb673)
 also passed on both builders. On the isolated deployment, opening the parent
 identified one rerun and two forks. Both fork origins reopened at their recorded
-points on the parent.
+points on the parent. The [Projects inspection and delivery guide revision](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/bc6b08ff4743a9099d4b6b3070ae744a46c2988c)
+is the source baseline for promotion.
 The reference installation's private native `bevy-nexus` branch now contains
 the checked retained family update. A fresh Lore clone matched all 145 files
 and their executable modes, and the base branch kept its previous head.
@@ -468,16 +470,19 @@ seconds, peaking at 7,654,522,880 bytes. The compressed experimental cache was
 749,801,334 bytes for 4,771,844 bytes of shaders. A cold build of the integrated
 source in the pinned Factory image then succeeded with an empty Cargo home and
 target directory. With a 16 GiB ceiling and zero memory reservation it took
-1,381 seconds and peaked at 16,169,324,544 bytes. The installation's template
-change has passed its installer plan. The selected reference branch still needs
-to serve a run owned by the signed-in person.
+1,381 seconds and peaked at 16,169,324,544 bytes.
+
+The installation target keeps
+the default Factory memory limit at 8 GiB and selects a 16 GiB limit for Sim,
+with zero CPU and memory requests. Qualify the selectable preview under that
+sizing and use it for Sim's native Lore `main` on cutover. The selected reference
+branch still needs to serve a run owned by the signed-in person.
 A physical test in the Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
 In a signed hosted run, the first rover's committed delivery triggered a Rhai
 reroute for the second rover at the next tick. The recording also identified
 the final hook action that could not take effect after the run ended.
-The [default branch design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md)
-describes the current base. Write each implementation change in its owner's design first.
+Write each implementation change in its owner's design first.
 
 ### The contract for a run
 
@@ -549,7 +554,7 @@ does not start a run. A reader can inspect its entities, model names and
 effective properties. Starting the simulation requires the run permission.
 
 The Nexus server's MCP instructions point agents to the embedded
-[`run-delivery` guide](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/bevy-nexus/crates/veoveo-mcp-sim/skills/run-delivery/SKILL.md).
+[`run-delivery` guide](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/skills/run-delivery/SKILL.md).
 It covers starting from a scenario
 URL, finding the physics tick at a selected point, applying a move to an
 advancing child, and reopening the family through Hub. On the isolated
@@ -701,9 +706,10 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [x] Show several independent runs' ticks advancing over the same wall-clock interval.
       Cancel one while the others advance. Record workload, hardware, simultaneous
       active runs, ticks per second per run and observation latency as load increases.
-- [ ] Qualify the selected factory branch through component tests, deployed Hub and
-      browser probes, then final model-driven acceptance. Promote it and retire the
-      previous execution path after those checks pass.
+- [ ] Qualify the separately selectable native Lore preview through component tests,
+      deployed Hub and browser probes, then final model-driven acceptance. Publish the
+      checked Bevy and Nexus source to native Lore `main` with the Sim Factory sizing,
+      verify the default serves that revision, and retire the Isaac execution service.
 
 ## Later
 
