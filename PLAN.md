@@ -456,11 +456,21 @@ directory under the 16 GiB ceiling.
 
 A signed owner started the pinned two-rover scenario with the installed Hub CLI on
 the default service. The run retained a 106,496-byte native snapshot and deliveries at
-ticks 309 and 348. The owner reopened its report by link in the signed App and selected
-tick 309 in the native TimelineTree. The view showed one cargo consumed and one delivery
-credited. Launching from the App and opening its run family and Earth replay remain
-separate checks. The App's button and keyboard action fix passed both repository checks
-and was published to native `main`.
+ticks 309 and 348. The owner reopened its report and selected tick 309 in the native
+TimelineTree. The view showed one cargo consumed and one delivery credited.
+
+After the App action fix passed both repository checks and reached native `main`,
+the owner launched the pinned scenario through Projects and reopened its retained
+report in the browser. From that report the owner started a rerun and forked at
+tick 309 with the authored east detour. The rerun reopened at tick zero. The fork's
+native receipt consumed one route permit at tick 310, when the trajectories first
+diverged. In the browser comparison, the east rover was 0.567 metres from the
+parent's recorded pose at tick 348. Acting on an already advancing child and
+reopening two concurrent children through the signed App are separate checks.
+
+The contract-pinned Earth candidate returned signed replay links for selected ticks.
+Graphical replay still needs the replay-capable Earth revision, the standard signed
+Earth App ingress and a working map source on the same installation.
 
 A physical test in the Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
