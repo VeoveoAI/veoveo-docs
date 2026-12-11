@@ -480,9 +480,19 @@ TimelineTree point showed one route permit consumed at tick 163. West delivered
 at tick 1918 in both runs. East delivered at tick 2072 in the parent and tick
 2434 in the acted fork.
 
-The contract-pinned Earth candidate returned signed replay links for selected ticks.
-Graphical replay still needs the replay-capable Earth revision, the standard signed
-Earth App ingress and a working map source on the same installation.
+The owner downloaded that fork's recording through signed Artifact access.
+Its size and SHA-256 matched the stopped invocation. The local Bevy replay
+systems rendered tick 163 and final delivery tick 2434 from those exact
+bytes in an app-owned Metal target. Both vehicle poses and delivery labels
+matched the recording.
+
+The contract-pinned Earth candidate returned signed replay links for selected
+ticks. The Hub-framed reroute control passed click and keyboard tests.
+Earth's macOS Docker check passed with the private dependency prefetched
+in the operator's build cache. Native Factory access to that pinned source
+remains unqualified. The reference still serves the earlier Earth revision.
+Graphical replay still needs the replay-capable Earth revision, standard
+signed App ingress and a working map source on the same installation.
 
 A physical test in the Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
