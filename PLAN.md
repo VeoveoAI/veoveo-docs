@@ -486,13 +486,14 @@ systems rendered tick 163 and final delivery tick 2434 from those exact
 bytes in an app-owned Metal target. Both vehicle poses and delivery labels
 matched the recording.
 
-The contract-pinned Earth candidate returned signed replay links for selected
-ticks. The Hub-framed reroute control passed click and keyboard tests.
-Earth's macOS Docker check passed with the private dependency prefetched
-in the operator's build cache. Native Factory access to that pinned source
-remains unqualified. The reference still serves the earlier Earth revision.
-Graphical replay still needs the replay-capable Earth revision, standard
-signed App ingress and a working map source on the same installation.
+The private Earth candidate passed the Docker checks on macOS and Linux using
+its pinned Sim contract in an authenticated operator build cache. On the isolated
+deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
+reroute at tick 12 and received the same acknowledgement when it retried the
+command ID. The delivery at tick 214 and the applied route matched the retained
+recording. Graphical Earth playback still needs the replay-capable revision,
+standard signed App ingress and a working map source on the same installation.
+Native Factory access to the private pin remains unqualified.
 
 A physical test in the Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
