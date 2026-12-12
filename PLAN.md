@@ -599,11 +599,13 @@ private `no-store`, and the admitted chassis was readable immediately
 after each refusal. Separate-caller and revoked mesh access remain open.
 
 Hub supports an [explicit full application entry](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/apps/DESIGN.md).
-Earth still needs to declare that entry. In the signed browser, Back
-reloaded the automatic launcher, which opened the globe again. Direct
-replay links verified playback at the selected tick. Verify that a single
-action opens the registered globe without a launcher history entry and
-one Back returns to the selected Simulation report.
+The Earth candidate aligned with current Sim passed 45 component tests,
+including typed app entry registration and the retained inline App controls.
+It is awaiting deployment. In the signed browser, Back reloads the deployed
+automatic launcher, which opens the globe again. Direct replay links verified
+playback at the selected tick. Verify that a single action opens the registered
+globe without a launcher history entry and one Back returns to the selected
+Simulation report.
 
 On the isolated deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
 reroute at tick 12 and received the same acknowledgement when it retried the
@@ -712,6 +714,21 @@ Background run with those inputs delivered east at 350 and west at 421.
   running after all browser tabs close. Show when that executor lacks a
   suitable device and distinguish this from a busy executor. Never switch
   the selected location silently.
+
+Sim now serves separate **Waiting for a server GPU slot** and
+**Background device unavailable** states. The original and reopened Task
+views preserve the distinction. When no world was started, an authorized
+caller can choose **Run again in browser** on the retained failure report
+to start from the pinned inputs at tick zero. An isolated Linux check
+made a real production WebGPU adapter request with neither GPU access nor
+a software driver. It verified the typed failure with a synthetic report
+URI. App component checks covered both Task views and the retry action.
+Three signed Background reruns from one retained street parent completed
+with distinct reports. While two Tasks advanced across overlapping
+observation intervals, the third showed **Waiting for a server GPU slot**
+in both its original and newly reopened Task views. It later showed
+advancing ticks and completed. Qualification on a signed GPU-free
+deployment remains open.
 
 Use the existing finite Sim Task, current caller grants, source digests,
 bounded vehicle packages, Rhai rules, live observation and control, native
