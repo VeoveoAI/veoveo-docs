@@ -875,6 +875,16 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       parent. Reject an incompatible continuation without starting over.
       Refuse a second executor, unauthorized or revoked reads, and invalid
       or stale browser observations. Verify a client cannot supply receipts.
+      At ticks 350 and 351, the signed App disabled forks to the other
+      execution location. Both signed requests were refused before Task
+      creation. A separate background fork with an incompatible continuation
+      retained a **Fork refused** report with **Run again** guidance and no
+      physical outcome or recording. At the initial native point of a
+      browser run, **Fork and apply** started a background child. Its frame
+      zero matched both chassis and all ten links exactly. The authorized
+      east detour took effect at tick 1 and its receipt consumed one route
+      permit. The west rover delivered at tick 421 and the east rover at 570.
+      The parent report, snapshot, recording and receipts stayed unchanged.
       A second signed tab owned by the same caller showed that another tab
       had started the run. It offered Task controls after one status read,
       without loading the viewer or opening a socket. A separate WebSocket
