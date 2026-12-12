@@ -577,8 +577,7 @@ eight wheels. The measured rotation of each wheel relative to its chassis
 agreed with the recording between ticks 120 and 121. Earth showed tread,
 hubs and painted body panels on real street tiles with normal depth.
 Across both deliveries, the lowest wheel mesh points were 31–150 mm above
-the sampled tiles. Terrain alignment, physical tire contact and a denied
-mesh read in the signed web viewer remain open.
+the sampled tiles. Terrain alignment and physical tire contact remain open.
 
 In Sim, **Focus** framed each rover separately at tick 421. Orbit and zoom
 left the held tick unchanged. The camera kept following the east rover
@@ -591,6 +590,13 @@ delivered east at tick 350 and west at 421. Both Bevy web views held tick
 wheel meshes. Sim’s **Focus** showed the sensor seated on both decks.
 Earth showed both rovers on real street tiles with normal depth, and the
 route markers partly obscured the wheels.
+
+The same signed owner read both Husky revisions' recordings, admitted
+chassis and shared wheels through Sim and Earth. After those reads,
+both origins refused each run's request for the other run's valid chassis.
+Sim returned a generic 403 and Earth an empty 404. The responses used
+private `no-store`, and the admitted chassis was readable immediately
+after each refusal. Separate-caller and revoked mesh access remain open.
 
 Hub supports an [explicit full application entry](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/apps/DESIGN.md).
 Earth still needs to declare that entry. In the signed browser, Back
@@ -691,6 +697,12 @@ reconstructed from tick zero. All 352 frames through the east delivery
 and 69 subsequent frames matched with unchanged controls. It inherited
 the east receipt and recorded a new native west point and receipt at tick
 420. The browser parent stayed unchanged.
+
+An existing signed owner used **Scenario URL** and **In this browser**
+to start an independent root with the same pinned street Husky inputs.
+One executor completed 420 measured WebGPU steps and retained 421 frames.
+Native receipts recorded east at tick 351 and west at 420. The
+Background run with those inputs delivered east at 350 and west at 421.
 
 - **Run in browser** runs Bevy's fixed clock, the vehicle controllers and
   Nexus physics in WebAssembly on the person's WebGPU device. It must work with a
