@@ -829,9 +829,22 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       ticks. Observe and control the run from another App. Verify the
       retained trajectory, delivery tick, receipt and execution location.
       Test missing browser WebGPU and unavailable background execution.
-- [ ] Start a background run, close the launching tab, then find the same
+- [x] Start a background run, close the launching tab, then find the same
       advancing Task and its completed report. Exercise concurrent browser
       and background runs, cancellation and loss of the executing tab.
+      After the background run’s launching tab closed, paired observations
+      advanced from ticks 147 to 152 in the browser run and 69 to 129 in the
+      background run.
+      After the browser executor closed, its observer last showed tick 156.
+      The signed failure report recorded a disconnect while awaiting the step
+      measurement at tick 157, with no mission result or recording. The
+      background run continued and completed. Its observer last showed
+      tick 416. The retained report and native TimelineTree both record east
+      delivery at tick 352 and west at the final tick, 417.
+      In another advancing pair, one **Cancel** click in the background Task’s
+      Sim App produced a signed cancelled status without a report link. Its
+      observer last showed tick 155. The browser run continued to signed
+      completion with a retained report. Its observer last showed tick 470.
 - [ ] In each location, rerun, fork at a selected point and fork with an
       action. Compare the prefix, effective tick, receipt and unchanged
       parent. Reject an incompatible continuation without starting over.
