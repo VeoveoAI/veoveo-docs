@@ -842,9 +842,11 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       tick 416. The retained report and native TimelineTree both record east
       delivery at tick 352 and west at the final tick, 417.
       In another advancing pair, one **Cancel** click in the background Task’s
-      Sim App produced a signed cancelled status without a report link. Its
-      observer last showed tick 155. The browser run continued to signed
-      completion with a retained report. Its observer last showed tick 470.
+      Sim App produced a signed cancelled status without an initial report
+      link. Its observer last showed tick 155. A later signed listing found
+      its retained report with zero deliveries and a 246,052-byte recording
+      through tick 155. The browser run continued to signed completion with
+      a retained report. Its observer last showed tick 470.
 - [ ] In each location, rerun, fork at a selected point and fork with an
       action. Compare the prefix, effective tick, receipt and unchanged
       parent. Reject an incompatible continuation without starting over.
@@ -881,8 +883,20 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       tick 74. An authorized read matched the 747,657-byte recording to its
       signed digest. The 484-frame recording contained the tick-36 vehicle
       reroute, and its deliveries matched the native receipts at tick 414 west
-      and tick 483 east. Signed browser checks for missing and revoked control
-      remain open.
+      and tick 483 east.
+      In a signed browser rerun of the street Husky scenario, Sim and Earth
+      advanced independently and both showed the west delivery at 414 and
+      the east delivery at the final tick, 471, with rerouting disabled.
+      Sim’s GET and Earth’s SSE carried identical 186,992-byte windows
+      covering all 120 measured frames from ticks 352 through 471. Fresh
+      openings of the same Task returned those bytes with rerouting disabled.
+      An independent authorized read verified the signed digest of the
+      729,226-byte recording, which contained 472 frames from ticks 0 through
+      471. Its final 120 frames matched both viewers before and after
+      reopening. The native timeline recorded delivery points at 414 and
+      471. After reopening, Earth showed both Huskies at stopped tick 471
+      on real street tiles with normal depth testing.
+      Signed browser checks for missing and revoked control remain open.
 - [x] Start a caller-owned run on the reference default through the installed Hub CLI.
       Reopen its exact retained report in the signed Sim App, select the first native
       delivery point, and inspect its displayed tick and economic effects.
@@ -903,8 +917,17 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       separate browser rerun. Both viewers served identical recording bytes,
       and their propagated Bevy link transforms and delivery matched the
       retained poses and native receipt.
-- [ ] Repeat web replay for a run with no deliveries and for a caller whose
-      snapshot or recording access is removed.
+- [x] Repeat web replay for a run with no deliveries.
+      A signed background run rerouted the west rover at tick 54 to local
+      X 80 m and Z 1.5 m, and the east rover at tick 55 to X 80 m and Z −1.5 m.
+      The mission failed at tick 3240. The native TimelineTree reopened at
+      tick zero with no exchanges or receipts. Both deployed web viewers
+      showed no deliveries at tick zero and at tick 3240. Each viewer’s
+      response matched the signed 1,291,126-byte recording with 3,241
+      consecutive frames. At tick 3240 Earth displayed **No deliveries
+      recorded** and hid **Next delivery**.
+- [ ] Recheck signed web access after removing snapshot and recording grants
+      separately. Verify the denied read and continued access to the other member.
 - [x] From the same signed report, choose the separate Earth view and reach
       the recording at the selected tick without a second launch click.
 - [ ] Resolve an admitted full application directly at its registered origin.
