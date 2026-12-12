@@ -679,6 +679,19 @@ browser and background were 19.9 cm for the east rover and 3.5 cm for the
 west rover. A GPU-free host and the remaining execution checks are still
 open.
 
+With the corrected street Husky model, a signed **Fork at this point**
+continued in Background from the east delivery at tick 350. All 351
+frames through that tick and the next 71 frames matched the parent with
+unchanged controls. The child inherited the east receipt and recorded
+its own west receipt at tick 421. The parent stayed unchanged. A separate
+**Run again** from the same parent ran in the browser and sent 421 ordered
+measurements including tick zero. The native receipts recorded east at
+tick 351 and west at 420. A fork of that rerun stayed in the browser and
+reconstructed from tick zero. All 352 frames through the east delivery
+and 69 subsequent frames matched with unchanged controls. It inherited
+the east receipt and recorded a new native west point and receipt at tick
+420. The browser parent stayed unchanged.
+
 - **Run in browser** runs Bevy's fixed clock, the vehicle controllers and
   Nexus physics in WebAssembly on the person's WebGPU device. It must work with a
   GPU-free Sim service. Explain that the executing tab must stay open. A
