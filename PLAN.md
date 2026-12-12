@@ -603,8 +603,16 @@ A separate isolated native solver run with the same input bytes completed
 421 steps, with east delivering at tick 351 and west at 421. Each of the
 eight wheels registered a positive upward normal impulse on the flat
 collider during the run. At their own delivery snapshots, three east
-wheels and two west wheels registered positive impulses. Continuous tire
-support and contact on elevation-derived terrain remain open.
+wheels and two west wheels registered positive impulses.
+
+An isolated native test used an independently authored synthetic 25 × 15
+elevation grid as its only ground, with 672 triangles and a 60 mm rise. All
+eight wheels registered positive upward normal impulses on raised triangles.
+Their peak lifts while supported ranged from 60.4 to 62.1 mm above their
+respective settled flat baselines, and all eight returned to level ground.
+Native receipts recorded the east delivery at tick 359 and the west delivery
+at 415. Continuous tire support, alignment to real terrain and browser or
+deployed execution on an elevation-derived surface remain open.
 
 The same signed owner read both Husky revisions' recordings, admitted
 chassis and shared wheels through Sim and Earth. After those reads,
@@ -900,7 +908,7 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 | Nexus 1 | Tick-stamped commands | Start with the existing velocity and motor setters. Define force accumulation, duration, late commands and missing or despawned entities. Check the measured response. |
 | Nexus 2 | Bulk observations | Keep exact single requests. Add opt-in pose and velocity observations for selected bodies. Benchmark 5,000 bodies per tick on native GPU and browser WebGPU, including readback bytes, throughput and latency. |
 | Nexus 3 | Vehicle dynamics | Sim owns the interface. Prove it with an independently authored ground rover. Other civilian vehicle families can supply their own models and reference scenes. |
-| Nexus 4 | Geographic scale | Exercise rigid contact on an elevation-derived triangle mesh. Treat curvature, gravity and centimetre-level local precision over 400 km as a later qualification across region boundaries. |
+| Nexus 4 | Geographic scale | An isolated native test verified rigid contact on a synthetic elevation-derived triangle mesh. Curvature, gravity and centimetre-level local precision over 400 km remain open across region boundaries. |
 | Nexus 5 | Batched scene queries | Define the workload before promising 10,000 rays per tick. Compare rays against a CPU reference and qualify swept shapes separately. |
 | Nexus 6 | Repeatability and checkpoints | Compare every body in repeat runs on the same build and device. Document cross-device limits. Prove checkpoint continuation against an uninterrupted run before offering physical resume. |
 | Nexus 7 | Native headless execution | Qualify the Bevy adapter with no window or surface. Compare tick-matched observations with a windowed run. |
