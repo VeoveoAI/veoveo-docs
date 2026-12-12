@@ -153,6 +153,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Simulation and robotics
 
+- A grant can change while a Task waits for a GPU. Keep its queue position across ownership checks and verify the pinned inputs as the current caller once the slot is available.
 - Build simulation on the existing owners (Lore, the factory, Tasks, Artifact); do not add a second job platform, registry or agent runtime.
 - The semantic engine decides at skill boundaries, never per physics step; physics owns poses and contacts, and solver state is never copied back each frame. Never fall back to another engine silently.
 - A run identity freezes resolved revisions, digests, configuration and seeds; a branch or `@LATEST` is not reproducible, and pins give traceability, not bitwise GPU determinism.

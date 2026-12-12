@@ -831,13 +831,12 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       Reopen the retained report and verify the delivery in its interactive Bevy
       browser replay at the recorded tick. Open its recording in Earth and
       verify the displayed delivery tick.
-- [x] The signed browser check opened the JavaScript WebGL2 replay with one
-      action at the selected TimelineTree tick. The replay displayed the matching
-      delivery and browser Back returned to the report.
-- [ ] In the signed-in Sim App, open the Bevy browser viewer with one action at
-      a selected native delivery point. Match the rendered pose and delivery to
-      the recorded physics tick and Axionomy receipt. Verify orbit, zoom, play,
-      pause and exact seek without map data. Reopen the same point by link.
+- [x] Open the Bevy viewer in one action from a native TimelineTree delivery.
+      The signed owner saw both Husky rovers at the selected delivery tick,
+      orbited and zoomed the camera, sought tick zero, played, paused and
+      returned to the first delivery. One Back returned to the same report.
+- [ ] Reopen that delivery by link and compare both rendered poses with the
+      retained coordinates and the delivery with the native Axionomy receipt.
 - [ ] Repeat web replay for a run with no deliveries and for a caller whose
       snapshot or recording access is removed.
 - [x] From the same signed report, choose the separate Earth view and reach
