@@ -545,8 +545,22 @@ reference installation produced deliveries at ticks 352 and 417. The owner
 opened the last delivery from the TimelineTree in both Bevy viewers. Sim
 loaded the chassis and wheel meshes with their published digests. Earth
 showed both Huskies on the road over real tiles at both delivery ticks with
-normal terrain occlusion. Exact wheel contact with the tile surface remains
-unmeasured.
+normal terrain occlusion.
+
+The signed owner reopened tick 414 in both Bevy viewers from a separate
+retained browser rerun of the same Husky example. Both viewer responses
+matched the signed recording byte for byte, with the same 729,226-byte
+length and SHA-256. Each paused inspector matched all 16 sampled GLB link
+poses to the recording, covering the base and front-left wheel of each
+rover at ticks 120, 121, 414 and 471. Between ticks 120 and 121, the
+front-left wheel rotated 9.770° on the east rover and 7.963° on the west
+rover relative to each chassis. The native TimelineTree showed west
+delivery at tick 414 and east at tick 471. Earth showed the rovers on the
+road with normal depth testing. The lowest points of the front-left wheel
+meshes were 21–218 mm above loaded tile ray hits across the samples, with
+21 mm at the west rover’s delivery and 139 mm at the east rover’s
+delivery. The visible clearance remains open. These measurements
+describe mesh geometry and the loaded tile surface.
 
 Hub supports an [explicit full application entry](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/apps/DESIGN.md).
 Earth still needs to declare that entry. The signed browser kept the
@@ -836,6 +850,19 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [ ] Follow one run live in Earth and the local Bevy viewer. From a second App, send
       a permitted reroute and verify the effective tick. Check refusal for a caller
       lacking that permission. Pause, reconnect and seek a viewer while physics proceeds.
+      The signed Earth and Sim web viewers followed one Task through Earth’s
+      automatic reauthorization without a reload. Earth’s stream ended
+      cleanly after 54.517 seconds, disabled control while reconnecting and
+      resumed advancing observations at tick 264 after tick 238. Both viewers
+      showed tick 465 and the west delivery at 414. When the run stopped, the
+      live views held ticks 468 and 469. The retained run ended at 471.
+      On a separate run, Earth’s form rerouted the east rover to local X 8.25 m
+      and Z −1.5 m. Sim acknowledged tick 36 and both viewers advanced past
+      tick 74. An authorized read matched the 747,657-byte recording to its
+      signed digest. The 484-frame recording contained the tick-36 vehicle
+      reroute, and its deliveries matched the native receipts at tick 414 west
+      and tick 483 east. Signed browser checks for missing and revoked control,
+      pausing and seeking during live execution remain open.
 - [x] Start a caller-owned run on the reference default through the installed Hub CLI.
       Reopen its exact retained report in the signed Sim App, select the first native
       delivery point, and inspect its displayed tick and economic effects.
@@ -850,8 +877,12 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       orbited and zoomed the camera, sought tick zero, played, paused and
       returned to the first delivery. One Back restored the report at its
       selected exchange with the later delivery still available.
-- [ ] Reopen that delivery by link and compare both rendered poses with the
+- [x] Reopen that delivery by link and compare both rendered poses with the
       retained coordinates and the delivery with the native Axionomy receipt.
+      The signed replay links reopened the west delivery at tick 414 on a
+      separate browser rerun. Both viewers served identical recording bytes,
+      and their propagated Bevy link transforms and delivery matched the
+      retained poses and native receipt.
 - [ ] Repeat web replay for a run with no deliveries and for a caller whose
       snapshot or recording access is removed.
 - [x] From the same signed report, choose the separate Earth view and reach
