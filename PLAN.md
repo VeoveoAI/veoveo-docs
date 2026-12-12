@@ -608,8 +608,14 @@ Write each implementation change in its owner's design first.
 The [Sim implementation](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/3d5eea7393f29eb0a636413035b1cb2d00af57d4)
 offers the same choice when starting from Projects, a scenario URL or the
 TimelineTree. It applies to new runs, reruns, forks and forks with an action.
-Both repository builds passed. The browser executor and independent live
-Bevy viewer still need signed end-to-end qualification.
+The [browser measurement update](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/6a85d815d587e61b1de992841e066f26d1e05536)
+passed both repository builds. In the signed Projects App the owner ran
+the Husky example in the browser. Sim received 472 consecutive measurements
+including the initial pose and retained the completed report. West delivered
+at tick 414 and east at 471. The background run of the same scenario delivered
+in the opposite order. Compare the physical trajectories before drawing
+conclusions about reproducibility across devices. Still verify a GPU-free
+host, the independent live viewer and the remaining execution checks.
 
 - **Run in browser** runs Bevy's fixed clock, the vehicle controllers and
   Nexus physics in WebAssembly on the person's WebGPU device. It works with a
