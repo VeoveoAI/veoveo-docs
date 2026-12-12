@@ -244,6 +244,6 @@ is a lesson, not history: change or remove it when it stops being true.
 - Run builds, checks and probes as unattended, logged scripts detached from SSH; recover a lost observer by invocation, never by relaunching.
 - When servers depend on one another's Rust contracts, an SDK revision can reach the producer's contract before it reaches the producer's runnable server. Qualify the intermediate commit as a contract input and select the complete server revision only after its dependency pins and service checks agree.
 - Give each probe its own names and directory, and check for existing targets before uploading remote scratch files to an explicitly named fresh destination. Reuse verified installers and tools from their known task directories, and delete throwaway repositories, artifacts and links afterwards.
-- A build host that also runs an installation needs a free-space floor checked before every build: parallel Docker checks filled its disk, and the kubelet evicted the installation's services and dropped their images.
+- Before a build on a shared node, check free space against peak build growth and the kubelet eviction threshold. Recovery needs the threshold plus the configured minimum reclaim, held through the pressure transition period.
 - jsonwebtoken refuses an `ML-DSA-87` header even when it only peeks at a token's claims; read an unverified token's header and claims with an algorithm-blind decoder before choosing its verifier.
 - ML-DSA signatures are randomized: compare a re-signed token's header and claims, never its bytes.

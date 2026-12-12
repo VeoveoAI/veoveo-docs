@@ -529,8 +529,11 @@ The parent showed east delivered while the fork showed east still in transit,
 reference installation's signed owner-only Artifact viewer.
 
 The signed Sim web App opened a retained delivery in Bevy at the selected tick.
-Playback and camera controls still need verification in that viewer. A new
-background run of the street example completed with both delivery receipts.
+The owner orbited, zoomed, sought the start, played, paused and returned to
+the first delivery. The TimelineTree’s **Run again** action ran the same
+scenario in the browser and retained a separate report. Both browser runs
+delivered at ticks 414 and 471. An exact trajectory comparison is still open.
+A background run of the street example completed with both delivery receipts.
 In the signed Earth viewer, the two simple bodies appeared on the street at
 the start and at both deliveries with ordinary terrain occlusion. Refined
 map tiles, the seek control and the next delivery control worked together.
