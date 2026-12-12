@@ -596,8 +596,13 @@ sensor seated on both decks. With normal depth on Earth, the lowest wheel
 mesh points were 186–295 mm above the sampled tiles at tick zero, 52–186 mm
 at tick 350 and 31–187 mm at tick 421. In Sim, the same points ranged from
 −3.8 to +0.3 mm relative to the flat floor across the delivery snapshots.
-Earth markers still obscure parts of the tires. Terrain alignment remains
-open.
+
+The signed browser test reopened the 652,072-byte recording in the deployed
+Earth viewer with both Huskies visible on real street tiles in normal depth
+and route guides off. The test switched **Show routes** on at held tick 351.
+The tick and both rounded chassis poses stayed the same. **Next delivery**
+moved to tick 420 with the guides still on. The test then turned them off.
+Terrain alignment remains open.
 
 A separate isolated native solver run with the same input bytes completed
 421 steps, with east delivering at tick 351 and west at 421. Each of the
@@ -622,9 +627,10 @@ private `no-store`, and the admitted chassis was readable immediately
 after each refusal. Separate-caller and revoked mesh access remain open.
 
 Hub supports an [explicit full application entry](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/apps/DESIGN.md).
-The Earth candidate aligned with current Sim passed 45 component tests,
-including typed app entry registration and the retained inline App controls.
-It is awaiting deployment. In the signed browser, Back reloads the deployed
+The unpublished direct-entry candidate aligned with current Earth and Sim
+passed 48 distinct component checks across MCP, inline App controls, the stream,
+terminal windows and route guides. The MCP checks included typed catalog
+registration. In the signed browser, Back reloads the deployed
 automatic launcher, which opens the globe again. Direct replay links verified
 playback at the selected tick. Verify that a single action opens the registered
 globe without a launcher history entry and one Back returns to the selected
@@ -1043,6 +1049,15 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       reopening. The native timeline recorded delivery points at 414 and
       471. After reopening, Earth showed both Huskies at stopped tick 471
       on real street tiles with normal depth testing.
+      In a separate signed browser test of a rerun, Earth held tick 167
+      across a clean SSE end. The test switched **Show routes** on during
+      reconnect while playback and reroute controls were hidden, and the
+      slider stayed at 167.
+      The renewed observation window spanned ticks 142–261 and preserved the
+      held tick and setting. **Resume live** rejoined at 261. Earth’s 120-frame
+      terminal window spanned ticks 301–420, with east delivery at 351 and
+      west at 420. The executor also ended at 420 with two deliveries. The
+      test observer excluded two unclassified events.
       Signed browser checks for missing and revoked control remain open.
 - [x] Start a caller-owned run on the reference default through the installed Hub CLI.
       Reopen its exact retained report in the signed Sim App, select the first native
