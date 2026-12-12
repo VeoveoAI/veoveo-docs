@@ -568,13 +568,36 @@ street over real 3D tiles with normal occlusion at ticks 0, 414, 1087 and
 the lowest mesh points ranged from 37 mm below to 282 mm above the loaded
 map triangles. A separate model measurement found that the wheel mesh’s
 sampled support radius exceeded its collision cylinder by 12.2–12.7 mm.
-Visible clearance and physical tire contact remain open.
+
+A separate signed Husky detour fork delivered west at tick 421 and east
+at 570. Both Bevy viewers read the same 571-frame recording and exact
+chassis and wheel meshes. Each inspector matched all 50 propagated link
+poses at ticks 0, 120, 121, 421 and 570, covering both chassis and all
+eight wheels. The measured rotation of each wheel relative to its chassis
+agreed with the recording between ticks 120 and 121. Earth showed tread,
+hubs and painted body panels on real street tiles with normal depth.
+Across both deliveries, the lowest wheel mesh points were 31–150 mm above
+the sampled tiles. Terrain alignment, physical tire contact and a denied
+mesh read in the signed web viewer remain open.
+
+In Sim, **Focus** framed each rover separately at tick 421. Orbit and zoom
+left the held tick unchanged. The camera kept following the east rover
+as the owner sought to tick 120, played and paused at tick 132. **Reset
+view** restored the full course at tick 570.
+
+A fresh signed background run with the corrected Husky sensor mount
+delivered east at tick 350 and west at 421. Both Bevy web views held tick
+350 and loaded the same 653,909-byte recording and matching chassis and
+wheel meshes. Sim’s **Focus** showed the sensor seated on both decks.
+Earth showed both rovers on real street tiles with normal depth, and the
+route markers partly obscured the wheels.
 
 Hub supports an [explicit full application entry](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/apps/DESIGN.md).
-Earth still needs to declare that entry. The signed browser kept the
-launcher between the report and the globe. One Back reopened the globe.
-Verify that a single action opens the registered globe without a launcher
-history entry and one Back returns to the selected Simulation report.
+Earth still needs to declare that entry. In the signed browser, Back
+reloaded the automatic launcher, which opened the globe again. Direct
+replay links verified playback at the selected tick. Verify that a single
+action opens the registered globe without a launcher history entry and
+one Back returns to the selected Simulation report.
 
 On the isolated deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
 reroute at tick 12 and received the same acknowledgement when it retried the
