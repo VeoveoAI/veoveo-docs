@@ -559,8 +559,16 @@ delivery at tick 414 and east at tick 471. Earth showed the rovers on the
 road with normal depth testing. The lowest points of the front-left wheel
 meshes were 21–218 mm above loaded tile ray hits across the samples, with
 21 mm at the west rover’s delivery and 139 mm at the east rover’s
-delivery. The visible clearance remains open. These measurements
-describe mesh geometry and the loaded tile surface.
+delivery.
+
+A signed detour replay confirmed both rovers’ horizontal placement on the
+street over real 3D tiles with normal occlusion at ticks 0, 414, 1087 and
+1200. West delivered at 414. East came closest to its detour target at
+1087 and missed the delivery. Across 32 readings from all eight tires,
+the lowest mesh points ranged from 37 mm below to 282 mm above the loaded
+map triangles. A separate model measurement found that the wheel mesh’s
+sampled support radius exceeded its collision cylinder by 12.2–12.7 mm.
+Visible clearance and physical tire contact remain open.
 
 Hub supports an [explicit full application entry](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/apps/DESIGN.md).
 Earth still needs to declare that entry. The signed browser kept the
