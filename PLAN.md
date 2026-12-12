@@ -537,13 +537,19 @@ map tiles, the seek control and the next delivery control worked together.
 
 The [Husky example](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-husky/README.md)
 passed a separate native GPU test. Both rovers delivered and all eight
-wheels rotated relative to their chassis. Verify the shared link meshes,
-ground contact and delivery receipts in both deployed Bevy views.
+wheels rotated relative to their chassis. A signed background run on the
+reference installation produced deliveries at ticks 352 and 417. The owner
+opened the last delivery from the TimelineTree in both Bevy viewers. Sim
+loaded the chassis and wheel meshes with their published digests. Earth
+showed both Huskies on the road over real tiles at both delivery ticks with
+normal terrain occlusion. Exact wheel contact with the tile surface remains
+unmeasured.
 
 Hub supports an [explicit full application entry](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/apps/DESIGN.md).
-Earth still needs to declare that entry. Its automatic launcher can cause
-Back to reopen the globe. Verify that a single action opens the registered
-globe and one Back returns to the selected Simulation report.
+Earth still needs to declare that entry. The signed browser kept the
+launcher between the report and the globe. One Back reopened the globe.
+Verify that a single action opens the registered globe without a launcher
+history entry and one Back returns to the selected Simulation report.
 
 On the isolated deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
 reroute at tick 12 and received the same acknowledgement when it retried the
