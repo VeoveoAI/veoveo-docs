@@ -875,6 +875,15 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       parent. Reject an incompatible continuation without starting over.
       Refuse a second executor, unauthorized or revoked reads, and invalid
       or stale browser observations. Verify a client cannot supply receipts.
+      A second signed tab owned by the same caller showed that another tab
+      had started the run. It offered Task controls after one status read,
+      without loading the viewer or opening a socket. A separate WebSocket
+      attempt closed before opening or exchanging data. The browser exposed
+      no HTTP status.
+      The original executor advanced after the close and completed with 421
+      measurements and native receipts at ticks 351 and 420. The device-absence
+      test hid the WebGPU API. Real device recovery and cross-caller checks
+      remain open.
 - [x] Start a delivery rover through `sim__run` from both an external scenario URL and
       a caller-authorized Hub URL. Exercise a refused read. Change the rover's traction
       in the downstream crate and measure the trajectory change on the same course.
