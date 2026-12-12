@@ -972,8 +972,14 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       no HTTP status.
       The original executor advanced after the close and completed with 421
       measurements and native receipts at ticks 351 and 420. The device-absence
-      test hid the WebGPU API. Real device recovery and cross-caller checks
-      remain open.
+      test hid the WebGPU API. A separate signed test deliberately destroyed
+      the executing browser’s WebGPU device after the tick 45 measurement.
+      Sim reported `deviceLost` while awaiting tick 46. The failed report
+      retained no physical result, recording, snapshot or delivery. A
+      separately selected **Run again** in the browser from the same parent
+      started at tick zero, completed 420 steps with 421 measurements and
+      recorded native receipts at tick 351 east and 420 west. The parent
+      stayed unchanged. Signed cross-caller permission checks remain open.
 - [x] Start a delivery rover through `sim__run` from both an external scenario URL and
       a caller-authorized Hub URL. Exercise a refused read. Change the rover's traction
       in the downstream crate and measure the trajectory change on the same course.
