@@ -615,13 +615,24 @@ The [browser measurement update](https://github.com/VeoveoAI/veoveo-mcp-sim/comm
 passed both repository builds. In the signed Projects App the owner ran
 the Husky example in the browser. Sim received 472 consecutive measurements
 including the initial pose and retained the completed report. West delivered
-at tick 414 and east at 471. The background run of the same scenario delivered
-in the opposite order. Compare the physical trajectories before drawing
-conclusions about reproducibility across devices. Still verify a GPU-free
+at tick 414 and east at 471. A browser rerun matched both delivery ticks.
+The owner forked that rerun at the west receipt. Sim verified every retained
+frame through tick 414. The child kept the west receipt and recorded a
+separate east exchange at tick 471.
+
+A second browser fork at the same point applied the east detour at tick 415.
+East first diverged at that tick and was 1.13 m from its parent position at
+tick 471. West followed the parent track throughout their common interval.
+The detour child reached the 1,200-tick limit with only the west delivery.
+The parent report and native snapshot digests stayed unchanged.
+
+The background run of the same scenario delivered in the opposite order.
+Compare the physical trajectories before drawing conclusions about
+reproducibility across devices. Still verify a GPU-free
 host, the independent live viewer and the remaining execution checks.
 
 - **Run in browser** runs Bevy's fixed clock, the vehicle controllers and
-  Nexus physics in WebAssembly on the person's WebGPU device. It works with a
+  Nexus physics in WebAssembly on the person's WebGPU device. It must work with a
   GPU-free Sim service. Explain that the executing tab must stay open. A
   separate observer can disconnect without ending the run.
 - **Run in background** submits the run to Sim's hosted executor. It keeps
@@ -837,7 +848,8 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [x] Open the Bevy viewer in one action from a native TimelineTree delivery.
       The signed owner saw both Husky rovers at the selected delivery tick,
       orbited and zoomed the camera, sought tick zero, played, paused and
-      returned to the first delivery. One Back returned to the same report.
+      returned to the first delivery. One Back restored the report at its
+      selected exchange with the later delivery still available.
 - [ ] Reopen that delivery by link and compare both rendered poses with the
       retained coordinates and the delivery with the native Axionomy receipt.
 - [ ] Repeat web replay for a run with no deliveries and for a caller whose
