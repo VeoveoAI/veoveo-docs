@@ -642,8 +642,8 @@ The parent report and native snapshot digests stayed unchanged.
 
 The background run of the same scenario delivered in the opposite order.
 Compare the physical trajectories before drawing conclusions about
-reproducibility across devices. Still verify a GPU-free
-host, the independent live viewer and the remaining execution checks.
+reproducibility across devices. A GPU-free host and the remaining execution
+checks are still open.
 
 - **Run in browser** runs Bevy's fixed clock, the vehicle controllers and
   Nexus physics in WebAssembly on the person's WebGPU device. It must work with a
@@ -856,13 +856,20 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       resumed advancing observations at tick 264 after tick 238. Both viewers
       showed tick 465 and the west delivery at 414. When the run stopped, the
       live views held ticks 468 and 469. The retained run ended at 471.
+      In a separate signed live run, Sim held tick 29 as the latest observation
+      reached 40 and sought tick 23 as it reached 43. **Follow live** rejoined
+      at 52 while the executor reached 54. Earth held tick 51 as its latest
+      observation reached 64 and sought tick 46 as it reached 66. **Resume
+      live** rejoined at 75 while the executor reached 77. Sim and Earth kept
+      their last observed ticks, 469 and 470, after the run stopped. The
+      retained run ended at 471.
       On a separate run, Earth’s form rerouted the east rover to local X 8.25 m
       and Z −1.5 m. Sim acknowledged tick 36 and both viewers advanced past
       tick 74. An authorized read matched the 747,657-byte recording to its
       signed digest. The 484-frame recording contained the tick-36 vehicle
       reroute, and its deliveries matched the native receipts at tick 414 west
-      and tick 483 east. Signed browser checks for missing and revoked control,
-      pausing and seeking during live execution remain open.
+      and tick 483 east. Signed browser checks for missing and revoked control
+      remain open.
 - [x] Start a caller-owned run on the reference default through the installed Hub CLI.
       Reopen its exact retained report in the signed Sim App, select the first native
       delivery point, and inspect its displayed tick and economic effects.
