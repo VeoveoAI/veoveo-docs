@@ -532,7 +532,7 @@ The signed Sim web App opened a retained delivery in Bevy at the selected tick.
 The owner orbited, zoomed, sought the start, played, paused and returned to
 the first delivery. The TimelineTree’s **Run again** action ran the same
 scenario in the browser and retained a separate report. Both browser runs
-delivered at ticks 414 and 471. An exact trajectory comparison is still open.
+delivered at ticks 414 and 471.
 A background run of the street example completed with both delivery receipts.
 In the signed Earth viewer, the two simple bodies appeared on the street at
 the start and at both deliveries with ordinary terrain occlusion. Refined
@@ -640,10 +640,13 @@ tick 471. West followed the parent track throughout their common interval.
 The detour child reached the 1,200-tick limit with only the west delivery.
 The parent report and native snapshot digests stayed unchanged.
 
-The background run of the same scenario delivered in the opposite order.
-Compare the physical trajectories before drawing conclusions about
-reproducibility across devices. A GPU-free host and the remaining execution
-checks are still open.
+Two browser reruns from the same parent matched both rovers’ recorded
+XYZ root positions across all 472 frames. The background rerun had a
+different execution compatibility ID and delivered in the opposite order.
+Across 418 shared frames, the largest root position differences between
+browser and background were 19.9 cm for the east rover and 3.5 cm for the
+west rover. A GPU-free host and the remaining execution checks are still
+open.
 
 - **Run in browser** runs Bevy's fixed clock, the vehicle controllers and
   Nexus physics in WebAssembly on the person's WebGPU device. It must work with a
@@ -829,6 +832,18 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       ticks. Observe and control the run from another App. Verify the
       retained trajectory, delivery tick, receipt and execution location.
       Test missing browser WebGPU and unavailable background execution.
+      On the deployed service, a signed browser rerun matched all 471 step
+      requests to their measurements. The browser trace counted 32,499
+      direct and 7,536 indirect submitted rigid-body dispatch calls and
+      942 completed solver readbacks totalling 1,522,272 bytes. Timing used
+      the browser clock. Both the executor and a separate observer reached
+      tick 471. A signed read verified the 472 retained frames and the native
+      delivery receipts at ticks 414 and 471.
+      A signed test hid the WebGPU API from one executor. The browser
+      sent one `deviceUnavailable` message, requested no Wasm or glue and
+      sent no measurements. The browser explained how to start a new
+      background run. The failed report contained no physical result or
+      recording, and no background run was started in its place.
 - [x] Start a background run, close the launching tab, then find the same
       advancing Task and its completed report. Exercise concurrent browser
       and background runs, cancellation and loss of the executing tab.
