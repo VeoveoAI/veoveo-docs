@@ -990,6 +990,11 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       east detour took effect at tick 1 and its receipt consumed one route
       permit. The west rover delivered at tick 421 and the east rover at 570.
       The parent report, snapshot, recording and receipts stayed unchanged.
+      A signed **Fork and apply** from Background into the browser at tick
+      zero matched the parent’s first frame exactly and left the parent
+      unchanged. Its tick-1 detour spent one route permit. The browser
+      completed 570 steps with 571 measurements. West delivered at tick 420
+      and east at 570.
       A second signed tab owned by the same caller showed that another tab
       had started the run. It offered Task controls after one status read,
       without loading the viewer or opening a socket. A separate WebSocket
