@@ -128,7 +128,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Measure gallery reloads and first-time scrolls to the last visible decoded thumbnail. A clickable card or a scroll back to images already in the document measures a different part of the experience.
 - A composed asset can draw on files in several repositories. Recheck access to each contributing file before serving a cached thumbnail, even when the root file is still readable.
 - Do not add a framework to the shared App UI: an App is one sandboxed document with nothing else to load, so React or Next.js add a build step and generated files for no gain. Use plain CSS and JavaScript.
-- A view in a sandboxed App frame inherits its opaque origin, with no session or storage. A full web application opens its app origin top-level (`ui/open-link`) and is never framed.
+- A nested frame inherits its sandboxed App's opaque origin and lacks a session and storage. Resolve a full application's registered origin before top-level navigation. Loading a second App to open that origin can trap browser Back in a loop.
 - Never serve repository or object-store content inline on an origin holding a session: HTML with only `nosniff` ran script and read the session. Use `Content-Security-Policy: sandbox` on a separate registrable domain.
 - `SameSite=Lax` cookies ride same-site requests, so a hostile file on a sibling origin can POST to authenticated routes; check `Origin` on every unsafe method.
 - WebAssembly needs `'wasm-unsafe-eval'`. A frame with `allow-scripts allow-same-origin` and `allow="webgpu"` on a dedicated origin gets WASM, WebGPU and storage.
@@ -140,6 +140,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Earth and the globe
 
+- Verify the map and the recorded vehicles in the same frame after tile refinement. A valid simulation tick can coexist with missing terrain or vehicles hidden inside mapped buildings.
 - The 3D tiles session ends after hours, and the tile crate treated failed tiles as settled. Renew the session once on a 400, shared by concurrent failures, and read `has_failed` to tell a failed tileset from an opening one.
 - The tile crate paints an ancestor until the whole cut below can paint; a screen-space error of about 16 CSS pixels cut time to detail from about 47 s to 12 s. Load gaps first.
 - Order camera and floating-origin moves before tile selection, and carry the camera's rotation into the new east-north-up frame on every zoom, or the view jumps and loses north.
@@ -168,6 +169,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Bevy, Nexus and WebGPU
 
+- A browser probe can claim a canvas by asking it for a rendering context before the engine starts. Observe the loaded WebAssembly, engine telemetry, controls and rendered frames without calling `getContext`.
 - Bevy's `Time<Real>` is the instant the previous frame finished drawing, so after a hidden tab the first frame back reads a stale time. Timing that maps a stream's times onto the page must read the present.
 - A hidden tab gets no animation frames while its WebSocket keeps receiving: keep only the newest state per entity and resume on visibility, so no backlog piles up for a stopped loop.
 - Cap each web frame at one fixed timestep of virtual time so a long frame slows the simulation instead of spiralling, and seal fixed-step packets with the duration actually consumed.

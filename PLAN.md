@@ -528,16 +528,22 @@ The parent showed east delivered while the fork showed east still in transit,
 0.413 metres from the parent's pose. Both frames are available from the
 reference installation's signed owner-only Artifact viewer.
 
-The Sim web replay and Earth direct-open revisions passed their Docker checks
-on macOS and Linux and were deployed for signed browser checks. One click
-from the selected report opened the JavaScript WebGL2 Sim replay at tick 309. The owner orbited,
-zoomed, sought tick zero, played to tick 65 and paused at 66, then used the
-delivery controls at ticks 309 and 348. The viewer read the original 349 frames
-with the same SHA-256, and the server refused tick 349. A separate click opened
-Earth at tick 309 with the same recording and delivery label. Browser Back
-returned to the report from either view. A web build of the Bevy viewer remains
-unqualified. Mapped Earth rendering remains open because production map tiles
-were unavailable. [Sim replay](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/f682451c650b276682ea8abfa64cf37c7bd102dd) · [Earth direct open](https://github.com/VeoveoAI/veoveo-mcp-earth/commit/29dc62f36264351799232548032d876caff2bba6)
+The signed Sim web App opened a retained delivery in Bevy at the selected tick.
+Playback and camera controls still need verification in that viewer. A new
+background run of the street example completed with both delivery receipts.
+In the signed Earth viewer, the two simple bodies appeared on the street at
+the start and at both deliveries with ordinary terrain occlusion. Refined
+map tiles, the seek control and the next delivery control worked together.
+
+The [Husky example](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-husky/README.md)
+passed a separate native GPU test. Both rovers delivered and all eight
+wheels rotated relative to their chassis. Verify the shared link meshes,
+ground contact and delivery receipts in both deployed Bevy views.
+
+Hub supports an [explicit full application entry](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/apps/DESIGN.md).
+Earth still needs to declare that entry. Its automatic launcher can cause
+Back to reopen the globe. Verify that a single action opens the registered
+globe and one Back returns to the selected Simulation report.
 
 On the isolated deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
 reroute at tick 12 and received the same acknowledgement when it retried the
@@ -593,8 +599,11 @@ Write each implementation change in its owner's design first.
 
 ### Choose where the simulation runs
 
-Give each new run, rerun, fork and fork with an action the same choice from
-Projects, a scenario URL and the TimelineTree.
+The [Sim implementation](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/3d5eea7393f29eb0a636413035b1cb2d00af57d4)
+offers the same choice when starting from Projects, a scenario URL or the
+TimelineTree. It applies to new runs, reruns, forks and forks with an action.
+Both repository builds passed. The browser executor and independent live
+Bevy viewer still need signed end-to-end qualification.
 
 - **Run in browser** runs Bevy's fixed clock, the vehicle controllers and
   Nexus physics in WebAssembly on the person's WebGPU device. It works with a
@@ -613,8 +622,11 @@ the browser as caller-supplied measurements. Sim owns the economic history
 and its receipts. Viewing a recording confers no right to run the model.
 
 Choose the execution location at launch and keep it fixed for that run.
-Verify the physical prefix before forking. Explain incompatibilities before
-offering a fresh rerun from tick zero.
+A fork at the initial point can use either location if the initial frames
+match exactly. After the first physics step, a fork requires the original
+execution location, a matching solver build and device profile, and exact
+reconstruction of the recorded prefix. Use **Run again** to start from tick
+zero on a different device.
 
 ### Manage simulation runs with Axionomy's TimelineTree
 
@@ -818,7 +830,17 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       snapshot or recording access is removed.
 - [x] From the same signed report, choose the separate Earth view and reach
       the recording at the selected tick without a second launch click.
-- [ ] Verify mapped Earth replay when the installation provides map data.
+- [ ] Resolve an admitted full application directly at its registered origin.
+      Verify that the catalog and Simulation open the globe without loading an
+      intermediate document. Verify the destination access check and one-step
+      return to the selected report through browser history.
+- [ ] Verify a street delivery on refined Earth tiles with ordinary depth
+      testing. Check the lane at start, arrival and after the detour. Return
+      to the selected Simulation report with one browser Back action.
+- [ ] Run two independently driven four-wheel rovers using a team-owned
+      URDF package. Inspect link-local meshes, material detail, tire contact
+      and measured wheel rotation up close in both Bevy web views at matching
+      ticks. Verify that a denied mesh read exposes no private assets.
 - [x] From the tree, rerun the pinned scenario, fork at an earlier point, and
       select and apply an authorized scenario move on the child. Inspect
       the actual exchange and receipt. Compare the state at the fork
