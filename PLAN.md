@@ -723,6 +723,17 @@ and 69 subsequent frames matched with unchanged controls. It inherited
 the east receipt and recorded a new native west point and receipt at tick
 420. The browser parent stayed unchanged.
 
+Independent signed street Husky reruns used the same pinned inputs with no
+reroutes. With matching build and device profile within each pair, the browser
+pair matched all 421 frames and the Background pair matched all 422. The
+comparisons covered both root poses, their velocities and all ten link
+transforms. The delivery receipts matched within each pair at distinct native
+points. Across execution locations on the same source release, tick zero matched and
+the first difference was at tick 1. Across shared ticks 0–420, peak position
+separation was 8.19 mm for roots and 9.54 mm for links. Browser receipts
+recorded east at tick 351 and west at 420. Background receipts recorded east at
+350 and west at 421.
+
 An existing signed owner used **Scenario URL** and **In this browser**
 to start an independent root with the same pinned street Husky inputs.
 One executor completed 420 measured WebGPU steps and retained 421 frames.
@@ -910,7 +921,7 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 | Nexus 3 | Vehicle dynamics | Sim owns the interface. Prove it with an independently authored ground rover. Other civilian vehicle families can supply their own models and reference scenes. |
 | Nexus 4 | Geographic scale | An isolated native test verified rigid contact on a synthetic elevation-derived triangle mesh. Curvature, gravity and centimetre-level local precision over 400 km remain open across region boundaries. |
 | Nexus 5 | Batched scene queries | Define the workload before promising 10,000 rays per tick. Compare rays against a CPU reference and qualify swept shapes separately. |
-| Nexus 6 | Repeatability and checkpoints | Compare every body in repeat runs on the same build and device. Document cross-device limits. Prove checkpoint continuation against an uninterrupted run before offering physical resume. |
+| Nexus 6 | Repeatability and checkpoints | [Signed street Husky reruns](#choose-where-the-simulation-runs) matched every recorded frame within each pair on the same build and device profile. Unrecorded state and cross-device repeatability remain open. Prove checkpoint continuation against an uninterrupted run before offering physical resume. |
 | Nexus 7 | Native headless execution | Qualify the Bevy adapter with no window or surface. Compare tick-matched observations with a windowed run. |
 | Nexus 8 | Typed Rhai setup | Bind spawning and scheduled commands in Sim first. Keep dynamics in Rust. Revisit reusable bindings when another consumer demonstrates the same need. |
 | Earth 1 | Rhai discovery and validation | List and validate the functions available in each context, including scene edits and cameras. |
