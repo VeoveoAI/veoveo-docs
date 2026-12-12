@@ -436,7 +436,10 @@ The existing Sim repository's native Lore `main` serves Bevy and Nexus by defaul
 Verify that a signed-in person can manage its runs through
 [Axionomy's TimelineTree](#manage-simulation-runs-with-axionomys-timelinetree).
 Retire the Isaac execution service, its image and the separate
-`veoveo-runtime-sim` component as part of the replacement.
+`veoveo-runtime-sim` component as part of the replacement. The audit found
+no Isaac or former worker image or command references in active pods or
+workload templates. The registry still lists former worker tags, and the
+legacy Git repository remains unarchived. Retirement remains open.
 The [Sim design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#bevy-and-nexus-delivery-runs)
 describes its run, package and observation contracts. The
 [tick-hook and live playback revision](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/c98c8e29b613d88ea0fe8f9a4c5dac7897f2c4d2)
@@ -577,19 +580,31 @@ eight wheels. The measured rotation of each wheel relative to its chassis
 agreed with the recording between ticks 120 and 121. Earth showed tread,
 hubs and painted body panels on real street tiles with normal depth.
 Across both deliveries, the lowest wheel mesh points were 31–150 mm above
-the sampled tiles. Terrain alignment and physical tire contact remain open.
+the sampled tiles.
 
 In Sim, **Focus** framed each rover separately at tick 421. Orbit and zoom
 left the held tick unchanged. The camera kept following the east rover
 as the owner sought to tick 120, played and paused at tick 132. **Reset
 view** restored the full course at tick 570.
 
-A fresh signed background run with the corrected Husky sensor mount
-delivered east at tick 350 and west at 421. Both Bevy web views held tick
-350 and loaded the same 653,909-byte recording and matching chassis and
-wheel meshes. Sim’s **Focus** showed the sensor seated on both decks.
-Earth showed both rovers on real street tiles with normal depth, and the
-route markers partly obscured the wheels.
+On the signed Background street run with the corrected Husky sensor mount, east
+delivered at tick 350 and west at 421. Both Bevy web viewers loaded the same
+653,909-byte recording and matching meshes. Each matched all 50 inspected
+link poses at ticks 0, 120, 121, 350 and 421 and all eight wheel rotations
+relative to their chassis from tick 120 to 121. Sim’s **Focus** showed the
+sensor seated on both decks. With normal depth on Earth, the lowest wheel
+mesh points were 186–295 mm above the sampled tiles at tick zero, 52–186 mm
+at tick 350 and 31–187 mm at tick 421. In Sim, the same points ranged from
+−3.8 to +0.3 mm relative to the flat floor across the delivery snapshots.
+Earth markers still obscure parts of the tires. Terrain alignment remains
+open.
+
+A separate isolated native solver run with the same input bytes completed
+421 steps, with east delivering at tick 351 and west at 421. Each of the
+eight wheels registered a positive upward normal impulse on the flat
+collider during the run. At their own delivery snapshots, three east
+wheels and two west wheels registered positive impulses. Continuous tire
+support and contact on elevation-derived terrain remain open.
 
 The same signed owner read both Husky revisions' recordings, admitted
 chassis and shared wheels through Sim and Earth. After those reads,
