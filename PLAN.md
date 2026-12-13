@@ -1086,6 +1086,11 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       started at tick zero, completed 420 steps with 421 measurements and
       recorded native receipts at tick 351 east and 420 west. The parent
       stayed unchanged. Signed cross-caller permission checks remain open.
+      The stock server suite also exercises one two-link vehicle through an
+      offline Browser Session. It accepts synthetic samples through tick 7.
+      A valid sample at tick 8 produces one replayable native receipt. A stale
+      sample, missing link or extra receipt field leaves the native store
+      unchanged.
       An isolated two-Husky test used a synthetic client, native Tasks in
       disposable PostgreSQL and in-memory Artifact uploads. The valid case
       completed with a report, nine frames, a snapshot and two native
@@ -1109,6 +1114,12 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [ ] Follow one run live in Earth and the local Bevy viewer. From a second App, send
       a permitted reroute and verify the effective tick. Check refusal for a caller
       lacking that permission. Pause, reconnect and seek a viewer while physics proceeds.
+      A signed Background street run showed **Watch live in 3D** and
+      **Follow in Earth** at ticks 25 and 96. **Follow in Earth** opened
+      the launcher and then Earth at live tick 420 while vehicle meshes
+      were still loading. One Back returned to the launcher, which
+      reopened Earth. An independent reopen of the completed Task offered
+      both replay choices.
       The signed Earth and Sim web viewers followed one Task through Earth’s
       automatic reauthorization without a reload. Earth’s stream ended
       cleanly after 54.517 seconds, disabled control while reconnecting and
