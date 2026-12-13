@@ -752,13 +752,15 @@ and 69 subsequent frames matched with unchanged controls. It inherited
 the east receipt and recorded a new native west point and receipt at tick
 420. The browser parent stayed unchanged.
 
-In a signed street Husky browser rerun, Earth rerouted the west rover to
-local X 4.5 m and Z 1.5 m at tick 21. West delivered at 254 and east at
-351. **Fork and apply** at the west receipt stayed in the browser. All
-255 measured frames through tick 254 matched, and the fork inherited the
-west reroute and delivery receipt. The first difference was at tick 255,
-when the east detour consumed one route permit. East delivered at tick
-572. The parent stayed unchanged.
+Signed street Husky reruns rerouted the west rover to local X 4.5 m and
+Z 1.5 m through Earth at tick 21 in the browser and through Sim MCP at
+tick 34 in Background. West delivered at 254 in both. **Fork and apply**
+at that receipt stayed in each parent's execution location. Each child
+matched its parent's 255 complete frames through tick 254 and inherited
+the west reroute and receipt. Both first differed at tick 255, when each
+east detour spent one route permit. The east delivery moved from 351 to
+572 in the browser and from 350 to 569 in Background. Both parents
+stayed unchanged.
 
 Independent signed street Husky reruns used the same pinned inputs with no
 reroutes. With matching build and device profile within each pair, the browser
@@ -1055,13 +1057,16 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       started at tick zero, completed 420 steps with 421 measurements and
       recorded native receipts at tick 351 east and 420 west. The parent
       stayed unchanged. Signed cross-caller permission checks remain open.
-      In an isolated test, valid synthetic measurements for two Huskies
-      produced two native delivery receipts at tick 8, both verified by
-      replay. Sim returned `rejectedMeasurement` for a stale tick or a
-      missing articulated link pose, and `rejectedMessage` for an added
-      receipt field. Each rejection returned no recording and left the
-      reopened native ledger at step 0. Deployed Task and report verification
-      for these rejection cases remains open.
+      An isolated two-Husky test used a synthetic client, native Tasks in
+      disposable PostgreSQL and in-memory Artifact uploads. The valid case
+      completed with a report, nine frames, a snapshot and two native
+      receipts at tick 8, both verified by replay. At tick 8, a stale sample
+      or missing link pose produced `rejectedMeasurement`, and an added
+      receipt field produced `rejectedMessage`. Each Task showed
+      `mission_failed` and linked to its diagnostic report. Each report
+      had no physical result, recording or snapshot, and the native ledger
+      stayed at step 0. Signed deployed Task and report verification for
+      these rejections remains open.
 - [x] Start a delivery rover through `sim__run` from both an external scenario URL and
       a caller-authorized Hub URL. Exercise a refused read. Change the rover's traction
       in the downstream crate and measure the trajectory change on the same course.
