@@ -624,13 +624,23 @@ chassis and shared wheels through Sim and Earth. After those reads,
 both origins refused each run's request for the other run's valid chassis.
 Sim returned a generic 403 and Earth an empty 404. The responses used
 private `no-store`, and the admitted chassis was readable immediately
-after each refusal. Separate-caller and revoked mesh access remain open.
+after each refusal. In one isolated signed Background run, the Task owner
+read the same pinned Husky chassis through Sim MCP before the model grant
+was withdrawn and after it was restored. A separate model publisher with
+source access and runs-read permission was refused the Task's mesh.
+Withdrawing only the Task owner's model access denied the mesh while the
+scenario and retained report remained readable. Signed cross-caller and
+revocation checks in the deployed Sim and Earth web viewers remain open.
 
 Hub supports an [explicit full application entry](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/apps/DESIGN.md).
 The unpublished direct-entry candidate aligned with current Earth and Sim
 passed 48 distinct component checks across MCP, inline App controls, the stream,
-terminal windows and route guides. The MCP checks included typed catalog
-registration. Both Earth replay actions in the signed parent comparison
+terminal windows and route guides. Isolated integration used the candidate's
+typed Earth registration, Hub admission and serialized host, and Sim's replay
+link code in a synthetic DOM. The declaration produced one navigation
+assignment to Earth in each test, preserving tick 0 or 350. Removing the
+declaration targeted the launcher. A caller without view permission received
+no direct mapping. Both Earth replay actions in the signed parent comparison
 first requested the deployed launcher. In the signed browser, Back reloads
 the automatic launcher, which opens the globe again. Direct replay links
 verified playback at the selected tick. Verify that a single action opens
