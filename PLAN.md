@@ -630,11 +630,12 @@ Hub supports an [explicit full application entry](https://github.com/VeoveoAI/ve
 The unpublished direct-entry candidate aligned with current Earth and Sim
 passed 48 distinct component checks across MCP, inline App controls, the stream,
 terminal windows and route guides. The MCP checks included typed catalog
-registration. In the signed browser, Back reloads the deployed
-automatic launcher, which opens the globe again. Direct replay links verified
-playback at the selected tick. Verify that a single action opens the registered
-globe without a launcher history entry and one Back returns to the selected
-Simulation report.
+registration. Both Earth replay actions in the signed parent comparison
+first requested the deployed launcher. In the signed browser, Back reloads
+the automatic launcher, which opens the globe again. Direct replay links
+verified playback at the selected tick. Verify that a single action opens
+the registered globe without a launcher history entry and one Back returns
+to the selected Simulation report.
 
 On the isolated deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
 reroute at tick 12 and received the same acknowledgement when it retried the
@@ -990,11 +991,17 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       east detour took effect at tick 1 and its receipt consumed one route
       permit. The west rover delivered at tick 421 and the east rover at 570.
       The parent report, snapshot, recording and receipts stayed unchanged.
-      A signed **Fork and apply** from Background into the browser at tick
-      zero matched the parent’s first frame exactly and left the parent
-      unchanged. Its tick-1 detour spent one route permit. The browser
-      completed 570 steps with 571 measurements. West delivered at tick 420
-      and east at 570.
+      A signed **Fork and apply** from the street Background run into the
+      browser at tick zero matched the parent’s first frame exactly and
+      left the parent unchanged. Its tick-1 detour spent one route permit.
+      The browser completed 570 steps with 571 measurements. West delivered
+      at tick 420 and east at 570. In the child, **Compare with parent**
+      showed the Background and Browser locations, labeled browser
+      measurements as caller-supplied and warned that device effects can
+      contribute to trajectory differences. At the last shared tick (421),
+      the east rover was 2.190 m from its parent position and the west rover
+      was 0.006 m from its parent position. Seeking to tick 0 showed exactly
+      zero separation for both.
       A second signed tab owned by the same caller showed that another tab
       had started the run. It offered Task controls after one status read,
       without loading the viewer or opening a socket. A separate WebSocket
