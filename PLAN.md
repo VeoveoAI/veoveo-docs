@@ -655,7 +655,10 @@ chassis and shared wheels through Sim and Earth. After those reads,
 both origins refused each run's request for the other run's valid chassis.
 Sim returned a generic 403 and Earth an empty 404. The responses used
 private `no-store`, and the admitted chassis was readable immediately
-after each refusal.
+after each refusal. In a deployed replay of the browser fork at the west
+delivery (tick 420), both signed Bevy viewers served the same 875,760-byte
+recording and matching chassis and wheel meshes. Six signed-out requests
+for those resources returned HTTP 401.
 
 In an isolated signed Background run through Sim MCP, the Task owner read
 the pinned Husky mesh before model access was withdrawn and after it was
@@ -1173,6 +1176,11 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       control refusal, both before and after a successful reroute. A deliberate
       retry required a newly accepted observation after reconnect, and late
       command results left current controls unchanged.
+      In one isolated signed App-origin session through Hub and Earth with
+      a synthetic Sim peer, all four visual reads succeeded. Reroutes returned
+      HTTP 403, 200, 403 and 200 as control was absent, granted, withdrawn and
+      restored. Refused reroutes caused no token exchange or peer command.
+      Each permitted reroute received one acknowledgement.
       Signed browser checks for missing and revoked control remain open.
 - [x] Start a caller-owned run on the reference default through the installed Hub CLI.
       Reopen its exact retained report in the signed Sim App, select the first native
