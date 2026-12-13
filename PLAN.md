@@ -675,19 +675,21 @@ admission after revocation and signed cross-caller and revocation checks
 in the deployed Sim and Earth web viewers remain open.
 
 Hub supports an [explicit full application entry](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/apps/DESIGN.md).
-An unpublished direct-entry candidate passed 48 component checks across MCP,
-inline App controls, the stream, terminal windows and route guides. Isolated
-integration checked typed Earth registration and Hub admission. An offline
-test exercised Sim's replay action and fresh report and point checks in a
-synthetic DOM with the signed Hub route fixtures. The admitted declaration
-produced one direct navigation assignment at each of ticks 0 and 350. The
-ordinary App path targeted the launcher. A caller without view permission
-received no direct mapping. Both Earth replay actions in the signed parent comparison
-first requested the deployed launcher. In the signed browser, Back reloads
-the automatic launcher, which opens the globe again. Direct replay links
-verified playback at the selected tick. Verify that a single action opens
-the registered globe without a launcher history entry and one Back returns
-to the selected Simulation report.
+The unpublished candidate passed component checks for typed registration,
+inline controls and live observation. Isolated signed Hub route tests verified
+direct bookmarks at ticks 0 and 350, the ordinary launcher path and no direct
+mapping without view permission. In isolated Chrome, the full Sim Runs UI and
+Hub host and proxy used that admission result with a synthetic report and
+destination. One **Replay in Earth** click at tick 350 added one history entry
+with zero launcher requests. One Back restored the selected delivery, which
+stayed selected throughout a 2.5-second observation. **Start** and selecting
+the delivery again worked.
+
+Both Earth replay actions in the signed parent comparison still requested the
+installed launcher first. In the signed browser, Back reloads the automatic
+launcher, which opens Earth again. Direct replay links verified playback at
+the selected tick. On the deployed site, verify direct navigation, the
+destination’s access check and a single Back to the selected report.
 
 On the isolated deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
 reroute at tick 12 and received the same acknowledgement when it retried the
