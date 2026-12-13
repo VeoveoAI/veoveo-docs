@@ -618,8 +618,18 @@ eight wheels registered positive upward normal impulses on raised triangles.
 Their peak lifts while supported ranged from 60.4 to 62.1 mm above their
 respective settled flat baselines, and all eight returned to level ground.
 Native receipts recorded the east delivery at tick 359 and the west delivery
-at 415. Continuous tire support, alignment to real terrain and browser or
-deployed execution on an elevation-derived surface remain open.
+at 415.
+
+An unpublished Sim build passed native GPU runs on flat ground and on a
+synthetic grid authored in Rhai with 25 × 15 samples, a 60 mm rise and a
+level apron. The delivery receipts replayed from their native predecessor
+points. East and west delivered at ticks 351 and 421 on flat ground and 359
+and 415 on the raised course. The raised-course recording retained 416
+frames. Over local X 3.5–4.5 m, the eight wheel centres reached peaks
+60.081–62.603 mm above their respective median heights in the final 12
+samples. Continuous tire support, alignment to real terrain, browser and
+deployed execution on an elevation-derived surface, and agreement across
+devices remain open.
 
 The same signed owner read both Husky revisions' recordings, admitted
 chassis and shared wheels through Sim and Earth. After those reads,
