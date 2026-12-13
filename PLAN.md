@@ -589,15 +589,26 @@ left the held tick unchanged. The camera kept following the east rover
 as the owner sought to tick 120, played and paused at tick 132. **Reset
 view** restored the full course at tick 570.
 
+In signed Earth replay at tick 254, the owner focused each Husky on refined
+street tiles at normal depth. Orbit and zoom kept the held tick. West focus
+persisted through seek, play, pause and **Next delivery**. Escape released
+focus to **Free camera**, and **All vehicles** restored the overview.
+
 On the signed Background street run with the corrected Husky sensor mount, east
 delivered at tick 350 and west at 421. Both Bevy web viewers loaded the same
 653,909-byte recording and matching meshes. Each matched all 50 inspected
 link poses at ticks 0, 120, 121, 350 and 421 and all eight wheel rotations
-relative to their chassis from tick 120 to 121. Sim’s **Focus** showed the
-sensor seated on both decks. With normal depth on Earth, the lowest wheel
-mesh points were 186–295 mm above the sampled tiles at tick zero, 52–186 mm
-at tick 350 and 31–187 mm at tick 421. In Sim, the same points ranged from
-−3.8 to +0.3 mm relative to the flat floor across the delivery snapshots.
+relative to their chassis from tick 120 to 121. A matched focus check
+repeated all 50 readings in each viewer. The first link was already selected,
+and each viewer made all 49 changes with trusted input. The closeups showed
+treads, hubs, sensors, decks and yellow panels on both rovers in both viewers.
+Earth lighting looked flat and Sim’s tires looked dark. At each rover’s own
+delivery, the independent Earth readings placed the lowest wheel mesh points
+31–186 mm above the sampled tiles. In the earlier normal-depth Earth readings,
+the lowest wheel mesh points were 186–295 mm above the sampled tiles at tick
+zero, 52–186 mm at tick 350 and 31–187 mm at tick 421. In Sim, the same points
+ranged from −3.8 to +0.3 mm relative to the flat floor across the delivery
+snapshots.
 
 The signed browser test reopened the 652,072-byte recording in the deployed
 Earth viewer with both Huskies visible on real street tiles in normal depth
@@ -722,9 +733,11 @@ the shared end, tick 351, and jumped to the first difference at tick 254.
 Both viewers matched the child recording at 351. At 254, Bevy 3D opened
 the parent and Earth opened the child with their exact recordings and
 meshes. Earth showed refined tiles at normal depth. Each replay added one
-entry without a launcher. One Back from either viewer restored the
-comparison at 254 and the child's selected west delivery. A copied link
-restored both selections. Reload preserved a seek to tick zero, and after
+entry without a launcher. One Back from each viewer restored the shared
+tick 254, the child's selected west delivery at tick 253 and both native
+Timeline links. Opening the child's move showed the detour receipt and
+the one route permit it consumed. A copied link restored both selections.
+Reload preserved a seek to tick zero, and after
 **Hide comparison** it kept the child delivery selected with the panel closed.
 Write each implementation change in its owner's design first.
 
@@ -1143,6 +1156,11 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       One Back reopened the same working Task through a fresh authorized
       read. The completed report then opened with both replay choices.
       An independent signed read confirmed delivery receipts at 350 and 421.
+      In a separate signed Browser rerun, **Follow in Earth** opened directly.
+      The owner focused east, held tick 117 while the executor advanced from
+      119 to 124, and resumed at tick 123 with the same focus. Independent
+      readback matched the observed positions at 108 and 114 to the recording,
+      confirmed deliveries at 351 and 420, and found the parent unchanged.
       In a signed Background rerun, Sim’s **Watch live in 3D** showed the
       child advancing at tick 290 while vehicle visuals were loading.
       One Back reopened the same Task at tick 375 through a fresh authorized
