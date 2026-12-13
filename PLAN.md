@@ -752,6 +752,14 @@ and 69 subsequent frames matched with unchanged controls. It inherited
 the east receipt and recorded a new native west point and receipt at tick
 420. The browser parent stayed unchanged.
 
+In a signed street Husky browser rerun, Earth rerouted the west rover to
+local X 4.5 m and Z 1.5 m at tick 21. West delivered at 254 and east at
+351. **Fork and apply** at the west receipt stayed in the browser. All
+255 measured frames through tick 254 matched, and the fork inherited the
+west reroute and delivery receipt. The first difference was at tick 255,
+when the east detour consumed one route permit. East delivered at tick
+572. The parent stayed unchanged.
+
 Independent signed street Husky reruns used the same pinned inputs with no
 reroutes. With matching build and device profile within each pair, the browser
 pair matched all 421 frames and the Background pair matched all 422. The
