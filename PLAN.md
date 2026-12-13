@@ -667,12 +667,13 @@ were the owner's reroutes at effective ticks 4 and 38. The delivery was at
 tick 960. In a separate retained run, Sim also refused the completed Task's
 mesh to a model publisher with source access and runs-read permission.
 
-After completion, with the scenario readable and model access withdrawn,
-Sim refused Background **Run again** and a native tick-zero fork before
-returning a Task handle. The run family stayed unchanged. The Browser
-rerun was refused at the execution availability check. Browser model
-admission after revocation and signed cross-caller and revocation checks
-in the deployed Sim and Earth web viewers remain open.
+With the scenario readable and model access withdrawn, isolated signed Sim
+MCP refused Background **Run again** and a native tick-zero fork before
+returning a Task handle. With Browser execution enabled, Sim refused the
+Browser rerun, native tick-zero fork and direct scenario URL request at model
+setup before returning a Task handle. The parent, run family and checked
+Recent runs stayed unchanged. Signed cross-caller and revocation checks in
+the deployed Sim and Earth web viewers remain open.
 
 Hub supports an [explicit full application entry](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/apps/DESIGN.md).
 The unpublished candidate passed component checks for typed registration,
