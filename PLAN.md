@@ -678,22 +678,21 @@ setup before returning a Task handle. The parent, run family and checked
 Recent runs stayed unchanged. Signed cross-caller and revocation checks in
 the deployed Sim and Earth web viewers remain open.
 
-Hub supports an [explicit full application entry](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/apps/DESIGN.md).
-The unpublished candidate passed component checks for typed registration,
-inline controls and live observation. Isolated signed Hub route tests verified
-direct bookmarks at ticks 0 and 350, the ordinary launcher path and no direct
-mapping without view permission. In isolated Chrome, the full Sim Runs UI and
-Hub host and proxy used that admission result with a synthetic report and
-destination. One **Replay in Earth** click at tick 350 added one history entry
-with zero launcher requests. One Back restored the selected delivery, which
-stayed selected throughout a 2.5-second observation. **Start** and selecting
-the delivery again worked.
+Earth uses Hub's [explicit full application entry](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/apps/DESIGN.md).
+Isolated signed Hub tests verified bookmarks at ticks 0 and 350. Withdrawing
+view permission blocked cached replay and live requests before forwarding.
+Restoring access let both requests through in the same sessions. Isolated
+Chrome exercised replay and live return with the full Apps host and synthetic
+run data and destinations.
 
-Both Earth replay actions in the signed parent comparison still requested the
-installed launcher first. In the signed browser, Back reloads the automatic
-launcher, which opens Earth again. Direct replay links verified playback at
-the selected tick. On the deployed site, verify direct navigation, the
-destination’s access check and a single Back to the selected report.
+In the signed Sim TimelineTree, **Replay in Earth** at tick 350 opened the
+deployed globe directly and added one history entry with zero launcher
+requests. Earth showed both Husky rovers with verified chassis and wheel
+meshes on refined street tiles with ordinary depth testing. One Back restored
+the selected delivery, and **Start** and selecting the delivery again worked.
+One signed Catalog click likewise opened Earth directly and showed a settled
+globe on real tiles in one document. Deployed destination denial and
+revocation remain open.
 
 On the isolated deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
 reroute at tick 12 and received the same acknowledgement when it retried the
@@ -709,6 +708,24 @@ different vehicles and gave the caller precedence when both addressed one vehicl
 In a signed hosted run, the first rover's committed delivery triggered a Rhai
 reroute for the second rover at the next tick. The recording also identified
 the final hook action that could not take effect after the run ended.
+
+In a signed browser Husky run, the west delivery at tick 253 scheduled a Rhai
+reroute for the east rover to X 8 m and Z −1.5 m at tick 254. A browser
+**Fork and apply** at the west receipt matched all 254 frames through tick
+253 and inherited that receipt. At tick 254 the native detour spent one
+route permit and superseded the Rhai request, changing east's target to
+X 10.25 m at the same Z. East delivered at tick 570 in the child and 351 in
+the unchanged parent.
+
+In the signed Runs App, **Compare with parent** showed both decisions at
+the shared end, tick 351, and jumped to the first difference at tick 254.
+Both viewers matched the child recording at 351. At 254, Bevy 3D opened
+the parent and Earth opened the child with their exact recordings and
+meshes. Earth showed refined tiles at normal depth. Each replay added one
+entry without a launcher. One Back from either viewer restored the
+comparison at 254 and the child's selected west delivery. A copied link
+restored both selections. Reload preserved a seek to tick zero, and after
+**Hide comparison** it kept the child delivery selected with the panel closed.
 Write each implementation change in its owner's design first.
 
 ### The contract for a run
@@ -1120,12 +1137,12 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [ ] Follow one run live in Earth and the local Bevy viewer. From a second App, send
       a permitted reroute and verify the effective tick. Check refusal for a caller
       lacking that permission. Pause, reconnect and seek a viewer while physics proceeds.
-      A signed Background street run showed **Watch live in 3D** and
-      **Follow in Earth** at ticks 25 and 96. **Follow in Earth** opened
-      the launcher and then Earth at live tick 420 while vehicle meshes
-      were still loading. One Back returned to the launcher, which
-      reopened Earth. An independent reopen of the completed Task offered
-      both replay choices.
+      On a signed Background street run, **Follow in Earth** opened
+      directly with one history entry and zero launcher requests. Earth
+      advanced from tick 346 to 361 while meshes and tiles were loading.
+      One Back reopened the same working Task through a fresh authorized
+      read. The completed report then opened with both replay choices.
+      An independent signed read confirmed delivery receipts at 350 and 421.
       In a signed Background rerun, Sim’s **Watch live in 3D** showed the
       child advancing at tick 290 while vehicle visuals were loading.
       One Back reopened the same Task at tick 375 through a fresh authorized
@@ -1219,9 +1236,18 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       Verify that the catalog and Simulation open the globe without loading an
       intermediate document. Verify the destination access check and one-step
       return to the selected report through browser history.
-- [ ] Verify a street delivery on refined Earth tiles with ordinary depth
+      The signed Catalog reached a settled globe. Simulation opened Earth
+      directly from a selected delivery and a live Task. One Back restored
+      the selected Timeline or the same working Task, respectively. Verify
+      destination denial and grant withdrawal on deployed Earth.
+- [x] Verify a street delivery on refined Earth tiles with ordinary depth
       testing. Check the lane at start, arrival and after the detour. Return
       to the selected Simulation report with one browser Back action.
+      The same 877,139-byte Background recording showed both rovers on the
+      roadway at tick zero, west's delivery at 254, after the detour at 365,
+      and east's delivery at 569.
+      In a separate signed street replay, one Back restored the selected
+      receipt. Tire clearance and geographic calibration remain open.
 - [ ] Run two independently driven four-wheel rovers using a team-owned
       URDF package. Inspect link-local meshes, material detail, tire contact
       and measured wheel rotation up close in both Bevy web views at matching
