@@ -620,16 +620,25 @@ respective settled flat baselines, and all eight returned to level ground.
 Native receipts recorded the east delivery at tick 359 and the west delivery
 at 415.
 
-An unpublished Sim build passed native GPU runs on flat ground and on a
-synthetic grid authored in Rhai with 25 × 15 samples, a 60 mm rise and a
-level apron. The delivery receipts replayed from their native predecessor
-points. East and west delivered at ticks 351 and 421 on flat ground and 359
-and 415 on the raised course. The raised-course recording retained 416
-frames. Over local X 3.5–4.5 m, the eight wheel centres reached peaks
-60.081–62.603 mm above their respective median heights in the final 12
-samples. Continuous tire support, alignment to real terrain, browser and
-deployed execution on an elevation-derived surface, and agreement across
-devices remain open.
+Two signed root runs in deployed Sim used the same synthetic Rhai course
+with a 25 × 15 elevation grid, a 60 mm rise and a level apron. Native
+receipts matched the retained deliveries. The browser run retained 418
+frames and delivered east at tick 359 and west at 417. The Background
+run retained 416 frames and delivered east at 361 and west at 415. Each
+delivery differed by two ticks between placements. Across the eight
+wheel centres, peak height over local X 3.5–4.5 m exceeded each wheel’s
+median height in its final 12 samples by 60.1–62.0 mm in the browser and
+59.8–64.5 mm in Background. For each run, Sim’s Bevy replay matched all
+20 sampled mesh transforms, covering five links per rover at its crest and
+arrival. Continuous tire support, cross-device equivalence and geographic
+calibration remain open.
+
+Earth uses the updated recording contract and requires a geographic
+anchor. It returned HTTP 422 with code `local_frame` for the authorized
+browser recording of the synthetic course. In a separate geographic
+street replay at tick 365, Earth loaded real tiles with normal depth.
+The front-left wheel meshes stood 160 mm above the loaded tile surface
+for the east rover and 100 mm for the west rover.
 
 The same signed owner read both Husky revisions' recordings, admitted
 chassis and shared wheels through Sim and Earth. After those reads,
