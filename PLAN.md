@@ -724,8 +724,7 @@ XYZ root positions across all 472 frames. The background rerun had a
 different execution compatibility ID and delivered in the opposite order.
 Across 418 shared frames, the largest root position differences between
 browser and background were 19.9 cm for the east rover and 3.5 cm for the
-west rover. A GPU-free host and the remaining execution checks are still
-open.
+west rover.
 
 With the corrected street Husky model, a signed **Fork at this point**
 continued in Background from the east delivery at tick 350. All 351
@@ -767,19 +766,15 @@ Background run with those inputs delivered east at 350 and west at 421.
   the selected location silently.
 
 Sim now serves separate **Waiting for a server GPU slot** and
-**Background device unavailable** states. The original and reopened Task
-views preserve the distinction. When no world was started, an authorized
-caller can choose **Run again in browser** on the retained failure report
-to start from the pinned inputs at tick zero. An isolated Linux check
-made a real production WebGPU adapter request with neither GPU access nor
-a software driver. It verified the typed failure with a synthetic report
-URI. App component checks covered both Task views and the retry action.
+**Background device unavailable** states. When no world was started, an
+authorized caller can choose **Run again in browser** on the retained
+failure report to start from the pinned inputs at tick zero. App component
+checks covered the distinction in both Task views and the retry action.
 Three signed Background reruns from one retained street parent completed
 with distinct reports. While two Tasks advanced across overlapping
 observation intervals, the third showed **Waiting for a server GPU slot**
 in both its original and newly reopened Task views. It later showed
-advancing ticks and completed. Qualification on a signed GPU-free
-deployment remains open.
+advancing ticks and completed.
 
 Use the existing finite Sim Task, current caller grants, source digests,
 bounded vehicle packages, Rhai rules, live observation and control, native
@@ -968,6 +963,16 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       sent no measurements. The browser explained how to start a new
       background run. The failed report contained no physical result or
       recording, and no background run was started in its place.
+      A signed CLI submission sent the private Husky scenario through an
+      isolated Hub to Linux Sim with no GPU device or software GPU driver.
+      Two signed run-status reads returned a failed Background
+      state with `deviceUnavailable`. The retained Artifact belonged to
+      the caller and the stopped observation window was empty. The report
+      contained no physical outcome, recording or native snapshot.
+      Timeline inspection refused the missing snapshot. The test client
+      did not retain the Hub Task handle. Verify `tasks/get` on a fresh
+      submission and exercise browser execution and live controls on a
+      GPU-free deployment.
 - [x] Start a background run, close the launching tab, then find the same
       advancing Task and its completed report. Exercise concurrent browser
       and background runs, cancellation and loss of the executing tab.
