@@ -640,6 +640,16 @@ street replay at tick 365, Earth loaded real tiles with normal depth.
 The front-left wheel meshes stood 160 mm above the loaded tile surface
 for the east rover and 100 mm for the west rover.
 
+A signed Sim browser check offered both **Replay in 3D** and **Replay in
+Earth** on the historical street report at tick 350. At ticks 359 and 361,
+the local Browser and Background reports offered **Replay in 3D** as their
+only replay action.
+All three offered **Open pose recording**. A new signed local Background
+Task showed six advancing observations from tick 11 through 363 with
+**Watch live in 3D** as its only live-view action. On completion, Runs
+entered the new report’s loading state and then showed that report without
+showing the previous street report’s actions again.
+
 The same signed owner read both Husky revisions' recordings, admitted
 chassis and shared wheels through Sim and Earth. After those reads,
 both origins refused each run's request for the other run's valid chassis.
@@ -665,14 +675,14 @@ admission after revocation and signed cross-caller and revocation checks
 in the deployed Sim and Earth web viewers remain open.
 
 Hub supports an [explicit full application entry](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/apps/DESIGN.md).
-The unpublished direct-entry candidate aligned with current Earth and Sim
-passed 48 distinct component checks across MCP, inline App controls, the stream,
-terminal windows and route guides. Isolated integration used the candidate's
-typed Earth registration, Hub admission and serialized host, and Sim's replay
-link code in a synthetic DOM. The declaration produced one navigation
-assignment to Earth in each test, preserving tick 0 or 350. Removing the
-declaration targeted the launcher. A caller without view permission received
-no direct mapping. Both Earth replay actions in the signed parent comparison
+An unpublished direct-entry candidate passed 48 component checks across MCP,
+inline App controls, the stream, terminal windows and route guides. Isolated
+integration checked typed Earth registration and Hub admission. An offline
+test exercised Sim's replay action and fresh report and point checks in a
+synthetic DOM with the signed Hub route fixtures. The admitted declaration
+produced one direct navigation assignment at each of ticks 0 and 350. The
+ordinary App path targeted the launcher. A caller without view permission
+received no direct mapping. Both Earth replay actions in the signed parent comparison
 first requested the deployed launcher. In the signed browser, Back reloads
 the automatic launcher, which opens the globe again. Direct replay links
 verified playback at the selected tick. Verify that a single action opens
