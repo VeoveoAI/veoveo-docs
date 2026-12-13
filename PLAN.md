@@ -963,16 +963,18 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       sent no measurements. The browser explained how to start a new
       background run. The failed report contained no physical result or
       recording, and no background run was started in its place.
-      A signed CLI submission sent the private Husky scenario through an
-      isolated Hub to Linux Sim with no GPU device or software GPU driver.
-      Two signed run-status reads returned a failed Background
-      state with `deviceUnavailable`. The retained Artifact belonged to
-      the caller and the stopped observation window was empty. The report
-      contained no physical outcome, recording or native snapshot.
-      Timeline inspection refused the missing snapshot. The test client
-      did not retain the Hub Task handle. Verify `tasks/get` on a fresh
-      submission and exercise browser execution and live controls on a
-      GPU-free deployment.
+      A signed CLI submitted the private Husky scenario to Background
+      through an isolated Hub. Linux Sim had no GPU device or software
+      GPU driver. Two signed `tasks/get` reads of the same
+      Task showed it failed with `mission_failed` and `deviceUnavailable`
+      and returned no result. Both named the same report and matched the
+      native Sim run through observation metadata. Two signed Sim status
+      reads confirmed the failure. The 1,237-byte retained report belonged
+      to the caller and contained no physical outcome, recording or native
+      snapshot.
+      Stopped observations were empty and Timeline inspection refused the
+      missing snapshot. Browser execution and live controls on a GPU-free
+      deployment remain open.
 - [x] Start a background run, close the launching tab, then find the same
       advancing Task and its completed report. Exercise concurrent browser
       and background runs, cancellation and loss of the executing tab.
