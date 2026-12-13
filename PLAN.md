@@ -1131,16 +1131,19 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       signed test opened a completed child from its saved Task link. One
       Back from Bevy replay at tick 350 restored the child’s selected
       delivery, and tick 421 remained selectable.
-      In a signed Browser street run, one Earth command rerouted the east
-      rover to local X 10.25 m and Z −1.5 m, effective at tick 44. Both Bevy
-      viewers observed the change while the run advanced. Earth held tick
-      244 as its stream ended cleanly after tick 310. Playback and reroute
-      controls closed during reconnect. The renewed window at 215–334
-      contained the held tick and the tick-44 route change. **Resume live**
-      rejoined at 334. Both stopped windows at 451–570 matched the signed
-      879,796-byte recording of 571 frames. Native receipts matched west
-      delivery at 420 and east at 570. At delivery the east rover was
-      0.389 m from the new destination and 2.193 m from the original.
+      A signed Browser street run applied two Earth reroutes to the east
+      rover. The first took effect at tick 46. Earth held tick 259 across
+      a clean stream renewal, with playback and rerouting unavailable
+      during reconnect. **Resume live** rejoined at 360, and the second
+      acknowledgement reported effective tick 368. Both Bevy viewers
+      observed both route changes, and their stopped windows matched the
+      signed 568-frame recording. Native receipts marked west delivery
+      at 420 and east at 567. The east rover delivered 0.388 m from its
+      final target, outside both earlier arrival regions. A same-browser
+      **Fork at this point** at west tick 420 preserved exactly the two
+      original commands and matched all 421 frames through the fork and
+      all 147 later frames. It inherited the west receipt and produced a
+      matching east receipt. The parent stayed unchanged.
       A separate signed live test held and sought earlier ticks in both
       viewers while physics advanced, then rejoined at ticks 52 in Sim
       and 75 in Earth through their live controls.
