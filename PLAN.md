@@ -610,6 +610,14 @@ zero, 52–186 mm at tick 350 and 31–187 mm at tick 421. In Sim, the same poin
 ranged from −3.8 to +0.3 mm relative to the flat floor across the delivery
 snapshots.
 
+Earth’s signed replay inspector shows the lowest mesh and collider points
+against Sim ground and loaded map tiles side by side. At held ticks 350
+and 351, all six front-left wheel readings against Sim ground agreed
+with the Sim viewer within 0.3 mm. The same geometry stood 52–177 mm
+above the loaded tiles. Refresh and seek updated the held readings, and
+playback cleared them. Geographic calibration, physical tire support
+and close-up lighting remain open.
+
 The signed browser test reopened the 652,072-byte recording in the deployed
 Earth viewer with both Huskies visible on real street tiles in normal depth
 and route guides off. The test switched **Show routes** on at held tick 351.
