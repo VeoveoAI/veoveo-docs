@@ -1122,6 +1122,14 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       were still loading. One Back returned to the launcher, which
       reopened Earth. An independent reopen of the completed Task offered
       both replay choices.
+      In a signed Background rerun, Sim’s **Watch live in 3D** showed the
+      child advancing at tick 290 while vehicle visuals were loading.
+      One Back reopened the same Task at tick 375 through a fresh authorized
+      read with the parent selection still in the URL. The App opened the
+      child report at completion after a single submission. A separate
+      signed test opened a completed child from its saved Task link. One
+      Back from Bevy replay at tick 350 restored the child’s selected
+      delivery, and tick 421 remained selectable.
       In a signed Browser street run, one Earth command rerouted the east
       rover to local X 10.25 m and Z −1.5 m, effective at tick 44. Both Bevy
       viewers observed the change while the run advanced. Earth held tick
