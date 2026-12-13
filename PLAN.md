@@ -1122,25 +1122,19 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       were still loading. One Back returned to the launcher, which
       reopened Earth. An independent reopen of the completed Task offered
       both replay choices.
-      The signed Earth and Sim web viewers followed one Task through Earth’s
-      automatic reauthorization without a reload. Earth’s stream ended
-      cleanly after 54.517 seconds, disabled control while reconnecting and
-      resumed advancing observations at tick 264 after tick 238. Both viewers
-      showed tick 465 and the west delivery at 414. When the run stopped, the
-      live views held ticks 468 and 469. The retained run ended at 471.
-      In a separate signed live run, Sim held tick 29 as the latest observation
-      reached 40 and sought tick 23 as it reached 43. **Follow live** rejoined
-      at 52 while the executor reached 54. Earth held tick 51 as its latest
-      observation reached 64 and sought tick 46 as it reached 66. **Resume
-      live** rejoined at 75 while the executor reached 77. Sim and Earth kept
-      their last observed ticks, 469 and 470, after the run stopped. The
-      retained run ended at 471.
-      On a separate run, Earth’s form rerouted the east rover to local X 8.25 m
-      and Z −1.5 m. Sim acknowledged tick 36 and both viewers advanced past
-      tick 74. An authorized read matched the 747,657-byte recording to its
-      signed digest. The 484-frame recording contained the tick-36 vehicle
-      reroute, and its deliveries matched the native receipts at tick 414 west
-      and tick 483 east.
+      In a signed Browser street run, one Earth command rerouted the east
+      rover to local X 10.25 m and Z −1.5 m, effective at tick 44. Both Bevy
+      viewers observed the change while the run advanced. Earth held tick
+      244 as its stream ended cleanly after tick 310. Playback and reroute
+      controls closed during reconnect. The renewed window at 215–334
+      contained the held tick and the tick-44 route change. **Resume live**
+      rejoined at 334. Both stopped windows at 451–570 matched the signed
+      879,796-byte recording of 571 frames. Native receipts matched west
+      delivery at 420 and east at 570. At delivery the east rover was
+      0.389 m from the new destination and 2.193 m from the original.
+      A separate signed live test held and sought earlier ticks in both
+      viewers while physics advanced, then rejoined at ticks 52 in Sim
+      and 75 in Earth through their live controls.
       In a signed browser rerun of the street Husky scenario, Sim and Earth
       advanced independently and both showed the west delivery at 414 and
       the east delivery at the final tick, 471, with rerouting disabled.
