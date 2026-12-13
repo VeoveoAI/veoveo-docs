@@ -1160,6 +1160,11 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       terminal window spanned ticks 301–420, with east delivery at 351 and
       west at 420. The executor also ended at 420 with two deliveries. The
       test observer excluded two unclassified events.
+      Standalone Earth stream component tests kept observation and playback
+      available and rerouting closed across advancing frames after a simulated
+      control refusal, both before and after a successful reroute. A deliberate
+      retry required a newly accepted observation after reconnect, and late
+      command results left current controls unchanged.
       Signed browser checks for missing and revoked control remain open.
 - [x] Start a caller-owned run on the reference default through the installed Hub CLI.
       Reopen its exact retained report in the signed Sim App, select the first native
