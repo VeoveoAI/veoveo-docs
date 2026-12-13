@@ -438,8 +438,10 @@ Verify that a signed-in person can manage its runs through
 Retire the Isaac execution service, its image and the separate
 `veoveo-runtime-sim` component as part of the replacement. The audit found
 no Isaac or former worker image or command references in active pods or
-workload templates. The registry still lists former worker tags, and the
-legacy Git repository remains unarchived. Retirement remains open.
+workload templates. Active container image IDs and workload pins matched
+none of the tagged historical worker image digests. The registry still
+lists former worker tags, and the legacy Git repository remains
+unarchived. Retirement remains open.
 The [Sim design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#bevy-and-nexus-delivery-runs)
 describes its run, package and observation contracts. The
 [tick-hook and live playback revision](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/c98c8e29b613d88ea0fe8f9a4c5dac7897f2c4d2)
@@ -1034,6 +1036,13 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       started at tick zero, completed 420 steps with 421 measurements and
       recorded native receipts at tick 351 east and 420 west. The parent
       stayed unchanged. Signed cross-caller permission checks remain open.
+      In an isolated test, valid synthetic measurements for two Huskies
+      produced two native delivery receipts at tick 8, both verified by
+      replay. Sim returned `rejectedMeasurement` for a stale tick or a
+      missing articulated link pose, and `rejectedMessage` for an added
+      receipt field. Each rejection returned no recording and left the
+      reopened native ledger at step 0. Deployed Task and report verification
+      for these rejection cases remains open.
 - [x] Start a delivery rover through `sim__run` from both an external scenario URL and
       a caller-authorized Hub URL. Exercise a refused read. Change the rover's traction
       in the downstream crate and measure the trajectory change on the same course.
