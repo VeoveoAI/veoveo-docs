@@ -1128,8 +1128,12 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       to the caller and contained no physical outcome, recording or native
       snapshot.
       Stopped observations were empty and Timeline inspection refused the
-      missing snapshot. Browser execution and live controls on a GPU-free
-      deployment remain open.
+      missing snapshot. With server accelerators hidden, a signed Browser
+      run completed 353 WebGPU steps and 706 readbacks. An Earth reroute took
+      effect at tick 44. Both live viewers matched the retained terminal
+      frames, and signed readback verified the native delivery receipts at
+      ticks 321 and 353. The reference Background run retained physical output.
+      Refusal before world creation on that deployment remains open.
 - [x] Start a background run, close the launching tab, then find the same
       advancing Task and its completed report. Exercise concurrent browser
       and background runs, cancellation and loss of the executing tab.
