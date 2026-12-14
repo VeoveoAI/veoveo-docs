@@ -754,10 +754,10 @@ In a signed hosted run, the first rover's committed delivery triggered a Rhai
 reroute for the second rover at the next tick. The recording also identified
 the final hook action that could not take effect after the run ended.
 
-In a signed browser Husky run, the west delivery at tick 253 scheduled a Rhai
-reroute for the east rover to X 8 m and Z −1.5 m at tick 254. A browser
-**Fork and apply** at the west receipt matched all 254 frames through tick
-253 and inherited that receipt. At tick 254 the native detour spent one
+In a signed Browser run on the flat Husky course, the west delivery at
+tick 253 scheduled a Rhai reroute for the east rover to X 8 m and Z −1.5 m
+at tick 254. A browser **Fork and apply** at the west receipt matched all
+254 frames through tick 253 and inherited that receipt. At tick 254 the native detour spent one
 route permit and superseded the Rhai request, changing east's target to
 X 10.25 m at the same Z. East delivered at tick 570 in the child and 351 in
 the unchanged parent.
@@ -773,6 +773,16 @@ Timeline links. Opening the child's move showed the detour receipt and
 the one route permit it consumed. A copied link restored both selections.
 Reload preserved a seek to tick zero, and after
 **Hide comparison** it kept the child delivery selected with the panel closed.
+
+On the graded Husky course, signed Background and Browser parents recorded
+west at tick 250. Rhai rerouted east to X 8 m at tick 251, and east delivered
+at 360 in both. A same-location **Fork and apply** at the west receipt in
+each placement preserved all 251 frames and inherited that receipt. The
+detour spent one route permit, superseded the Rhai request and applied
+X 10.25 m at tick 251, when each child first diverged from its parent.
+East delivered at 447 in Background and 448 in Browser. Both parents
+stayed unchanged.
+
 Write each implementation change in its owner's design first.
 
 ### The contract for a run
