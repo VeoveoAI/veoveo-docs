@@ -632,6 +632,23 @@ eight wheels registered a positive upward normal impulse on the flat
 collider during the run. At their own delivery snapshots, three east
 wheels and two west wheels registered positive impulses.
 
+The geographic Husky approach uses two lane-centre elevation profiles tapered
+into an authored level apron. Signed Browser and Background roots recorded the
+same 18 × 10 grid and initial chassis poses. Both delivered east at tick 360.
+West delivered at 421 in Browser and 420 in Background, with native receipts
+for both deliveries in each run. In the isolated Metal test, all eight wheels
+registered positive upward normal impulses during the run. Each front-left
+wheel registered zero positive upward impulses in the 12 final-substep samples
+ending at its own delivery. The instrumented and stock runs matched all
+422 recorded frames.
+
+For each graded recording, both Bevy viewers matched all 50 sampled link poses
+and all eight wheel rotation increments from tick 120 to 121. At the delivery
+ticks, with ordinary depth testing, the lowest tire mesh points ranged from
+−53 to +53 mm relative to the loaded Earth tiles in Browser and −54 to +49 mm
+in Background. The maximum absolute gap across both runs was 54 mm. Alignment
+to the surveyed terrain remains open.
+
 An isolated native test used an independently authored synthetic 25 × 15
 elevation grid as its only ground, with 672 triangles and a 60 mm rise. All
 eight wheels registered positive upward normal impulses on raised triangles.
