@@ -1101,7 +1101,7 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 
 ### First qualification and cutover
 
-- [ ] On a deployment without a GPU, start a new simulation from the signed
+- [x] On a deployment without a GPU, start a new simulation from the signed
       App. Measure actual browser Nexus dispatches, readbacks and advancing
       ticks. Observe and control the run from another App. Verify the
       retained trajectory, delivery tick, receipt and execution location.
@@ -1128,12 +1128,22 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       to the caller and contained no physical outcome, recording or native
       snapshot.
       Stopped observations were empty and Timeline inspection refused the
-      missing snapshot. With server accelerators hidden, a signed Browser
-      run completed 353 WebGPU steps and 706 readbacks. An Earth reroute took
-      effect at tick 44. Both live viewers matched the retained terminal
-      frames, and signed readback verified the native delivery receipts at
-      ticks 321 and 353. The reference Background run retained physical output.
-      Refusal before world creation on that deployment remains open.
+      missing snapshot. On one release with server accelerators hidden, a
+      signed Browser run completed 353 WebGPU steps and 706 readbacks. An
+      Earth reroute took effect at tick 44. Both live viewers matched the
+      retained terminal frames, and signed readback verified the native
+      delivery receipts at ticks 321 and 353. On the corrected deployment
+      with no accelerator device nodes, a separate signed Browser run
+      completed 360 steps and 360 validated WebGPU readbacks. All 361
+      recorded frames matched the earlier Browser run of the same scenario.
+      Native delivery exchanges matched at ticks 250 and 360, with the
+      east target changing at 251.
+      Background returned `deviceUnavailable`, with empty observations, no
+      snapshot or recording and a refused Timeline read. A separate fixture
+      hid `navigator.gpu` in one executor. It sent one `deviceUnavailable`
+      message before any world, Wasm load or measurements. Signed readback
+      confirmed the same refusal, empty observations and no physical result,
+      native snapshot or recording. The Timeline read was refused.
 - [x] Start a background run, close the launching tab, then find the same
       advancing Task and its completed report. Exercise concurrent browser
       and background runs, cancellation and loss of the executing tab.
@@ -1364,6 +1374,10 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       URDF package. Inspect link-local meshes, material detail, tire contact
       and measured wheel rotation up close in both Bevy web views at matching
       ticks. Verify that a denied mesh read exposes no private assets.
+      In the signed graded Browser run, three of each rover's four wheels
+      registered positive upward impulse in the sampled final solver substep
+      at that rover's delivery. Continuous support, visual clearance and
+      deployed mesh denial remain separate checks.
 - [x] From the tree, rerun the pinned scenario, fork at an earlier point, and
       select and apply an authorized scenario move on the child. Inspect
       the actual exchange and receipt. Compare the state at the fork
