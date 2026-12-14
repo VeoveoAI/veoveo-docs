@@ -782,6 +782,12 @@ detour spent one route permit, superseded the Rhai request and applied
 X 10.25 m at tick 251, when each child first diverged from its parent.
 East delivered at 447 in Background and 448 in Browser. Both parents
 stayed unchanged.
+On this course, Browser runs using `on_delivery` matched all 361 parent and
+449 fork frames from their respective `on_tick` runs. They kept up to 12 steps
+in flight and waited for the measurements at ticks 250 and 251 before issuing
+later steps. In one comparison, the time from click to visible result fell
+from 106.874 s to 34.514 s for the parent and from 105.438 s to 37.695 s for
+the fork.
 
 Write each implementation change in its owner's design first.
 
