@@ -594,29 +594,30 @@ street tiles at normal depth. Orbit and zoom kept the held tick. West focus
 persisted through seek, play, pause and **Next delivery**. Escape released
 focus to **Free camera**, and **All vehicles** restored the overview.
 
-On the signed Background street run with the corrected Husky sensor mount, east
-delivered at tick 350 and west at 421. Both Bevy web viewers loaded the same
-653,909-byte recording and matching meshes. Each matched all 50 inspected
-link poses at ticks 0, 120, 121, 350 and 421 and all eight wheel rotations
-relative to their chassis from tick 120 to 121. A matched focus check
-repeated all 50 readings in each viewer. The first link was already selected,
-and each viewer made all 49 changes with trusted input. The closeups showed
-treads, hubs, sensors, decks and yellow panels on both rovers in both viewers.
-Earth lighting looked flat and Sim’s tires looked dark. At each rover’s own
-delivery, the independent Earth readings placed the lowest wheel mesh points
-31–186 mm above the sampled tiles. In the earlier normal-depth Earth readings,
-the lowest wheel mesh points were 186–295 mm above the sampled tiles at tick
-zero, 52–186 mm at tick 350 and 31–187 mm at tick 421. In Sim, the same points
-ranged from −3.8 to +0.3 mm relative to the flat floor across the delivery
-snapshots.
+A signed Background street run with the detailed Husky chassis delivered east
+at tick 350 and west at 421. Both Bevy web viewers loaded the same
+653,909-byte recording and matching meshes. Each verified all 50 link poses at
+ticks 0, 120, 121, 350 and 421 and all eight chassis-relative wheel rotations
+from 120 to 121, with 49 trusted selection changes after the initial reading.
+Both closeups showed deck fasteners, ribbed inserts, the sensor band, treads
+and hubs. On a separate signed Earth replay, the road shadow disappeared in
+through-terrain mode and returned with normal depth. Background runs before
+and after the chassis update matched all 422 recorded frames, including
+measured poses and linear velocities, and the delivery ticks and economic
+effects matched.
+
+At each rover’s delivery, the lowest wheel mesh points were 31–186 mm above
+the loaded Earth tiles and −3.8 to +0.3 mm relative to the flat Sim floor.
+Earlier normal-depth Earth samples measured 186–295 mm above the tiles at
+tick zero, 52–186 mm at 350 and 31–187 mm at 421.
 
 Earth’s signed replay inspector shows the lowest mesh and collider points
 against Sim ground and loaded map tiles side by side. At held ticks 350
 and 351, all six front-left wheel readings against Sim ground agreed
 with the Sim viewer within 0.3 mm. The same geometry stood 52–177 mm
 above the loaded tiles. Refresh and seek updated the held readings, and
-playback cleared them. Geographic calibration, physical tire support
-and close-up lighting remain open.
+playback cleared them. Geographic calibration and physical tire support remain
+open.
 
 The signed browser test reopened the 652,072-byte recording in the deployed
 Earth viewer with both Huskies visible on real street tiles in normal depth
@@ -816,10 +817,13 @@ With the corrected street Husky model, a signed **Fork at this point**
 continued in Background from the east delivery at tick 350. All 351
 frames through that tick and the next 71 frames matched the parent with
 unchanged controls. The child inherited the east receipt and recorded
-its own west receipt at tick 421. The parent stayed unchanged. A separate
-**Run again** from the same parent ran in the browser and sent 421 ordered
-measurements including tick zero. The native receipts recorded east at
-tick 351 and west at 420. A fork of that rerun stayed in the browser and
+its own west receipt at tick 421. The parent stayed unchanged. On a separate
+street parent, a browser **Run again** kept up to 12 steps with unchanged
+controls in flight. Compared with an earlier browser run of that course,
+the first-to-final measurement interval fell from 70.76 to 8.92 seconds. All
+421 recorded frames matched in chassis and link poses, and both runs recorded
+east at 351 and west at 420 with matching economic effects. A fork of the
+faster rerun stayed in the browser and
 reconstructed from tick zero. All 352 frames through the east delivery
 and 69 subsequent frames matched with unchanged controls. It inherited
 the east receipt and recorded a new native west point and receipt at tick
@@ -1210,6 +1214,12 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       reopening. The native timeline recorded delivery points at 414 and
       471. After reopening, Earth showed both Huskies at stopped tick 471
       on real street tiles with normal depth testing.
+      In another signed rerun, the browser executor produced its first
+      measured step while covered and both independent viewers advanced.
+      A single Earth reroute to local X 10.25 m and Z −1.5 m took effect at
+      tick 283. Both stopped windows matched the final 120 of the retained
+      574 frames, with west delivering at 420 and east at 573. The parent
+      stayed unchanged.
       In a separate signed browser test of a rerun, Earth held tick 167
       across a clean SSE end. The test switched **Show routes** on during
       reconnect while playback and reroute controls were hidden, and the
@@ -1244,6 +1254,13 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       orbited and zoomed the camera, sought tick zero, played, paused and
       returned to the first delivery. One Back restored the report at its
       selected exchange with the later delivery still available.
+      From a separate completed Browser Task, each direct replay opened at
+      tick zero and one Back restored the Task without restarting the solver.
+      In a detour run, the executor disabled the expired west delivery
+      until the full recording became readable, then opened it at tick 420.
+      From the independent stopped Sim observer, the same delivery lay
+      outside the 451–570 window. One click opened replay at 420 and one Back
+      restored the observer. The east delivery at 570 was still seekable in place.
 - [x] Reopen that delivery by link and compare both rendered poses with the
       retained coordinates and the delivery with the native Axionomy receipt.
       The signed replay links reopened the west delivery at tick 414 on a
