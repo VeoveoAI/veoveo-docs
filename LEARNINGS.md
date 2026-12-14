@@ -129,6 +129,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - A composed asset can draw on files in several repositories. Recheck access to each contributing file before serving a cached thumbnail, even when the root file is still readable.
 - Do not add a framework to the shared App UI: an App is one sandboxed document with nothing else to load, so React or Next.js add a build step and generated files for no gain. Use plain CSS and JavaScript.
 - Resolve the registered origin before opening a full application from a sandboxed App frame, which has an opaque origin and lacks a session and storage. One click can hide a launcher loop, so inspect top-level document requests and verify that one Back restores the original selection.
+- Enable durable Chrome network messages with bounded response buffers on the test target when a check needs response bodies after cross-document navigation.
 - Never serve repository or object-store content inline on an origin holding a session: HTML with only `nosniff` ran script and read the session. Use `Content-Security-Policy: sandbox` on a separate registrable domain.
 - `SameSite=Lax` cookies ride same-site requests, so a hostile file on a sibling origin can POST to authenticated routes; check `Origin` on every unsafe method.
 - WebAssembly needs `'wasm-unsafe-eval'`. A frame with `allow-scripts allow-same-origin` and `allow="webgpu"` on a dedicated origin gets WASM, WebGPU and storage.

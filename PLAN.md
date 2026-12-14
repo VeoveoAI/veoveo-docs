@@ -850,11 +850,17 @@ separation was 8.19 mm for roots and 9.54 mm for links. Browser receipts
 recorded east at tick 351 and west at 420. Background receipts recorded east at
 350 and west at 421.
 
-An existing signed owner used **Scenario URL** and **In this browser**
-to start an independent root with the same pinned street Husky inputs.
-One executor completed 420 measured WebGPU steps and retained 421 frames.
-Native receipts recorded east at tick 351 and west at 420. The
-Background run with those inputs delivered east at 350 and west at 421.
+Opening the pinned Husky scenario while signed in showed the filename and
+source host without starting a Task, opening a report or inspecting the
+scenario. An optional **Inspect vehicles** click verified the authorized
+steering gains of 2.7 and 2.4 per second. On a separate visit, one
+**Run Nexus scenario** click with **In this browser** started an independent
+run with no parent. The browser executor completed 420 measured WebGPU steps
+and Sim retained 421 frames. Native receipts recorded east at tick 351 and
+west at 420. Both Bevy viewers opened directly at the east delivery and one
+Back from each restored the same selected exchange. The account already had
+retained runs and the service was GPU-capable. The Background run with those
+inputs delivered east at 350 and west at 421.
 
 - **Run in browser** runs Bevy's fixed clock, the vehicle controllers and
   Nexus physics in WebAssembly on the person's WebGPU device. It must work with a
