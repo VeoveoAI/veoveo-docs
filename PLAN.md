@@ -1143,8 +1143,13 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       receipt field produced `rejectedMessage`. Each Task showed
       `mission_failed` and linked to its diagnostic report. Each report
       had no physical result, recording or snapshot, and the native ledger
-      stayed at step 0. Signed deployed Task and report verification for
-      these rejections remains open.
+      stayed at step 0. An isolated signed Hub test with a synthetic client
+      verified one native receipt by replay after accepting the tick 8
+      control. Sim rejected a stale sample, a missing link pose and a
+      caller-supplied receipt field. Each failed Task retained only its
+      diagnostic report, the native ledger stayed at step 0, and Timeline
+      inspection refused the missing snapshot. Verification of these
+      cases through a deployed browser remains open.
 - [x] Start a delivery rover through `sim__run` from both an external scenario URL and
       a caller-authorized Hub URL. Exercise a refused read. Change the rover's traction
       in the downstream crate and measure the trajectory change on the same course.
