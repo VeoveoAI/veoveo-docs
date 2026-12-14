@@ -1125,9 +1125,14 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       execution location. Both signed requests were refused before Task
       creation. A separate background fork with an incompatible continuation
       retained a **Fork refused** report with **Run again** guidance and no
-      physical outcome or recording. At the initial native point of a
-      browser run, **Fork and apply** started a background child. Its frame
-      zero matched both chassis and all ten links exactly. The authorized
+      physical outcome or recording. After a build change, a signed Browser
+      fork at tick 351 refused continuation before world initialization or
+      measurement and retained no child physical outputs or receipts. A
+      deliberate Browser rerun from zero matched all 421 original frames
+      and issued new receipts at 351 and 420. The parent stayed unchanged.
+      At the initial native point of a browser run, **Fork and apply**
+      started a background child. Its frame zero matched both chassis and
+      all ten links exactly. The authorized
       east detour took effect at tick 1 and its receipt consumed one route
       permit. The west rover delivered at tick 421 and the east rover at 570.
       The parent report, snapshot, recording and receipts stayed unchanged.
