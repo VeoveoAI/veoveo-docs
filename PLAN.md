@@ -867,6 +867,14 @@ separation was 8.19 mm for roots and 9.54 mm for links. Browser receipts
 recorded east at tick 351 and west at 420. Background receipts recorded east at
 350 and west at 421.
 
+Signed reruns and plain forks on the authored elevation grid matched their
+respective parents under unchanged controls. All 421 Background frames and all
+422 Browser frames matched, including both chassis poses and velocities and
+all ten link transforms. Each fork reconstructed through the east delivery at
+tick 360, inherited its receipt and posted a distinct west receipt at tick 420
+in Background or tick 421 in Browser. The ground grid and delivery effects
+matched each parent, which stayed unchanged.
+
 Opening the pinned Husky scenario while signed in showed the filename and
 source host without starting a Task, opening a report or inspecting the
 scenario. An optional **Inspect vehicles** click verified the authorized
