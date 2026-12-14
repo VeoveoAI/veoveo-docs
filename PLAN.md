@@ -646,8 +646,16 @@ For each graded recording, both Bevy viewers matched all 50 sampled link poses
 and all eight wheel rotation increments from tick 120 to 121. At the delivery
 ticks, with ordinary depth testing, the lowest tire mesh points ranged from
 −53 to +53 mm relative to the loaded Earth tiles in Browser and −54 to +49 mm
-in Background. The maximum absolute gap across both runs was 54 mm. Alignment
-to the surveyed terrain remains open.
+in Background. The maximum absolute gap across both runs was 54 mm.
+
+In signed Sim replay, **Inspect vehicle** showed whole-collider vertical
+clearance for every link of the held rover. At east delivery tick 360 in both
+placements, the front-right wheel read +2.5 mm at its lowest point and −0.2 mm
+for the whole cylinder. The front-left cylinder read +2.2 mm. All 16 displayed
+wheel clearances at the east and west deliveries were within 0.046 mm of the
+independent geometric bounds at 0.1 mm display precision. Seeking, changing
+links, closing inspection or resuming playback cleared stale readings.
+Tire load and alignment to Earth tiles and surveyed terrain remain open.
 
 An isolated native test used an independently authored synthetic 25 × 15
 elevation grid as its only ground, with 672 triangles and a 60 mm rise. All
