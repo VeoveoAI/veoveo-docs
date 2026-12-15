@@ -504,8 +504,8 @@ URL with no marked project or retained report and followed an empty filtered
 page's cursor to the first report. Recent runs gives separate feedback when
 earlier pages exist, when the collection is exhausted, and when a read fails.
 The signed App on the default showed 13 readable reports, the URL launcher and
-the selected native TimelineTree. A signed browser run from a first-use
-account remains open.
+the selected native TimelineTree. The [Simulation qualification](#29-simulation-with-bevy-and-nexus)
+also covers a signed first run and both browser replays.
 
 The longer Live Dispatch scenario let the owner reopen the successful parent from a
 fresh Recent runs view. Both rovers delivered at ticks 1918 and 2072. On a fresh view
@@ -1012,7 +1012,9 @@ stayed unchanged and the original grants were restored.
 In the deployed App, the owner ran the graded Browser course again in
 Background with matching inputs and an identical initial frame. Sim and Earth
 both reopened the west exchange at tick 250, and one Back from each restored
-the selection. Deployed web checks with distinct callers remain open.
+the selection. A separate signed reader could inspect a shared report in
+each placement. Sim omitted Task input reuse for that reader. The reader
+rerun and fork admission checks used isolated signed services.
 
 For a first run, the Nexus Projects view can inspect a pinned scenario using
 the same caller-authorized vehicle listing an agent uses. Selecting a project
@@ -1199,7 +1201,7 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       its retained report with zero deliveries and a 246,052-byte recording
       through tick 155. The browser run continued to signed completion with
       a retained report. Its observer last showed tick 470.
-- [ ] In each location, rerun, fork at a selected point and fork with an
+- [x] In each location, rerun, fork at a selected point and fork with an
       action. Compare the prefix, effective tick, receipt and unchanged
       parent. Reject an incompatible continuation without starting over.
       Refuse a second executor, unauthorized or revoked reads, and invalid
@@ -1378,10 +1380,19 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       delivery point, and inspect its displayed tick and economic effects.
 - [x] Launch a pinned Nexus scenario from the signed Projects view on the reference
       default and reopen its exact report from a fresh Recent runs view.
-- [ ] Launch a Nexus scenario in the signed App as a person with no retained runs.
+- [x] Launch a Nexus scenario in the signed App as a person with no retained runs.
       Reopen the retained report and verify the delivery in its interactive Bevy
       browser replay at the recorded tick. Open its recording in Earth and
-      verify the displayed delivery tick.
+      verify the displayed delivery tick. A signed caller with no retained
+      runs used a temporary project grant to complete one Browser run with
+      native west and east receipts at ticks 250 and 360. Both viewers opened
+      the west delivery at tick 250 with the vehicle meshes visible. Earth
+      showed loaded street tiles at normal depth. One Back from each restored
+      the selected delivery. After project access was removed, both viewers
+      replayed the same recording with collision shapes. Sim's two mesh
+      requests returned HTTP 403. Separate reads verified the refusal text.
+      Earth's two mesh requests returned HTTP 404 with empty bodies. The
+      pinned scenario inspection was refused.
 - [x] Open the Bevy viewer in one action from a native TimelineTree delivery.
       The signed owner saw both Husky rovers at the selected delivery tick,
       orbited and zoomed the camera, sought tick zero, played, paused and
@@ -1409,8 +1420,15 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       response matched the signed 1,291,126-byte recording with 3,241
       consecutive frames. At tick 3240 Earth displayed **No deliveries
       recorded** and hid **Next delivery**.
-- [ ] Recheck signed web access after removing snapshot and recording grants
+- [x] Recheck signed web access after removing snapshot and recording grants
       separately. Verify the denied read and continued access to the other member.
+      On signed Browser and Background results, withdrawing only recording
+      access blocked both replay routes and left the native Timeline readable.
+      Withdrawing only snapshot access blocked the Timeline while both replay
+      routes still served the recording. Withdrawing only report access
+      blocked Sim review while Earth still served the recording. Restoring all
+      three grants restored access. The owner then verified their removal and
+      the reader independently confirmed the fresh reads were denied.
 - [x] From the same signed report, choose the separate Earth view and reach
       the recording at the selected tick without a second launch click.
 - [x] Resolve an admitted full application directly at its registered origin.
@@ -1454,9 +1472,7 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       and `Cache-Control: private, no-store`. Earth showed collision shapes.
       **Next delivery** moved from tick 536 to 250. Both meshes loaded before
       the restriction and after restoration. Continuous tire contact and load,
-      Earth tile contact and geographic calibration remain open. Separate web
-      checks still need a second signed caller and withdrawal of model and
-      Artifact grants.
+      Earth tile contact and geographic calibration remain open.
 - [x] From the tree, rerun the pinned scenario, fork at an earlier point, and
       select and apply an authorized scenario move on the child. Inspect
       the actual exchange and receipt. Compare the state at the fork
