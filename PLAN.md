@@ -980,14 +980,23 @@ Controller tests show **Run again** and eligible forks for the owner of a
 matching retained Task. **Choose a move** also requires control permission.
 A reader with run permission can use **Run again with URL** to supply a URL
 for the same inputs. Opening the form or acting on a stale selection submits
-no Task. In an isolated test with stock services and synthetic Browser
-measurements, two signed callers read the same report and native TimelineTree.
-Sim reported Task input reuse only to the owner. Ten rerun and fork requests
-across both execution locations were refused before Task creation, and the
-parent stayed unchanged. The report, snapshot and recording grants were
-withdrawn independently and all three ACLs returned to empty. Four signed
-Home and hosted App reads showed each caller’s own account label. Deployed
-web checks with distinct callers remain open.
+no Task. In an isolated signed test with stock services and synthetic Browser
+measurements, both callers read the shared report and native TimelineTree.
+Sim reported Task input reuse only to the owner. The test withdrew report,
+snapshot and recording access separately. With only the parent report grant,
+a reader supplied a separate URL with matching inputs and started a private
+Browser rerun at tick zero. The test replayed its new native receipt. The
+original owner could neither discover nor read the child. The parent stayed
+unchanged, and the reader kept access to the child after the parent grant was
+withdrawn. Sim refused fourteen rerun and fork requests before Task creation,
+including reruns in both placements with mismatched inputs or after report
+access was withdrawn. The three original Artifact ACLs returned to empty.
+Signed Home and hosted App reads showed each caller’s own account label.
+
+In the deployed App, the owner ran the graded Browser course again in
+Background with matching inputs and an identical initial frame. Sim and Earth
+both reopened the west exchange at tick 250, and one Back from each restored
+the selection. Deployed web checks with distinct callers remain open.
 
 For a first run, the Nexus Projects view can inspect a pinned scenario using
 the same caller-authorized vehicle listing an agent uses. Selecting a project
