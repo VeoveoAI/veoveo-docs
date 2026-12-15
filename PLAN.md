@@ -1245,7 +1245,7 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [x] Compare model discovery from Rhai and MCP before starting physics. Change a
       declared property and observe its effect; reject an invalid value. Verify
       discovery, documentation and skill reads under allowed and removed grants.
-- [ ] Follow one run live in Earth and the local Bevy viewer. From a second App, send
+- [x] Follow one run live in Earth and the local Bevy viewer. From a second App, send
       a permitted reroute and verify the effective tick. Check refusal for a caller
       lacking that permission. Pause, reconnect and seek a viewer while physics proceeds.
       On a signed Background street run, **Follow in Earth** opened
@@ -1320,7 +1320,14 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       HTTP 403, 200, 403 and 200 as control was absent, granted, withdrawn and
       restored. Refused reroutes caused no token exchange or peer command.
       Each permitted reroute received one acknowledgement.
-      Signed browser checks for missing and revoked control remain open.
+      In one signed Browser rerun, an Earth reroute took effect at tick 260,
+      the first recorded frame that differed from the parent. With Earth control
+      withdrawn, reroutes from the existing viewer and a fresh Earth document
+      each received HTTP 403. Earth showed the refusal and hid rerouting while
+      both viewers advanced. The recording retained neither refused command.
+      Both final 120-frame windows matched the recording, with native west
+      and east receipts at ticks 250 and 536. The parent remained unchanged,
+      and the control policy was restored.
 - [x] Start a caller-owned run on the reference default through the installed Hub CLI.
       Reopen its exact retained report in the signed Sim App, select the first native
       delivery point, and inspect its displayed tick and economic effects.
@@ -1394,8 +1401,11 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       relative to Sim ground and −25 to +71 mm relative to loaded Earth tiles.
       Sim measured whole-collider clearance separately. Three wheels on each
       delivering rover registered positive upward impulse in the sampled
-      final solver substep. Geographic calibration, continuous tire contact
-      and deployed private mesh denial remain open.
+      final solver substep. Across 31 recorded poses with zero upward wheel
+      impulse in the final substep, at least one tire collider intersected
+      Sim ground at every sampled pose. Continuous tire contact and load,
+      Earth tile contact, geographic calibration and deployed private mesh
+      denial remain open.
 - [x] From the tree, rerun the pinned scenario, fork at an earlier point, and
       select and apply an authorized scenario move on the child. Inspect
       the actual exchange and receipt. Compare the state at the fork
