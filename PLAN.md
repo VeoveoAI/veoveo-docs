@@ -788,6 +788,15 @@ later steps. In one comparison, the time from click to visible result fell
 from 106.874 s to 34.514 s for the parent and from 105.438 s to 37.695 s for
 the fork.
 
+On the same graded course, signed Background and Browser runs used
+**Fork at this point** at the west receipt at tick 250. Each child applied its
+own Rhai command once at tick 251 for the same target as its parent, X 8 m
+and Z −1.5 m. Each matched all 361 frames of its same-location parent,
+inherited the west receipt and recorded east at a new native point at
+tick 360. Both parents stayed unchanged. The Background comparison showed
+no measured separation at either tick and reopened at tick 251 with the
+inherited west receipt selected.
+
 Write each implementation change in its owner's design first.
 
 ### The contract for a run
