@@ -1002,6 +1002,13 @@ including reruns in both placements with mismatched inputs or after report
 access was withdrawn. The three original Artifact ACLs returned to empty.
 Signed Home and hosted App reads showed each caller’s own account label.
 
+A separate isolated signed Background test used stock Sim and Artifact on
+NVIDIA Vulkan to settle a neutral two-link assembly that started inside the
+delivery radius. The owner ran it first, then a reader with only the parent
+report grant supplied a matching URL for a private rerun. Each run recorded 14
+frames and one native receipt at tick 13, which the test replayed. The parent
+stayed unchanged and the original grants were restored.
+
 In the deployed App, the owner ran the graded Browser course again in
 Background with matching inputs and an identical initial frame. Sim and Earth
 both reopened the west exchange at tick 250, and one Back from each restored

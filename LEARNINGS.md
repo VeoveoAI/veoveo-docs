@@ -217,6 +217,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Component tests use the real middleware, transport and store: omitted middleware hid a correlation requirement, and an in-memory store let one repository's token read another's.
 - Prove a refusal with a person who lacks the permission, and test each route with every bearer type: each profile, exchanged, foreign audience, forged and none.
 - Run each repository's Docker `check`, with all features, all targets and Clippy, on macOS and Linux from an immutable source archive; Linux-only failures (threads, stack depth, ports) were real every time.
+- Send `git archive` output to Linux unchanged or repack on macOS with `COPYFILE_DISABLE=1`, then verify the extracted tree has no AppleDouble `._*` files that can break SQLx migration parsing.
 - Give each repository's Docker `check` its own cargo cache-mount ID: the template and an installation built the same crate under one ID, and the installation's tests ran a binary compiled from the template's files.
 - Publish only when every machine reports a zero exit. Read `$?` before any other substitution, return the exit code from `main`, and check each step's output, since tools exit zero on error.
 - A sample of 50 cannot show the absence of a 1-in-2,000 failure; reproduce at the failing input in a unit test.
