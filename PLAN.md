@@ -976,6 +976,12 @@ scenario name and outcome. A fork shows its starting tick and lets the person
 select that point on the parent's TimelineTree or open the child. A rerun
 starts at tick zero. Only show runs the caller can discover through the platform.
 
+Controller tests show **Run again** and eligible forks for the owner of a
+matching retained Task. **Choose a move** also requires control permission.
+A reader with run permission can use **Run again with URL** to supply a URL
+for the same inputs. Opening the form or acting on a stale selection submits
+no Task. Signed verification with a distinct caller remains open.
+
 For a first run, the Nexus Projects view can inspect a pinned scenario using
 the same caller-authorized vehicle listing an agent uses. Selecting a project
 does not start a run. A reader can inspect its entities, model names and
