@@ -1226,8 +1226,16 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       control. Sim rejected a stale sample, a missing link pose and a
       caller-supplied receipt field. Each failed Task retained only its
       diagnostic report, the native ledger stayed at step 0, and Timeline
-      inspection refused the missing snapshot. Verification of these
-      cases through a deployed browser remains open.
+      inspection refused the missing snapshot. A temporary first-party
+      QA client exercised the same signed Browser flow on a deployed Sim.
+      The control used stock measurements and matched all 361 frames and
+      both native delivery receipts at ticks 250 and 360 from the earlier
+      Browser run. Each refusal case used real WebGPU measurements through
+      tick 7 and one synthetic input at expected tick 8. Repeating tick 7 or
+      omitting a wheel pose returned `rejectedMeasurement`, and adding an empty
+      receipt field returned `rejectedMessage`. Signed reads found only
+      diagnostic reports, empty stopped observations and no physical result,
+      recording or snapshot. Timeline inspection refused the missing snapshot.
 - [x] Start a delivery rover through `sim__run` from both an external scenario URL and
       a caller-authorized Hub URL. Exercise a refused read. Change the rover's traction
       in the downstream crate and measure the trajectory change on the same course.
