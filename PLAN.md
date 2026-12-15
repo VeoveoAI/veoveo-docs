@@ -1389,7 +1389,7 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       and east's delivery at 569.
       In a separate signed street replay, one Back restored the selected
       receipt. Tire clearance and geographic calibration remain open.
-- [ ] Run two independently driven four-wheel rovers using a team-owned
+- [x] Run two independently driven four-wheel rovers using a team-owned
       URDF package. Inspect link-local meshes, material detail, tire contact
       and measured wheel rotation up close in both Bevy web views at matching
       ticks. Verify that a denied mesh read exposes no private assets.
@@ -1403,9 +1403,15 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       delivering rover registered positive upward impulse in the sampled
       final solver substep. Across 31 recorded poses with zero upward wheel
       impulse in the final substep, at least one tire collider intersected
-      Sim ground at every sampled pose. Continuous tire contact and load,
-      Earth tile contact, geographic calibration and deployed private mesh
-      denial remain open.
+      Sim ground at every sampled pose. While the installation denied
+      `sim.runs.read`, one signed caller could still play the recording in
+      Earth. Both example mesh requests returned HTTP 404 with empty bodies
+      and `Cache-Control: private, no-store`. Earth showed collision shapes.
+      **Next delivery** moved from tick 536 to 250. Both meshes loaded before
+      the restriction and after restoration. Continuous tire contact and load,
+      Earth tile contact and geographic calibration remain open. Separate web
+      checks still need a second signed caller and withdrawal of model and
+      Artifact grants.
 - [x] From the tree, rerun the pinned scenario, fork at an earlier point, and
       select and apply an authorized scenario move on the child. Inspect
       the actual exchange and receipt. Compare the state at the fork
