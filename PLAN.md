@@ -736,8 +736,7 @@ requests. Earth showed both Husky rovers with verified chassis and wheel
 meshes on refined street tiles with ordinary depth testing. One Back restored
 the selected delivery, and **Start** and selecting the delivery again worked.
 One signed Catalog click likewise opened Earth directly and showed a settled
-globe on real tiles in one document. Deployed destination denial and
-revocation remain open.
+globe on real tiles in one document.
 
 On the isolated deployment, a signed probe observed the rover at tick 8, applied an Earth MCP
 reroute at tick 12 and received the same acknowledgement when it retried the
@@ -1362,14 +1361,19 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       separately. Verify the denied read and continued access to the other member.
 - [x] From the same signed report, choose the separate Earth view and reach
       the recording at the selected tick without a second launch click.
-- [ ] Resolve an admitted full application directly at its registered origin.
+- [x] Resolve an admitted full application directly at its registered origin.
       Verify that the catalog and Simulation open the globe without loading an
       intermediate document. Verify the destination access check and one-step
       return to the selected report through browser history.
       The signed Catalog reached a settled globe. Simulation opened Earth
       directly from a selected delivery and a live Task. One Back restored
-      the selected Timeline or the same working Task, respectively. Verify
-      destination denial and grant withdrawal on deployed Earth.
+      the selected Timeline or the same working Task, respectively. A temporary
+      installation-wide Earth view denial preserved individual grants. The Earth
+      origin returned HTTP 403 and the saved Hub bookmark returned HTTP 404.
+      Both responses were private and no-store, with no viewer fetches. The same
+      signed Sim report and its selected Timeline stayed readable. The original
+      policy was restored. A fresh signed window showed the same street replay
+      at tick 250.
 - [x] Verify a street delivery on refined Earth tiles with ordinary depth
       testing. Check the lane at start, arrival and after the detour. Return
       to the selected Simulation report with one browser Back action.
