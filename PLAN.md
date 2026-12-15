@@ -1382,10 +1382,16 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       URDF package. Inspect link-local meshes, material detail, tire contact
       and measured wheel rotation up close in both Bevy web views at matching
       ticks. Verify that a denied mesh read exposes no private assets.
-      In the signed graded Browser run, three of each rover's four wheels
-      registered positive upward impulse in the sampled final solver substep
-      at that rover's delivery. Continuous support, visual clearance and
-      deployed mesh denial remain separate checks.
+      Each signed viewer matched the same graded Browser recording on all 50
+      sampled link poses and all eight chassis-relative wheel rotation
+      increments from tick 120 to 121. Close-ups showed chassis details,
+      hubs and tread. Earth showed roadway tiles at normal depth. Across both
+      deliveries, the lowest tire mesh points ranged from −2.6 to +5.8 mm
+      relative to Sim ground and −25 to +71 mm relative to loaded Earth tiles.
+      Sim measured whole-collider clearance separately. Three wheels on each
+      delivering rover registered positive upward impulse in the sampled
+      final solver substep. Geographic calibration, continuous tire contact
+      and deployed private mesh denial remain open.
 - [x] From the tree, rerun the pinned scenario, fork at an earlier point, and
       select and apply an authorized scenario move on the child. Inspect
       the actual exchange and receipt. Compare the state at the fork
