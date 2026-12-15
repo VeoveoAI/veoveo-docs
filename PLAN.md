@@ -1206,6 +1206,13 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       measurement and retained no child physical outputs or receipts. A
       deliberate Browser rerun from zero matched all 421 original frames
       and issued new receipts at 351 and 420. The parent stayed unchanged.
+      For a signed Browser fork at tick 250 on the same build and hardware,
+      the test changed only the requested WebGPU workgroup storage limit.
+      WebGPU granted 19,904 bytes instead of 32,768. Sim retained
+      `incompatibleContinuation` before opening a world or accepting
+      measurements. The child had no physical result, recording, snapshot
+      or receipt. The parent stayed unchanged, and **Open parent run**
+      returned to its selected native point at tick 250.
       At the initial native point of a browser run, **Fork and apply**
       started a background child. Its frame zero matched both chassis and
       all ten links exactly. The authorized
