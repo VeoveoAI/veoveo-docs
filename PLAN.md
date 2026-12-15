@@ -980,7 +980,14 @@ Controller tests show **Run again** and eligible forks for the owner of a
 matching retained Task. **Choose a move** also requires control permission.
 A reader with run permission can use **Run again with URL** to supply a URL
 for the same inputs. Opening the form or acting on a stale selection submits
-no Task. Signed verification with a distinct caller remains open.
+no Task. In an isolated test with stock services and synthetic Browser
+measurements, two signed callers read the same report and native TimelineTree.
+Sim reported Task input reuse only to the owner. Ten rerun and fork requests
+across both execution locations were refused before Task creation, and the
+parent stayed unchanged. The report, snapshot and recording grants were
+withdrawn independently and all three ACLs returned to empty. Four signed
+Home and hosted App reads showed each caller’s own account label. Deployed
+web checks with distinct callers remain open.
 
 For a first run, the Nexus Projects view can inspect a pinned scenario using
 the same caller-authorized vehicle listing an agent uses. Selecting a project
@@ -1212,7 +1219,7 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       separately selected **Run again** in the browser from the same parent
       started at tick zero, completed 420 steps with 421 measurements and
       recorded native receipts at tick 351 east and 420 west. The parent
-      stayed unchanged. Signed cross-caller permission checks remain open.
+      stayed unchanged.
       The stock server suite also exercises one two-link vehicle through an
       offline Browser Session. It accepts synthetic samples through tick 7.
       A valid sample at tick 8 produces one replayable native receipt. A stale
