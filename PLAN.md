@@ -1110,9 +1110,18 @@ hook arity. A caller with only administrative read access saw neither host's
 tools or contexts, and Hub refused direct context reads and validation calls.
 A signed service with write access alone discovered Sim's run tool and its
 scenario URL input. Hub omitted the context link and validator from discovery
-and refused a direct context read. Earth uses its globe view permission for
-both scene editing and context discovery. The same service saw neither Earth
-tool nor context, and its direct read was refused.
+and refused a direct context read. At the time of that probe, Earth required
+globe view for both scene editing and context discovery. The same service saw
+neither Earth tool nor context, and Hub refused its direct context read.
+
+Earth now requires the unbilled write permission `earth.scene.edit` for
+`edit_scene`. The Rhai context and `validate_scene_script` still require
+`earth.globe.view`. The edit tool's context link requires both permissions.
+Signed readback confirmed the reference tenant's viewer role grants only
+`earth.globe.view` as billed read access to signed-in people in that tenant.
+Signed deployment verification of the split remains open, including whether a
+caller with scene edit alone can edit while the link stays hidden and direct
+context reads and validation are refused.
 
 ### Requests from downstream users
 
@@ -1444,6 +1453,10 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       signed Sim report and its selected Timeline stayed readable. The original
       policy was restored. A fresh signed window showed the same street replay
       at tick 250.
+      An owner opened each web viewer from the same selected Background
+      delivery at tick 250. Both served the same 567,044-byte recording and
+      matching vehicle meshes. Earth showed refined street tiles at normal
+      depth. One Back from each restored the selected native delivery.
 - [x] Verify a street delivery on refined Earth tiles with ordinary depth
       testing. Check the lane at start, arrival and after the detour. Return
       to the selected Simulation report with one browser Back action.
