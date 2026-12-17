@@ -157,18 +157,16 @@ is a lesson, not history: change or remove it when it stops being true.
 
 - A grant can change while a Task waits for a GPU. Keep its queue position across ownership checks and verify the pinned inputs as the current caller once the slot is available.
 - Build simulation on the existing owners (Lore, the factory, Tasks, Artifact); do not add a second job platform, registry or agent runtime.
-- The semantic engine decides at skill boundaries, never per physics step; physics owns poses and contacts, and solver state is never copied back each frame. Never fall back to another engine silently.
+- Physics owns measured poses and contacts. Bind rule proposals and economic effects to the ordered measurements that authorize them. Switching physics engines requires an explicit choice.
 - A run identity freezes resolved revisions, digests, configuration and seeds; a branch or `@LATEST` is not reproducible, and pins give traceability, not bitwise GPU determinism.
-- Physical work is not transactional: leave an unknown outcome interrupted and resume only as an explicit new Task from a checkpoint.
-- Check quaternion order at every boundary: a worker wrote WXYZ into native XYZW and the trained controller fell at once.
+- Record a lost physical run as interrupted. Verify the physical boundary before a new Task can continue it.
+- Check the quaternion component order at every boundary.
 - A trained checkpoint is not a qualified controller: gate it on measured stand, forward, turn and stop with a stand-acquisition window. Changes confounded with seed are experiments, not causes.
 - Evaluate a policy with the conventions it was trained with (joint order, scales, stiffness), read from the learner's saved parameters and checked before physics starts.
-- Isaac Lab, Newton and MuJoCo Warp APIs move between versions: port against the installed ones or upgrade the worker whole and requalify. Do not gate on Isaac Lab's dependency check.
-- Resolve Isaac Lab's lazy manager string and preset with its own resolver, and load actuator code before Newton imports USD drives it does not know.
-- Collision buffers sized for training batches fail to allocate for one world, and in a multi-world batch native visual spacing offsets geometry twice.
-- Map physics steps to media time through a frame map, end each trial's recording at its own last step, and never show "completed" when the recording failed.
-- Single-world repeats reproduced exactly; batches and native renders did not. Compare through native readback with tolerances, not file hashes.
-- A Task reading "cancelling" can hide a live GPU worker; verify the process is gone. An operator restart is recovery, not a qualification of cancel.
+- Size collision buffers for the admitted world and check collider placement against the authored geometry.
+- Tie playback to measured ticks and identify the last recorded sample independently of the mission outcome.
+- Compare repeat runs through native readback using tolerances for the measured state.
+- Qualify cancellation by verifying that physics stops and its GPU and other resources are released. An operator restart exercises recovery.
 
 ## Bevy, Nexus and WebGPU
 

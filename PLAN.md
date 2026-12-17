@@ -179,56 +179,54 @@ own items.
 
 ## 21. Simulation: missions, matches and review
 
-These items concern the Isaac implementation. Its successor and the retirement of
-the Isaac worker are covered in [Simulation with Bevy and Nexus](#29-simulation-with-bevy-and-nexus).
+[Simulation with Bevy and Nexus](#29-simulation-with-bevy-and-nexus)
+covers the current run, authoring and review contracts. Future work extends those
+contracts to composed scenes, team-owned robot packages and shared matches.
 
-An authorized team runs its compatible robot and controller through ordinary Tasks on
-the same worker image as the reference inspection mission. A reviewer follows any run to
-its sources, recording, native history and outcome. A deployed match with a compiled-in
-model proves only that model's behavior. Game development and new training wait until
-the contract work is done. Checklist section N.
+An authorized team runs its compatible robot and controller through ordinary Tasks.
+A reviewer follows any run to its sources, recording, native history and outcome.
+A deployed match with a compiled-in model proves only that model's behavior.
+Game development and new training wait until the contract work is done.
 
-Contracts:
+### Contracts
 
-- [ ] The signed-in browser check of the shared reviewer: participants, scene, an
-      authored mission event's selection and playback (N15). Then the model-driven
-      acceptance.
-- [ ] Remove superseded runtime and viewer special cases. Retire images confirmed
-      redundant, keeping unique source and evidence.
-- [ ] Find why caller-bound Lore file reads sometimes fail: during admission, before a
+- [ ] Check the shared reviewer in a signed-in browser. Verify the participants,
+      scene, authored mission-event selection and playback. Then run the
+      model-driven acceptance for that workflow.
+- [ ] Find why caller-bound Lore file reads sometimes fail during admission, before a
       Task is returned, and during saved-run stage previews.
-- [ ] Find why one person's OpenCode session did not register the Simulation tools.
+- [ ] Find why a signed OpenCode session did not register the Simulation tools.
 - [ ] Find why one mixed-project scenario read returned only one participant.
 
-Operator checks:
+### Operator checks
 
-- [ ] N6 and N7 in a signed-in browser: start the mission from Hub home, monitor and
-      cancel it in the App, and reopen successful, failed and cancelled runs.
-- [ ] A physically interrupted hosted run with a playable partial recording and a
-      measured stop time (N13).
+- [ ] In a signed-in browser, start the mission from Hub home, monitor and cancel it
+      in the App, and reopen successful, failed and cancelled runs.
+- [ ] Verify that a physically interrupted hosted run has a playable partial recording
+      and a measured stop time.
 
-Execution and presentation:
+### Execution and presentation
 
 - [ ] The physics input reader freezes and authorizes a selected stage's contributing
-      mounts, such as a private team layer, for execution as well as review. Then a
-      successful physical run by the private layer's owner.
+      mounts, such as a private team layer, for execution as well as review. Then the
+      private layer's owner completes a physical run.
 - [ ] Training admission reads only the selected model's and mission's files.
 - [ ] Visible in-simulation tag cues, Pillars occlusion and game-only recovery feedback.
 - [ ] An MCP tool result rendered inline by an external host.
 
-Deferred:
+### Deferred
 
 - King of the Hill, four robots per team in one physics world. Both teams compete for a
   visible fixed hill for 45 simulated seconds. A team alone on the hill earns control
-  time; a contested or empty hill earns neither. The most control time wins, and equal
-  totals draw. Occupancy comes from the simulated chassis positions. The recording needs
-  an establishing shot, a close view of a contested play, team colors, a score and a
-  clock. Team decisions and scoring intervals stay inspectable. The prototype fields two
-  four-wheel Ackermann cars and two differential-drive robots per team, reusing an
-  existing RC model and steering controller.
-- A new chassis: import a compatible pretrained locomotion policy with its source and
-  digest, and check it in an ordinary walking simulation before a match.
-- Go2W, when a mission needs it: its controllers drift on zero command. Evaluate the
+  time. A contested or empty hill earns neither team time. The most control time wins,
+  and equal totals draw. Occupancy comes from the simulated chassis positions. The
+  recording needs an establishing shot, a close view of a contested play, team colors,
+  a score and a clock. Team decisions and scoring intervals stay inspectable. The
+  prototype fields two four-wheel Ackermann cars and two differential-drive robots per
+  team, reusing an existing RC model and steering controller.
+- For a new chassis, import a compatible pretrained locomotion policy with its source
+  and digest, and check it in an ordinary walking simulation before a match.
+- Go2W controllers drift on zero command. When a mission needs Go2W, evaluate the
   wheel-speed-penalty weights with the 15-second walk and the 12 cm paired hold.
 
 ## 23. Documents: the text inside files, searched in passages that cite their source
@@ -435,12 +433,6 @@ Bevy and Nexus are the implementation on public `veoveo-mcp-sim` Git
 The existing Sim repository's native Lore `main` serves Bevy and Nexus by default.
 Signed-in users managed runs through
 [Axionomy's TimelineTree](#manage-simulation-runs-with-axionomys-timelinetree).
-The former Isaac worker is retired. An independent audit found no references
-to its images in Kubernetes workloads, retained OpenShell sandboxes or
-templates, or the installed declarations and defaults. All 14 historical
-manifests and their 14 tags are unavailable. The worker's registry repository
-has no remaining tags. The separate private `veoveo-runtime-sim` repository
-is archived.
 The [Sim design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#bevy-and-nexus-delivery-runs)
 describes its run, package and observation contracts. The
 [tick-hook and live playback revision](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/c98c8e29b613d88ea0fe8f9a4c5dac7897f2c4d2)
@@ -457,16 +449,14 @@ passed both repository checks before promotion. A fresh native Lore readback
 matched the canonical Git tree, including executable modes. Signed Factory
 status verified that the default serves the published native revision.
 
-Canonical Git `main` now uses one `server` executable for normal startup and
+Canonical Git `main` uses one `server` executable for normal startup and
 Factory. The hosted service and contract clients use the same Nexus run schema
-through the Hub SDK. Native registration starts without an Isaac worker. The
-hosted catalog exposes the delivery guide and caller-scoped package guides.
-Historical outputs remain readable under their existing grants. The release
+through the Hub SDK. The hosted catalog exposes the delivery guide and
+caller-scoped package guides. The release
 passed the macOS and Linux Docker checks. A fresh native checkout matched the
 release files and modes, and signed Factory status confirmed the exact
-revision serving on native `main`. The signed server advertised only the
-four Nexus run fields and refused the former project and controller arguments
-before Task creation. A new signed Task completed its pinned scenario in
+revision serving on native `main`. The signed tools catalog exposed the Nexus
+run contract. A new signed Task completed its pinned scenario in
 29 seconds. The owner reopened the retained result and selected the first
 delivery in the browser. The TimelineTree showed the west rover's native
 receipt at tick 309 and the run ended at tick 348. The signed Computer
@@ -474,8 +464,6 @@ listed the delivery guide, fetched the matching manifest through
 `skills/get`, and read the exact Markdown and Rhai context. The reference
 Computer also listed and read an authorized private publisher package. Its
 reader-revocation check remains open (K9).
-The installation configuration and the signed caller's service inventory
-show no separate Isaac service.
 
 The reference installation uses one shared Factory template. A sparse memory
 override gives Sim `main` a 16 GiB ceiling. The default stays at 8 GiB, with a
@@ -1528,7 +1516,7 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       and verify the live per-instance memory setting for the Sim Factory.
 - [x] Verify the default serves the published revision.
 - [x] Run the deployed Hub and signed browser probes, then final model-driven
-      acceptance. Verify retirement of the Isaac service.
+      acceptance.
       In the signed OpenCode turn, DeepInfra's Xiaomi MiMo V2.6 Pro corrected
       the prompt's discovery syntax after Code Mode rejected it before dispatch.
       The original verifier failed on that local error. Independent review of
