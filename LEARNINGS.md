@@ -41,7 +41,8 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Lore
 
-- Lore authorizes from token claims and calls no auth service on creation: create and delete go through the catalog service that lists repositories, or a new repository has no owner and nobody can clone it.
+- Lore's interactive login can start device approval when session reuse fails. An unattended client must check the existing sign-in separately and leave approval to a person.
+- Native repository creation and deletion need Lore's catalog callbacks to Hub. Without the creation callback a repository can lack its owner assignment and nobody can clone it.
 - Custom Lore authorization was withdrawn for Hub-issued tokens in Lore's unchanged grant format. Do not extend Lore's protocol for convenience unless the change lands upstream.
 - With `implicit_actions` unset, an empty action set is a read grant; writes need `write`, protected pushes `push-protected`, and deletes and branch protection `owner`. An empty set must never mean write.
 - One repository per Lore token: per-repository scopes in one token hit the 16 KiB HTTP/2 header limit at about 85 assignments.

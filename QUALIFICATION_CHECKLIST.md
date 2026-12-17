@@ -457,6 +457,18 @@ reference installation. The section sits before G because G stays last.
 | P8 | Outside endpoints below ML-KEM-1024 are visible | A model call from a Computer; query the egress proxy's events | The negotiated group of each outside connection; the list in plan section 27 matches | not met: the proxy records both legs' groups, but on the reference installation no store an operator queries receives them (plan section 27) |
 | P9 | A classical-only outside server is still reached | From a Computer, `git ls-remote` and a Cargo Git dependency against GitHub; query the egress proxy's events | Both succeed; the upstream leg records X25519 or P-256, and the sandbox leg a profile group | deployed for reach: `git ls-remote` and a Cargo Git dependency against GitHub succeed from a Computer; the legs' groups are not readable until P8 |
 
+## Q. Veoveo CLI
+
+| # | Check | How | Expect | Status |
+|---|---|---|---|---|
+| Q1 | One macOS executable | Build the existing CLI crate, exercise Hub commands and inspect the binary | The `veoveo` program runs without a separate Lore client | component. The CLI tests ran the binary with an empty executable search path. |
+| Q2 | Local working tree | With isolated settings, initialize, stage, commit, edit and inspect status, history and diff | Commands identify the change, JSON is readable and errors fail the process | component. The macOS tests checked the diff, history, branch switches with distinct file contents and a missing checkout. |
+| Q3 | Native transfers | Push to an isolated Lore server, clone to a fresh directory and sync a later change | The two working trees agree on file bytes and revision | component. An isolated macOS server received two pushes. The clone and subsequent sync matched the source bytes and revision history with an empty executable search path. |
+| Q4 | Platform coverage | Repeat Q1–Q3 on Linux and Windows | Same CLI behavior on each system | pending |
+| Q5 | Installation grants | Sign in, list and clone a granted repository, push a branch, read Hub activity and factory status, try pushing as a reader | The granted revision is visible and the reader cannot push | pending. Public discovery succeeded. The authenticated workflow requires a current grant and a reachable native endpoint. |
+| Q6 | Computer | Use Hub and native Lore commands in the mounted CLI | Both use the owner's proxy-bound credentials without local sign-in | component. The template and reference installation tests check the mounted executable, separate Hub and Lore policies and the public routes for optional device sign-in. A running Computer remains to be checked. |
+| Q7 | Agent and human sign-in | Exercise Hub and Lore login with a managed identity, a stored sign-in and no sign-in, then opt into human approval | Reuse existing credentials, return a nonzero structured result when an agent needs human approval and start interactive sign-in only for a human | component. The Hub fixture verified stored and managed sessions. A synthetic Computer reported its Lore identity with an empty catalog. Agents started no device approvals. Explicit human sign-in started one and timed out as configured. Real device approval, saved native session reuse and a deployed Computer remain to be checked. |
+
 ## G. Model-driven acceptance (last)
 
 Only after every deployed check above passes. Use one explicitly named model in the

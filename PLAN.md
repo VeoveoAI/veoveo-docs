@@ -1536,6 +1536,28 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       reads and the correct answer, including both delivery ticks, the receipt
       effects and the exact selected `timelineUri`.
 
+## 30. One Rust CLI for Hub, Lore and the factory
+
+The existing [CLI crate](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/DESIGN.md)
+builds one `veoveo` executable for Windows, Linux and macOS. A person works
+in a local directory through Lore's public library and uses Hub with the
+permissions of their profile. The generic Hub SDK stays independent of Lore.
+
+- [x] On macOS first, exercise the actual binary with an isolated home and
+      no Lore executable. Check Hub commands, offline work, native push and
+      fresh clone, JSON output and failures (Q1–Q3).
+- [ ] Run the same checks on Linux and Windows (Q4).
+- [ ] Qualify native sign-in and repository grants through an installation
+      with a reachable, trusted Lore endpoint. Verify the pushed revision
+      through Hub and the factory, and verify a reader cannot push (Q5).
+- [ ] Qualify the same binary in a Computer with the owner's credentials
+      held by OpenShell (Q6).
+- [x] Exercise session reuse and explicit human sign-in in component tests.
+      Agents receive an actionable result without waiting for browser approval
+      or terminal input (Q7).
+- [ ] Repeat the sign-in checks with a deployed Computer and an installation's
+      native identity provider (Q7).
+
 ## Later
 
 - **High-end USD stress scenes,** chosen by the owner when the time comes: Disney's
