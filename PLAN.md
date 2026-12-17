@@ -1535,19 +1535,39 @@ permissions of their profile. The generic Hub SDK stays independent of Lore.
       no Lore executable. Check Hub commands, offline work, native push and
       fresh clone, JSON output and failures (Q1–Q3).
 - [ ] Run the same checks on Linux and Windows (Q4).
-- [ ] Qualify native sign-in and repository grants through an installation
-      with a reachable, trusted Lore endpoint. Verify the pushed revision
-      through Hub and the factory, and verify a reader cannot push (Q5).
+- [x] From a standalone Mac using only the reference installation's Hub
+      URL, sign in to native Lore and push, clone and sync through the
+      authenticated transport. Compare the revision IDs and file bytes.
+      Check admission, interrupted transfers and a Hub context change (Q13).
+- [x] Match the owner's pushed revisions with Hub repository activity (Q5).
+- [ ] Verify the published revision through the factory and verify a reader
+      cannot push (Q5).
 - [ ] Qualify the same binary in a Computer with the owner's credentials
       held by OpenShell (Q6).
 - [x] Exercise session reuse and explicit human sign-in in component tests.
       Agents receive an actionable result without waiting for browser approval
       or terminal input (Q7).
-- [ ] Repeat the sign-in checks with a deployed Computer and an installation's
-      native identity provider (Q7).
+- [x] Verify native sign-in against the reference installation from macOS.
+      Check that an unattended invocation after replacing the executable can
+      report the need for approval and reuse the session after approval (Q7).
+- [ ] Repeat the sign-in checks in a deployed Computer (Q7).
 - [x] Verify that a standalone client finds the saved Hub across shell sessions.
       Check the first sign-in instructions, an expired grant and profiles with
       multiple Hubs (Q8).
+- [x] Make connection selection, identity and diagnostics useful to both a
+      terminal user and an unattended client. Check help, completion and the
+      machine-readable error contract (Q9).
+- [x] Use the existing MCP tools from the terminal. Check caller identity,
+      discovery, repository access and activity, Factory status and logs on
+      macOS. Exercise Computer status and restart against a test server (Q10).
+- [ ] Compare denied requests and Computer commands with direct MCP calls in
+      a deployed test environment (Q10).
+- [x] Read installation versions through the Core component lock. Preserve
+      the installer's plan outcome and pass recovery steps to its applier (Q11).
+- [ ] Qualify drift, verification and recovery on an isolated installation
+      with real owners and a change to reconcile (Q11).
+- [ ] Check repository and branch selection from a native checkout. A CI job
+      waiting on a push must succeed only for the revision it published (Q12).
 
 ## Later
 

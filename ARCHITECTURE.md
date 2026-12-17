@@ -103,6 +103,12 @@ The boundaries that follow from these:
   which answers only that person's repository assignments, makes them the owner of a
   repository they create and lets only an owner delete one. A valid Lore token gives no
   other Hub access, and Hub administration gives no repository access.
+- **One Hub per standalone checkout.** The standalone `veoveo` client uses the
+  selected Hub's public origin. A Hub grant admits the WebSocket that carries
+  native Lore gRPC to the installation's private Lore server. Lore checks the
+  person's separate native credentials for each repository. The working tree
+  stays bound to its original Hub even if the user changes contexts. Computers
+  continue to reach Lore through OpenShell with their managed credentials.
 - **Credentials stay in custody.** Computers, factory instances and runners hold
   placeholders that OpenShell replaces on the request, at the endpoints their provider
   profile and policy bind; the real Lore, Hub and model credentials never enter them.
@@ -297,11 +303,11 @@ served from a branch this way. The mechanism is in Hub's
 the repository side in the [template's factory layout](https://github.com/VeoveoAI/veoveo-template-mcp-rust/blob/main/crates/veoveo-template-mcp-rust/DESIGN.md#factory),
 and the installation's part in its [factory section](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/DESIGN.md#factory).
 
-Bulk bytes never travel through MCP or a model's context, and downloads never through the
-Hub: clients move them directly to and from object storage through URLs Artifact signs.
-The one exception is a file read as a URL, by a server or a preview: a Lore file passes through
-the Hub once, from Lore to the caller, with nothing stored on the way. Lore and Artifact
-reference each other by identity; neither copies the other's content.
+Bulk bytes stay outside MCP and the model's context. Artifact clients transfer
+content directly to and from object storage through signed URLs. Hub streams
+Lore files to servers and previews and carries the standalone CLI's native
+Lore transfers without storing the bytes. Lore and Artifact reference each
+other by identity. Each keeps its own content.
 
 Untrusted content and every viewer run on the installation's content domain, another registrable
 domain with no session, in the frame the Hub's `/view/` page sets
@@ -327,6 +333,13 @@ its own repository, and reusable fixes go to the template first.
 
 ## Principles
 
+- **Hub MCP comes first for daily work.** People and agents discover and use
+  platform capabilities through Hub. Servers own their tools, permissions, skills
+  and Apps. A terminal shortcut for a platform action calls the same tool with
+  the same caller. The CLI also handles local files, native Lore working trees
+  and automation. An operator can run the installation's own planner and applier
+  even when Hub is unavailable. The installer decides which steps it can perform
+  with the operator's credentials.
 - **Native first.** OpenShell, Lore and Kubernetes keep every job they already do:
   lifecycle, restarts, credential custody, policy, scheduling and source semantics.
   Veoveo adds only the source-to-workload mapping and its application semantics, in the
@@ -357,7 +370,8 @@ its own repository, and reusable fixes go to the template first.
 | Topic | Design |
 |---|---|
 | Placement: K3s, OpenShell's Kubernetes driver, workspaces | [installation](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/DESIGN.md#placement) |
-| The `veoveo` command line for Hub, native Lore working trees and the factory | [CLI](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/DESIGN.md) |
+| The `veoveo` command line for Hub, native Lore working trees, the factory and installer access | [CLI](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/DESIGN.md) |
+| Authenticated transport from a standalone client to private Lore | [Hub transport](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#native-transport-through-the-public-origin), [CLI transport](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/DESIGN.md#native-transport-through-hub) |
 | Images, their pins, and how Lore and the SDK CLI reach workloads | [installation](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/DESIGN.md#images) |
 | Identity providers, clients, roles and Lore server settings | [installation](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/DESIGN.md#identity) |
 | PostgreSQL, object storage and Lore storage as deployed | [installation](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/DESIGN.md#storage) |
