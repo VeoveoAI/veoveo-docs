@@ -179,8 +179,8 @@ own items.
 
 ## 21. Simulation: missions, matches and review
 
-These items concern the Isaac implementation. The successor in the same service is
-planned in [Simulation with Bevy and Nexus](#29-simulation-with-bevy-and-nexus).
+These items concern the Isaac implementation. Its successor and the retirement of
+the Isaac worker are covered in [Simulation with Bevy and Nexus](#29-simulation-with-bevy-and-nexus).
 
 An authorized team runs its compatible robot and controller through ordinary Tasks on
 the same worker image as the reference inspection mission. A reviewer follows any run to
@@ -433,15 +433,14 @@ on Earth's `tile-providers` branch until the code merges with it.
 Bevy and Nexus are the implementation on public `veoveo-mcp-sim` Git
 `main`, with the same `sim` service identity and `sim__run` entry point.
 The existing Sim repository's native Lore `main` serves Bevy and Nexus by default.
-Verify that a signed-in person can manage its runs through
+Signed-in users managed runs through
 [Axionomy's TimelineTree](#manage-simulation-runs-with-axionomys-timelinetree).
-Retire the Isaac execution service, its image and the separate
-`veoveo-runtime-sim` component as part of the replacement. The audit found
-no Isaac or former worker image or command references in active pods or
-workload templates. Active container image IDs and workload pins matched
-none of the tagged historical worker image digests. The registry still
-lists former worker tags, and the legacy Git repository remains
-unarchived. Retirement remains open.
+The former Isaac worker is retired. An independent audit found no references
+to its images in Kubernetes workloads, retained OpenShell sandboxes or
+templates, or the installed declarations and defaults. All 14 historical
+manifests and their 14 tags are unavailable. The worker's registry repository
+has no remaining tags. The separate private `veoveo-runtime-sim` repository
+is archived.
 The [Sim design](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#bevy-and-nexus-delivery-runs)
 describes its run, package and observation contracts. The
 [tick-hook and live playback revision](https://github.com/VeoveoAI/veoveo-mcp-sim/commit/c98c8e29b613d88ea0fe8f9a4c5dac7897f2c4d2)
@@ -720,8 +719,8 @@ MCP refused Background **Run again** and a native tick-zero fork before
 returning a Task handle. With Browser execution enabled, Sim refused the
 Browser rerun, native tick-zero fork and direct scenario URL request at model
 setup before returning a Task handle. The parent, run family and checked
-Recent runs stayed unchanged. Signed cross-caller and revocation checks in
-the deployed Sim and Earth web viewers remain open.
+Recent runs stayed unchanged. The deployed replay checks below also
+exercise source withdrawal for an owned recording.
 
 Earth uses Hub's [explicit full application entry](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/apps/DESIGN.md).
 Isolated signed Hub tests verified bookmarks at ticks 0 and 350. Withdrawing
@@ -745,7 +744,8 @@ offscreen Metal renderer both showed ticks 12 and 214 from the same retained
 recording. It retained the original route acknowledgement and the native
 receipt for delivery at tick 214. A fresh native process returned that full
 receipt from the retained store, refused a changed tick and pose, and left
-the native head and facts unchanged. Signed framed live control remains open.
+the native head and facts unchanged. The deployed live control check below
+used the full-page Earth viewer.
 
 A physical test in the Linux factory image applied caller and script reroutes on the same tick for
 different vehicles and gave the caller precedence when both addressed one vehicle.
@@ -964,6 +964,12 @@ delivery still has an initial state and a recording to inspect. Sim owns the
 connection between a Task, its Axionomy history and its physics recording.
 Other viewers can follow that same run and tick through Hub.
 
+For one signed Background run, `inspect_timeline` returned a `timelineUri`
+for the selected west delivery at tick 250 and for the recorded east delivery
+at tick 360. Both reads matched the retained snapshot and native exchanges.
+The Sim web replay at tick 250 loaded the same recording byte for byte, and one
+Back returned to the selected delivery.
+
 The tree is also where a person reruns a scenario, forks at a selected point
 and acts on a running simulation. A rerun starts a new Task from the original
 inputs and rechecks access to their pinned bytes. A fork starts a child Task
@@ -1119,9 +1125,12 @@ Earth now requires the unbilled write permission `earth.scene.edit` for
 `earth.globe.view`. The edit tool's context link requires both permissions.
 Signed readback confirmed the reference tenant's viewer role grants only
 `earth.globe.view` as billed read access to signed-in people in that tenant.
-Signed deployment verification of the split remains open, including whether a
-caller with scene edit alone can edit while the link stays hidden and direct
-context reads and validation are refused.
+An isolated test used the same Hub and Earth revisions as the reference
+deployment with two signed OAuth service callers. The view-only caller read
+the context and ran the validator. Hub refused its edit. The edit-only caller
+discovered the edit tool without its context link. Hub refused direct context
+reads and validation. The editor added an entity, confirmed the scene
+contained one entity, then removed it.
 
 ### Requests from downstream users
 
@@ -1397,11 +1406,16 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
       native west and east receipts at ticks 250 and 360. Both viewers opened
       the west delivery at tick 250 with the vehicle meshes visible. Earth
       showed loaded street tiles at normal depth. One Back from each restored
-      the selected delivery. After project access was removed, both viewers
-      replayed the same recording with collision shapes. Sim's two mesh
-      requests returned HTTP 403. Separate reads verified the refusal text.
-      Earth's two mesh requests returned HTTP 404 with empty bodies. The
-      pinned scenario inspection was refused.
+      the selected delivery. After project access was removed, the same
+      signed caller replayed byte-identical copies of their 361-frame
+      recording in both viewers and returned to the selected delivery with
+      one Back from each. Both showed collision shapes. The two private mesh
+      requests in each viewer returned HTTP 403 in Sim and HTTP 404 in
+      Earth. Earlier checks verified Sim's refusal text, empty Earth
+      responses and refusal of pinned scenario inspection. Opening a
+      different owner's unshared report showed it as unavailable after
+      one report read. Sim omitted the Timeline and replay actions and
+      made zero Timeline and artifact requests.
 - [x] Open the Bevy viewer in one action from a native TimelineTree delivery.
       The signed owner saw both Husky rovers at the selected delivery tick,
       orbited and zoomed the camera, sought tick zero, played, paused and
@@ -1513,8 +1527,14 @@ hosts, MCP contracts and viewer cooperation are downstream responsibilities.
 - [x] Publish the component-tested Bevy and Nexus source to native Lore `main`
       and verify the live per-instance memory setting for the Sim Factory.
 - [x] Verify the default serves the published revision.
-- [ ] Run the deployed Hub and signed browser probes, then final model-driven
+- [x] Run the deployed Hub and signed browser probes, then final model-driven
       acceptance. Verify retirement of the Isaac service.
+      In the signed OpenCode turn, DeepInfra's Xiaomi MiMo V2.6 Pro corrected
+      the prompt's discovery syntax after Code Mode rejected it before dispatch.
+      The original verifier failed on that local error. Independent review of
+      the native events and session export verified the three authorized Sim
+      reads and the correct answer, including both delivery ticks, the receipt
+      effects and the exact selected `timelineUri`.
 
 ## Later
 

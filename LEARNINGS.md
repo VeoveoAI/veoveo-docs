@@ -196,6 +196,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - The n8n image must give its nodes' directory to the runtime user; SQLite needs a private temp directory; expressions refuse a property named `arguments`.
 - An n8n loopback listener answers any process in the sandbox, so each call carries a running run's token. Command, SSH, Git, file and MCP nodes stay excluded: they can read the runner's secrets.
 - OpenCode silently ignores unknown config keys, so a renamed key stops applying unnoticed. Disable its free-model and local-model providers in Computers.
+- Use `search({query: "…"})` in OpenCode Code Mode examples because the discovery tool requires an input object.
 - To act without a model call, use OpenCode's shell endpoint; a refused shell line typed in the browser goes to the model as a prompt.
 - Judge an OpenCode run by its exported tool events, not its prose; keep the harness answering approval asks, and read the session after a script times out.
 
