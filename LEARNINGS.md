@@ -12,7 +12,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Exercise a Factory branch's startup command from a fresh checkout under its actual filesystem policy. Install the compiler components the checkout requests when building the image, because Rustup cannot add them to a read-only toolchain at startup.
 - Names carry no authority: branch, slug and display names are never authorization or ownership keys, and reusing a name must not adopt the previous holder's resources.
 - Route selection is not data isolation: branch instances of one server need separate databases, and a shared instance never switches its pool per caller.
-- The Hub refuses its administrative routes to a server acting for a caller, so a tool that proxies an admin action can never work; do not build one.
+- The Hub denies delegated administrative actions by default. A reader that accepts delegation must check its authorized source and the person's current access on every request.
 - Append audit records and queue wake-ups in the same transaction as the change. Audit after commit left unaudited changes, and a result committed before its dispatch queued nothing, so the Task waited forever. An error after commit does not prove rollback.
 - Every transaction touching an entity takes the same row lock (`SELECT ... FOR UPDATE`), parent before children; otherwise a registration racing a removal left orphaned logins and routes.
 - Anything prepared outside a lock is stale once the lock is held: re-read by ID inside it and return without publishing if it moved. A failure row is a diagnostic, never authority for a retry.
@@ -110,7 +110,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Apply the Hub first when the control plane or a profile uses something the running Hub does not know; the old Hub refuses it.
 - Verify deployed state by reading each field from its owner, and confirm the production binary contains the change. Pin images by manifest digest.
 - `git archive` stamps commit times, so Cargo reused another tree's binary from a shared target: `touch` extracted files, build variants in their own targets and check a marker.
-- Disk guards stop builds: prune build cache and old unused images, never other people's files; some `prune` filters free nothing.
+- Check the node and image filesystems against Kubernetes eviction thresholds before and during builds on a shared node. Reserve room for the workloads to keep running, reclaim unused build cache when needed and verify the space actually recovered.
 - `pg_upgrade --link` must set the data directory to 0700 itself, and package archives drop old patch versions, so exact package pins break.
 - Fix advisories by bumping through the layers (core, SDK, consumers), not exceptions; accept an unmaintained crate with no fix per repository with a reason. Manifests state minimum versions; only lockfiles pin.
 - Track upstream by replaying carried changes one commit each and dropping what upstream covers; pass merge options on the command, not through global Git configuration.
