@@ -41,6 +41,8 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Lore
 
+- On macOS, Keychain approval for an ad hoc executable can depend on its code hash. Test unattended sign-in with a fresh build and verify that the client disables credential prompts.
+- A Hub repository listing proves catalog access. Qualify a standalone client's native transport by pushing through the public Hub and comparing revisions and file bytes in a fresh clone and after sync.
 - Lore's interactive login can start device approval when session reuse fails. An unattended client must check the existing sign-in separately and leave approval to a person.
 - Native repository creation and deletion need Lore's catalog callbacks to Hub. Without the creation callback a repository can lack its owner assignment and nobody can clone it.
 - Custom Lore authorization was withdrawn for Hub-issued tokens in Lore's unchanged grant format. Do not extend Lore's protocol for convenience unless the change lands upstream.
