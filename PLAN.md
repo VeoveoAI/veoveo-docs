@@ -1557,6 +1557,9 @@ permissions of their profile. The generic Hub SDK stays independent of Lore.
       or terminal input (Q7).
 - [ ] Repeat the sign-in checks with a deployed Computer and an installation's
       native identity provider (Q7).
+- [x] Verify that a standalone client finds the saved Hub across shell sessions.
+      Check the first sign-in instructions, an expired grant and profiles with
+      multiple Hubs (Q8).
 
 ## Later
 
