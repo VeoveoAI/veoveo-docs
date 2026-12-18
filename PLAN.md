@@ -30,6 +30,35 @@ Withdraw Audit access while the page is open and verify that reads stop. Separat
 reader's view expire and verify renewal
 ([I21–I23](QUALIFICATION_CHECKLIST.md#i-apps-and-server-surfaces)).
 
+### 32. Ontology and evidence-driven learning
+
+Veoveo is designed to help agents accumulate knowledge, reason about it, conduct experiments, and improve their understanding through evidence.
+
+Start with the [simulation fork in the ontology proposal](ONTOLOGY.md). Use Simulation, Artifact
+and Axionomy together. Write each owning design before changing its code.
+
+- Use **OKF 0.3 and Apache Ossie together in the first implementation**. Author the delivery
+  definitions in OKF and the typed relationships in Ossie. Exercise a separate Ossie mapping to
+  the delivery data. Pin the upstream schemas, validate the examples and check the round trips
+  in [L10](QUALIFICATION_CHECKLIST.md#l-knowledge). Adopt each supported part as soon as it passes.
+  Isolate gaps to the affected feature and report any loss.
+- Bind the shared vocabulary, relationships and JSON-LD/RDF descriptions to native resources and
+  operations. Use Schema.org, PROV-O, SKOS and the relevant RDFS/OWL constructs. Evaluate SHACL for
+  validation. A parent run and its fork form the first cross-server case. Keep native measurements,
+  receipts, history and Artifact grants authoritative.
+- Extend the knowledge SDK and retrieval to discover domains, resolve concepts, filter by type and
+  traverse authorized relationships. Bind exact metric definitions to domain tools and expose
+  eligible native actions. Qualify source revocation, including facts derived from multiple sources.
+- Serve modeled definitions from Lore and provide evidence-linked proposals, feedback, review and
+  publication. Build an Ontology App that lets people inspect the graph, compare evidence and
+  definitions, and curate corrections by domain. Establish ownership and authorization in the
+  owning designs.
+- Extend the same contract to Time, Media, Repo and n8n. Qualify portable experiments with RO-Crate
+  and independently read their metadata, inputs and outputs.
+- Complete the [ontology knowledge checks](QUALIFICATION_CHECKLIST.md#l-knowledge), then run the
+  paired model-driven acceptance (G11). Compare correctness, evidence citations, tool calls, tokens
+  and elapsed time against the same tasks with ontology access disabled.
+
 ### 13. MCP Apps, server surfaces and n8n
 
 Open a direct App link while signed out and verify that sign-in returns to that App (I1). Connect a
