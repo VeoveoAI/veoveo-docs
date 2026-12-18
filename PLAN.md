@@ -134,15 +134,20 @@ checklist](QUALIFICATION_CHECKLIST.md#b-computer)).
 ### 30. One Rust CLI for Hub, Lore and the factory
 
 Use the [CLI
-design](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/DESIGN.md) and
-[checks Q4–Q12](QUALIFICATION_CHECKLIST.md#q-veoveo-cli).
+design](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/DESIGN.md),
+[installed qualification guide](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/tests/installed_qualification/README.md)
+and [checks Q4–Q17](QUALIFICATION_CHECKLIST.md#q-veoveo-cli).
+The installed user, operator, publication, reader and restricted access scenarios
+replace duplicated routine probes. Keep independent release, image digest, build
+disk, infrastructure and recovery checks.
 
-- Complete native Lore transfers on Linux and standalone CLI qualification on Windows (Q4).
-- Confirm that Factory serves the pushed revision and that Lore rejects a reader's push (Q5).
+- Complete standalone Linux native sign-in and transfers, and standalone CLI
+  qualification on Windows (Q4).
+- Exercise native reader push refusal, then remove the grant and compare CLI and
+  direct MCP denials using the same second authenticated caller (Q5, Q10). If their
+  Computer has no sandbox, they must enter `/computer` under their own account.
 - Exercise fresh human device approval inside a Computer (Q7).
-- Compare CLI and direct MCP denials for the same restricted caller (Q10).
 - Exercise scoped recovery and verify the resulting state on an isolated installation (Q11).
-- Verify branch selection from a checkout and make CI wait for the exact revision it pushed (Q12).
 
 ## Decisions and proposals
 
