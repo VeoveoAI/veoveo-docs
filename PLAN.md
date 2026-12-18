@@ -76,11 +76,11 @@ Use the [CLI
 design](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/DESIGN.md) and
 [checks Q4–Q12](QUALIFICATION_CHECKLIST.md#q-veoveo-cli).
 
-- Complete standalone CLI qualification on Linux and Windows (Q4).
+- Complete native Lore transfers on Linux and standalone CLI qualification on Windows (Q4).
 - Confirm that Factory serves the pushed revision and that Lore rejects a reader's push (Q5).
 - Exercise fresh human device approval inside a Computer (Q7).
 - Compare CLI and direct MCP denials for the same restricted caller (Q10).
-- Qualify real installation drift, verification and recovery (Q11).
+- Exercise scoped recovery and verify the resulting state on an isolated installation (Q11).
 - Verify branch selection from a checkout and make CI wait for the exact revision it pushed (Q12).
 
 ## Decisions and proposals
@@ -273,7 +273,8 @@ Requalify retained proofs on current source, then extend and compose proofs acco
 - Stop terminal supervisor exit-report retries.
 - Fix delete grace-period races.
 - Explain supervisor warnings.
-- Recover the operator port-forward on pod changes.
+- Recover the gateway connection after pod replacement in scripts that call the upstream
+  OpenShell CLI outside the installer. See [Q14](QUALIFICATION_CHECKLIST.md#q-veoveo-cli).
 - Add Factory instance service dependencies.
 - Add GPU placement and mounts, and decide whether repositories own sandbox sizing.
 - Narrow build egress to the branch toolchain.

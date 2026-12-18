@@ -104,6 +104,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Installation and operations
 
+- OpenShell answers health checks before authenticating the caller. Verify operator access with an authenticated read before reporting the gateway as usable.
 - Starting a local container engine for a build can bring up old installations. Prefer a running build host and check which services started if the engine had to be started.
 - Never publish or restart a running service while someone is using it for a demo or test: publishing a factory server restarts it, and it rebuilds before it serves again. Do not change shared services while another team qualifies on them.
 - Before publishing a server's `main`, check that the installation already runs what `main` depends on: a change waiting for a rollout can stop the server from starting.
@@ -219,6 +220,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Testing and qualification
 
+- Compile the standalone CLI with its shipping features as well as running the tests. Cargo can enable server features through test dependencies and hide a missing client export.
 - Keep component tests, hosted runs, deployed probes, browser checks and model-driven acceptance separate, and state what each did not exercise. Synthetic fixture data proves the path, never real inference, valid media or the real service. Never loosen a threshold to pass.
 - Test under the confinement that hosts the code; a component that passed in a network-disabled container failed hosted. A hosted path is qualified only once it ran hosted.
 - Component tests use the real middleware, transport and store: omitted middleware hid a correlation requirement, and an in-memory store let one repository's token read another's.

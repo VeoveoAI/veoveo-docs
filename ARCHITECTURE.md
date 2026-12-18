@@ -399,6 +399,7 @@ its own repository, and reusable fixes go to the template first.
 |---|---|
 | Placement: K3s, OpenShell's Kubernetes driver, workspaces | [installation](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/DESIGN.md#placement) |
 | The `veoveo` command line for Hub, native Lore working trees, the factory and installer access | [CLI](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/DESIGN.md) |
+| Operator access to OpenShell, cluster readiness and disk capacity | [installer diagnostics](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/DESIGN.md#checking-operator-access-and-capacity) |
 | Authenticated transport from a standalone client to private Lore | [Hub transport](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#native-transport-through-the-public-origin), [CLI transport](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/DESIGN.md#native-transport-through-hub) |
 | Images, their pins, and how Lore and the SDK CLI reach workloads | [installation](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/DESIGN.md#images) |
 | Identity providers, clients, roles and Lore server settings | [installation](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/DESIGN.md#identity) |
