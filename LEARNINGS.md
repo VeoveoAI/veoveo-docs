@@ -221,6 +221,7 @@ is a lesson, not history: change or remove it when it stops being true.
 ## Testing and qualification
 
 - Compile the standalone CLI with its shipping features as well as running the tests. Cargo can enable server features through test dependencies and hide a missing client export.
+- A bounded Factory wait can fail after Lore acknowledges a push. Preserve the exact receipt, verify the remote head and serving revision independently, and never repeat the push merely to resume waiting.
 - Keep component tests, hosted runs, deployed probes, browser checks and model-driven acceptance separate, and state what each did not exercise. Synthetic fixture data proves the path, never real inference, valid media or the real service. Never loosen a threshold to pass.
 - Test under the confinement that hosts the code; a component that passed in a network-disabled container failed hosted. A hosted path is qualified only once it ran hosted.
 - Component tests use the real middleware, transport and store: omitted middleware hid a correlation requirement, and an in-memory store let one repository's token read another's.
