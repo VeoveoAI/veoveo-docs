@@ -34,9 +34,9 @@ model proxy: the agent calls its model provider directly through OpenShell's pro
 | Hub | Entry point: browser and MCP authentication, its authorization server (application and Lore tokens), server registration, routing and selection, the factory reconciler and its runners of linked repositories, the MCP Apps host and servers' app origins, the content domain and its `/view/` page, Computers and their programs | [veoveo-hub](https://github.com/VeoveoAI/veoveo-hub) | [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md), [token and session authority](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/auth/DESIGN.md) |
 | Hub SDK | MCP hosting, the registration protocol and client, forwarded-identity checks, calls between servers, the Task adapter, the knowledge contract and its ready-made PostgreSQL search, the command-line client | [veoveo-hub-sdk](https://github.com/VeoveoAI/veoveo-hub-sdk) | [server contract](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md), [registration protocol](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/registration/DESIGN.md), [CLI](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/DESIGN.md) |
 | Core | Protocol-independent libraries: types, the database kernel, durable Tasks, audit and usage | [veoveo-core](https://github.com/VeoveoAI/veoveo-core) | [database](https://github.com/VeoveoAI/veoveo-core/blob/main/docs/DATABASE.md), [conventions](https://github.com/VeoveoAI/veoveo-core/blob/main/docs/CONVENTIONS.md), `platform/*/DESIGN.md` |
-| Console | The Hub MCP server: the Hub's activities as agent tools (the factory's state and its App, status, logs, selection, watching, repository creation, sharing and groups, the Computer) | [veoveo-mcp-console](https://github.com/VeoveoAI/veoveo-mcp-console) | [console](https://github.com/VeoveoAI/veoveo-mcp-console/blob/main/crates/veoveo-mcp-console/DESIGN.md) |
+| Console | Agent tools for the factory, status, instance logs, selection, watching, repository creation, sharing, groups and the Computer. The Factory, Logs and Audit Apps | [veoveo-mcp-console](https://github.com/VeoveoAI/veoveo-mcp-console) | [Console](https://github.com/VeoveoAI/veoveo-mcp-console/blob/main/crates/veoveo-mcp-console/DESIGN.md) |
 | Artifact | Managed content: metadata, access, sharing, signed byte transfers, previews on the content domain and a library App; its artifacts are searchable by meaning and words | [veoveo-mcp-artifact](https://github.com/VeoveoAI/veoveo-mcp-artifact) | [Artifact](https://github.com/VeoveoAI/veoveo-mcp-artifact/blob/main/crates/veoveo-mcp-artifact/DESIGN.md) |
-| Media | Generation runs as durable Tasks against an outside provider, with outputs stored through Artifact | [veoveo-mcp-media](https://github.com/VeoveoAI/veoveo-mcp-media) | [Media](https://github.com/VeoveoAI/veoveo-mcp-media/blob/main/crates/veoveo-mcp-media/DESIGN.md) |
+| Media | Durable generation Tasks, signed provider callbacks through Hub or bounded status checks, and outputs stored through Artifact | [veoveo-mcp-media](https://github.com/VeoveoAI/veoveo-mcp-media) | [Media](https://github.com/VeoveoAI/veoveo-mcp-media/blob/main/crates/veoveo-mcp-media/DESIGN.md) |
 | Embedding | The embedding contract, its permissions and usage; media as the caller's signed URLs, and the `Embedder` a knowledge source calls | [veoveo-mcp-embedding](https://github.com/VeoveoAI/veoveo-mcp-embedding) | [Embedding](https://github.com/VeoveoAI/veoveo-mcp-embedding/blob/main/crates/veoveo-mcp-embedding/DESIGN.md) |
 | Embedding runtime | Private GPU inference behind the Embedding server | [veoveo-runtime-embedding](https://github.com/VeoveoAI/veoveo-runtime-embedding) | [runtime](https://github.com/VeoveoAI/veoveo-runtime-embedding/blob/main/DESIGN.md) |
 | n8n | Workflow automation: one runner for each team repository linked into the n8n repository, and the person's own n8n in each Computer through `veoveo-n8n-computer` | [veoveo-mcp-n8n](https://github.com/VeoveoAI/veoveo-mcp-n8n), with n8n from [VeoveoAI/n8n](https://github.com/VeoveoAI/n8n), a fork | [n8n](https://github.com/VeoveoAI/veoveo-mcp-n8n/blob/main/crates/veoveo-mcp-n8n/DESIGN.md) |
@@ -313,9 +313,33 @@ Lore files to servers and previews and carries the standalone CLI's native
 Lore transfers without storing the bytes. Lore and Artifact reference each
 other by identity. Each keeps its own content.
 
-Untrusted content and every viewer run on the installation's content domain, another registrable
-domain with no session, in the frame the Hub's `/view/` page sets
-([Hub's design](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#content-domain)).
+## App URLs and public routing
+
+Share an App by its Hub bookmark, `https://{host}/apps/{slug}/{page}`.
+The slug identifies the server and the page identifies one of its Apps.
+The browser may finish on a different origin. For example, the Console
+bookmarks are `/apps/console/audit` and `/apps/console/logs`. Audit stays
+in the Hub page. Logs opens VictoriaLogs on `console.apps.{host}`.
+Each person opens the link with their own sign-in, permissions and branch
+selection.
+
+The installation supplies the public host, an Apps wildcard and a separate
+content domain. The examples use the customary `*.apps.{host}` wildcard.
+Servers declare their routes at registration. Adding an App to a server
+needs no new DNS record or tunnel rule.
+
+| What the link opens | Address and owner |
+|---|---|
+| A self-contained App | [Hub's App host](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#apps-host) serves the bookmark and bridge. Only `sandbox.apps.{host}` serves the sandbox proxy. |
+| A full web application | [Hub's registered server origin](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#server-app-origins) is `{slug}.apps.{host}`. Home can link there directly. The shared wildcard routes unknown names to a 404. |
+| A program in the person's Computer | The [Computer mount](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#computer-versions) starts at `/computer/apps/{name}/`. The n8n editor uses `/computer/apps/n8n/`. |
+| A file preview | Hub's `/view/` page frames one item on the [content domain](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#content-domain). Its separate registrable domain keeps Hub and App cookies out of untrusted content. |
+| A provider callback | The server uses the [public base Hub assigns to its deployment](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#public-routes) under `/instances/{deployment}/{slug}/`. Media verifies the provider's signature. |
+
+Use the [installation's ingress design](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/DESIGN.md#public-ingress)
+for DNS, TLS and the signed `/artifacts/` storage route. An application
+that takes a file as input, such as Earth's embedded example, takes the
+URL from its caller so the same build works across installations.
 
 ## Configuration Ownership
 
@@ -400,6 +424,8 @@ its own repository, and reusable fixes go to the template first.
 | Public routes of instances and the providers a branch requests | [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#public-routes), [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#factory-sandboxes) |
 | A server repository's factory layout | [MCP template](https://github.com/VeoveoAI/veoveo-template-mcp-rust/blob/main/crates/veoveo-template-mcp-rust/DESIGN.md#factory) |
 | Agent tools for status, logs, selection and watching | [console](https://github.com/VeoveoAI/veoveo-mcp-console/blob/main/crates/veoveo-mcp-console/DESIGN.md) |
+| Administrative access to the VictoriaLogs explorer | [Console Logs App](https://github.com/VeoveoAI/veoveo-mcp-console/blob/main/crates/veoveo-mcp-console/DESIGN.md#installation-logs-app) |
+| Audit views, reader authorization and partition receipts | [Console](https://github.com/VeoveoAI/veoveo-mcp-console/blob/main/crates/veoveo-mcp-console/DESIGN.md), [Hub audit readers](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/bin/hub/admin/console/audit/DESIGN.md) |
 | Computers: entry, versions, collection, keep-on, browser access, programs of a version | [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#computer-versions) |
 | n8n: runners of team repositories, the data rule, the overview App, n8n in a Computer and its Assistant | [n8n](https://github.com/VeoveoAI/veoveo-mcp-n8n/blob/main/crates/veoveo-mcp-n8n/DESIGN.md) |
 | Live control-plane changes | [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#live-native-destinations-and-computer-defaults) |
