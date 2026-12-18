@@ -9,6 +9,17 @@ checklist](QUALIFICATION_CHECKLIST.md).
 
 ## Immediate work
 
+**Active goal — composable worlds and shared MCP contracts.** Start with
+[§32](#32-ontology-and-evidence-driven-learning). Give each capability one typed contract and
+each rule one owner. Demonstrate that one client can use different script hosts and one Sim
+binary can run different missions. Show which duplicate definitions and special cases disappear.
+
+Make a clean cutover as each breaking contract lands. Rebuild from source and trusted
+installation and identity configuration. Reset affected development state and restart affected
+services when needed. Old runs, recordings and test data are disposable. Omit migrations,
+compatibility paths and backups for superseded application data. Recreate the qualification
+worlds from source and verify replay and provenance for runs made under the new contracts.
+
 ### Repository access and Factory recovery
 
 - Measure group-membership removal against the 240-second bound
@@ -34,11 +45,16 @@ reader's view expire and verify renewal
 
 Veoveo is designed to help agents accumulate knowledge, reason about it, conduct experiments, and improve their understanding through evidence.
 
-Make each component simpler while making the platform more expressive. A second kind of world
-should reuse the first world's execution and discovery machinery. Inventory duplicated definitions,
-host bindings and domain-specific branches before implementation, and show which ones the change
-removes. Write each owning design before changing its code. Follow the
+Make each component simpler while making the platform more expressive. Before each change,
+inventory duplicated definitions, host bindings and domain-specific branches. Write each
+owning design before changing its code. Follow the
 [ontology and world proposal](ONTOLOGY.md).
+
+The first cutover replaces the two host declarations of the Rhai context, entry points, effects,
+validation result and diagnostics. Exercise the shared SDK contract in Sim and Earth with a
+common client, including the optional callbacks and caller-dependent discovery in
+[L19–L20](QUALIFICATION_CHECKLIST.md#l-knowledge). Keep the existing search contract independently
+usable as providers adopt semantic descriptions.
 
 - Start with [MCP capability contracts](ONTOLOGY.md#mcp-capability-contracts).
   Keep the knowledge extension, formalize the Rhai pilot and specify the ontology extension and
