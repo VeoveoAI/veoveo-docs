@@ -163,6 +163,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Simulation and robotics
 
+- A Timeline can carry event cues beyond the selected point. Count only receipts on that point's native ancestry and use the verified fork boundary to identify which run first committed each event.
 - A grant can change while a Task waits for a GPU. Keep its queue position across ownership checks and verify the pinned inputs as the current caller once the slot is available.
 - Build simulation on the existing owners (Lore, the factory, Tasks, Artifact); do not add a second job platform, registry or agent runtime.
 - Physics owns measured poses and contacts. Bind rule proposals and economic effects to the ordered measurements that authorize them. Switching physics engines requires an explicit choice.

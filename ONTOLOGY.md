@@ -2,10 +2,10 @@
 
 Veoveo is designed to help agents **accumulate knowledge, reason about it, conduct experiments, and improve their understanding through evidence.**
 
-This proposal develops [§32 of the plan](PLAN.md#32-ontology-and-evidence-driven-learning).
-The [architecture](ARCHITECTURE.md) describes the running platform.
-The [qualification checklist](QUALIFICATION_CHECKLIST.md#l-knowledge) separates existing search
-from the proposed ontology. Each component will specify its part in its own design before implementation.
+This plan develops [§32](PLAN.md#32-ontology-and-evidence-driven-learning).
+The [architecture](ARCHITECTURE.md) maps each contract to its owner.
+The [qualification checklist](QUALIFICATION_CHECKLIST.md#l-knowledge) distinguishes component
+tests, live access checks and acceptance by independent clients.
 
 The test of the architecture is whether adding an authored world makes the platform more expressive
 while simplifying its components. Compare duplicated definitions, runtime and host bindings, and
@@ -44,10 +44,11 @@ the caller cannot use it. A client advertising support conveys no authority.
 |---|---|
 | `ai.veoveo/knowledge` | Preserve the existing per-source search, marked collection templates, typed results and links to readable records. Add useful type filters with defined semantics. |
 | `ai.veoveo/rhai` | Describe a script host through its context and validator. Extend the shared contract as hosts gain new resolver policies, execution limits or profiles. Distinguish compilation, validation and admission. |
-| `ai.veoveo/ontology` | Define semantic description resources, vocabulary and mapping references, concept resolution, typed relationship paging and native action references. Declare support by provider role, including any shared world profile. |
+| `ai.veoveo/ontology` | Describe the types and relationships of a readable record. Specify separate roles for vocabulary and mapping references, concept resolution, typed relationship paging and native action references as they are introduced. |
 
-Use the SDK's [knowledge](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#knowledge)
-and [Rhai](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#rhai)
+Use the SDK's [knowledge](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#knowledge),
+[Rhai](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#rhai)
+and [ontology](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#ontology)
 contracts as examples of how to declare a capability once and exercise it through ordinary MCP
 requests. The [qualification checklist](QUALIFICATION_CHECKLIST.md#l-knowledge) tracks adoption.
 
@@ -87,24 +88,24 @@ about the same resource without duplicating the record.
 1. **Find the record.** A search hit, native tool or direct link identifies the owner's resource
    URI. Use that URI as the subject when describing the record. A change of search rank has no
    effect on its identity.
-2. **Find its meaning.** In the proposed `ai.veoveo/ontology` extension, mark the participating
-   resource or template with a reference to its description resource or template. Require an
-   explicit binding of template variables. The SDK must reject unbound variables and ambiguous
-   targets. A client follows the advertised reference through `resources/read`.
-3. **Check a statement.** A description identifies its subject, applicable types and scoped
-   definition revisions. A relationship identifies its direction, participants and supporting
-   source. Reuse the [exchange formats](#representations-and-exchange) and native identifiers.
-   The provider may advertise a paged traversal operation for larger sets. An inaccessible
-   participant cannot be inferred from a count or a broken link.
-4. **Resolve and act.** A definition provider resolves a term within the requested scope and
-   revision. A record owner can link an eligible action to a listed native tool. Follow that
-   tool's schema and admission policy. The mapping describes an operation and grants no authority
-   to execute it.
+2. **Find its meaning.** Discover the [revision 1 description role](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#ontology).
+   Follow the record template's explicit bindings to a visible description template. Read
+   that resource with `resources/read` and compare its JSON-LD subject with the record URI.
+3. **Check a statement.** Interpret the types, relationship direction, participants and supporting
+   source using the [exchange formats](#representations-and-exchange) and native identifiers.
+   An inaccessible participant cannot be inferred from a count or a broken link.
 
-Use a recording and its originating run to exercise this chain. A caller who can read the
-recording alone must still be able to find and open it. A caller with both grants can also
-follow the generation relationship. Withdrawing the run grant must remove that relationship
-without making an independently readable recording disappear.
+Later roles will add scoped definition revisions, traversal of larger relationship sets and
+references to eligible actions. A definition provider resolves a term within a scope and revision.
+A record owner can link an action to a listed native tool. Follow that tool's schema and admission
+policy. A mapping grants no authority to execute an operation.
+
+Use a recording and its originating run to exercise this chain. [Artifact](https://github.com/VeoveoAI/veoveo-mcp-artifact/blob/main/crates/veoveo-mcp-artifact/DESIGN.md#ontology)
+describes a recording independently. [Sim](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#run-descriptions)
+can establish which run generated it. With access to the run, report and recording, a reader can
+start at the run and follow the link back to the recording and the report that cites it. Withdraw
+the report or recording grant and repeat the read. Only the run should remain. Withdraw access
+to the run and its description must fail, even if the recording remains independently readable.
 
 ## Three kinds of knowledge
 
@@ -143,7 +144,8 @@ Open the [delivery bundle](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/
 to follow a definition from its sources to the model. The
 [worked example](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/README.md#conceptual-example)
 shows why a grandchild fork can contain three deliveries while contributing just one. Its rows
-are illustrative. Computing those counts for a real run requires the owner's evidence.
+are illustrative. To compute those counts for a real run, follow the [native field mapping](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/README.md#reading-a-history)
+and require complete evidence for the selected point.
 
 ### Write the definition in OKF
 
@@ -187,6 +189,20 @@ bundle grants no permission to execute code it references.
 Review of a definition, an Axionomy receipt for a delivery and verification of a computed count
 answer three different questions. A receipt for one event cannot attest to the completeness of
 an aggregate. A result with missing evidence must say what could be verified.
+
+For the first two counts, link each Metric to its own Attested Computation concept. Give the
+computation a reference to the Ossie model and measure, typed report and optional point inputs,
+and a unit of deliveries. Keep the counting expression in one place. Resolve the concept, model,
+ontology and mapping together at one immutable Lore revision as the caller. A linked file also
+needs its contributing repository, revision, path and content digest. Reject a missing dependency,
+unknown runtime, unsupported expression or changed mapping before returning a count.
+
+Sim verifies which events belong to the selected history. The approved executor binds the model
+to those events and records the operation it ran, the resolved point, source identities,
+evidence digests, unit and value. A separate consumer reopens the same definition and authorized
+history, checks that binding and recomputes the set of event identities. Only a matching result
+can be displayed as attested. A fresh check establishes reproducibility. A claim about a past
+invocation also needs a retained record of that invocation.
 
 ### Model the relationship in Ossie
 
@@ -507,6 +523,11 @@ Start by filtering `sim__list_runs` to an exact model revision. Read the selecte
 and receipts with `sim__inspect_timeline`. Compare the branch and parent with
 `sim__compare_nexus_fork` when the caller can read both recordings. Use `sim__run` with the selected
 parent and point for an eligible fork. Replay reads existing evidence. A fork starts a new Task.
+
+For delivery counts, request [event origins](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#native-history-and-outputs)
+with the Timeline. Evaluate each point independently. An inherited receipt belongs to the
+selected history and keeps its original event identity. A rerun can repeat a measurement at
+the same tick and still commit a different event.
 
 | Proposed measure | Definition to bind to a domain computation |
 |---|---|

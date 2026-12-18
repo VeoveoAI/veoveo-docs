@@ -9,16 +9,22 @@ checklist](QUALIFICATION_CHECKLIST.md).
 
 ## Immediate work
 
-**Active goal — composable worlds and shared MCP contracts.** Start with
-[§32](#32-ontology-and-evidence-driven-learning). Give each capability one typed contract and
-each rule one owner. Demonstrate that one client can use different script hosts and one Sim
-binary can run different missions. Show which duplicate definitions and special cases disappear.
+**Active goal — implement the [ontology plan](#32-ontology-and-evidence-driven-learning).**
+Give each capability one typed contract and each rule one owner. Start with a recording and
+the run that generated it. Prove that the relationship follows current access to the run,
+recording and report.
+Move from that evidence to executable definitions, composable worlds and the shared Rhai runtime.
+Demonstrate that one client can use different script hosts and one Sim binary can run different
+missions. Show which duplicate definitions and special cases disappear.
 
 Make a clean cutover as each breaking contract lands. Rebuild from source and trusted
 installation and identity configuration. Reset affected development state and restart affected
 services when needed. Old runs, recordings and test data are disposable. Omit migrations,
 compatibility paths and backups for superseded application data. Recreate the qualification
 worlds from source and verify replay and provenance for runs made under the new contracts.
+
+Completion requires the [ontology and world checks](QUALIFICATION_CHECKLIST.md#l-knowledge)
+and paired experiment G11. Keep source tests, deployment checks and model acceptance separate.
 
 ### Repository access and Factory recovery
 
@@ -56,15 +62,16 @@ validator from the same tool through direct and linked routes. Withdraw each gra
 retry cached references before rediscovery ([L19–L20](QUALIFICATION_CHECKLIST.md#l-knowledge)).
 Keep search independently usable as providers adopt semantic descriptions.
 
-- Implement the [first ontology contract](ONTOLOGY.md#first-ontology-contract) for a recording
-  and its originating run. Derive discovery from typed SDK bindings and current permissions.
-  Prove the ordinary read, the authorized relationship and its removal after revocation.
-  Define the world profiles for ontology and Rhai.
+- Qualify the [first ontology contract](ONTOLOGY.md#first-ontology-contract) through direct and
+  linked routes. Read an independently shared recording and its generating run. Withdraw each
+  source grant in turn, repeat reads with cached URIs and check the authorized statements with
+  an independent RDF reader. Define the world profiles for ontology and Rhai.
 - Use **OKF 0.3 and Apache Ossie together in the first implementation**. Bring the
   [delivery bundle](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/index.md)
-  into Lore. Bind its mapping to permitted native events and compare the two metrics against
-  receipts from a parent, two generations of forks and a rerun. Check independent round trips
-  against the pinned formats in [L10](QUALIFICATION_CHECKLIST.md#l-knowledge). Adopt each supported part as soon as it passes.
+  into Lore. Bind the model revision to the authorized event origins from `sim__inspect_timeline`.
+  Compare both metrics with receipts from a parent, two generations of forks and a rerun,
+  including selections before and after a fork. Repeat the independent format checks on the
+  authorized Lore revision in [L10](QUALIFICATION_CHECKLIST.md#l-knowledge). Adopt each supported part as soon as it passes.
   Isolate gaps to the affected feature and report any loss.
 - Compose a warehouse world from platform, domain and project definitions. Resolve the complete
   pinned import closure, compile checked native declarations and bindings, and retain that
