@@ -33,6 +33,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - A client keeps its refresh token until the Hub explicitly refuses it. Dropping it on DNS errors or a restarting Hub's 404 ended valid sign-ins; retry within the delivery window.
 - Lore answers `PermissionDenied` to any token it cannot verify, as while it cannot reach the Hub's keys after a restart, so a follower that stops on Lore's refusal stays stopped after an outage. Retry it with a growing wait; only the Hub declining to issue the token is final.
 - Identify by trusted issuer plus subject, never by subject, email or a browser-profile label alone.
+- Exercise federated session checks with different identity-provider and Hub issuers. Use the existing session validator to bind the original sign-in to the Hub-issued token, since each issuer identifies a different step.
 - Keep secrets out of request paths: the gateway logs paths, and a span recording whole URIs leaked share-link secrets into the Hub log.
 - Select the fields needed for a container diagnostic before collecting its output. Full container inspection includes environment values and command arguments, both of which can contain credentials.
 - Search source files separately from runtime state. Registration documents contain bearer credentials. For runtime diagnostics, parse the needed fields before sending any output to the terminal or tools.
@@ -209,6 +210,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Use `search({query: "…"})` in OpenCode Code Mode examples because the discovery tool requires an input object.
 - To act without a model call, use OpenCode's shell endpoint; a refused shell line typed in the browser goes to the model as a prompt.
 - Judge an OpenCode run by its exported tool events, not its prose; keep the harness answering approval asks, and read the session after a script times out.
+- Verify the executing model on every assistant message in the OpenCode export. Session controls such as idle carry no model, so inspect the original export and tool receipts before deciding whether an inference ran under the wrong model.
 
 ## Formal verification
 
