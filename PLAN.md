@@ -50,20 +50,21 @@ inventory duplicated definitions, host bindings and domain-specific branches. Wr
 owning design before changing its code. Follow the
 [ontology and world proposal](ONTOLOGY.md).
 
-The first cutover replaces the two host declarations of the Rhai context, entry points, effects,
-validation result and diagnostics. Exercise the shared SDK contract in Sim and Earth with a
-common client, including the optional callbacks and caller-dependent discovery in
-[L19–L20](QUALIFICATION_CHECKLIST.md#l-knowledge). Keep the existing search contract independently
-usable as providers adopt semantic descriptions.
+For the first cutover, qualify the [shared Rhai contract](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#rhai)
+with an independent client against deployed Sim and Earth. Follow the advertised resource and
+validator from the same tool through direct and linked routes. Withdraw each grant in turn and
+retry cached references before rediscovery ([L19–L20](QUALIFICATION_CHECKLIST.md#l-knowledge)).
+Keep search independently usable as providers adopt semantic descriptions.
 
-- Start with [MCP capability contracts](ONTOLOGY.md#mcp-capability-contracts).
-  Keep the knowledge extension, formalize the Rhai pilot and specify the ontology extension and
-  world profiles. Use typed SDK bindings, discovery derived from registered routes and independent
-  client conformance tests with Sim and Earth.
-- Use **OKF 0.3 and Apache Ossie together in the first implementation**. Author the delivery
-  definitions in OKF and the typed relationships in Ossie. Exercise a separate Ossie mapping to
-  the delivery data. Pin the upstream schemas, validate the examples and check the round trips
-  in [L10](QUALIFICATION_CHECKLIST.md#l-knowledge). Adopt each supported part as soon as it passes.
+- Implement the [first ontology contract](ONTOLOGY.md#first-ontology-contract) for a recording
+  and its originating run. Derive discovery from typed SDK bindings and current permissions.
+  Prove the ordinary read, the authorized relationship and its removal after revocation.
+  Define the world profiles for ontology and Rhai.
+- Use **OKF 0.3 and Apache Ossie together in the first implementation**. Bring the
+  [delivery bundle](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/index.md)
+  into Lore. Bind its mapping to permitted native events and compare the two metrics against
+  receipts from a parent, two generations of forks and a rerun. Check independent round trips
+  against the pinned formats in [L10](QUALIFICATION_CHECKLIST.md#l-knowledge). Adopt each supported part as soon as it passes.
   Isolate gaps to the affected feature and report any loss.
 - Compose a warehouse world from platform, domain and project definitions. Resolve the complete
   pinned import closure, compile checked native declarations and bindings, and retain that

@@ -138,6 +138,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Do not add a framework to the shared App UI: an App is one sandboxed document with nothing else to load, so React or Next.js add a build step and generated files for no gain. Use plain CSS and JavaScript.
 - Resolve the registered origin before opening a full application from a sandboxed App frame, which has an opaque origin and lacks a session and storage. One click can hide a launcher loop, so inspect top-level document requests and verify that one Back restores the original selection.
 - Enable durable Chrome network messages with bounded response buffers on the test target when a check needs response bodies after cross-document navigation.
+- Chrome can put a sandboxed App in a separate iframe target. Attach to the child target and inspect its document before interpreting an empty outer sandbox as a failed load.
 - Never serve repository or object-store content inline on an origin holding a session: HTML with only `nosniff` ran script and read the session. Use `Content-Security-Policy: sandbox` on a separate registrable domain.
 - `SameSite=Lax` cookies ride same-site requests, so a hostile file on a sibling origin can POST to authenticated routes; check `Origin` on every unsafe method.
 - WebAssembly needs `'wasm-unsafe-eval'`. A frame with `allow-scripts allow-same-origin` and `allow="webgpu"` on a dedicated origin gets WASM, WebGPU and storage.
@@ -254,6 +255,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Separate failures that predate a change from regressions, record each cause, and record unplanned fixes.
 - Run builds, checks and probes as unattended, logged scripts detached from SSH; recover a lost observer by invocation, never by relaunching.
 - When servers depend on one another's Rust contracts, an SDK revision can reach the producer's contract before it reaches the producer's runnable server. Qualify the intermediate commit as a contract input and select the complete server revision only after its dependency pins and service checks agree.
+- Use the same Git source and revision spelling for every SDK dependency that exchanges Rust types. Cargo can treat two references to the same commit as distinct crates, so inspect the resolved dependency graph before changing a trait implementation.
 - Give each probe its own names and directory, and check for existing targets before uploading remote scratch files to an explicitly named fresh destination. Reuse verified installers and tools from their known task directories, and delete throwaway repositories, artifacts and links afterwards.
 - On a shared node, budget for peak build and cache growth above the kubelet eviction threshold, even when the final image changes by only a few bytes. Recovery needs the threshold plus the configured minimum reclaim, held through the pressure transition period.
 - jsonwebtoken refuses an `ML-DSA-87` header even when it only peeks at a token's claims; read an unverified token's header and claims with an algorithm-blind decoder before choosing its verifier.

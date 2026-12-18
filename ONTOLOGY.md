@@ -40,23 +40,16 @@ does not understand optional extension metadata. An operation that requires a pa
 host profile must refuse when the provider lacks that capability or its required revision, or when
 the caller cannot use it. A client advertising support conveys no authority.
 
-| Proposed contract | Obligation |
+| Contract | Obligation |
 |---|---|
 | `ai.veoveo/knowledge` | Preserve the existing per-source search, marked collection templates, typed results and links to readable records. Add useful type filters with defined semantics. |
-| `ai.veoveo/rhai` | Formalize the tool's host profile and context resource, types, functions, entry points, phases, effects, bounds, resolver rules and validator reference. Expose the signatures of the engine the operation actually uses. Distinguish compilation, validation and admission. |
+| `ai.veoveo/rhai` | Describe a script host through its context and validator. Extend the shared contract as hosts gain new resolver policies, execution limits or profiles. Distinguish compilation, validation and admission. |
 | `ai.veoveo/ontology` | Define semantic description resources, vocabulary and mapping references, concept resolution, typed relationship paging and native action references. Declare support by provider role, including any shared world profile. |
 
-The [knowledge contract](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#knowledge)
-already has checked collection and search route registration.
-[Sim](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#rhai-context-discovery)
-and [Earth](https://github.com/VeoveoAI/veoveo-mcp-earth/blob/main/crates/veoveo-mcp-earth/DESIGN.md#rhai-context-discovery)
-already publish Rhai contexts using the SDK's generic `tool_resource_meta` through
-`_meta["ai.veoveo/rhai"].resourceUri`. The typed extension and its discover declaration remain
-work to implement. Earth's [wire types](https://github.com/VeoveoAI/veoveo-mcp-earth/blob/main/crates/veoveo-mcp-earth/src/contract/script.rs)
-and Sim's [wire types](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/src/api/script.rs)
-each define contexts, entry points, effects, validation and diagnostics. Sim declares an
-`optional` entry-point field that Earth's closed entry-point type omits. Shared declarations and
-their cross-host schema tests should settle that difference.
+Use the SDK's [knowledge](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#knowledge)
+and [Rhai](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#rhai)
+contracts as examples of how to declare a capability once and exercise it through ordinary MCP
+requests. The [qualification checklist](QUALIFICATION_CHECKLIST.md#l-knowledge) tracks adoption.
 
 - Define the wire types in SDK contract features and generate the corresponding input, output,
   resource and metadata schemas. Use typed route registration and derive
@@ -84,6 +77,34 @@ their cross-host schema tests should settle that difference.
   required roles, absent extensions, wrong revisions, invalid declarations, unresolved links,
   malformed and denied requests, and grant changes. An ordinary MCP tool listing must remain
   usable. Shared layers stay domain-free and use the existing transport and hosting machinery.
+
+### First ontology contract
+
+Let a provider expose a semantic description even if it offers no search. Let a search provider
+link to its records even if it has no ontology. A client should be able to ask both questions
+about the same resource without duplicating the record.
+
+1. **Find the record.** A search hit, native tool or direct link identifies the owner's resource
+   URI. Use that URI as the subject when describing the record. A change of search rank has no
+   effect on its identity.
+2. **Find its meaning.** In the proposed `ai.veoveo/ontology` extension, mark the participating
+   resource or template with a reference to its description resource or template. Require an
+   explicit binding of template variables. The SDK must reject unbound variables and ambiguous
+   targets. A client follows the advertised reference through `resources/read`.
+3. **Check a statement.** A description identifies its subject, applicable types and scoped
+   definition revisions. A relationship identifies its direction, participants and supporting
+   source. Reuse the [exchange formats](#representations-and-exchange) and native identifiers.
+   The provider may advertise a paged traversal operation for larger sets. An inaccessible
+   participant cannot be inferred from a count or a broken link.
+4. **Resolve and act.** A definition provider resolves a term within the requested scope and
+   revision. A record owner can link an eligible action to a listed native tool. Follow that
+   tool's schema and admission policy. The mapping describes an operation and grants no authority
+   to execute it.
+
+Use a recording and its originating run to exercise this chain. A caller who can read the
+recording alone must still be able to find and open it. A caller with both grants can also
+follow the generation relationship. Withdrawing the run grant must remove that relationship
+without making an independently readable recording disappear.
 
 ## Three kinds of knowledge
 
@@ -117,6 +138,12 @@ Start with the upstream formats in Lore. Use **Open Knowledge Format for the exp
 **Apache Ossie for the formal model**. Give each fact one authoring home. Generate the representations
 that clients need from those sources and the domain records. Qualify each supported part independently
 so work on a query engine or an export format cannot hold up the first useful definitions.
+
+Open the [delivery bundle](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/index.md)
+to follow a definition from its sources to the model. The
+[worked example](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/README.md#conceptual-example)
+shows why a grandchild fork can contain three deliveries while contributing just one. Its rows
+are illustrative. Computing those counts for a real run requires the owner's evidence.
 
 ### Write the definition in OKF
 
