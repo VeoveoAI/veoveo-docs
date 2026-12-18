@@ -1563,15 +1563,18 @@ permissions of their profile. The generic Hub SDK stays independent of Lore.
 - [x] Match the owner's pushed revisions with Hub repository activity (Q5).
 - [ ] Verify the published revision through the factory and verify a reader
       cannot push (Q5).
-- [ ] Qualify the same binary in a Computer with the owner's credentials
-      held by OpenShell (Q6).
+- [x] Use the mounted CLI with the owner's OpenShell credentials. Push from a
+      Computer and compare the revision and files in a standalone clone (Q6).
 - [x] Exercise session reuse and explicit human sign-in in component tests.
       Agents receive an actionable result without waiting for browser approval
       or terminal input (Q7).
 - [x] Verify native sign-in against the reference installation from macOS.
       Check that an unattended invocation after replacing the executable can
       report the need for approval and reuse the session after approval (Q7).
-- [ ] Repeat the sign-in checks in a deployed Computer (Q7).
+- [x] Verify that a deployed Computer reuses its managed Hub and Lore
+      identities. Check that an agent requesting fresh approval exits promptly
+      and can still use the managed session (Q7).
+- [ ] Exercise fresh human device approval inside a Computer (Q7).
 - [x] Verify that a standalone client finds the saved Hub across shell sessions.
       Check the first sign-in instructions, an expired grant and profiles with
       multiple Hubs (Q8).
@@ -1581,8 +1584,10 @@ permissions of their profile. The generic Hub SDK stays independent of Lore.
 - [x] Use the existing MCP tools from the terminal. Check caller identity,
       discovery, repository access and activity, Factory status and logs on
       macOS. Exercise Computer status and restart against a test server (Q10).
-- [ ] Compare denied requests and Computer commands with direct MCP calls in
-      a deployed test environment (Q10).
+- [x] Compare Computer status with the MCP tool in a deployed Computer and
+      explicitly request an owner restart (Q10).
+- [ ] Compare permission denials for restricted callers with direct MCP
+      calls in a deployed test environment (Q10).
 - [x] Read installation versions through the Core component lock. Preserve
       the installer's plan outcome and pass recovery steps to its applier (Q11).
 - [ ] Qualify drift, verification and recovery on an isolated installation
