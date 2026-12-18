@@ -150,9 +150,8 @@ disk, infrastructure and recovery checks.
 
 - Complete standalone Linux native sign-in and transfers, and standalone CLI
   qualification on Windows (Q4).
-- Exercise native reader push refusal, then remove the grant and compare CLI and
-  direct MCP denials using the same second authenticated caller (Q5, Q10). If their
-  Computer has no sandbox, they must enter `/computer` under their own account.
+- Surface native authorization refusal when a reader attempts to push to an
+  existing branch (Q5). New-branch refusal is qualified.
 - Exercise fresh human device approval inside a Computer (Q7).
 - Exercise scoped recovery and verify the resulting state on an isolated installation (Q11).
 

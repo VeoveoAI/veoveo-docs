@@ -49,7 +49,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Custom Lore authorization was withdrawn for Hub-issued tokens in Lore's unchanged grant format. Do not extend Lore's protocol for convenience unless the change lands upstream.
 - With `implicit_actions` unset, an empty action set is a read grant; writes need `write`, protected pushes `push-protected`, and deletes and branch protection `owner`. An empty set must never mean write.
 - One repository per Lore token: per-repository scopes in one token hit the 16 KiB HTTP/2 header limit at about 85 assignments.
-- Lore reports a missing grant as "Repository not found" after an HTTP/2 cancel, and a reader's push as a stream reset; check grants before concluding anything.
+- A missing repository grant can appear as a missing repository. When testing a reader's push, require the verified grant, explicit native authorization refusal and independent remote readback because an internal error on an existing branch remains inconclusive even with an unchanged head.
 - A parent grant gives nothing on linked repositories, and a clone missing a link grant leaves a partial tree that reports "in sync" and does not heal. A default link tracks its branch; pin fixed dependencies with `--pin --disable-branching`.
 - `lore stage` needs `--scan`, and an identical tree is refused, so an unchanged push cannot force a sandbox to take a new policy. `lore sync --reset` deletes untracked files `.loreignore` does not list.
 - Hub's connections to Lore need HTTP/2 keepalive: Cilium forgets a connection idle for 8,000 s, and watch events are then dropped silently.
