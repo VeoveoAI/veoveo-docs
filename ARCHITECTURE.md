@@ -34,7 +34,7 @@ model proxy: the agent calls its model provider directly through OpenShell's pro
 | Hub | Entry point: browser and MCP authentication, its authorization server (application and Lore tokens), server registration, routing and selection, the factory reconciler and its runners of linked repositories, the MCP Apps host and servers' app origins, the content domain and its `/view/` page, Computers and their programs | [veoveo-hub](https://github.com/VeoveoAI/veoveo-hub) | [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md), [token and session authority](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/auth/DESIGN.md) |
 | Hub SDK | MCP hosting, the registration protocol and client, forwarded-identity checks, calls between servers, the Task adapter, the knowledge contract and its ready-made PostgreSQL search, the command-line client | [veoveo-hub-sdk](https://github.com/VeoveoAI/veoveo-hub-sdk) | [server contract](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md), [registration protocol](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/src/registration/DESIGN.md), [CLI](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/DESIGN.md) |
 | Core | Protocol-independent libraries: types, the database kernel, durable Tasks, audit and usage | [veoveo-core](https://github.com/VeoveoAI/veoveo-core) | [database](https://github.com/VeoveoAI/veoveo-core/blob/main/docs/DATABASE.md), [conventions](https://github.com/VeoveoAI/veoveo-core/blob/main/docs/CONVENTIONS.md), `platform/*/DESIGN.md` |
-| Console | Agent tools for the factory, status, instance logs, selection, watching, repository creation, sharing, groups and the Computer. The Factory, Logs and Audit Apps | [veoveo-mcp-console](https://github.com/VeoveoAI/veoveo-mcp-console) | [Console](https://github.com/VeoveoAI/veoveo-mcp-console/blob/main/crates/veoveo-mcp-console/DESIGN.md) |
+| Console | Agent tools for the factory, status, instance logs, selection, watching, repository creation, sharing, groups and the Computer. The Overview, Actors, Tasks, Usage, Factory, Logs and Audit Apps | [veoveo-mcp-console](https://github.com/VeoveoAI/veoveo-mcp-console) | [Console](https://github.com/VeoveoAI/veoveo-mcp-console/blob/main/crates/veoveo-mcp-console/DESIGN.md) |
 | Artifact | Managed content: metadata, access, sharing, signed byte transfers, previews on the content domain and a library App; its artifacts are searchable by meaning and words | [veoveo-mcp-artifact](https://github.com/VeoveoAI/veoveo-mcp-artifact) | [Artifact](https://github.com/VeoveoAI/veoveo-mcp-artifact/blob/main/crates/veoveo-mcp-artifact/DESIGN.md) |
 | Media | Durable generation Tasks, signed provider callbacks through Hub or bounded status checks, and outputs stored through Artifact | [veoveo-mcp-media](https://github.com/VeoveoAI/veoveo-mcp-media) | [Media](https://github.com/VeoveoAI/veoveo-mcp-media/blob/main/crates/veoveo-mcp-media/DESIGN.md) |
 | Embedding | The embedding contract, its permissions and usage; media as the caller's signed URLs, and the `Embedder` a knowledge source calls | [veoveo-mcp-embedding](https://github.com/VeoveoAI/veoveo-mcp-embedding) | [Embedding](https://github.com/VeoveoAI/veoveo-mcp-embedding/blob/main/crates/veoveo-mcp-embedding/DESIGN.md) |
@@ -341,6 +341,33 @@ for DNS, TLS and the signed `/artifacts/` storage route. An application
 that takes a file as input, such as Earth's embedded example, takes the
 URL from its caller so the same build works across installations.
 
+## Actors and work
+
+A principal holds authority. An actor is a participant in an operation. A
+person may initiate work through a client, a service may perform it for the
+person, and a second service may handle a child Task. The initiating person
+remains the owner of the work. Seeing a relationship grants no authority
+to act for either party.
+
+Start with **Actors** to find a person or service, or **Tasks** to find an
+operation. Follow the links in either direction. **Overview** shows recent
+work and **Usage** accounts for quantities and costs. These are independent
+Console Apps on the same footing as Factory, Audit and Logs. In a link such
+as `/apps/console/tasks`, the browser supplies a selection and Hub derives
+the reader from the current session. Every destination checks its own
+permission. Inspecting a Task's metadata does not expose its inputs or
+outputs.
+
+The evidence comes from different owners.
+
+| Question | Evidence and limits |
+|---|---|
+| Who was authorized? | Hub authenticates the caller. A Task records the invocation and a server enforces its own grants. An agent's display name cannot identify a principal. |
+| What ran? | A Task route links the caller to a specific deployment. The Task runtime in that deployment's data environment owns its current status. A retained observation cannot revive an expired route. |
+| How was work delegated? | Hub records parent Tasks when one Task leads to another. A client-reported agent session and its parent describe client activity independently of that Task relationship. A gap in the evidence stays visible. |
+| What did it cost? | The usage ledger distinguishes an estimate from a charge. Totals describe the selected dates and included data environments. The absence of data from another environment says nothing about its costs. |
+| What supporting records can I read? | Audit opens a separately authorized partition. Logs searches container output around a known trace. A trace identifies a search, with no guarantee that a corresponding line exists. |
+
 ## Configuration Ownership
 
 A value that would differ in a second installation belongs to the installation; a value
@@ -425,6 +452,7 @@ its own repository, and reusable fixes go to the template first.
 | Public routes of instances and the providers a branch requests | [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#public-routes), [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#factory-sandboxes) |
 | A server repository's factory layout | [MCP template](https://github.com/VeoveoAI/veoveo-template-mcp-rust/blob/main/crates/veoveo-template-mcp-rust/DESIGN.md#factory) |
 | Agent tools for status, logs, selection and watching | [console](https://github.com/VeoveoAI/veoveo-mcp-console/blob/main/crates/veoveo-mcp-console/DESIGN.md) |
+| Actors, Tasks, Usage and Overview | [Console Apps](https://github.com/VeoveoAI/veoveo-mcp-console/blob/main/crates/veoveo-mcp-console/DESIGN.md#actors-tasks-usage-and-overview), [Hub browser reads](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#browser-operational-views), [Task ownership and routing](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/state/task_routes/DESIGN.md) |
 | Administrative access to the VictoriaLogs explorer | [Console Logs App](https://github.com/VeoveoAI/veoveo-mcp-console/blob/main/crates/veoveo-mcp-console/DESIGN.md#installation-logs-app) |
 | Audit views, reader authorization and partition receipts | [Console](https://github.com/VeoveoAI/veoveo-mcp-console/blob/main/crates/veoveo-mcp-console/DESIGN.md), [Hub audit readers](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/bin/hub/admin/console/audit/DESIGN.md) |
 | Computers: entry, versions, collection, keep-on, browser access, programs of a version | [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#computer-versions) |
