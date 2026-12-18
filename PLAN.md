@@ -47,6 +47,26 @@ Withdraw Audit access while the page is open and verify that reads stop. Separat
 reader's view expire and verify renewal
 ([I21–I23](QUALIFICATION_CHECKLIST.md#i-apps-and-server-surfaces)).
 
+### 33. Explore actors and work in Console
+
+Give Actors, Tasks, Usage and Overview their own Home entries. A person can start
+with an identity or a Task, follow the participants in either direction and inspect
+the supporting records they may read. Preserve the distinction between the principal
+who holds authority and the participants who did the work.
+
+- Begin with the identities, deployment context, Task routes and usage the platform
+  records today. Keep personal and administrative scopes distinct and recheck every
+  destination. Link to Audit and Logs through their existing permissions.
+- Account for route expiry and separate branch databases. Identify the environments
+  and time periods a result covers. Retaining an observation never extends access to
+  a Task or its contents.
+- Attribute agent and subagent work only with evidence of the invocation. Distinguish
+  what the platform verified from client reports. Keep private conversation content
+  out of the directory, audit viewer and usage totals.
+
+Qualify the two starting points and the limits of the evidence in
+[I24–I30](QUALIFICATION_CHECKLIST.md#i-apps-and-server-surfaces).
+
 ### 32. Ontology and evidence-driven learning
 
 Veoveo is designed to help agents accumulate knowledge, reason about it, conduct experiments, and improve their understanding through evidence.
