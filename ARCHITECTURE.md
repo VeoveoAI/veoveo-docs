@@ -355,8 +355,11 @@ work and **Usage** accounts for quantities and costs. These are independent
 Console Apps on the same footing as Factory, Audit and Logs. In a link such
 as `/apps/console/tasks`, the browser supplies a selection and Hub derives
 the reader from the current session. Every destination checks its own
-permission. Inspecting a Task's metadata does not expose its inputs or
-outputs.
+permission. Personal views follow the reader. A tenant view requires
+both an administrator identity and a grant for that App that permits
+administration. This leaves general control-plane access on the installation's
+administration profile. Inspecting a Task's metadata does not expose its
+inputs or outputs.
 
 The evidence comes from different owners.
 
