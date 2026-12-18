@@ -56,9 +56,9 @@ inventory duplicated definitions, host bindings and domain-specific branches. Wr
 owning design before changing its code. Follow the
 [ontology and world proposal](ONTOLOGY.md).
 
-For the first cutover, qualify the [shared Rhai contract](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#rhai)
-with an independent client against deployed Sim and Earth. Follow the advertised resource and
-validator from the same tool through direct and linked routes. Withdraw each grant in turn and
+For the first cutover, finish qualifying the [shared Rhai contract](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#rhai)
+through direct provider connections and a deployed linked runner. Follow the advertised resource
+and validator from the same tool in Sim and Earth. Withdraw each grant in turn and
 retry cached references before rediscovery ([L19–L20](QUALIFICATION_CHECKLIST.md#l-knowledge)).
 Keep search independently usable as providers adopt semantic descriptions.
 
@@ -66,13 +66,14 @@ Keep search independently usable as providers adopt semantic descriptions.
   linked routes. Read an independently shared recording and its generating run. Withdraw each
   source grant in turn, repeat reads with cached URIs and check the authorized statements with
   an independent RDF reader. Define the world profiles for ontology and Rhai.
-- Use **OKF 0.3 and Apache Ossie together in the first implementation**. Bring the
+- Resolve the OKF 0.3 concepts and Apache Ossie model in the
   [delivery bundle](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/index.md)
-  into Lore. Bind the model revision to the authorized event origins from `sim__inspect_timeline`.
-  Compare both metrics with receipts from a parent, two generations of forks and a rerun,
-  including selections before and after a fork. Repeat the independent format checks on the
-  authorized Lore revision in [L10](QUALIFICATION_CHECKLIST.md#l-knowledge). Adopt each supported part as soon as it passes.
-  Isolate gaps to the affected feature and report any loss.
+  at one authorized Lore revision. Bind each metric to its computation and the verified
+  event origins from `sim__inspect_timeline`. Have an independent reader reopen the sources
+  and check the executor's result against the native receipts
+  ([L13](QUALIFICATION_CHECKLIST.md#l-knowledge)). Cover a parent, two generations of forks
+  and a rerun, including selections before and after a fork. Adopt each supported part as soon
+  as it passes. Isolate gaps to the affected feature and report any loss.
 - Compose a warehouse world from platform, domain and project definitions. Resolve the complete
   pinned import closure, compile checked native declarations and bindings, and retain that
   interpretation with the run and its forks. Prove independent scopes and revisions.

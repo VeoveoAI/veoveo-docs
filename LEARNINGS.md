@@ -249,6 +249,8 @@ is a lesson, not history: change or remove it when it stops being true.
 - Measure before blaming: an early probe blamed a second camera for stuttering because another tab was drawing on the same GPU at the same time; an A/B with everything else equal showed it cost little.
 - Never infer a cause from silence. Record what was measured, inferred and not traced, and withdraw a claim explicitly when evidence disproves it.
 - Before concluding an outage, confirm which profile and endpoint the probe targeted.
+- When checking simulation provenance, reopen the same report through the profile that ran the Task. Another profile can read the retained Artifacts while lacking access to the Task and its event origins.
+- Resolve a native rate against the ontology identified by the selected history. A fixture's namespace can differ from the authored world's even when both execute the same delivery rule.
 - Write a design change in the owning `DESIGN.md` first, in the code's branch, with the options declined; correct it when a measurement contradicts it.
 - A question from the user is investigated and discussed, not acted on, and a fix that reaches beyond the task, such as widening policy, waits for a decision.
 - Agents skip READMEs: rules needed before a first push belong in the Computer handbook and in the Hub's refusals.
