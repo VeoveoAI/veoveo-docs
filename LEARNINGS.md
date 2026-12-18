@@ -129,6 +129,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Browsers, Apps and content
 
+- Check the Hub bookmark and the destination origin separately. Exercise each native screen’s data requests, since a successful document load can hide a failed query.
 - Wire MCP App actions to buttons and Enter through the Hub App bridge because the standard sandboxed iframe blocks native form submission.
 - Exercise links to active Tasks from a fresh App page. The Hub bridge forwards Task methods for Tasks created by that page. Reopening a run by ID requires a caller-authorized read from its owning server.
 - Measure gallery reloads and first-time scrolls to the last visible decoded thumbnail. A clickable card or a scroll back to images already in the document measures a different part of the experience.

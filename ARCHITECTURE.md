@@ -313,9 +313,33 @@ Lore files to servers and previews and carries the standalone CLI's native
 Lore transfers without storing the bytes. Lore and Artifact reference each
 other by identity. Each keeps its own content.
 
-Untrusted content and every viewer run on the installation's content domain, another registrable
-domain with no session, in the frame the Hub's `/view/` page sets
-([Hub's design](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#content-domain)).
+## App URLs and public routing
+
+Share an App by its Hub bookmark, `https://{host}/apps/{slug}/{page}`.
+The slug identifies the server and the page identifies one of its Apps.
+The browser may finish on a different origin. For example, the Console
+bookmarks are `/apps/console/audit` and `/apps/console/logs`. Audit stays
+in the Hub page. Logs opens VictoriaLogs on `console.apps.{host}`.
+Each person opens the link with their own sign-in, permissions and branch
+selection.
+
+The installation supplies the public host, an Apps wildcard and a separate
+content domain. The examples use the customary `*.apps.{host}` wildcard.
+Servers declare their routes at registration. Adding an App to a server
+needs no new DNS record or tunnel rule.
+
+| What the link opens | Address and owner |
+|---|---|
+| A self-contained App | [Hub's App host](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#apps-host) serves the bookmark and bridge. Only `sandbox.apps.{host}` serves the sandbox proxy. |
+| A full web application | [Hub's registered server origin](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#server-app-origins) is `{slug}.apps.{host}`. Home can link there directly. The shared wildcard routes unknown names to a 404. |
+| A program in the person's Computer | The [Computer mount](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#computer-versions) starts at `/computer/apps/{name}/`. The n8n editor uses `/computer/apps/n8n/`. |
+| A file preview | Hub's `/view/` page frames one item on the [content domain](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#content-domain). Its separate registrable domain keeps Hub and App cookies out of untrusted content. |
+| A provider callback | The server uses the [public base Hub assigns to its deployment](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#public-routes) under `/instances/{deployment}/{slug}/`. Media verifies the provider's signature. |
+
+Use the [installation's ingress design](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/DESIGN.md#public-ingress)
+for DNS, TLS and the signed `/artifacts/` storage route. An application
+that takes a file as input, such as Earth's embedded example, takes the
+URL from its caller so the same build works across installations.
 
 ## Configuration Ownership
 

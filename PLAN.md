@@ -10,24 +10,13 @@ their numbers, which the checklist cites.
 
 ## 31. Shared routing and the Logs and Audit Apps
 
-This is the current goal. Finish the routing work first, then open the installation's
-logs and audit records from the Hub with the existing sign-in.
-See [checks I17–I23](QUALIFICATION_CHECKLIST.md#i-apps-and-server-surfaces).
+Shared routing, Logs and Audit are deployed. See the
+[URL guide](ARCHITECTURE.md#app-urls-and-public-routing) and
+[checks I17–I23](QUALIFICATION_CHECKLIST.md#i-apps-and-server-surfaces).
 
-- [ ] Have Media send providers the callback URL for the deployment that owns the
-      operation. Verify signed delivery through Hub before removing the dedicated
-      ingress rule. Keep status checks an explicit installation choice.
-- [ ] Serve the sandbox proxy only at its own origin. Account for any registration
-      still claiming the former n8n editor origin. Keep the editor in the Computer.
-- [ ] Let the caller supply the aircraft model in Earth's embedded example.
-- [ ] Open the native VictoriaLogs explorer as a Console App. Require a separate
-      administrative permission for discovery and every read. Retain the existing
-      per-instance logs tool and its narrower access.
-- [ ] Give Audit its own Console App. Browse authorized Hub partitions with view
-      receipts, filters and pagination. Keep the ledger in PostgreSQL. Offer a link
-      to related container logs only to people with permission to read them.
-- [ ] Verify both Apps on the installation, including the results for an ordinary
-      member, an expired view and a session whose grant was withdrawn.
+- [ ] Repeat the isolated permission checks on the installation with a
+      separate ordinary member and a reader whose access can be withdrawn.
+      Observe an open Audit page renew its expired view.
 
 ## 5. Daily use
 
