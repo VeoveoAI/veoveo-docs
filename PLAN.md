@@ -34,18 +34,33 @@ reader's view expire and verify renewal
 
 Veoveo is designed to help agents accumulate knowledge, reason about it, conduct experiments, and improve their understanding through evidence.
 
-Start with the [simulation fork in the ontology proposal](ONTOLOGY.md). Use Simulation, Artifact
-and Axionomy together. Write each owning design before changing its code.
+Make each component simpler while making the platform more expressive. A second kind of world
+should reuse the first world's execution and discovery machinery. Inventory duplicated definitions,
+host bindings and domain-specific branches before implementation, and show which ones the change
+removes. Write each owning design before changing its code. Follow the
+[ontology and world proposal](ONTOLOGY.md).
 
+- Start with [MCP capability contracts](ONTOLOGY.md#mcp-capability-contracts).
+  Keep the knowledge extension, formalize the Rhai pilot and specify the ontology extension and
+  world profiles. Use typed SDK bindings, discovery derived from registered routes and independent
+  client conformance tests with Sim and Earth.
 - Use **OKF 0.3 and Apache Ossie together in the first implementation**. Author the delivery
   definitions in OKF and the typed relationships in Ossie. Exercise a separate Ossie mapping to
   the delivery data. Pin the upstream schemas, validate the examples and check the round trips
   in [L10](QUALIFICATION_CHECKLIST.md#l-knowledge). Adopt each supported part as soon as it passes.
   Isolate gaps to the affected feature and report any loss.
+- Compose a warehouse world from platform, domain and project definitions. Resolve the complete
+  pinned import closure, compile checked native declarations and bindings, and retain that
+  interpretation with the run and its forks. Prove independent scopes and revisions.
 - Bind the shared vocabulary, relationships and JSON-LD/RDF descriptions to native resources and
   operations. Use Schema.org, PROV-O, SKOS and the relevant RDFS/OWL constructs. Evaluate SHACL for
   validation. A parent run and its fork form the first cross-server case. Keep native measurements,
   receipts, history and Artifact grants authoritative.
+- Embed the [shared Rhai runtime](ONTOLOGY.md#platform-rhai) with typed, bounded profiles in
+  Earth, Sim and native Axionomy integration. Extract Sim's delivery-specific accounts, laws,
+  event criteria and move policy into authored world inputs. Preserve measured timing and native
+  receipt authority. Qualify the original delivery and a station inspection on the same Sim
+  binary using shared physical capabilities. Use native experiment arms for controlled comparisons.
 - Extend the knowledge SDK and retrieval to discover domains, resolve concepts, filter by type and
   traverse authorized relationships. Bind exact metric definitions to domain tools and expose
   eligible native actions. Qualify source revocation, including facts derived from multiple sources.
@@ -55,7 +70,7 @@ and Axionomy together. Write each owning design before changing its code.
   owning designs.
 - Extend the same contract to Time, Media, Repo and n8n. Qualify portable experiments with RO-Crate
   and independently read their metadata, inputs and outputs.
-- Complete the [ontology knowledge checks](QUALIFICATION_CHECKLIST.md#l-knowledge), then run the
+- Complete the [ontology, world and capability checks](QUALIFICATION_CHECKLIST.md#l-knowledge), then run the
   paired model-driven acceptance (G11). Compare correctness, evidence citations, tool calls, tokens
   and elapsed time against the same tasks with ontology access disabled.
 
@@ -242,14 +257,16 @@ for Browser and Background choices.
   latency. Verify stable geographic position through camera rebases, expose picked entity and displayed
   time, and address camera-context discovery.
 - Rhai. Exercise qualified names, generated signatures and pinned package imports in a composed engine,
-  removing the conflicting host feature. Generalize shared typed bindings when another consumer
-  demonstrates the need.
+  removing the conflicting host feature. Follow the shared runtime and host contract in
+  [§32](#32-ontology-and-evidence-driven-learning) across Sim, Earth and Axionomy.
 - Axionomy. Qualify ordered events at the same tick. Preserve named-event random draws across externally
   run trials and compare endpoints. Define native experiment arms for those trials.
 
 ### 21. Simulation: missions, matches and review
 
-Extend [§29](#29-simulation-with-bevy-and-nexus) to composed scenes and team matches.
+Extend [§29](#29-simulation-with-bevy-and-nexus) to composed scenes and team matches. Author mission
+types, rules, measurements and actions in the composed worlds of
+[§32](#32-ontology-and-evidence-driven-learning), starting with delivery and station inspection.
 
 - Qualify the shared reviewer with signed participants, scene, mission-event selection and playback,
   followed by model-driven acceptance.

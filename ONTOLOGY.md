@@ -7,6 +7,13 @@ The [architecture](ARCHITECTURE.md) describes the running platform.
 The [qualification checklist](QUALIFICATION_CHECKLIST.md#l-knowledge) separates existing search
 from the proposed ontology. Each component will specify its part in its own design before implementation.
 
+The test of the architecture is whether adding an authored world makes the platform more expressive
+while simplifying its components. Compare duplicated definitions, runtime and host bindings, and
+domain-specific branches before and after the change. Show which ones were removed. A shared
+contract should let the same client use multiple hosts and let the same Sim binary execute
+different missions. Shared code belongs at the lowest layer that owns the behavior. Native
+services continue to own their own data, operations and decisions.
+
 ## Start with a question
 
 **How many deliveries did the fork complete?** Suppose a rover delivered before the fork. The child
@@ -22,6 +29,61 @@ The [knowledge extension](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/c
 already finds records by meaning and words. An ontology gives different agents a shared way to
 interpret them. It names the things in a domain, defines their relationships and identifies which
 operation can answer a question about them. Simulation gives an agent a way to test an explanation.
+
+## MCP capability contracts
+
+Specify the shared capabilities before implementing more servers. Use
+[MCP extension negotiation](https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning#extension-negotiation)
+for capability settings on `server/discover`, namespaced route metadata and references to standard
+tools and resources. An ordinary MCP client can still discover and invoke an ordinary tool when it
+does not understand optional extension metadata. An operation that requires a particular world or
+host profile must refuse when the provider lacks that capability or its required revision, or when
+the caller cannot use it. A client advertising support conveys no authority.
+
+| Proposed contract | Obligation |
+|---|---|
+| `ai.veoveo/knowledge` | Preserve the existing per-source search, marked collection templates, typed results and links to readable records. Add useful type filters with defined semantics. |
+| `ai.veoveo/rhai` | Formalize the tool's host profile and context resource, types, functions, entry points, phases, effects, bounds, resolver rules and validator reference. Expose the signatures of the engine the operation actually uses. Distinguish compilation, validation and admission. |
+| `ai.veoveo/ontology` | Define semantic description resources, vocabulary and mapping references, concept resolution, typed relationship paging and native action references. Declare support by provider role, including any shared world profile. |
+
+The [knowledge contract](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#knowledge)
+already has checked collection and search route registration.
+[Sim](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#rhai-context-discovery)
+and [Earth](https://github.com/VeoveoAI/veoveo-mcp-earth/blob/main/crates/veoveo-mcp-earth/DESIGN.md#rhai-context-discovery)
+already publish Rhai contexts using the SDK's generic `tool_resource_meta` through
+`_meta["ai.veoveo/rhai"].resourceUri`. The typed extension and its discover declaration remain
+work to implement. Earth's [wire types](https://github.com/VeoveoAI/veoveo-mcp-earth/blob/main/crates/veoveo-mcp-earth/src/contract/script.rs)
+and Sim's [wire types](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/src/api/script.rs)
+each define contexts, entry points, effects, validation and diagnostics. Sim declares an
+`optional` entry-point field that Earth's closed entry-point type omits. Shared declarations and
+their cross-host schema tests should settle that difference.
+
+- Define the wire types in SDK contract features and generate the corresponding input, output,
+  resource and metadata schemas. Use typed route registration and derive
+  `capabilities.extensions` from the provider's registered capabilities. Refuse inconsistent
+  declarations during setup, including dangling context or validator references and mismatched
+  host profiles. Specify supported feature and revision handling explicitly.
+- Define the Hub's aggregate discovery projection separately. The Hub advertises its own extension
+  support today. Advertise only capabilities the aggregate endpoint supports and use per-route
+  markers to describe their caller-scoped availability. Project context URIs, validators, tool
+  names and action references through the selected branch and linked runner with the same SDK
+  conventions used for native routes. A client follows the advertised reference without guessing a
+  server slug or an endpoint path.
+- Reuse standard MCP listing, reads, calls, paging, schemas, errors and authorization. Filter
+  route metadata and references by the current caller's discovery and read access. Recheck grants
+  when the client reads or invokes the target, including after revocation and through delegated
+  calls. Return documented invalid-argument or unsupported-capability errors and structured
+  validation diagnostics for malformed inputs. Keep admission errors with the native owner.
+- Specify any repeated world behavior exposed through MCP using the same approach. A provider may
+  publish definitions, resolve or validate a composition, describe native bindings, execute an
+  admitted world, or describe evidence. These are distinct obligations. For example, a vocabulary
+  provider does not need an execution route, and a display provider does not own economic effects.
+  Start with world support as a profile of the ontology and Rhai contracts. Introduce a separate
+  extension only if a capability needs an independently discoverable contract.
+- Test providers and the Hub with a client independent of their implementation. Cover the
+  required roles, absent extensions, wrong revisions, invalid declarations, unresolved links,
+  malformed and denied requests, and grant changes. An ordinary MCP tool listing must remain
+  usable. Shared layers stay domain-free and use the existing transport and hosting machinery.
 
 ## Three kinds of knowledge
 
@@ -185,9 +247,12 @@ central graph store, a separate policy engine or a dependency on graph query inf
 |---|---|
 | Lore | Version the human and machine-readable source together. Use repository grants and immutable revisions for authorship and review. |
 | Ontology MCP server and App | Serve shared definitions from Lore, resolve terms, collect proposals and feedback, and let the responsible domain review changes. Evaluate this as a normal Factory server named `veoveo-mcp-ontology`. |
-| Hub SDK | Provide reusable discovery, typed search, semantic resource descriptions, relationship paging and conformance checks. Keep domain-specific terms in the domain. |
-| Hub | Continue caller-bound discovery, route selection and delegation. The selected branch determines which definitions and operations a caller can use. |
-| Sim and native Axionomy | Establish run identity, inputs, measurements, actual ancestry, accepted events, accounting effects and eligibility for operations. |
+| Hub SDK | Provide reusable MCP capability contracts, typed search, semantic resource descriptions, relationship paging and conformance checks. Keep domain-specific terms in the domain. |
+| Hub | Continue caller-bound discovery, route selection and delegation. Select the serving branch and project its routes and capability references. |
+| Shared libraries | Provide domain-independent composition, validation and Rhai host binding support for consumers to embed where needed. |
+| Sim | Admit the composed world and pinned inputs, orchestrate measured steps and the ordering of effects, establish run ancestry and link accepted observations to native receipts. |
+| Native Axionomy | Own economic types, laws, exchanges, state transitions, receipts, forks and experiments. |
+| Physical runtime and viewers | Enforce physical capabilities, units and solver behavior in Nexus and Bevy. Use typed display projections for Sim, Earth and USD. |
 | Artifact | Own content, metadata, access and product provenance. Distinguish a supplied description from a server-verified derivation. |
 | Other domains | Let Time describe events, Media describe generations and outputs, Repo identify exact Lore revisions, and n8n describe workflow executions. Extend to vehicle models, USD stages and geographic anchors. |
 
@@ -217,6 +282,146 @@ product derivation from physical continuation, replay from rerun, and Task statu
 outcome. Sim already [checks these histories](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#rerun-fork-and-act).
 The ontology must preserve the same distinctions.
 
+## Composable worlds
+
+A world is an authored composition of concept definitions, entities, rules, initial state, native
+bindings and capabilities for execution. A world can reference definitions shared across several
+domains and supply meanings and rules specific to one mission. Retain the interpretation admitted
+for each run and bind historical evidence to it.
+
+| Scope | Example |
+|---|---|
+| Platform | Common identity, units, provenance and host capability contracts. |
+| Domain | Robotics entities, measured pose and speed, economic accounts and exchanges. |
+| Project | Fleet model revisions, site geometry and vocabulary the project maintains. |
+| World | Warehouse delivery law and route policy, or station inspection criteria and effects. |
+| Experiment | A pinned world, initial point, parameters, strategy arms, seeds and measures. |
+| Run | The admitted dependency closure, selected entities, execution facts and native history. |
+
+Each scope explicitly imports its dependencies by qualified identity and immutable Lore revision
+and content digest where applicable. Resolve names in the declaring scope and its admitted imports.
+Require explicit qualification for ambiguous references and reject duplicate incompatible
+definitions, unresolved imports, import cycles and unsupported capabilities before execution.
+Distinguish a type's vocabulary IRI from an entity's identity, a model's revision and an
+instance in a run. Two worlds can use the same local name for different types or entities.
+Do not merge their facts based on a label.
+
+For example, a warehouse experiment may compare standard cargo with a locally defined heavier
+cargo class while keeping the vehicle, route, starting point and delivery criterion fixed. One
+run may declare a more specific concept `GoldenCargo` for its own cargo class before admission.
+Each physical cargo instance has its own identity and measured state. The class carries the
+shared local definition. Its local name disappears from ordinary discovery when the scope ends,
+yet an authorized reader of the retained run can resolve that exact definition within its scope.
+Freeze definitions and bindings at admission. Changes after execution starts require a new admitted
+revision and execution, keeping replay straightforward.
+
+World and experiment scopes can be temporary. Discard active composition and execution state
+after use. For a retained run, keep authorized references to the complete dependency closure,
+its resolved meanings and the digests of compiled inputs and outputs. Preserve sufficient pinned
+source and derived input evidence under the native source and Artifact grants for a later
+authorized interpretation. Recheck those grants on reads and exports. A fork retains the
+ancestor's interpretation for the inherited prefix. A change to definitions, native laws,
+bindings or module revisions creates a new interpretation and must be admitted and identified
+explicitly before a new execution. Never reinterpret inherited effects as if the new rule
+generated them. Promote a useful local definition into a shared scope by deliberate review and
+publication through Lore. A run or agent cannot implicitly promote its own definitions or claims.
+
+### Compile native bindings
+
+Give each semantic declaration one authoring home. Resolve the composed model and compile checked
+projections at the native owners. Reuse the existing native interfaces and their validation.
+An Ossie conceptual model and mapping can describe the types, roles and records. Specify behavior
+in the authored executable rules and native bindings, and document the limits of cross-format export.
+
+| Projection | What the native owner checks and uses |
+|---|---|
+| Axionomy | Scoped accounts, assets, roles, rate patterns, laws and initial state. Native authoring APIs install these and native exchanges apply the laws. Preserve exact quantities and receipt identities. |
+| Sim | Event criteria bind to typed measurements with declared units and phase. Action effects bind to admitted physical commands and native exchanges, with an explicit ordering and admission policy. |
+| Physical execution and display | Model descriptors, geometry, capabilities, frames, units, entity and link identities. Physical solvers produce measurements. Viewers represent those observations and can depict domain concepts without executing their laws. |
+
+The host checks every projected reference against the selected world and capabilities. Validate
+types, units, phase, cardinality, referenced laws, allowed effects and initial state. Fail on
+ambiguity or an invalid binding before it can enter the solver or ledger. Do not infer a physical
+effect from a semantic relationship. The world defines the domain meaning of a measurement,
+and physical execution determines the measurement itself. Sim decides when to admit commands and
+commit accepted receipts, while Axionomy applies the economic law. The host and SDK automatically
+record the known Task, actor, source pins, admitted bindings, measured events, native receipts
+and retained Artifact references from their authoritative owners. Each disclosed fact follows
+the caller's grants. Authors supply mappings, rules and hypotheses, and agents contribute findings
+with citations. The recorded execution facts establish what ran and what effects occurred.
+
+### Extract delivery from Sim
+
+The existing [Sim scenario contract](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#scenario-input-and-rhai)
+already permits an authored predicate over distance, speed and settling. The native stepper also
+checks upright support, route distance, speed and settling. Sim builds a delivery economy with
+accounts under `rover/`, one cargo asset per rover and a `deliver` rate that consumes cargo and
+produces delivered. The [package adapter](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/src/nexus/economy.rs)
+requires the same rate and a cargo balance even when a world supplies a native package, and protects
+the delivery accounts and balances from authored moves. The
+[warehouse example](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/warehouse-economy/ontologies/warehouse.rhai)
+already declares native accounts, assets and rate patterns, with the
+[laws](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/warehouse-economy/laws/delivery.rhai)
+in the same native package.
+
+Extract those delivery semantics into the warehouse world. Declare the delivery event, its required
+measurements, qualifying predicate, native account and law bindings and reserved effects in the
+world. Keep the stepper's generic physical checks, timing, command admission and receipt binding in
+Sim. Preserve the rule that a delivery must have a qualifying measured observation and an accepted
+native exchange, as well as event deduplication and inherited-history identity. The world chooses
+which event, law and effects it needs.
+
+Make route policy explicit in the same world. The currently admitted caller and scripted reroutes
+can change a destination directly, and an authored detour exchange consumes a `route-permit` and
+requests the same physical effect. Define which origins may request that effect, the conditions
+under which each needs an exchange, the ordering of simultaneous requests and the handling of
+refusals. All admitted paths must reach the same typed reroute capability and effective-tick
+recording. A permit-required policy applies to every applicable origin. A caller or script cannot
+bypass it. Preserve native exchange authority and correlate its receipt to the actual command and
+measurement at the host's committed boundary.
+
+Then author a station inspection world using the same vehicle movement, position, speed, timing
+and observation capabilities. Bind its own qualification criteria, inspection events, laws and
+evidence. Execute delivery and inspection on the same Sim binary without delivery-specific account,
+asset or event branches in its generic path. A mission-specific physical or sensor capability
+must have a typed native implementation before a world can require it. Qualify two real mission
+executions and show which duplicated definitions and specialized branches the extraction removed.
+
+Use native Axionomy experiment definitions for comparisons of strategies and starting points over
+seeded trials. Bind each arm to its world closure and native point, and where physics runs, its
+admitted physical inputs. Keep named random draws, observed endpoints and trial failures in their
+native history. Reuse the native experiment and fork interfaces for the investigation below.
+
+## Platform Rhai
+
+Make Rhai a shared embedded runtime with common type registration, limits, qualified names,
+signature generation, deterministic module resolution, diagnostics and provenance. Each host
+supplies a typed, capability-limited profile and phase-specific native interfaces. Derive its
+advertised functions and types from the actual registration. Reuse common bindings where their
+types and effects agree. Domain-specific functions stay with their native owners.
+
+| Host profile | Phase and capabilities |
+|---|---|
+| Sim | Admission and setup may resolve authorized input sources and vehicle descriptors. Tick and event phases receive typed measurements and return declared requests. The host orders and admits effects. |
+| Earth | Authorized scene edits and input resolution, alongside separately bounded camera and driver profiles. Keep atomic edit behavior and restrict pure per-frame functions to their inputs and outputs. |
+| Axionomy | Native authoring, laws, strategies and experiment interfaces appropriate to the phase. Native state transitions and receipts remain the engine's responsibility. |
+
+Validate bounded source, module references, signatures, entry points and declared capabilities
+without evaluating effectful code. Validation cannot establish that an authorized source, native
+input or physical capability will be available at admission. Admission resolves the permitted
+module closure to immutable revisions and digests, evaluates the bounded setup under the selected
+host profile and checks resolved values and effects. Fail unsupported imports, missing rights,
+incompatible host capabilities and inconsistent world bindings.
+
+Pin the runtime, bindings, modules, entry points, parameters and randomness inputs as applicable.
+Record their identities and accepted typed results in the host's evidence. Tick, per-frame and
+native deterministic phases use already-resolved modules and bounded computation without clocks,
+external reads or calls to other services. Record randomness through the applicable native
+interface. Recheck the caller's authority at operation admission and native effect boundaries.
+An imported module or a valid signature grants no additional permission. A shared runtime
+implements execution and validation plumbing, while each host enforces its native capability and
+effect rules. It has no standalone service, independent store or universal tool endpoint.
+
 ## Representations and exchange
 
 | Format | Use in the proposal |
@@ -242,7 +447,8 @@ access to the owner's Task.
 
 ## Retrieval and operations
 
-Extend `ai.veoveo/knowledge` through the existing MCP mechanisms. Clients find searchable collections
+Preserve `ai.veoveo/knowledge` and use the [MCP capability contracts](#mcp-capability-contracts)
+to introduce ontology support. Clients find searchable collections
 through resource template metadata and follow ranked hits with `resources/read`. Keep the search
 preview small. Offer the semantic description through a discoverable template, separate from the
 ordinary record. The following are candidate operations for the owning designs.
