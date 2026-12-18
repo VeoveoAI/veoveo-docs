@@ -41,6 +41,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Lore
 
+- A clone can match every file and still lack metadata for the next edit. Verify staging and committing from a populated clone with the server offline.
 - On macOS, Keychain approval for an ad hoc executable can depend on its code hash. Test unattended sign-in with a fresh build and verify that the client disables credential prompts.
 - A Hub repository listing proves catalog access. Qualify a standalone client's native transport by pushing through the public Hub and comparing revisions and file bytes in a fresh clone and after sync.
 - Lore's interactive login can start device approval when session reuse fails. An unattended client must check the existing sign-in separately and leave approval to a person.
@@ -59,6 +60,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## OpenShell, sandboxes and the factory
 
+- Test mounted commands by name in a real login shell as well as a child process. The shell can replace the image PATH.
 - Sandboxes reserve nothing: a portable size became request as well as limit, and idle sandboxes left later ones Pending. Set requests to zero in the driver, and report the unmet conditions of a sandbox OpenShell cannot place, since it removes it silently.
 - `openshell sandbox exec` needs a Ready sandbox, ignores `ENV PATH` and waits for background children; builds and the server belong in the main program. `Ready` means the supervisor, not the application.
 - A plain `openshell sandbox delete` of a Computer deletes its home with every clone and session; remove Computers only through the Hub.
@@ -102,6 +104,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Installation and operations
 
+- Starting a local container engine for a build can bring up old installations. Prefer a running build host and check which services started if the engine had to be started.
 - Never publish or restart a running service while someone is using it for a demo or test: publishing a factory server restarts it, and it rebuilds before it serves again. Do not change shared services while another team qualifies on them.
 - Before publishing a server's `main`, check that the installation already runs what `main` depends on: a change waiting for a rollout can stop the server from starting.
 - After an outage, confirm that a factory push was applied: a watch the Hub resumed delivered nothing until it was watched again.
@@ -248,6 +251,6 @@ is a lesson, not history: change or remove it when it stops being true.
 - Run builds, checks and probes as unattended, logged scripts detached from SSH; recover a lost observer by invocation, never by relaunching.
 - When servers depend on one another's Rust contracts, an SDK revision can reach the producer's contract before it reaches the producer's runnable server. Qualify the intermediate commit as a contract input and select the complete server revision only after its dependency pins and service checks agree.
 - Give each probe its own names and directory, and check for existing targets before uploading remote scratch files to an explicitly named fresh destination. Reuse verified installers and tools from their known task directories, and delete throwaway repositories, artifacts and links afterwards.
-- Before a build on a shared node, check free space against peak build growth and the kubelet eviction threshold. Recovery needs the threshold plus the configured minimum reclaim, held through the pressure transition period.
+- On a shared node, budget for peak build and cache growth above the kubelet eviction threshold, even when the final image changes by only a few bytes. Recovery needs the threshold plus the configured minimum reclaim, held through the pressure transition period.
 - jsonwebtoken refuses an `ML-DSA-87` header even when it only peeks at a token's claims; read an unverified token's header and claims with an algorithm-blind decoder before choosing its verifier.
 - ML-DSA signatures are randomized: compare a re-signed token's header and claims, never its bytes.

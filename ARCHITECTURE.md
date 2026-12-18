@@ -107,8 +107,12 @@ The boundaries that follow from these:
   selected Hub's public origin. A Hub grant admits the WebSocket that carries
   native Lore gRPC to the installation's private Lore server. Lore checks the
   person's separate native credentials for each repository. The working tree
-  stays bound to its original Hub even if the user changes contexts. Computers
-  continue to reach Lore through OpenShell with their managed credentials.
+  stays bound to its original Hub even if the user changes contexts.
+- **One owner inside a Computer.** The mounted [`veoveo` CLI](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/DESIGN.md#in-a-computer)
+  uses the owner's Hub MCP profile for discovery and the installation's
+  private Lore endpoint for native operations. OpenShell supplies the
+  appropriate credential on each route. Both sign-in commands can verify
+  the managed session without prompting the owner.
 - **Credentials stay in custody.** Computers, factory instances and runners hold
   placeholders that OpenShell replaces on the request, at the endpoints their provider
   profile and policy bind; the real Lore, Hub and model credentials never enter them.
