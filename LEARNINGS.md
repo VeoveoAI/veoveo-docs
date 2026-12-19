@@ -114,6 +114,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Plan, apply, then plan again until every step matches, holding a lock across them; another agent moved the shared mirror in between. A matching plan proves declared state, not behaviour.
 - Apply the Hub first when the control plane or a profile uses something the running Hub does not know; the old Hub refuses it.
 - Verify deployed state by reading each field from its owner, and confirm the production binary contains the change. Pin images by manifest digest.
+- Start a shared release by comparing the published installation with the running image digests and an unchanged installer plan. A clean operator checkout can still point to an older release and undo someone else’s changes.
 - `git archive` stamps commit times, so Cargo reused another tree's binary from a shared target: `touch` extracted files, build variants in their own targets and check a marker.
 - Check the node and image filesystems against Kubernetes eviction thresholds before and during builds on a shared node. Reserve room for the workloads to keep running, reclaim unused build cache when needed and verify the space actually recovered.
 - `pg_upgrade --link` must set the data directory to 0700 itself, and package archives drop old patch versions, so exact package pins break.

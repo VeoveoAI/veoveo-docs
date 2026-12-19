@@ -100,6 +100,12 @@ references to eligible actions. A definition provider resolves a term within a s
 A record owner can link an action to a listed native tool. Follow that tool's schema and admission
 policy. A mapping grants no authority to execute an operation.
 
+Give people the same discovery path in the [live catalog](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#live-catalog).
+Let a person inspect a ready provider's contract while another provider is still answering.
+Keep a missing answer distinct from a completed list without a match. Use the current selection
+at each step, including when a provider appears, withdraws or changes its declarations. Keep
+domain review and publication with the owners of those decisions.
+
 Use a recording and its originating run to exercise this chain. [Artifact](https://github.com/VeoveoAI/veoveo-mcp-artifact/blob/main/crates/veoveo-mcp-artifact/DESIGN.md#ontology)
 describes a recording independently. [Sim](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#run-descriptions)
 can establish which run generated it. With access to the run, report and recording, a reader can
@@ -488,6 +494,23 @@ links to the run activity. The run used the pinned scenario and model. Publish t
 owner's run resource only when the caller can see it. A shared recording may be readable without
 access to the owner's Task.
 
+### Portable run evidence
+
+Use an attached [RO-Crate 1.3](https://www.researchobject.org/ro-crate/specification/1.3/root-data-entity.html)
+with a root dataset, a metadata document and ordinary files. Describe each run as a separate
+action under [Process Run Crate 0.6](https://w3id.org/ro/wfrun/process/0.6). Name the instrument,
+its version, the authorized inputs and the products it actually generated. Preserve the exact
+parent point, any inherited event identities and the definition used to count them. A recording
+is evidence for replay. It cannot substitute for the inputs needed to repeat a run.
+
+For each packaged file, retain the original source reference, byte length, media type and
+[SHA-256](https://schema.org/sha256) of the exported bytes. Open the package with an independent
+reader, recompute the digests and follow the links from the root to both actions and their
+evidence. Make missing required inputs explicit without disclosing an inaccessible identifier.
+Check each source at export time and record only the rights supplied by its owner. A downloaded
+copy cannot follow later grant changes. Treat permission to distribute it separately from the
+permission to inspect a record.
+
 ## Retrieval and operations
 
 Preserve `ai.veoveo/knowledge` and use the [MCP capability contracts](#mcp-capability-contracts)
@@ -528,6 +551,12 @@ For delivery counts, request [event origins](https://github.com/VeoveoAI/veoveo-
 with the Timeline. Evaluate each point independently. An inherited receipt belongs to the
 selected history and keeps its original event identity. A rerun can repeat a measurement at
 the same tick and still commit a different event.
+
+For a client that understands the [metric role](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#metric-role),
+follow the listed definition and evidence tools for the same provider. Use the domain's
+[delivery runtime](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#delivery-metrics)
+to test the first two measures. Check the pinned sources and recompute the value from fresh
+evidence before presenting it as verified.
 
 | Proposed measure | Definition to bind to a domain computation |
 |---|---|

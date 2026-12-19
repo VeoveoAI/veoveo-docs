@@ -62,6 +62,11 @@ and validator from the same tool in Sim and Earth. Withdraw each grant in turn a
 retry cached references before rediscovery ([L19–L20](QUALIFICATION_CHECKLIST.md#l-knowledge)).
 Keep search independently usable as providers adopt semantic descriptions.
 
+- Open the [live catalog](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#live-catalog)
+  from Home. Browse the current person's MCP capabilities, contracts and ontology descriptions
+  incrementally. Qualify first results while another provider is stalled, live additions,
+  withdrawal, retry, changes of access and authorized graph traversal
+  ([L26](QUALIFICATION_CHECKLIST.md#l-knowledge)).
 - Qualify the [first ontology contract](ONTOLOGY.md#first-ontology-contract) through direct and
   linked routes. Read an independently shared recording and its generating run. Withdraw each
   source grant in turn, repeat reads with cached URIs and check the authorized statements with
@@ -90,8 +95,8 @@ Keep search independently usable as providers adopt semantic descriptions.
   traverse authorized relationships. Bind exact metric definitions to domain tools and expose
   eligible native actions. Qualify source revocation, including facts derived from multiple sources.
 - Serve modeled definitions from Lore and provide evidence-linked proposals, feedback, review and
-  publication. Build an Ontology App that lets people inspect the graph, compare evidence and
-  definitions, and curate corrections by domain. Establish ownership and authorization in the
+  publication. Connect the read-only catalog to an Ontology App where people can compare evidence
+  and definitions and curate corrections by domain. Establish ownership and authorization in the
   owning designs.
 - Extend the same contract to Time, Media, Repo and n8n. Qualify portable experiments with RO-Crate
   and independently read their metadata, inputs and outputs.
