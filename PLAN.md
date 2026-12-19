@@ -217,7 +217,7 @@ Use the [security checklist](QUALIFICATION_CHECKLIST.md#h-security-controls) for
 - Add on-request branch preview runners.
 - Verify that a schedule outlives the collection interval and that the Assistant asks for approval
   before a tool changes data (J11, J13 in the [n8n
-  checklist](QUALIFICATION_CHECKLIST.md#j-n8n-editing-and-team-workflows)).
+  checklist](QUALIFICATION_CHECKLIST.md#j-n8n-editing-and-shared-workflows)).
 
 ### 27. Cryptography exceptions and rotation
 

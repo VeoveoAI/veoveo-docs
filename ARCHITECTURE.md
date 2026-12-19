@@ -39,7 +39,7 @@ model proxy: the agent calls its model provider directly through OpenShell's pro
 | Media | Durable generation Tasks, signed provider callbacks through Hub or bounded status checks, and outputs stored through Artifact | [veoveo-mcp-media](https://github.com/VeoveoAI/veoveo-mcp-media) | [Media](https://github.com/VeoveoAI/veoveo-mcp-media/blob/main/crates/veoveo-mcp-media/DESIGN.md) |
 | Embedding | The embedding contract, its permissions and usage; media as the caller's signed URLs, and the `Embedder` a knowledge source calls | [veoveo-mcp-embedding](https://github.com/VeoveoAI/veoveo-mcp-embedding) | [Embedding](https://github.com/VeoveoAI/veoveo-mcp-embedding/blob/main/crates/veoveo-mcp-embedding/DESIGN.md) |
 | Embedding runtime | Private GPU inference behind the Embedding server | [veoveo-runtime-embedding](https://github.com/VeoveoAI/veoveo-runtime-embedding) | [runtime](https://github.com/VeoveoAI/veoveo-runtime-embedding/blob/main/DESIGN.md) |
-| n8n | Workflow automation: one runner for each team repository linked into the n8n repository, and the person's own n8n in each Computer through `veoveo-n8n-computer` | [veoveo-mcp-n8n](https://github.com/VeoveoAI/veoveo-mcp-n8n), with n8n from [VeoveoAI/n8n](https://github.com/VeoveoAI/n8n), a fork | [n8n](https://github.com/VeoveoAI/veoveo-mcp-n8n/blob/main/crates/veoveo-mcp-n8n/DESIGN.md) |
+| n8n | People edit n8n workflows in their own Computers and share them through Lore repositories. Each top-level link on the n8n server branch gets its own runner. | [veoveo-mcp-n8n](https://github.com/VeoveoAI/veoveo-mcp-n8n), with n8n from [VeoveoAI/n8n](https://github.com/VeoveoAI/n8n), a fork | [n8n](https://github.com/VeoveoAI/veoveo-mcp-n8n/blob/main/crates/veoveo-mcp-n8n/DESIGN.md) |
 | Time | Time resolution, schedules and events, its events searchable by meaning and words; the reference server of the factory | [veoveo-mcp-time](https://github.com/VeoveoAI/veoveo-mcp-time) | [Time](https://github.com/VeoveoAI/veoveo-mcp-time/blob/main/crates/veoveo-mcp-time/DESIGN.md) |
 | USD | USD stages in Lore: tools that list and inspect them, renders on the GPU stored through Artifact, a WebGPU viewer on the content domain and a small App. A factory server whose image opts in to the GPU | [veoveo-mcp-usd](https://github.com/VeoveoAI/veoveo-mcp-usd), with crates copied from [bevy_openusd](https://github.com/openusd-rs/bevy_openusd) | [USD](https://github.com/VeoveoAI/veoveo-mcp-usd/blob/main/crates/veoveo-mcp-usd/DESIGN.md) |
 | Repo | Lore repositories for agents and people, and only to view them: what people and their agents pushed, what each push changed with a picture before and after and a diff, what the factory is running, and a gallery of what repositories hold. Where Lore's API grows. A factory server | [veoveo-mcp-repo](https://github.com/VeoveoAI/veoveo-mcp-repo) | [Repo](https://github.com/VeoveoAI/veoveo-mcp-repo/blob/main/crates/veoveo-mcp-repo/DESIGN.md) |
@@ -288,7 +288,11 @@ outside connection, so an endpoint that lands below ML-KEM-1024 is visible.
    server, and the server registers with Hub as that branch's instance, in that branch
    name's data environment. A branch whose revision links other repositories at its top
    level runs one runner for each link instead: the parent's program, serving the linked
-   repository's tracked branch, which its own pushes release.
+   repository's tracked branch, which its own pushes release. People choose
+   the links and their names on the parent branch. For example, a project can
+   share n8n workflows in one repository and reuse common automations from
+   another. Each repository can grant access to a different set of people.
+   An editor can publish workflow changes without changing the parent.
 5. **Select and call.** Each person's selection names a branch per server; servers it
    does not name use the base branch. Every chat of that person follows the selection.
    Hub routes each call to the selected instance and nothing else: a missing or failed
@@ -459,7 +463,7 @@ its own repository, and reusable fixes go to the template first.
 | Administrative access to the VictoriaLogs explorer | [Console Logs App](https://github.com/VeoveoAI/veoveo-mcp-console/blob/main/crates/veoveo-mcp-console/DESIGN.md#installation-logs-app) |
 | Audit views, reader authorization and partition receipts | [Console](https://github.com/VeoveoAI/veoveo-mcp-console/blob/main/crates/veoveo-mcp-console/DESIGN.md), [Hub audit readers](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/bin/hub/admin/console/audit/DESIGN.md) |
 | Computers: entry, versions, collection, keep-on, browser access, programs of a version | [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#computer-versions) |
-| n8n: runners of team repositories, the data rule, the overview App, n8n in a Computer and its Assistant | [n8n](https://github.com/VeoveoAI/veoveo-mcp-n8n/blob/main/crates/veoveo-mcp-n8n/DESIGN.md) |
+| n8n workflow repositories, execution access, the Overview App, private editing and the Assistant | [n8n](https://github.com/VeoveoAI/veoveo-mcp-n8n/blob/main/crates/veoveo-mcp-n8n/DESIGN.md) |
 | Live control-plane changes | [Hub](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#live-native-destinations-and-computer-defaults) |
 | Artifact storage, sharing, transfers and previews | [Artifact](https://github.com/VeoveoAI/veoveo-mcp-artifact/blob/main/crates/veoveo-mcp-artifact/DESIGN.md) |
 | Media runs and providers | [Media](https://github.com/VeoveoAI/veoveo-mcp-media/blob/main/crates/veoveo-mcp-media/DESIGN.md) |

@@ -198,6 +198,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## n8n and OpenCode
 
+- A Lore link names a route, and its target repository controls who can use it. Keep the reference installation’s choices of names and groupings out of shared interfaces and diagrams.
 - A provider refresh supplies missing credential references to new processes, so a later shell can connect while a running client still lacks its reference. Require the reference at startup and verify automatic connection from a fresh supervised main process.
 - Qualify Hub MCP through the supervised OpenCode service that the Computer starts. Allow initial discovery to finish, inspect the connection state in the session’s working directory and verify a native Hub tool result from that same service.
 - Stock n8n runs `CREATE SCHEMA IF NOT EXISTS` and creates tables as the login; set the schema-owning role through `PGOPTIONS`.
