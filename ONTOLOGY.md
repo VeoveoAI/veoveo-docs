@@ -101,10 +101,25 @@ A record owner can link an action to a listed native tool. Follow that tool's sc
 policy. A mapping grants no authority to execute an operation.
 
 Give people the same discovery path in the [live catalog](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#live-catalog).
-Let a person inspect a ready provider's contract while another provider is still answering.
-Keep a missing answer distinct from a completed list without a match. Use the current selection
-at each step, including when a provider appears, withdraws or changes its declarations. Keep
-domain review and publication with the owners of those decisions.
+From Home, open **Catalog**. The catalog follows the signed-in person's current profile.
+Use a ready result while another provider is still answering. Check the list status before
+concluding that a missing match is absent. A provider may appear, withdraw or change its
+declarations without a page reload.
+
+- **Capabilities** lists tools, resources, resource templates, prompts and skills. Filter by
+  provider or kind. Select a tool to inspect its inputs, outputs and exact MCP descriptor.
+- **Contracts** shows the profile's extension settings and the declarations on the routes this
+  person can use. Follow a metric's definition and evidence tools or check a Rhai context and
+  validator. Inspecting a contract never runs the tool.
+- **Ontology** shows record and description template pairs. Open a native record URI or use
+  **View ontology** in Simulation Runs. Read the direction of each relationship and follow a
+  related record to check it independently. **Report ontology** and **Recording ontology** open
+  the respective Artifact descriptions. A reference alone cannot establish that the person
+  may read its target.
+
+The Servers view in Actors answers which deployments participated in recorded work. An
+earlier participant may be offline now. A newly listed provider may have no recorded work.
+Domain review and publication remain with the owners of those decisions.
 
 Use a recording and its originating run to exercise this chain. [Artifact](https://github.com/VeoveoAI/veoveo-mcp-artifact/blob/main/crates/veoveo-mcp-artifact/DESIGN.md#ontology)
 describes a recording independently. [Sim](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#run-descriptions)

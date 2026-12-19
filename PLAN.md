@@ -71,14 +71,12 @@ Keep search independently usable as providers adopt semantic descriptions.
   linked routes. Read an independently shared recording and its generating run. Withdraw each
   source grant in turn, repeat reads with cached URIs and check the authorized statements with
   an independent RDF reader. Define the world profiles for ontology and Rhai.
-- Resolve the OKF 0.3 concepts and Apache Ossie model in the
-  [delivery bundle](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/index.md)
-  at one authorized Lore revision. Bind each metric to its computation and the verified
-  event origins from `sim__inspect_timeline`. Have an independent reader reopen the sources
-  and check the executor's result against the native receipts
-  ([L13](QUALIFICATION_CHECKLIST.md#l-knowledge)). Cover a parent, two generations of forks
-  and a rerun, including selections before and after a fork. Adopt each supported part as soon
-  as it passes. Isolate gaps to the affected feature and report any loss.
+- Repeat the [delivery metrics](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#delivery-metrics)
+  on a fresh parent, two generations of forks and an independent rerun. Reopen the OKF 0.3 and
+  Apache Ossie definitions at their authorized Lore revision. Verify both measures against
+  native receipts before and after a fork. Exercise incompatible units and versions, missing
+  evidence and elapsed deadlines ([L13](QUALIFICATION_CHECKLIST.md#l-knowledge)). A world
+  that measures a different event must reject the delivery metric even at step zero.
 - Compose a warehouse world from platform, domain and project definitions. Resolve the complete
   pinned import closure, compile checked native declarations and bindings, and retain that
   interpretation with the run and its forks. Prove independent scopes and revisions.

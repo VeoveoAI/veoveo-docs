@@ -88,6 +88,8 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Hub and MCP
 
+- To test incremental discovery, hold one provider open until another provider's full descriptor is readable. Withdraw the held registration, then release its reply and check the same stream after a replacement arrives.
+- Keep deeply nested in-process MCP futures off the request stack. Exercise ordinary calls, streaming, subscription closure and reconnection together on the deployment runtime's default stack sizes.
 - Log the full error source chain; logging only the outer error hid dropped forwards for days. Never name a structured log field `message`.
 - Instructions a client reads once per connection hold only stable facts; clients see new instructions and skills only after reconnecting.
 - Agents do what the skills allow: without the Hub origin and view URLs they made anonymous share links. Put needed facts in skills, name no installation, and approve platform skills instead of prompting.
