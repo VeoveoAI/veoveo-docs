@@ -51,56 +51,60 @@ reader's view expire and verify renewal
 
 Veoveo is designed to help agents accumulate knowledge, reason about it, conduct experiments, and improve their understanding through evidence.
 
-Make each component simpler while making the platform more expressive. Before each change,
-inventory duplicated definitions, host bindings and domain-specific branches. Write each
-owning design before changing its code. Follow the
-[ontology and world proposal](ONTOLOGY.md).
+Make each component simpler while making the platform more expressive. Measure duplicated
+definitions, host bindings and domain-specific branches before and after each change. Keep the
+[architecture and worked example](ONTOLOGY.md) together and write each owning design before
+changing its code. Record outcomes in the [qualification checklist](QUALIFICATION_CHECKLIST.md#l-knowledge).
 
-For the first cutover, finish qualifying the [shared Rhai contract](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#rhai)
-through direct provider connections and a deployed linked runner. Follow the advertised resource
-and validator from the same tool in Sim and Earth. Withdraw each grant in turn and
-retry cached references before rediscovery ([L19–L20](QUALIFICATION_CHECKLIST.md#l-knowledge)).
-Keep search independently usable as providers adopt semantic descriptions.
+Use one question across services. At the point where a fork inherits a delivery, which run
+earned it? Follow the recording to its generating run, event, receipt and actual producer. Compare the
+counts before and after a change of route, then contribute a finding and let another reader
+challenge it.
 
-- Open the [live catalog](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#live-catalog)
-  from Home. Browse the current person's MCP capabilities, contracts and ontology descriptions
-  incrementally. Qualify first results while another provider is stalled, live additions,
-  withdrawal, retry, changes of access and authorized graph traversal
-  ([L26](QUALIFICATION_CHECKLIST.md#l-knowledge)).
-- Qualify the [first ontology contract](ONTOLOGY.md#first-ontology-contract) through direct and
-  linked routes. Read an independently shared recording and its generating run. Withdraw each
-  source grant in turn, repeat reads with cached URIs and check the authorized statements with
-  an independent RDF reader. Define the world profiles for ontology and Rhai.
-- Repeat the [delivery metrics](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#delivery-metrics)
-  on a fresh parent, two generations of forks and an independent rerun. Reopen the OKF 0.3 and
-  Apache Ossie definitions at their authorized Lore revision. Verify both measures against
-  native receipts before and after a fork. Exercise incompatible units and versions, missing
-  evidence and elapsed deadlines ([L13](QUALIFICATION_CHECKLIST.md#l-knowledge)). A world
-  that measures a different event must reject the delivery metric even at step zero.
-- Compose a warehouse world from platform, domain and project definitions. Resolve the complete
-  pinned import closure, compile checked native declarations and bindings, and retain that
-  interpretation with the run and its forks. Prove independent scopes and revisions.
-- Bind the shared vocabulary, relationships and JSON-LD/RDF descriptions to native resources and
-  operations. Use Schema.org, PROV-O, SKOS and the relevant RDFS/OWL constructs. Evaluate SHACL for
-  validation. A parent run and its fork form the first cross-server case. Keep native measurements,
-  receipts, history and Artifact grants authoritative.
-- Embed the [shared Rhai runtime](ONTOLOGY.md#platform-rhai) with typed, bounded profiles in
-  Earth, Sim and native Axionomy integration. Extract Sim's delivery-specific accounts, laws,
-  event criteria and move policy into authored world inputs. Preserve measured timing and native
-  receipt authority. Qualify the original delivery and a station inspection on the same Sim
-  binary using shared physical capabilities. Use native experiment arms for controlled comparisons.
-- Extend the knowledge SDK and retrieval to discover domains, resolve concepts, filter by type and
-  traverse authorized relationships. Bind exact metric definitions to domain tools and expose
-  eligible native actions. Qualify source revocation, including facts derived from multiple sources.
-- Serve modeled definitions from Lore and provide evidence-linked proposals, feedback, review and
-  publication. Connect the read-only catalog to an Ontology App where people can compare evidence
-  and definitions and curate corrections by domain. Establish ownership and authorization in the
-  owning designs.
-- Extend the same contract to Time, Media, Repo and n8n. Qualify portable experiments with RO-Crate
-  and independently read their metadata, inputs and outputs.
-- Complete the [ontology, world and capability checks](QUALIFICATION_CHECKLIST.md#l-knowledge), then run the
-  paired model-driven acceptance (G11). Compare correctness, evidence citations, tool calls, tokens
-  and elapsed time against the same tasks with ontology access disabled.
+#### Discovery and current access
+
+- Exercise the [typed MCP contracts](ONTOLOGY.md#mcp-capability-contracts) through a direct
+  provider, the aggregate and a linked runner. Change profile, resource and tool grants
+  separately. Try the cached references before rediscovery. Keep search independently usable
+  when a server offers no semantic description.
+- Keep the [live catalog](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#live-catalog)
+  open while a slow provider is replaced, a healthy one withdraws and access changes.
+  Confirm that the first usable list stays interactive and a late response cannot restore an
+  invalid selection, schema or graph.
+- With two authorized readers, share the generating run, recording and report independently.
+  Change each grant after a successful read. Check the direction and membership of
+  [RDF statements](ONTOLOGY.md#first-ontology-contract) and the recording constraint against
+  the native owners. Follow the same change through search, typed traversal, delegated reads,
+  cached actions and [RO-Crate export](ONTOLOGY.md#portable-run-evidence). Restore each grant.
+  Separately interrupt a source check and verify that the reader signals incomplete evidence
+  while keeping independently verified facts available.
+
+#### Worlds, definitions and review
+
+- Compare the [scope bindings](ONTOLOGY.md#composable-worlds) and the
+  [Rhai profile](ONTOLOGY.md#platform-rhai) with what each host admits. Withdraw one imported
+  definition while another world stays open. Only the dependent world should lose access.
+  Verify playback and pointer interaction in both rendered viewers at the selected points.
+- Use the [review App](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/DESIGN.md)
+  to compare competing predictions and inspect a finding and its feedback. Have separate
+  reviewers direct agents to publish a scoped correction and attempt a stale edit. Verify the earlier revision
+  through Lore and resolve the shared label across domains before and after withdrawal.
+- From a readable n8n execution, follow the link to the exact workflow and its native authority.
+  Distinguish equally named workflows on separate runners. Do not infer that a workflow never
+  ran from an empty list of executions visible to one caller.
+
+#### Paired experiment
+
+Before repeating [paired acceptance](QUALIFICATION_CHECKLIST.md#g-model-driven-acceptance-last),
+verify that each client can see its registered MCP connection and permitted tool inventory
+when it needs them. Preserve the advertised connection and URI together on each read.
+Prove the route works without a model and that the other connection stays refused.
+
+Run a fresh matched pair only after the client path is qualified. Keep the
+[independently checked metric results](QUALIFICATION_CHECKLIST.md#l-knowledge)
+outside both sessions. Compare correctness, evidence citations, tool calls, cost, tokens
+and elapsed time with and without ontology access. Reopen each contributed draft and check
+whether its sources support the conclusion.
 
 ### 13. MCP Apps, server surfaces and n8n
 

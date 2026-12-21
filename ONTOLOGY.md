@@ -42,9 +42,9 @@ the caller cannot use it. A client advertising support conveys no authority.
 
 | Contract | Obligation |
 |---|---|
-| `ai.veoveo/knowledge` | Preserve the existing per-source search, marked collection templates, typed results and links to readable records. Add useful type filters with defined semantics. |
-| `ai.veoveo/rhai` | Describe a script host through its context and validator. Extend the shared contract as hosts gain new resolver policies, execution limits or profiles. Distinguish compilation, validation and admission. |
-| `ai.veoveo/ontology` | Describe the types and relationships of a readable record. Specify separate roles for vocabulary and mapping references, concept resolution, typed relationship paging and native action references as they are introduced. |
+| `ai.veoveo/knowledge` | **Which records might answer my question?** Discover a collection, search it by words, meaning and type, then open a result through its owner. A search score measures relevance. |
+| `ai.veoveo/rhai` | **What can this script do here?** Read the host's profile, inputs, phases, effects, imports and limits. Follow its validator. The host checks the actual request again at admission. |
+| `ai.veoveo/ontology` | **What does this record mean and what supports it?** Follow a description, resolve a definition, check directed relationships and find eligible native tools. Use the exact definition and evidence for a computation. |
 
 Use the SDK's [knowledge](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#knowledge),
 [Rhai](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#rhai)
@@ -57,9 +57,9 @@ requests. The [qualification checklist](QUALIFICATION_CHECKLIST.md#l-knowledge) 
   `capabilities.extensions` from the provider's registered capabilities. Refuse inconsistent
   declarations during setup, including dangling context or validator references and mismatched
   host profiles. Specify supported feature and revision handling explicitly.
-- Define the Hub's aggregate discovery projection separately. The Hub advertises its own extension
-  support today. Advertise only capabilities the aggregate endpoint supports and use per-route
-  markers to describe their caller-scoped availability. Project context URIs, validators, tool
+- Define the Hub's aggregate discovery projection separately. Advertise only capabilities the aggregate
+  endpoint supports and use per-route markers to describe their caller-scoped availability.
+  Project context URIs, validators, tool
   names and action references through the selected branch and linked runner with the same SDK
   conventions used for native routes. A client follows the advertised reference without guessing a
   server slug or an endpoint path.
@@ -95,8 +95,9 @@ about the same resource without duplicating the record.
    source using the [exchange formats](#representations-and-exchange) and native identifiers.
    An inaccessible participant cannot be inferred from a count or a broken link.
 
-Later roles will add scoped definition revisions, traversal of larger relationship sets and
-references to eligible actions. A definition provider resolves a term within a scope and revision.
+The SDK also defines roles for [scoped concepts and relationship pages](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#concept-resolution-and-relationship-traversal)
+and [eligible actions](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#native-actions).
+Discover the roles that the selected provider offers. A definition provider resolves a term within a scope and revision.
 A record owner can link an action to a listed native tool. Follow that tool's schema and admission
 policy. A mapping grants no authority to execute an operation.
 
@@ -106,20 +107,60 @@ Use a ready result while another provider is still answering. Check the list sta
 concluding that a missing match is absent. A provider may appear, withdraw or change its
 declarations without a page reload.
 
-- **Capabilities** lists tools, resources, resource templates, prompts and skills. Filter by
-  provider or kind. Select a tool to inspect its inputs, outputs and exact MCP descriptor.
-- **Contracts** shows the profile's extension settings and the declarations on the routes this
-  person can use. Follow a metric's definition and evidence tools or check a Rhai context and
-  validator. Inspecting a contract never runs the tool.
-- **Ontology** shows record and description template pairs. Open a native record URI or use
-  **View ontology** in Simulation Runs. Read the direction of each relationship and follow a
-  related record to check it independently. **Report ontology** and **Recording ontology** open
-  the respective Artifact descriptions. A reference alone cannot establish that the person
+- **Capabilities** starts with the providers you can reach. Compare how many tools,
+  resources, resource templates, prompts and skills each one offers. Choose a kind
+  or provider to see its entries. Counts can grow while other lists are pending.
+- **Contracts** starts with the profile's extensions and the operations that implement
+  them. Follow a provider to an operation's schema. Ordinary tool schemas remain
+  available too. Both views use the same current MCP descriptor for a tool. The Hub's `ai.veoveo/knowledge` capability tells
+  a client that it understands search. A template's collection marker identifies the
+  specific records the provider can search. Follow a metric's definition and evidence
+  tools or check a Rhai context and validator. Reading these declarations never executes
+  the tool.
+- **Ontology** draws the classes and directed relationships declared by the providers.
+  Focus on a class to inspect its neighbors and the templates that contributed them.
+  A class diagram shows what a provider can describe. To see facts about a specific
+  record, follow a link to that record or use **View ontology** in Simulation Runs. Read the direction of each relationship and follow a
+  related record to check it independently. From a retained Nexus report, **Evidence graph**
+  shows the run, its verified products and measured events. Follow an event to its origin.
+  Read the evidence resource itself for the input revisions. **Report ontology** and **Recording ontology** open the respective
+  Artifact descriptions. A reference alone cannot establish that the person
   may read its target.
 
 The Servers view in Actors answers which deployments participated in recorded work. An
 earlier participant may be offline now. A newly listed provider may have no recorded work.
-Domain review and publication remain with the owners of those decisions.
+When an authorized definition provider offers a review App, follow its listed link in
+the catalog. The [Ontology App](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/DESIGN.md#ontology-app)
+opens a readable publisher and definition. Browse the hierarchy or follow a neighbor
+on the relationship map. A definition can both mention another definition and cite
+it as a source. The map groups the neighbor once in that direction and keeps each
+statement distinct. A direct link rechecks the exact revision and its sources.
+An agent can prepare a cited change through MCP. A native Lore push records the
+revision, and the publisher decides which definitions enter current discovery.
+
+To interpret a [retained world](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/DESIGN.md#inspecting-a-retained-world),
+follow a verified execution or observation citation in the review App. Read the declaring scope and
+the import path for a class. Follow an instance to the entity it specializes and to
+the relationships in which it participates. An MCP client can use the returned
+domain and exact revision with `resolve_concept`. Names shared by more than one
+scope require a choice. Opening this view neither publishes the class nor
+establishes a physical effect.
+
+Publishing software and publishing definitions are separate operations. A domain publisher
+keeps a reviewed OKF bundle in `knowledge/` on the default branch and opts the repository
+into discovery with the text metadata `veoveo.ontology=true`. See the
+[publisher instructions](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/DESIGN.md#finding-a-domain).
+Clearing that key removes the publisher from current discovery and global search. A query
+scoped to that current domain can then be refused even when the same reader can still open
+and search an exact revision. To change who can read the source, change its native grant.
+A citation never grants the reader access.
+
+For example, two domains can both define **Delivery**. A warehouse counts an accepted
+vehicle event. An editorial desk counts a complete submission once it has acknowledged
+the packet. A label search can offer both. Choose the domain and scope before using a
+definition. Keep the term when correcting the counting rule, and cite the exact revision
+used in an earlier finding. A reviewer who starts from an obsolete revision must reopen
+the current one before preparing a change to it.
 
 Use a recording and its originating run to exercise this chain. [Artifact](https://github.com/VeoveoAI/veoveo-mcp-artifact/blob/main/crates/veoveo-mcp-artifact/DESIGN.md#ontology)
 describes a recording independently. [Sim](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#run-descriptions)
@@ -174,26 +215,32 @@ Use [OKF 0.3](https://github.com/open-knowledge-format/open-knowledge-format/blo
 for a Lore bundle with one Markdown file per concept. Begin with delivery, fork, rerun and the
 two delivery metrics. Use the bundle index for discovery. Include ordinary links between concepts,
 source references for claims, review state, verification events, freshness and replacements.
-For example, the proposed `metrics/new-deliveries.md` could start like this.
+Open the [new deliveries definition](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/metrics/new-deliveries.md)
+alongside [total deliveries](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/metrics/total-deliveries.md).
+The first definition cites the delivery concept, the fork concept and the semantic model.
+Its Computation section links to a [separate executable definition](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/computations/new-deliveries.md).
+This excerpt shows how the measure cites a source inside the bundle. The leading slash
+selects the bundle root. The computation link is relative to the metric file.
 
 ```markdown
 ---
 type: Metric
 title: New deliveries
-description: Count deliveries that originated in the selected run.
+description: Distinct accepted deliveries originating in the selected run.
 status: draft
-tags: [simulation, delivery]
 sources:
-  - id: origin
-    resource: /simulation/delivery.md
+  - id: measure
+    resource: /semantic-model.yaml
+    title: Delivery history measures
 ---
 
-Count distinct accepted delivery events whose originating run is the selected run.[^origin]
-Keep the ancestor's identity for an inherited event. For the whole history, use
-[total deliveries](total-deliveries.md).
+# Computation
 
-[^origin]: Delivery event origin.
+[New deliveries computation](../computations/new-deliveries.md)
 ```
+
+Reviewing a definition and checking a measurement are independent steps. A draft metric can
+yield a reproducible value while its suitability for the question remains open for review.
 
 OKF identifies a concept by its path within the bundle. Resolve it against the selected Lore
 repository and revision. Give shared terms stable vocabulary IRIs so that a file move does not
@@ -229,8 +276,9 @@ invocation also needs a retained record of that invocation.
 
 Use the [Apache Ossie ontology draft](https://github.com/apache/ossie/blob/3b324c072294e011abe5c6550325c5036ccb19d6/ontology/ontology.md)
 and its [JSON Schema](https://github.com/apache/ossie/blob/3b324c072294e011abe5c6550325c5036ccb19d6/ontology/ontology.json)
-from the same revision. The draft uses `concepts`, roles and verbalizations. This proposed fragment
-distinguishes the origin of an event from the histories that contain it.
+from the same revision. The [delivery ontology](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/ontology.yaml)
+uses `concepts`, roles and verbalizations. This excerpt distinguishes the origin of an event
+from the histories that contain it. Descriptions are omitted here.
 
 ```yaml
 version: 0.3.0.dev0
@@ -307,10 +355,10 @@ The graph is the set of descriptions and links the caller can read. Each server 
 records. An index can be rebuilt from those records and the selected definitions. Start without a
 central graph store, a separate policy engine or a dependency on graph query infrastructure.
 
-| Proposed owner | Responsibility |
+| Owner | Responsibility |
 |---|---|
 | Lore | Version the human and machine-readable source together. Use repository grants and immutable revisions for authorship and review. |
-| Ontology MCP server and App | Serve shared definitions from Lore, resolve terms, collect proposals and feedback, and let the responsible domain review changes. Evaluate this as a normal Factory server named `veoveo-mcp-ontology`. |
+| Ontology MCP server and App | Serve shared definitions from Lore, resolve terms, collect proposals and feedback, and let the responsible domain review changes. Use the [Ontology Factory server](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/DESIGN.md) and the publisher's ordinary Lore branches. |
 | Hub SDK | Provide reusable MCP capability contracts, typed search, semantic resource descriptions, relationship paging and conformance checks. Keep domain-specific terms in the domain. |
 | Hub | Continue caller-bound discovery, route selection and delegation. Select the serving branch and project its routes and capability references. |
 | Shared libraries | Provide domain-independent composition, validation and Rhai host binding support for consumers to embed where needed. |
@@ -414,42 +462,50 @@ and retained Artifact references from their authoritative owners. Each disclosed
 the caller's grants. Authors supply mappings, rules and hypotheses, and agents contribute findings
 with citations. The recorded execution facts establish what ran and what effects occurred.
 
-### Extract delivery from Sim
+### One physical host, two worlds
 
-The existing [Sim scenario contract](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#scenario-input-and-rhai)
-already permits an authored predicate over distance, speed and settling. The native stepper also
-checks upright support, route distance, speed and settling. Sim builds a delivery economy with
-accounts under `rover/`, one cargo asset per rover and a `deliver` rate that consumes cargo and
-produces delivered. The [package adapter](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/src/nexus/economy.rs)
-requires the same rate and a cargo balance even when a world supplies a native package, and protects
-the delivery accounts and balances from authored moves. The
-[warehouse example](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/warehouse-economy/ontologies/warehouse.rhai)
-already declares native accounts, assets and rate patterns, with the
-[laws](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/warehouse-economy/laws/delivery.rhai)
-in the same native package.
+A rover comes to rest near its destination. Whether that observation counts as a delivery
+or an inspection depends on the admitted world. Compare the two authored examples.
 
-Extract those delivery semantics into the warehouse world. Declare the delivery event, its required
-measurements, qualifying predicate, native account and law bindings and reserved effects in the
-world. Keep the stepper's generic physical checks, timing, command admission and receipt binding in
-Sim. Preserve the rule that a delivery must have a qualifying measured observation and an accepted
-native exchange, as well as event deduplication and inherited-history identity. The world chooses
-which event, law and effects it needs.
+| Question | [Warehouse](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/delivery-with-moves.rhai) | [Station](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-station-inspection/inspection.rhai) |
+|---|---|---|
+| What does the authored predicate require? | At most 0.7 m from the destination, speed at most 0.18 m/s and at least 12 settled ticks. | At most 0.5 m away, speed at most 0.15 m/s and at least 12 settled ticks. |
+| Which event can the measurement support? | [Delivery](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/warehouse-world.jsonld) | [Station inspection](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-station-inspection/station-world.jsonld) |
+| Which exchange must Axionomy accept? | The [delivery law](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/warehouse-economy/laws/delivery.rhai) consumes one unit of cargo and produces one delivered unit in the rover’s account. | The [inspection law](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-station-inspection/station-economy/laws/inspection.rhai) consumes one pending inspection and records one completed inspection for the inspector. |
+| What happens when a vehicle changes course? | The [dispatch policy](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/warehouse-world.rhai) binds the detour to a permit and an approved destination. | The world allows direct reroutes by the caller and script. |
 
-Make route policy explicit in the same world. The currently admitted caller and scripted reroutes
-can change a destination directly, and an authored detour exchange consumes a `route-permit` and
-requests the same physical effect. Define which origins may request that effect, the conditions
-under which each needs an exchange, the ordering of simultaneous requests and the handling of
-refusals. All admitted paths must reach the same typed reroute capability and effective-tick
-recording. A permit-required policy applies to every applicable origin. A caller or script cannot
-bypass it. Preserve native exchange authority and correlate its receipt to the actual command and
-measurement at the host's committed boundary.
+[Core](https://github.com/VeoveoAI/veoveo-core/blob/main/platform/ontology/DESIGN.md#resolution)
+resolves the scoped definitions. [Sim](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#world-admission)
+checks that it can supply the required measurements and operations. At each qualifying point,
+compare the measured distance, speed and settling time with the authored predicate, then verify the
+native exchange and its receipt. Preserve the original event identity when a fork inherits it.
+A delivery metric must refuse a station history, including a selection before its first event.
 
-Then author a station inspection world using the same vehicle movement, position, speed, timing
-and observation capabilities. Bind its own qualification criteria, inspection events, laws and
-evidence. Execute delivery and inspection on the same Sim binary without delivery-specific account,
-asset or event branches in its generic path. A mission-specific physical or sensor capability
-must have a typed native implementation before a world can require it. Qualify two real mission
-executions and show which duplicated definitions and specialized branches the extraction removed.
+A reader can inspect the same point in two histories without changing either one.
+To start an experiment from that point, open [Simulation controls](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#rerun-fork-and-act)
+or ask an agent to call the corresponding Sim tool.
+A Task owner who can reuse the inputs and run continuations can fork either mission at its
+opening. The warehouse declares native candidate sets. With the additional control grant,
+the owner can ask which exchanges are on offer at the selected point. The station declares
+none. Keep its unchanged fork available and omit **Choose a move**. The native assessment
+determines the offers at that point. Sim rechecks the exchange when the owner applies it.
+
+Use the same executable, vehicle implementation and physical capabilities for both missions.
+Check that the world supplies the event type, accounts, rate, law and display label. Keep
+sensor implementation, tick order and command admission in the physical host. A new term
+cannot introduce a sensor or effect the host lacks. A question specific to delivery still
+belongs to the [delivery metric](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#delivery-metrics).
+
+Exercise caller, script and native detours against the same route policy. When a permit is
+required, verify the debit and the effective tick for each accepted origin. A refused,
+superseded or repeated command must cause no extra debit. Follow the receipt to the measured
+result before claiming that the detour changed the journey.
+
+Consider the decision to take a detour before scanning a label. With one route permit,
+scanning immediately should leave the permit available. Taking the detour first should
+spend it. A second request should be refused without another debit. Check those predictions
+against Axionomy's native trials. To test whether the detour delays arrival, fork the physical
+run and compare measured arrivals with all other inputs held fixed.
 
 Use native Axionomy experiment definitions for comparisons of strategies and starting points over
 seeded trials. Bind each arm to its world closure and native point, and where physics runs, its
@@ -458,11 +514,26 @@ native history. Reuse the native experiment and fork interfaces for the investig
 
 ## Platform Rhai
 
-Make Rhai a shared embedded runtime with common type registration, limits, qualified names,
-signature generation, deterministic module resolution, diagnostics and provenance. Each host
+[Core’s Rhai library](https://github.com/VeoveoAI/veoveo-core/blob/main/platform/rhai/DESIGN.md)
+provides the embedded runtime profiles, common limits, interface capture, module checks and
+source receipts. Each host
 supplies a typed, capability-limited profile and phase-specific native interfaces. Derive its
 advertised functions and types from the actual registration. Reuse common bindings where their
 types and effects agree. Domain-specific functions stay with their native owners.
+
+Rhai can expose several overloads of a function with the same name and arity. Compare
+their receiver, parameter and result types within each phase. Preserve the complete
+signatures for readers. When recording an admitted interface, use
+[Core’s interface digest](https://github.com/VeoveoAI/veoveo-core/blob/main/platform/rhai/src/modules.rs).
+It accounts for all overloads while ignoring their listing order and the engine’s internal
+dispatch hashes. A raw resource digest identifies the exact reply a client received.
+
+The host profiles have distinct import rules. Sim uses Core to prepare admitted
+modules. Earth disables imports for scene editing, camera and flight. Axionomy
+authoring and strategy share an ordered scan of native library imports. The strategy engine resolves
+them against the selected store generation and keeps the native rules for visibility,
+seeded randomness and exchanges. A script cannot use a declaration to transfer those
+capabilities to another host.
 
 | Host profile | Phase and capabilities |
 |---|---|
@@ -498,7 +569,7 @@ effect rules. It has no standalone service, independent store or universal tool 
 | [JSON Schema](https://json-schema.org/draft/2020-12/) and [SHACL](https://www.w3.org/TR/shacl/) | Validate wire shapes and evaluate graph constraints such as an event with contradictory origins. A caller's partial view cannot establish that an omitted fact is false. |
 | [RO-Crate](https://www.researchobject.org/ro-crate/specification/1.3/introduction.html) and [Process Run Crate](https://www.researchobject.org/workflow-run-crate/profiles/process_run_crate/) | Package shareable experiments with inputs, scenario, model, software, parameters, execution, results and permitted evidence. Verify digests and state which dependencies a repeat needs. |
 
-Use the proposed `https://veoveo.ai/vocab/` namespace for domain terms such as `SimulationRun`,
+Use the `https://veoveo.ai/vocab/` namespace for domain terms such as `SimulationRun`,
 `PoseRecording`, `forkTick`, `effectiveTick` and `nativeReceipt`. Resolve and pin contexts locally.
 Keep the native resource URI for reads. Scope identities to the installation and source revision or
 execution when combining graphs. Preserve that scope on export so two installations cannot accidentally
@@ -514,7 +585,9 @@ access to the owner's Task.
 Use an attached [RO-Crate 1.3](https://www.researchobject.org/ro-crate/specification/1.3/root-data-entity.html)
 with a root dataset, a metadata document and ordinary files. Describe each run as a separate
 action under [Process Run Crate 0.6](https://w3id.org/ro/wfrun/process/0.6). Name the instrument,
-its version, the authorized inputs and the products it actually generated. Preserve the exact
+its version, the authorized inputs and the products it actually generated. Take the reporting
+software's source revision from that run's retained evidence. A parent and a child can have
+different producers. A later deployment cannot establish either identity. Preserve the exact
 parent point, any inherited event identities and the definition used to count them. A recording
 is evidence for replay. It cannot substitute for the inputs needed to repeat a run.
 
@@ -528,19 +601,48 @@ permission to inspect a record.
 
 ## Retrieval and operations
 
-Preserve `ai.veoveo/knowledge` and use the [MCP capability contracts](#mcp-capability-contracts)
-to introduce ontology support. Clients find searchable collections
-through resource template metadata and follow ranked hits with `resources/read`. Keep the search
-preview small. Offer the semantic description through a discoverable template, separate from the
-ordinary record. The following are candidate operations for the owning designs.
+Begin with the [MCP capability contracts](#mcp-capability-contracts). A client can search
+a collection through `ai.veoveo/knowledge` before its owner provides a graph. Open each
+hit with `resources/read`. When the provider advertises a description template, use it to
+read the permitted statements about that record. Follow the provider's declared operations.
+These examples use the local names from the [Ontology server](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/src/contract/calls.rs).
+An aggregate client sees the corresponding server prefix.
 
-| Agent need | Interface |
+Keep the connection that advertised a resource with its URI for the duration of the read.
+For example, a client may register the aggregate as `hub` and discover a resource with a
+`sim://` URI through it. A client tool that asks for a server and a URI needs that registered
+connection name and the exact advertised URI. Deriving the server name from the scheme loses
+the route. A different client can choose another name for the same connection. Supply the
+pair from the current discovery result, keep the resource owner’s URI in the evidence, and
+refresh the route when the connection or access changes.
+
+| Question | How a client answers it |
 |---|---|
-| Find relevant material | Extend each source's `search_knowledge` with type filters. Combine exact filters, full-text search and multimodal similarity. |
-| Find the applicable definition | `list_domains` and `resolve_concept` return permitted definitions, scope, synonyms, revision, owner, sources and ambiguities. |
-| Follow evidence | `list_relationships` pages through typed links in either supported direction. Read each target from its owner. |
-| Act on a resource | Discover applicable native operations and their schemas. An action references the existing tool or App and its current eligibility. |
-| Contribute | `propose_knowledge` submits a draft with sources. `submit_feedback` reports use, gaps or a correction against a particular revision. |
+| Which material is relevant now? | Discover the collection and its supported filters. Use `search_knowledge` to rank current records by the available text, semantic and media inputs. A type restricts the eligible records before ranking. |
+| Which definition applies? | Use `list_domains` to find opted-in publishers. Use `resolve_concept` with the domain, scope and qualified term. If a label has several meanings, show the choices. |
+| What did a specific revision say? | Select the repository, root and revision with `review_bundle`. Open the returned concept and source addresses. Use `search_domain` for the selected scope. Explicit review can include drafts. A current search checks that the selected revision is still current. |
+| What supports this assertion? | Page through `relationships` in the supported direction. Follow each citation and open the native target. A source receipt identifies the exact bytes and their contributor. A measurement requires its native observer. |
+| What can I do here? | Read the applicable actions, their schemas and current eligibility. The named native tool or App checks the actual operation. |
+| How can I contribute a proposal or feedback? | Use `prepare_concept` at an exact branch tip. For feedback, identify the reviewed revision separately from any evidence. Check the returned file and citations, then use ordinary Lore permissions to publish the intended branch. |
+| What changed? | Use `compare_concept` to compare the same path at two readable revisions. Reopen the source records and inspect the current publisher separately. |
+
+A qualified term identifies one publisher, root and path. Resolve it by checking that concept
+and the evidence it requires. For a label, examine the documents in each selected bundle to
+find every match. Only matching definitions need their supporting evidence checked. Current
+lookup selects stable definitions. An explicit revision can include drafts. If a required
+owner times out, report an incomplete lookup. Choosing the first answer to arrive could hide
+a second meaning.
+
+An outgoing page for a concept uses the same evidence and readable links as its description.
+An incoming page must also find other statements that point to the subject. Inspect the full
+bundle for those requests, for both directions together and for traversal from a supporting file.
+
+An exact source read checks the selected concept’s dependencies. For a supporting file it
+must find a readable concept that explicitly cites or describes that file and whose other
+dependencies are also readable. A navigation link alone grants no access. This lets clients
+open a local receipt without consulting an unrelated simulation. A subsequent request checks
+access again. [The reader design](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/DESIGN.md#reading-and-searching)
+sets the bounds for a complete collection or relationship request.
 
 Use the question to choose which kind of authority matters. Resolve a rule by domain and applicable
 revision. Check a historical assertion against its record. Rank hypotheses by relevance, scope,
@@ -563,9 +665,12 @@ and receipts with `sim__inspect_timeline`. Compare the branch and parent with
 parent and point for an eligible fork. Replay reads existing evidence. A fork starts a new Task.
 
 For delivery counts, request [event origins](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#native-history-and-outputs)
-with the Timeline. Evaluate each point independently. An inherited receipt belongs to the
-selected history and keeps its original event identity. A rerun can repeat a measurement at
-the same tick and still commit a different event.
+with the Timeline. Evaluate each point independently. A recording can show both deliveries
+even when the selected point is the opening. At that point `eventOrigins.events` is empty.
+Match recording cues to the selected point's native ancestors before comparing them with
+the events. An inherited receipt belongs to the selected history and keeps its original
+event identity. A rerun can repeat a measurement at the same tick and still commit a
+different event.
 
 For a client that understands the [metric role](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#metric-role),
 follow the listed definition and evidence tools for the same provider. Use the domain's
@@ -593,23 +698,47 @@ way for agents to contribute. The [prototype](https://github.com/unitycatalog/un
 shows how to relate formal terms to the data that answers a question. In Veoveo those bindings
 lead to the domain's own resources and operations.
 
-- Give each domain a responsible team. Let people and agents propose additions in Lore. Review the
+Follow [the platform’s division of responsibility](ARCHITECTURE.md#what-people-and-agents-do).
+People inspect definitions, disagreements and evidence in the explorer. Agents prepare proposals
+through MCP and carry approved changes through the publisher’s Lore workflow. Show the result
+only after a fresh authorized read. The first view presents the domain and its named concepts.
+Selecting a concept should reveal its meaning and its connections before the raw source.
+
+- Give each domain a responsible team. Let agents propose additions on the team’s behalf. Review the
   changed meaning, evidence and scope before publishing a definition. Support correction, retirement,
   replacement and comparison with earlier revisions. Publication uses existing write permissions.
   A file's own `status` or `verified` field cannot grant publication rights or prove its reviewer.
 - When an agent learns from an authorized document or experiment, tie each extracted claim to the
   source revision and the material that supports it. Supersede or withdraw the claim when the source
-  changes. Let reviewers promote a useful finding to a draft with its citations intact. Review its
+  changes. A reviewer can ask an agent to draft a finding with its citations intact. Review its
   wording and intended audience separately before publication.
-- Give the Ontology App a domain and graph browser, a way to open the underlying records and compare
-  revisions, and a queue for proposals and conflicting claims. Use citations, unanswered questions,
-  stale terms and frequently corrected answers to prioritize review. Keep feedback within its access
-  scope. A skill explains how to use a tool. A definition explains what its result means.
+- Give reviewers a queue for the selected bundle. Its filters use the admitted summaries and
+  show when the listing is incomplete. A draft, an older definition and a hypothesis can all
+  warrant review for different reasons. Keep authored type, lifecycle, freshness and trust
+  separate. A published hypothesis can still be disputed.
+- To see a correction, compare one path across two revisions. For competing claims, open two
+  paths from the same revision with fresh access checks. Show their wording, sources and review
+  status together. The reader judges whether the claims conflict. Keep feedback within its
+  access scope. Use citations, unanswered questions, stale terms and recurring corrections
+  to prioritize work. A skill explains how to use a tool. A definition explains what its result
+  means.
 - Recheck the caller's rights at retrieval, traversal, action and export, including delegated calls.
   Withhold a derived statement if any source needed to disclose it becomes unreadable. Apply this to
   titles, links, search previews, counts, cached answers and embeddings used for retrieval. Visible
   neighboring facts can remain available. Do not leak the identity of a hidden source by explaining
   its absence.
+- Treat a refusal and an interrupted check differently. If a service is busy, unreachable
+  or returns a record that fails verification, withhold the dependent claim and mark the
+  view incomplete. Keep independently verified results available. Give no count or identity
+  for the withheld material. A refusal alone adds no warning. A complete ranking or an
+  aggregate that depends on missing evidence must decline to answer.
+- On an exact read, distinguish an unavailable record from an inconclusive check of its
+  supporting evidence. Both withhold the record. Only a positive proof can supply a receipt.
+  An independent authorized claim can still establish the same supporting file. Refuse a
+  relationship page when the requested direction cannot be checked completely.
+- Bound concurrent verification by the owner's capacity. Coalesce repeated citations
+  within one check. Verify them afresh when reopening a selection. An independent success
+  cannot clear an earlier gap in the same view.
 - Put restricted drafts only where the readers are authorized for their contents. A link check
   cannot protect private text copied into a broader Lore repository. Treat any wider publication as
   an explicit, separately authorized release of the permitted content. Revoking access controls

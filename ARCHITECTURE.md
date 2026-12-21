@@ -43,6 +43,7 @@ model proxy: the agent calls its model provider directly through OpenShell's pro
 | Time | Time resolution, schedules and events, its events searchable by meaning and words; the reference server of the factory | [veoveo-mcp-time](https://github.com/VeoveoAI/veoveo-mcp-time) | [Time](https://github.com/VeoveoAI/veoveo-mcp-time/blob/main/crates/veoveo-mcp-time/DESIGN.md) |
 | USD | USD stages in Lore: tools that list and inspect them, renders on the GPU stored through Artifact, a WebGPU viewer on the content domain and a small App. A factory server whose image opts in to the GPU | [veoveo-mcp-usd](https://github.com/VeoveoAI/veoveo-mcp-usd), with crates copied from [bevy_openusd](https://github.com/openusd-rs/bevy_openusd) | [USD](https://github.com/VeoveoAI/veoveo-mcp-usd/blob/main/crates/veoveo-mcp-usd/DESIGN.md) |
 | Repo | Lore repositories for agents and people, and only to view them: what people and their agents pushed, what each push changed with a picture before and after and a diff, what the factory is running, and a gallery of what repositories hold. Where Lore's API grows. A factory server | [veoveo-mcp-repo](https://github.com/VeoveoAI/veoveo-mcp-repo) | [Repo](https://github.com/VeoveoAI/veoveo-mcp-repo/blob/main/crates/veoveo-mcp-repo/DESIGN.md) |
+| Ontology | A Factory server and review App for definitions, drafts, claims and cited evidence. Publishers select bundles in Lore. The service checks each source as the current reader. | [veoveo-mcp-ontology](https://github.com/VeoveoAI/veoveo-mcp-ontology) | [Ontology](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/DESIGN.md) |
 | Simulation | The default Factory instance serves Bevy and Nexus from native Lore `main`. The Sim MCP service runs finite Veoveo Tasks, admits scenarios and vehicle packages by caller-authorized URL, exposes live observations and control through Hub, and links measured delivery ticks to native Axionomy receipts. Artifact retains recordings for viewers. The Simulation App presents the native Axionomy TimelineTree for retained runs and their children. At [launch](PLAN.md#choose-where-the-simulation-runs), the caller selects a browser WebGPU device or the hosted executor. Sim checks browser measurements and retains authority over receipts. A viewer may observe either executor independently. | [veoveo-mcp-sim](https://github.com/VeoveoAI/veoveo-mcp-sim) | [Simulation server](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md) |
 | Thumb | Makes thumbnails: a file in Lore or Artifact in, a small picture out, drawn in a confined process, for a person who may read the file. A factory server whose image opts in to the GPU | [veoveo-mcp-thumb](https://github.com/VeoveoAI/veoveo-mcp-thumb) | [Thumb](https://github.com/VeoveoAI/veoveo-mcp-thumb/blob/main/crates/veoveo-mcp-thumb/DESIGN.md) |
 | Earth | The Earth for people and agents: a WebGPU globe of Google's Photorealistic 3D Tiles on the server's app origin, with CesiumJS's controls, a tool and an App that open it at a place, and a forwarder that adds the installation's Map Tiles key from OpenShell's custody. A factory server | [veoveo-mcp-earth](https://github.com/VeoveoAI/veoveo-mcp-earth), drawing with [VeoveoAI/bevy_3d_tiles](https://github.com/VeoveoAI/bevy_3d_tiles), a fork of [Arvikasoft/bevy_3d_tiles](https://github.com/Arvikasoft/bevy_3d_tiles) | [Earth](https://github.com/VeoveoAI/veoveo-mcp-earth/blob/main/crates/veoveo-mcp-earth/DESIGN.md), the fork's [VEOVEO_FORK.md](https://github.com/VeoveoAI/bevy_3d_tiles/blob/main/VEOVEO_FORK.md) |
@@ -317,6 +318,29 @@ Lore files to servers and previews and carries the standalone CLI's native
 Lore transfers without storing the bytes. Lore and Artifact reference each
 other by identity. Each keeps its own content.
 
+## What people and agents do
+
+Veoveo Apps are explorers and observability surfaces. People browse what exists,
+follow relationships, compare revisions and inspect the evidence behind an outcome.
+Agents change domain data by calling MCP tools under the caller’s authority. A human
+decision to accept, correct or withdraw something reaches its owner through an
+authorized agent action. The App shows what the owner recorded.
+
+[Simulation controls](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#simulation-runs-app)
+let a person start or steer an experiment in a separate view. The same MCP
+operations and grants apply to people and agents. Opening the controls, choosing
+a point or following an evidence link leaves the run unchanged.
+
+Start with the records the caller can see. Keep navigation, search, filtering and
+comparison in the view. Use the selected record or an authorized tool result to
+carry context between views. Keep exact identifiers and source receipts available
+for inspection. A person exploring a domain should never need to assemble a resource
+URI or supply a repository ID to see the list.
+
+Do not turn MCP request schemas into create, edit or delete forms. Even a form
+that only previews a proposed change makes an explorer look like an editor.
+Test what a person sees on opening the App and verify that browsing issues no writes.
+
 ## App URLs and public routing
 
 Share an App by its Hub bookmark, `https://{host}/apps/{slug}/{page}`.
@@ -470,6 +494,7 @@ its own repository, and reusable fixes go to the template first.
 | Knowledge search over each participating server's records under its own read rule | [SDK](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#knowledge), [installation skill](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/computer/skills/knowledge/SKILL.md) |
 | Live MCP capabilities, contracts and a record's directed relationships | [Hub catalog](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#live-catalog), [entry points in Simulation Runs](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#simulation-runs-app) |
 | Metrics bound to native evidence and pinned definitions | [SDK metric role](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#metric-role), [Hub projection](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#upstream-transport), [Sim delivery metrics](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#delivery-metrics) |
+| Opting a domain into discovery, resolving versioned OKF concepts and reviewing proposed changes | [Publishers and evidence](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/DESIGN.md), [Ontology App](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/DESIGN.md#ontology-app), [shared MCP roles](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#concept-resolution-and-relationship-traversal) |
 | Scope identities, pinned imports and composition of world definitions | [Core ontology](https://github.com/VeoveoAI/veoveo-core/blob/main/platform/ontology/DESIGN.md) |
 | Ontology descriptions and relationships backed by readable records | [SDK contract](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#ontology), [Hub projection](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#upstream-transport), [Artifact](https://github.com/VeoveoAI/veoveo-mcp-artifact/blob/main/crates/veoveo-mcp-artifact/DESIGN.md#ontology), [Sim](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#run-descriptions), [Time](https://github.com/VeoveoAI/veoveo-mcp-time/blob/main/crates/veoveo-mcp-time/DESIGN.md#event-meaning), [installation skill](https://github.com/VeoveoAI/veoveo-template-installation/blob/main/computer/skills/knowledge/SKILL.md#check-what-a-record-means) |
 | Rhai script contexts, validator discovery and host-specific effects | [Runtime profiles and admission](https://github.com/VeoveoAI/veoveo-core/blob/main/platform/rhai/DESIGN.md), [SDK contract](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#rhai), [Hub projection](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#upstream-transport), [Sim](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#rhai-context-discovery), [Earth](https://github.com/VeoveoAI/veoveo-mcp-earth/blob/main/crates/veoveo-mcp-earth/DESIGN.md#rhai-context-discovery) |

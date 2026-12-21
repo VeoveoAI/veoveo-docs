@@ -18,6 +18,9 @@ is a lesson, not history: change or remove it when it stops being true.
 - Anything prepared outside a lock is stale once the lock is held: re-read by ID inside it and return without publishing if it moved. A failure row is a diagnostic, never authority for a retry.
 - Never automatically retry an ambiguous computation or replay a non-idempotent mutation: find the server-side record of the exact invocation first, since a second launch can bill twice. After a billed step, store whatever came back; a strict parse made paid runs unfinishable.
 - Cut time periods to whole microseconds and compare deadlines at that precision: PostgreSQL rounds RFC 3339 text half to even, which collapsed short periods to zero about once in 2,000 requests.
+- Test a busy source and a denied read separately. Check the exact error code on the record, receipt and relationships as well as the list’s completeness flag. A generic test for failure misses a reader that reports both conditions as a denial.
+- To check a grant change, keep the original references and try them again before rediscovery. Compare a fresh MCP request with any listing the client can still reuse under its advertised cache lifetime.
+- Exercise each advertised record and description template in both directions with a real native identifier. A reserved character can survive a typed URI round trip while the template expands to a different address.
 - A cache key includes everything that changes the answer: a discovery cache keyed without the policy principal and delegated ceiling showed users each other's tools. Fix the key rather than disable the cache, and re-check the caller on every read, cache hit or not.
 - Do not adopt a generic agent or RAG framework when the platform has a stronger store; pre-1.0 crates break monthly, and owning a small piece (a chunker with its evaluation) costs less.
 
@@ -42,6 +45,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Lore
 
+- A Lore status scan can persist unstaged edits under `revisionStaged`. Check each file’s dirty, staged, merge and conflict flags against the expected paths and bytes before deciding whether a change is staged.
 - A clone can match every file and still lack metadata for the next edit. Verify staging and committing from a populated clone with the server offline.
 - On macOS, Keychain approval for an ad hoc executable can depend on its code hash. Test unattended sign-in with a fresh build and verify that the client disables credential prompts.
 - A Hub repository listing proves catalog access. Qualify a standalone client's native transport by pushing through the public Hub and comparing revisions and file bytes in a fresh clone and after sync.
@@ -55,7 +59,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - `lore stage` needs `--scan`, and an identical tree is refused, so an unchanged push cannot force a sandbox to take a new policy. `lore sync --reset` deletes untracked files `.loreignore` does not list.
 - Hub's connections to Lore need HTTP/2 keepalive: Cilium forgets a connection idle for 8,000 s, and watch events are then dropped silently.
 - Notifications are hints: subscriptions check access only at start, so re-check every branch on each resubscription. After a cutover nothing is watched, and a watcher who loses the grant stops the instance starting; hand watches to the repository's owner.
-- Verify a publication by size and SHA-256 per path in a fresh clone of the pushed revision; a failed check means re-run, never work around.
+- A branch listing immediately after an acknowledged push can still show the previous tip. Recheck the remote branch, then verify each path’s size, mode and SHA-256 on a fresh clone of the acknowledged revision before considering another write.
 - After each upstream merge rerun Lore's authentication tests; a fork change silently broke stock token selection.
 - For a Hub/Lore integration fixture, start from the installation's maintained Lore image and native catalog settings. The standalone storage example can predate the Hub signer's algorithm and the catalog callbacks that assign repository ownership.
 
@@ -88,6 +92,9 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Hub and MCP
 
+- Check each ranked knowledge hit against the resource link at the same position, including its URI, title and media type. A reader that expects a single text block can pass an empty search and reject every useful result.
+- Check a citation’s file receipt separately from its graph target. A local citation can identify the bytes in a source file while the graph points to the concept that file defines.
+- Several replies can each arrive before their deadline and together exhaust a request. Group repeated references and limit concurrent checks under one deadline per provider so independent results remain usable and there is still time to recheck access.
 - To test incremental discovery, hold one provider open until another provider's full descriptor is readable. Withdraw the held registration, then release its reply and check the same stream after a replacement arrives.
 - Keep deeply nested in-process MCP futures off the request stack. Exercise ordinary calls, streaming, subscription closure and reconnection together on the deployment runtime's default stack sizes.
 - Log the full error source chain; logging only the outer error hid dropped forwards for days. Never name a structured log field `message`.
@@ -168,6 +175,10 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Simulation and robotics
 
+- Keep the Hub Task handle separate from the native run identifier. Follow the handle to its result and obtain the run from the owner’s observation or retained report before checking event origins.
+- The same exchange can occur in distinct runs at different times. Count accepted events by their native origins and use the exchange receipt to check what changed hands.
+- An Axionomy exchange uses account and asset paths. A timeline view prefixes those paths with the ontology and category, so compare each field using its own declared identity.
+- Identical model bytes can come from different revisions with different grants. Bind each participant to its own source when admitting it, including an explicit gap if no native source is available.
 - A Timeline can carry event cues beyond the selected point. Count only receipts on that point's native ancestry and use the verified fork boundary to identify which run first committed each event.
 - A grant can change while a Task waits for a GPU. Keep its queue position across ownership checks and verify the pinned inputs as the current caller once the slot is available.
 - Build simulation on the existing owners (Lore, the factory, Tasks, Artifact); do not add a second job platform, registry or agent runtime.
@@ -201,6 +212,8 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## n8n and OpenCode
 
+- Supply the client’s registered MCP server name alongside each selected resource URI. A correct URI with a guessed server name can be rejected locally before its owner sees the request.
+- Check the permissions OpenCode actually loads, including restrictions added by plugins. A tool can remain visible even when every target is denied, so verify discovery and authorization separately.
 - A Lore link names a route, and its target repository controls who can use it. Keep the reference installation’s choices of names and groupings out of shared interfaces and diagrams.
 - A provider refresh supplies missing credential references to new processes, so a later shell can connect while a running client still lacks its reference. Require the reference at startup and verify automatic connection from a fresh supervised main process.
 - Qualify Hub MCP through the supervised OpenCode service that the Computer starts. Allow initial discovery to finish, inspect the connection state in the session’s working directory and verify a native Hub tool result from that same service.
@@ -229,6 +242,8 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Testing and qualification
 
+- A CLI command can exit with an error and still return `taskIds` without the tool result’s `isError` field. Capture the authorized Task handle from either response before redacting the trace so the caller can check the outcome without repeating the work.
+- Check the number of tests that actually ran and the expected outputs from each stage. A successful wrapper can conceal a failed subprocess or a filter that selected no tests.
 - Compile the standalone CLI with its shipping features as well as running the tests. Cargo can enable server features through test dependencies and hide a missing client export.
 - A bounded Factory wait can fail after Lore acknowledges a push. Preserve the exact receipt, verify the remote head and serving revision independently, and never repeat the push merely to resume waiting.
 - Keep component tests, hosted runs, deployed probes, browser checks and model-driven acceptance separate, and state what each did not exercise. Synthetic fixture data proves the path, never real inference, valid media or the real service. Never loosen a threshold to pass.
@@ -257,6 +272,13 @@ is a lesson, not history: change or remove it when it stops being true.
 - Never infer a cause from silence. Record what was measured, inferred and not traced, and withdraw a claim explicitly when evidence disproves it.
 - Before concluding an outage, confirm which profile and endpoint the probe targeted.
 - When checking simulation provenance, reopen the same report through the profile that ran the Task. Another profile can read the retained Artifacts while lacking access to the Task and its event origins.
+- A fresh event in a fork can have the same tick and exchange receipt as the parent's event. Use the original Task, native event reference and receipt point to distinguish independent occurrences.
+- Check a Timeline reader at the opening, an intermediate point and the tip. Recording cues can cover the whole run while event membership stops at the selected point.
+- An Axionomy package rebuild can allocate a different native opening point while producing the same trial outcomes. Use one immutable package for a physical comparison and check semantic reproducibility separately with the native experiment.
+- Before regenerating a lockfile, verify the selected checkout and the manifest pins. Two worktrees can share a parent commit while selecting different dependency versions.
+- Bind a file receipt to the exact bytes that readers will receive. Serialize once, then verify the length and digest by reopening the saved file, including in test fixtures.
+- Reserve a fresh output path before dispatching a one-time operation. If the local log is interrupted, verify the original receipt and whether the operation ran before deciding how to proceed.
+- Compare each server’s declared dependencies with the executable and MCP tool names allowed on each profile in the deployed sandbox policy. A successful client construction alone says nothing about whether a delegated call can reach its provider.
 - Resolve a native rate against the ontology identified by the selected history. A fixture's namespace can differ from the authored world's even when both execute the same delivery rule.
 - Write a design change in the owning `DESIGN.md` first, in the code's branch, with the options declined; correct it when a measurement contradicts it.
 - A question from the user is investigated and discussed, not acted on, and a fix that reaches beyond the task, such as widening policy, waits for a decision.
