@@ -210,7 +210,7 @@ Hub selects deployments and linked runners once for an operation. Each selected 
 contributes its tools, skills, resources and semantic contracts together. Factory applies
 the program and content at the same revision. A content-only repository can run the
 [standard content MCP](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/src/content/DESIGN.md).
-Its publisher supplies files and the [Factory launch declaration](https://github.com/VeoveoAI/veoveo-mcp-ontology/tree/main/examples/content). The platform has no
+Its publisher supplies files and the [Factory launch declaration](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/examples/content/README.md). The platform has no
 separate activation list for skills, simulation projects or ontology. Lore metadata
 can tag and filter repositories. A tag carries no activation authority.
 

@@ -45,6 +45,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Lore
 
+- Test content selection with three different revisions for the repository default, the selected branch tip and the running Factory instance. A tag edit or an unserved push must leave the active content unchanged.
 - A Lore status scan can persist unstaged edits under `revisionStaged`. Check each file’s dirty, staged, merge and conflict flags against the expected paths and bytes before deciding whether a change is staged.
 - A clone can match every file and still lack metadata for the next edit. Verify staging and committing from a populated clone with the server offline.
 - On macOS, Keychain approval for an ad hoc executable can depend on its code hash. Test unattended sign-in with a fresh build and verify that the client disables credential prompts.
