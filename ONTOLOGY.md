@@ -136,7 +136,7 @@ on the relationship map. A definition can both mention another definition and ci
 it as a source. The map groups the neighbor once in that direction and keeps each
 statement distinct. A direct link rechecks the exact revision and its sources.
 An agent can prepare a cited change through MCP. A native Lore push records the
-revision, and the publisher decides which definitions enter current discovery.
+revision. The selected MCP determines which definitions enter current discovery.
 
 To interpret a [retained world](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/DESIGN.md#inspecting-a-retained-world),
 follow a verified execution or observation citation in the review App. Read the declaring scope and
@@ -146,14 +146,12 @@ domain and exact revision with `resolve_concept`. Names shared by more than one
 scope require a choice. Opening this view neither publishes the class nor
 establishes a physical effect.
 
-Publishing software and publishing definitions are separate operations. A domain publisher
-keeps a reviewed OKF bundle in `knowledge/` on the default branch and opts the repository
-into discovery with the text metadata `veoveo.ontology=true`. See the
-[publisher instructions](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/DESIGN.md#finding-a-domain).
-Clearing that key removes the publisher from current discovery and global search. A query
-scoped to that current domain can then be refused even when the same reader can still open
-and search an exact revision. To change who can read the source, change its native grant.
-A citation never grants the reader access.
+A domain enters current discovery through the [platform's selected MCP composition](ARCHITECTURE.md#mcp-composition).
+The caller's active provider contributes the reviewed OKF bundle from its serving Factory revision.
+Changing a branch tip alone does not change the selected definition. Compare a draft or
+inspect a retained definition by its exact authorized revision. Reviewing that source
+cannot make it current. Withdrawal removes the domain from current discovery and search.
+A citation confers no access.
 
 For example, two domains can both define **Delivery**. A warehouse counts an accepted
 vehicle event. An editorial desk counts a complete submission once it has acknowledged
@@ -619,7 +617,7 @@ refresh the route when the connection or access changes.
 | Question | How a client answers it |
 |---|---|
 | Which material is relevant now? | Discover the collection and its supported filters. Use `search_knowledge` to rank current records by the available text, semantic and media inputs. A type restricts the eligible records before ranking. |
-| Which definition applies? | Use `list_domains` to find opted-in publishers. Use `resolve_concept` with the domain, scope and qualified term. If a label has several meanings, show the choices. |
+| Which definition applies? | Use `list_domains` to find selected MCP publishers. Use `resolve_concept` with the domain, scope and qualified term. If a label has several meanings, show the choices. |
 | What did a specific revision say? | Select the repository, root and revision with `review_bundle`. Open the returned concept and source addresses. Use `search_domain` for the selected scope. Explicit review can include drafts. A current search checks that the selected revision is still current. |
 | What supports this assertion? | Page through `relationships` in the supported direction. Follow each citation and open the native target. A source receipt identifies the exact bytes and their contributor. A measurement requires its native observer. |
 | What can I do here? | Read the applicable actions, their schemas and current eligibility. The named native tool or App checks the actual operation. |

@@ -9,7 +9,15 @@ checklist](QUALIFICATION_CHECKLIST.md).
 
 ## Immediate work
 
-**Active goal — implement the [ontology plan](#32-ontology-and-evidence-driven-learning).**
+**Active goal — compose all published content through the platform's selected MCPs.**
+
+Use the same Factory selection for code, skills, scenario projects and definitions. Qualify branch changes,
+withdrawal, revoked access and retained evidence with independent readers. An unselected
+source, a repository tag or an unpublished tip must never change the current environment.
+See [MCP composition](ARCHITECTURE.md#mcp-composition) and
+[K10](QUALIFICATION_CHECKLIST.md#k-skills-and-groups).
+
+**Continue the [ontology plan](#32-ontology-and-evidence-driven-learning).**
 Give each capability one typed contract and each rule one owner. Start with a recording and
 the run that generated it. Prove that the relationship follows current access to the run,
 recording and report.
@@ -173,6 +181,15 @@ disk, infrastructure and recovery checks.
 - Exercise scoped recovery and verify the resulting state on an isolated installation (Q11).
 
 ## Decisions and proposals
+
+### Repository browsing and active content
+
+Review the branch defaults in [Repo](https://github.com/VeoveoAI/veoveo-mcp-repo/blob/main/crates/veoveo-mcp-repo/src/mcp/mod.rs)
+and [USD](https://github.com/VeoveoAI/veoveo-mcp-usd/blob/main/crates/veoveo-mcp-usd/src/mcp/mod.rs).
+Both can browse `main` when a caller omits a branch. The USD scene browser
+can do that across every readable repository. Decide how to distinguish a
+repository browser from a gallery of active contributions. Preserve explicit,
+authorized inspection of files outside the selected composition.
 
 ### Security and identity
 
