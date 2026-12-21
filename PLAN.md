@@ -9,13 +9,15 @@ checklist](QUALIFICATION_CHECKLIST.md).
 
 ## Immediate work
 
-**Active goal — compose all published content through the platform's selected MCPs.**
+**Active goal — MCP-native composition.**
 
-Use the same Factory selection for code, skills, scenario projects and definitions. Qualify branch changes,
-withdrawal, revoked access and retained evidence with independent readers. An unselected
-source, a repository tag or an unpublished tip must never change the current environment.
-See [MCP composition](ARCHITECTURE.md#mcp-composition) and
+Deploy the matched SDK consumers, Hub and Factory policy together. Qualify
+multiple skills directories, OKF roots, knowledge collections and Rhai
+scenario directories on one provider. Exercise branch selection, unrelated
+pushes, partial discovery, withdrawal and independent reader revocation on
+the installation with
 [K10](QUALIFICATION_CHECKLIST.md#k-skills-and-groups).
+See [MCP composition](ARCHITECTURE.md#mcp-composition).
 
 **Continue the [ontology plan](#32-ontology-and-evidence-driven-learning).**
 Give each capability one typed contract and each rule one owner. Start with a recording and

@@ -206,20 +206,17 @@ Lore decides by
 
 ## MCP composition
 
-Hub selects deployments and linked runners once for an operation. Each selected deployment
-contributes its tools, skills, resources and semantic contracts together. Factory applies
-the program and content at the same revision. A content-only repository can run the
-[standard content MCP](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/src/content/DESIGN.md).
-Its publisher supplies files and the [Factory launch declaration](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/examples/content/README.md). The platform has no
-separate activation list for skills, simulation projects or ontology. Lore metadata
-can tag and filter repositories. A tag carries no activation authority.
+Select a serving MCP once per operation. Its typed SDK routes declare tools,
+resources, skills, knowledge collections, ontology roles and Rhai profiles.
+Each provider may expose multiple directories or native implementations.
+The repository layout is the author's choice. Lore metadata helps classify
+repositories and has no activation authority.
 
-[Factory sources](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#selected-factory-sources)
-bind a provider's published bundle to a readable native revision. The Ontology App
-projects those bindings. A model can cite a skill that the normal MCP skills surface
-serves. A repository tag, a model descriptor or a review operation cannot publish either.
-Record exact admitted dependencies with each run. A local definition can be interpreted
-inside a retained world without adding a provider to the platform.
+Hub admits the caller's MCP catalog and binds native resource declarations to
+[serving provenance](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#serving-provenance-on-mcp-resources).
+Consumers discover providers incrementally. A pending provider cannot establish
+absence. Current views recheck selection and access. Historical review and
+execution use exact authorized inputs and never activate a source.
 
 ## Cryptography
 

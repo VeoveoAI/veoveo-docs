@@ -147,7 +147,10 @@ scope require a choice. Opening this view neither publishes the class nor
 establishes a physical effect.
 
 A domain enters current discovery through the [platform's selected MCP composition](ARCHITECTURE.md#mcp-composition).
-The caller's active provider contributes the reviewed OKF bundle from its serving Factory revision.
+An active provider can declare several OKF roots through typed SDK routes.
+Each resource in the reader's MCP catalog identifies one scope. Hub supplies the
+native repository and applied revision. Open the exact owner URI returned for
+that scope. No fixed root or separate publisher deployment is required.
 Changing a branch tip alone does not change the selected definition. Compare a draft or
 inspect a retained definition by its exact authorized revision. Reviewing that source
 cannot make it current. Withdrawal removes the domain from current discovery and search.

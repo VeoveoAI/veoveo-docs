@@ -93,6 +93,8 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Hub and MCP
 
+- Exercise a grant change twice on the same open MCP connection. A client can reuse a resource page until its TTL expires, even when the server would immediately reject a fresh request. Recheck serving provenance on each list and cache upstream declarations separately. Exercise restoration and a linked revision change through that same connection.
+
 - Check each ranked knowledge hit against the resource link at the same position, including its URI, title and media type. A reader that expects a single text block can pass an empty search and reject every useful result.
 - Check a citation’s file receipt separately from its graph target. A local citation can identify the bytes in a source file while the graph points to the concept that file defines.
 - Several replies can each arrive before their deadline and together exhaust a request. Group repeated references and limit concurrent checks under one deadline per provider so independent results remain usable and there is still time to recheck access.
