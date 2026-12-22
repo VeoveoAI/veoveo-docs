@@ -7,6 +7,8 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Architecture and boundaries
 
+- Test a Task through the Hub profile that started it. The same person can read a report in another profile while its native Task and event origins remain scoped to the first one. Use the App’s own MCP controls to verify that a run opens in Catalog from Chrome.
+
 - Use what Lore, OpenShell and Kubernetes already do before building: native configuration first, then a supported extension, then a narrow upstreamable patch. No separate console, supervisor, approval queue or credential broker.
 - A multi-worker runtime inside one sandbox was built and replaced by one factory sandbox per instance that fetches, builds and `exec`s its server; a short restart per push buys a much simpler model.
 - Exercise a Factory branch's startup command from a fresh checkout under its actual filesystem policy. Install the compiler components the checkout requests when building the image, because Rustup cannot add them to a read-only toolchain at startup.
@@ -117,6 +119,8 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Installation and operations
 
+- After a storage move, compare Kubernetes readiness with OpenShell's sandbox phase and an authenticated request. An application process can outlive its supervisor and lose its route through the gateway.
+- Measure disk latency during builds that share a volume with PostgreSQL. Slow commits can stall supervisor renewals and token exchanges even with plenty of free space.
 - OpenShell answers health checks before authenticating the caller. Verify operator access with an authenticated read before reporting the gateway as usable.
 - Starting a local container engine for a build can bring up old installations. Prefer a running build host and check which services started if the engine had to be started.
 - Never publish or restart a running service while someone is using it for a demo or test: publishing a factory server restarts it, and it rebuilds before it serves again. Do not change shared services while another team qualifies on them.
@@ -249,6 +253,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Check the number of tests that actually ran and the expected outputs from each stage. A successful wrapper can conceal a failed subprocess or a filter that selected no tests.
 - Compile the standalone CLI with its shipping features as well as running the tests. Cargo can enable server features through test dependencies and hide a missing client export.
 - A bounded Factory wait can fail after Lore acknowledges a push. Preserve the exact receipt, verify the remote head and serving revision independently, and never repeat the push merely to resume waiting.
+- A ready Factory sandbox can still be compiling its server. Match the serving revision to the push receipt and exercise the advertised MCP operation before reporting it deployed.
 - Keep component tests, hosted runs, deployed probes, browser checks and model-driven acceptance separate, and state what each did not exercise. Synthetic fixture data proves the path, never real inference, valid media or the real service. Never loosen a threshold to pass.
 - Test under the confinement that hosts the code; a component that passed in a network-disabled container failed hosted. A hosted path is qualified only once it ran hosted.
 - Component tests use the real middleware, transport and store: omitted middleware hid a correlation requirement, and an in-memory store let one repository's token read another's.

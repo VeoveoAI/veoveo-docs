@@ -11,8 +11,7 @@ checklist](QUALIFICATION_CHECKLIST.md).
 
 **Active goal — MCP-native composition.**
 
-Deploy the matched SDK consumers, Hub and Factory policy together. Qualify
-multiple skills directories, OKF roots, knowledge collections and Rhai
+Qualify multiple skills directories, OKF roots, knowledge collections and Rhai
 scenario directories on one provider. Exercise branch selection, unrelated
 pushes, partial discovery, withdrawal and independent reader revocation on
 the installation with
