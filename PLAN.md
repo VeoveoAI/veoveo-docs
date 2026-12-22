@@ -9,7 +9,15 @@ checklist](QUALIFICATION_CHECKLIST.md).
 
 ## Immediate work
 
-**Active goal — MCP-native composition.**
+**Active goal — Read-only Rhai exploration.**
+
+Open a pinned script from Repo, navigate highlighted functions and literal imports,
+compare revisions, and follow authored ontology references and related runs.
+Use the selected MCP's Rhai context and explicit compile-only diagnostics.
+Verify isolation, current access, partial discovery and withdrawal in the browser.
+Keep controls for starting simulations on their existing surface.
+
+**MCP-native composition.**
 
 Qualify multiple skills directories, OKF roots, knowledge collections and Rhai
 scenario directories on one provider. Exercise branch selection, unrelated
