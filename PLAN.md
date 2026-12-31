@@ -72,6 +72,10 @@ challenge it.
 
 #### Discovery and current access
 
+- Start at Home with no saved link. Find a draft-only ontology by its project title,
+  choose the original revision and follow Delivery to Fork. Repeat with Repo delayed,
+  then with publisher discovery delayed. Check the open view when the source grant
+  changes. Track this separately from current publication in L27.
 - Exercise the [typed MCP contracts](ONTOLOGY.md#mcp-capability-contracts) through a direct
   provider, the aggregate and a linked runner. Change profile, resource and tool grants
   separately. Try the cached references before rediscovery. Keep search independently usable

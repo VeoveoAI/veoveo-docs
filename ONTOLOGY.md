@@ -131,7 +131,12 @@ The Servers view in Actors answers which deployments participated in recorded wo
 earlier participant may be offline now. A newly listed provider may have no recorded work.
 When an authorized definition provider offers a review App, follow its listed link in
 the catalog. The [Ontology App](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/DESIGN.md#ontology-app)
-opens a readable publisher and definition. Browse the hierarchy or follow a neighbor
+opens at **Sources**. Choose a published source to see its current definitions.
+Choose **Review this revision** to see readable drafts there. To find work
+outside current discovery, select a readable repository, a specific push and
+a bundle. An OKF index can supply the bundle's title. Browse folders when
+there is no index. Only an exact read establishes what the bundle contains.
+Browse the hierarchy or follow a neighbor
 on the relationship map. A definition can both mention another definition and cite
 it as a source. The map groups the neighbor once in that direction and keeps each
 statement distinct. A direct link rechecks the exact revision and its sources.
