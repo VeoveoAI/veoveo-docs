@@ -436,6 +436,50 @@ Use R9 and R10 to rule out a wrong checkout, an unintended write or a
 change to execution. A verified constraint that already prevents a failure
 satisfies that case. A test that could not run stays open.
 
+#### Extension · Provider-owned previews
+
+Plan this after the current corrections. Keep R1–R12 and their release
+sequence intact. R8 still removes duplicate scene interpretation and R10
+still protects historical inputs.
+
+A consumer should be able to show a new provider's preview without
+learning its file layout or conversion process. Start with standard MCP
+resources and resource links. Use icons for simple identification. When
+clients need to tell a thumbnail from a cover or a richer view, agree on
+the smallest optional resource metadata extension that describes this
+relationship. Check existing types before adding fields. Keep it usable
+by providers that render their own previews.
+
+- The selected MCP decides which object the preview represents, how to
+  convert it and when it is valid. It may return an existing authorized
+  resource, use its own renderer or delegate file rendering to
+  [Thumb](https://github.com/VeoveoAI/veoveo-mcp-thumb/blob/main/crates/veoveo-mcp-thumb/DESIGN.md#domain-contract).
+  Use [Artifact](https://github.com/VeoveoAI/veoveo-mcp-artifact/blob/main/crates/veoveo-mcp-artifact/DESIGN.md)
+  for retained output when appropriate. Use the existing Task lifecycle
+  for explicit, expensive generation. Listing resources never starts a job.
+- Factory and Hub continue to select the serving deployment. Providers
+  advertise through the ordinary MCP surfaces. Keep the selected object,
+  revision and rendering inputs bound to the result. Recheck access to
+  sources and output on each read, including cache hits. A preview link
+  conveys no grant. Keep private payloads out of public descriptors.
+- Repo and other Apps render authorized references through their existing
+  bridge. Remove domain-specific package parsing from generic consumers.
+  Keep package verification and execution evidence with the domain.
+  Do not add a filename convention, repository scan, default branch,
+  service registry or renderer dispatch table to Hub.
+- Show the object immediately. Fetch visible previews in bounded batches
+  and distinguish ready, pending and unavailable results. Drop late replies
+  on selection change, withdrawal or revocation. A missing preview leaves
+  the permitted file or resource usable.
+
+**Acceptance for the extension.** Exercise an external provider with its
+own conversion and a second provider using Thumb. Keep Hub and Repo fixed
+when adding the external provider. Compare App and MCP reads with two
+readers, a cached result, a changed selection, a withdrawn provider and a
+revoked source grant. Confirm that no hidden object is revealed, no stale
+image returns and navigation works while rendering is delayed. Check that
+execution pins and retained evidence are unchanged.
+
 #### 6. Make the checks durable and qualify the release
 
 Start the review and test work with step 1. Exercise the SDK fixtures in
