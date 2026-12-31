@@ -7,6 +7,9 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Architecture and boundaries
 
+- Test a reusable publication API with an unrelated domain and frozen shared dependencies. An enum or metadata branch can embed a domain decision without importing a single domain crate.
+- A repository can have several authorized runners. Preserve the selected runner through discovery, refresh and local checkout, and handle an ambiguous choice without losing independent results.
+- Leave a plausible substitute available while withdrawing the authority a feature needs. A test that removes both cannot tell which one the implementation used.
 - Test a Task through the Hub profile that started it. The same person can read a report in another profile while its native Task and event origins remain scoped to the first one. Use the App’s own MCP controls to verify that a run opens in Catalog from Chrome.
 
 - Use what Lore, OpenShell and Kubernetes already do before building: native configuration first, then a supported extension, then a narrow upstreamable patch. No separate console, supervisor, approval queue or credential broker.
@@ -95,12 +98,14 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Hub and MCP
 
+- Exercise both arrival orders of Factory's applied revision and a server's registration or resume. A deployment can survive a restart, so matching the deployment alone can attach an old revision to a new process.
+- Compare an open listener, a reused client without a listener and a fresh request after changing the schema under an unchanged tool name. A correct notification and a successful invocation can coexist with an outdated tool list.
 - Exercise a grant change twice on the same open MCP connection. A client can reuse a resource page until its TTL expires, even when the server would immediately reject a fresh request. Recheck serving provenance on each list and cache upstream declarations separately. Exercise restoration and a linked revision change through that same connection.
 
 - Check each ranked knowledge hit against the resource link at the same position, including its URI, title and media type. A reader that expects a single text block can pass an empty search and reject every useful result.
 - Check a citation’s file receipt separately from its graph target. A local citation can identify the bytes in a source file while the graph points to the concept that file defines.
 - Several replies can each arrive before their deadline and together exhaust a request. Group repeated references and limit concurrent checks under one deadline per provider so independent results remain usable and there is still time to recheck access.
-- A working bookmark proves an exact read. Test discovery separately from Home with no prior link, selection or history. Include a readable project whose definitions are all drafts and a delayed publisher that answers after the reader has moved on.
+- A working bookmark proves an exact read. To test discovery, start at Home without history and compare the same readable project before publication, while published and after withdrawal.
 - Time the host page, App document, directory, selection and first usable definition separately. Compare slow intervals with database commit waits before changing read deadlines. A failed review needs a direct retry of its immutable selection.
 - Exercise embedded Apps in a scripts-only frame. A standalone page can submit a form that the sandbox blocks. Test a button, Enter in a search field and the first click after focus leaves the frame. Refreshing on focus can replace the pressed button before its click arrives.
 - To test incremental discovery, hold one provider open until another provider's full descriptor is readable. Withdraw the held registration, then release its reply and check the same stream after a replacement arrives.
@@ -290,7 +295,7 @@ is a lesson, not history: change or remove it when it stops being true.
 - Bind a file receipt to the exact bytes that readers will receive. Serialize once, then verify the length and digest by reopening the saved file, including in test fixtures.
 - Reserve a fresh output path before dispatching a one-time operation. If the local log is interrupted, verify the original receipt and whether the operation ran before deciding how to proceed.
 - Compare each server’s declared dependencies with the executable and MCP tool names allowed on each profile in the deployed sandbox policy. A successful client construction alone says nothing about whether a delegated call can reach its provider.
-- Resolve a native rate against the ontology identified by the selected history. A fixture's namespace can differ from the authored world's even when both execute the same delivery rule.
+- Resolve a native rate against the ontology identified by the selected history. A fixture's namespace can differ from the authored world's even when both execute the same native rule.
 - Write a design change in the owning `DESIGN.md` first, in the code's branch, with the options declined; correct it when a measurement contradicts it.
 - A question from the user is investigated and discussed, not acted on, and a fix that reaches beyond the task, such as widening policy, waits for a decision.
 - Agents skip READMEs: rules needed before a first push belong in the Computer handbook and in the Hub's refusals.

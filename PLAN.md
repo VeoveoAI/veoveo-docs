@@ -9,14 +9,14 @@ checklist](QUALIFICATION_CHECKLIST.md).
 
 ## Immediate work
 
-**Active goal — MCP-native composition.**
+**Active goal — [one owner for every feature decision](#34-one-owner-for-every-feature-decision).**
 
-Qualify multiple skills directories, OKF roots, knowledge collections and Rhai
-scenario directories on one provider. Exercise branch selection, unrelated
-pushes, partial discovery, withdrawal and independent reader revocation on
-the installation with
-[K10](QUALIFICATION_CHECKLIST.md#k-skills-and-groups).
-See [MCP composition](ARCHITECTURE.md#mcp-composition).
+Use the existing [Factory and Hub mechanisms](#how-repositories-participate).
+First [correct publication ownership](#publication-contracts). A new domain
+must be able to declare a resource without teaching shared code its meaning.
+Check what an open client observes when the serving selection changes.
+Check that a published contribution is discoverable with Repo browsing
+unavailable and disappears on withdrawal while the source stays readable.
 
 **Continue the [ontology plan](#32-ontology-and-evidence-driven-learning).**
 Give each capability one typed contract and each rule one owner. Start with a recording and
@@ -61,21 +61,16 @@ reader's view expire and verify renewal
 Veoveo is designed to help agents accumulate knowledge, reason about it, conduct experiments, and improve their understanding through evidence.
 
 Make each component simpler while making the platform more expressive. Measure duplicated
-definitions, host bindings and domain-specific branches before and after each change. Keep the
-[architecture and worked example](ONTOLOGY.md) together and write each owning design before
-changing its code. Record outcomes in the [qualification checklist](QUALIFICATION_CHECKLIST.md#l-knowledge).
+definitions, host bindings and domain-specific branches before and after each change. Keep the [ontology contracts](ONTOLOGY.md) independent of authored examples.
+Write each owning design before changing its code. Record outcomes in the [qualification checklist](QUALIFICATION_CHECKLIST.md#l-knowledge).
 
-Use one question across services. At the point where a fork inherits a delivery, which run
-earned it? Follow the recording to its generating run, event, receipt and actual producer. Compare the
-counts before and after a change of route, then contribute a finding and let another reader
+Use one question across services. When a fork inherits an event, which run produced it? Follow the recording to its generating run, event, receipt and actual producer. Compare the
+counts before and after one controlled change, then contribute a finding and let another reader
 challenge it.
 
 #### Discovery and current access
 
-- Start at Home with no saved link. Find a draft-only ontology by its project title,
-  choose the original revision and follow Delivery to Fork. Repeat with Repo delayed,
-  then with publisher discovery delayed. Check the open view when the source grant
-  changes. Track this separately from current publication in L27.
+- Close L27 through [publisher discovery](#3-prove-publication-and-remove-the-ontology-bypass).
 - Exercise the [typed MCP contracts](ONTOLOGY.md#mcp-capability-contracts) through a direct
   provider, the aggregate and a linked runner. Change profile, resource and tool grants
   separately. Try the cached references before rediscovery. Keep search independently usable
@@ -130,6 +125,369 @@ checks](QUALIFICATION_CHECKLIST.md#i-apps-and-server-surfaces).
 Complete [K9](QUALIFICATION_CHECKLIST.md#k-skills-and-groups) on the reference installation. Revoke
 access to one guide while a second guide stays readable in the same session, then restore the original
 grant.
+
+### 34. One owner for every feature decision
+
+A person and an agent with the same selection and grants should get the
+same answer about what is published, what is serving and what they can do.
+They should also know when a provider has yet to answer. Test each decision
+by taking away its proof while leaving a plausible substitute in place.
+For example, leave a successful submission receipt visible after a Task fails.
+
+Apply [one owner for each decision](ARCHITECTURE.md#one-owner-for-each-decision)
+to every feature. Use the [feature review](AGENTS.md#feature-review) and
+[checks for every feature](QUALIFICATION_CHECKLIST.md#checks-for-every-feature).
+Track the proposed changes in [R1–R12](QUALIFICATION_CHECKLIST.md#r-decision-ownership).
+Keep L27 failed until the real publishing path passes.
+
+#### How repositories participate
+
+Use the existing [MCP composition](ARCHITECTURE.md#mcp-composition).
+There is no independent set of active repositories to maintain. Determine
+which program serves the caller, which source it serves and which contributions
+it actually declares. Treat file browsing and historical references separately.
+
+| Input | What the platform can do today | Cost or constraint |
+|---|---|---|
+| An MCP and authored files in one repository | Select the server branch. The provider can declare multiple roots beside its normal tools. Hub binds the serving repository and revision. | The current directory helpers enumerate domain types in the SDK. Replace them before adopting them in production. No additional deployment. |
+| Authored files in a separate repository | Commit a [top-level Lore link](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#linked-repositories) on a compatible program branch. Watch both repositories. The parent declares the roots. The runner serves the linked content under its grants. | Factory runs one sandbox and data environment per link. A linked branch replaces its standalone instance with runners. Adding a link to a live standalone branch changes its topology. |
+| Files with no suitable program | Browse under native grants or open an exact authorized citation. | There is no automatic publisher. Publication requires a willing domain owner and provider code. If that needs a new deployment, make the cost explicit before proceeding. |
+
+Use `veoveo factory list` to see the caller's routes and `veoveo factory status`
+with `--link` to inspect a runner. The operator can see the program and linked
+revision separately. The author adds, retargets or removes a link by changing
+the parent branch. Check the actual tracked branch. A link can follow the
+parent's branch identity or track the branch recorded by the linked revision.
+An applied update of that branch can advance the content independently of
+the parent. An old pin is insufficient proof of current content.
+
+The caller can override the server branch with `veoveo factory select`.
+Otherwise Hub uses the installation's configured base branch. A missing
+selected branch is unavailable. The caller does not separately activate each
+link. The selected parent and the caller's grants determine the visible runners.
+Two links can refer to the same repository. Preserve the selected runner
+and tracked branch throughout a request. A repository ID alone cannot
+select a deployment, authorize a preview or identify a working checkout.
+
+#### Verify the existing Hub change mechanism
+
+| Change | Existing mechanism | Limit to address |
+|---|---|---|
+| Registration, resume or routing change | The [registration watcher](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/registration/watch.rs) reloads a named registration or reconciles the set. It compares the routed output before publishing a new catalog generation. | Registration can precede the write of the applied revision. Publish a coherent serving decision in either order. A stop alone can leave cached descriptors until expiry. |
+| A caller changes branches | [Hub subscriptions](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/mcp/subscriptions.rs) notify that caller and end the listen. | Reopen the listen and refresh on the same connection. An explicit refresh on a client without a listener must also reach current tool descriptors. |
+| A running provider changes its catalog | The [discovery watch](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/mcp/discovery_watch.rs) listens for advertised tool, resource and prompt list changes. Resource changes also invalidate templates. | A provider must actually advertise and signal changes. The watch has no separate skill-list event. |
+| Linked files change | A fresh [resource listing](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/mcp/resources.rs) projects the serving identity and repository grant onto cached declarations. | A change to the applied revision alone sends no corrective signal. Refresh the affected bindings even when the program, declarations and paths are unchanged. |
+| Skills change | Registration or resume invalidates discovery. [Scoped skills](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#skills) require fresh caller checks. | Runners share a skill namespace. The first reachable runner handles the service's skills. Independent folders from arbitrary links are never automatically combined. |
+
+Use the existing [live Catalog](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#live-catalog)
+as a reference for progressive results. The checked-out OpenCode client
+[refreshes skills on resource changes](https://github.com/VeoveoAI/opencode/blob/main/packages/core/src/mcp/connection.ts).
+The [CLI model client](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/src/agent.rs)
+captures tools before its turn loop. Home renders a snapshot. These two
+consumers need changes to follow an open session. Keep refresh behavior
+in the shared client or Apps host wherever possible.
+
+Compare the signal, the next authorized request and the visible result on the
+same connection. Exercise skill-only changes, switches with identical tool
+names but different schemas, grants, missed signals and replies from an old
+selection. Measure build time, propagation time and upstream fetch counts
+separately. Compare caller selection with registration, which can cause an
+unchanged branch to fetch its lists again. Keep the existing cache scope
+unless the cost warrants a change that preserves isolation and revocation.
+
+#### Decisions to settle before the affected change
+
+- **Publication.** Identify the MCP responsible for each contribution. The
+  publisher uses the consuming domain's contract to describe its files.
+  Keep the directory empty without a publisher. Remove any alternate
+  discovery route independently.
+- **Skills.** Keep build-time directories on the program and use the scoped
+  contract for private packages. Independent per-link skill catalogs would
+  need an explicit decision on identity, dispatch, conflicts and revocation.
+  Leave that extension out of the proposed fix.
+- **USD Scenes.** Choose a published gallery or explicit browsing of an
+  authorized source. A published gallery requires a USD collection contract.
+  Explicit file inspection already has native owners.
+- **API shape.** Preserve partial discovery through supported metadata or
+  an additive operation if a strict response cannot carry coverage.
+
+The narrow fix uses the existing Factory, Hub and SDK. It needs domain-owned
+declarations, a coherent serving decision and client refresh. It adds no global registry,
+eligibility flag, generic publishing server, new file format or polling
+loop per App. The wider work below is independently releasable.
+
+#### 1. Reproduce each failure at the decision point
+
+- Refresh origin, preserve concurrent work and record the starting pins.
+  Refresh the installation inventory. Identify the selected
+  deployment, profile, grants, direct or linked route, serving revision and
+  declared roots for each case. Keep report details outside these documents.
+  Compare a real App request with its equivalent MCP operation.
+- For every affected path, name the deciding contract, the evidence it
+  returns and the shortcut to rule out. Review the owner’s design before
+  writing tests. Update that design before implementing a change.
+- Build a reusable test case in the existing SDK fixtures and Hub integration
+  tests. Give two callers different visibility. Include two roots on one
+  provider, a second provider with the same display name, a nondefault branch,
+  a linked runner and an unselected readable repository with matching files.
+  Include one healthy provider and one whose reply can be held and released.
+- Reproduce the Repo branch mismatch and contradictory Factory labels with
+  deterministic component tests. Add checks at the service boundary as well
+  as the rendering layer. Observe which owner received each request.
+- Repeat with two links to the same repository, a third independent provider,
+  an unsupported declaration and a valid declaration outside one reader's
+  limits. Check the domain directory and native selection separately. Retarget
+  an n8n link while its previous checkout exists. In Sim, remove a pinned
+  preview and provide a plausible replacement from a different root. Keep
+  the proof and skip a change if a contract already prevents the failure.
+
+Pair each reproduced defect with a successful control. Keep both as regression
+tests. For each suspected issue, record a reproduction, a verified constraint
+or the specific blocker. Continue with independent fixes.
+
+#### 2. Preserve decisions through the SDK and Hub
+
+The following changes can advance independently after step 1.
+
+##### Publication contracts
+
+Use the existing typed MCP resource and Hub serving provenance contract.
+Keep the common SDK responsible for attaching typed metadata, requesting
+the serving identity and verifying its shape on discovery. Extend the
+ordinary fixed resource builder just enough for a domain to supply its
+own declaration. Keep wire types usable with the owner's `contract` feature.
+Keep transport and hosting dependencies on the server side.
+
+- Remove the SDK's closed `publication::Profile` list and the
+  `rhai_scenarios` and `ontology_provider` shortcuts. Move the scenario
+  declaration, parsing, entry rules and schema version to Sim's contract.
+  Move the OKF directory profile and path constraints to Ontology's contract.
+  Other publishers import only the owning contract they need. Check the
+  dependency graph before choosing the first publishers.
+- Keep shared ontology roles and the shared Rhai script, context and validator
+  links. Only a registered script link establishes a provider's Rhai host
+  capability. A directory may describe scripts without hosting any. Derive
+  ontology roles from typed declarations. Keep the aggregate's supported
+  protocols separate from the caller's current providers.
+- Distinguish an unrelated resource from an invalid or unsupported declaration
+  of the expected kind. Withhold the affected contribution and preserve
+  partial status. Never interpret a newer schema as the current version.
+- Introduce a third, unrelated publication in an external test provider.
+  Require it to publish and consume two roots through the public API with
+  Core, SDK and Hub pinned and unmodified. Verify direct and delegated
+  reads, withdrawal and grant changes. Refuse a provider-supplied serving
+  identity. A new kind must require no shared enum, dispatch case, dependency
+  or special Catalog code. Keep the test in the ordinary contract suites.
+
+Switch producers, readers, fixtures, instructions and pins together. Remove
+the old profile paths. Do not introduce a parallel registry, service or
+second discovery protocol.
+
+##### Discovery coverage
+
+Start with the [SDK](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#composing-providers)
+and [Hub Apps host](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#apps-host).
+Keep the failures from every page of a list alongside its successful items.
+Preserve the caller, profile, selection and request generation. Distinguish a
+complete empty answer from a pending or unavailable one. Do not expose the
+identities of providers the caller cannot see.
+
+- Home renders usable cards immediately and updates when providers respond.
+  Direct entry with unresolved discovery offers a bounded retry without
+  granting entry. The App bridge preserves coverage within the App's scope.
+  Reuse the live Catalog's handling of partial results and invalidation.
+- In the [CLI](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/DESIGN.md),
+  give automation a machine-readable way to detect partial output. Preserve
+  established JSON shapes where required. Ensure the model client can refresh
+  its tools when the list changes and knows when discovery is incomplete.
+- Use the shared client to reopen a completed listen and reconcile the
+  inventory after it opens, including after reconnect. Refresh skills on
+  composition changes even when tool names and skill addresses stay the same.
+  An explicit request for current tools must bypass a stale local page
+  even if the client missed the signal. Keep Hub's upstream caches.
+- Recheck access and selection on refresh. Exercise both change notifications
+  and reconciliation after a missed update. Discard superseded replies,
+  cached choices and protected details on withdrawal. Retry only missing work
+  with bounded concurrency. Measure first usable result separately from completion.
+
+##### Serving state
+
+[Factory inventory](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#factory-inventory)
+must distinguish a known instance, requested tip, applied program, linked
+content, readiness and actual serving revision. Have Factory derive the
+answer once. Keep a previous revision visible as serving only while the
+owner confirms it. A branch with some healthy runners needs per-link results.
+
+On replacement, retire the previous serving claim. Match registration or
+resume to the same restart as the applied program and any linked revision.
+A deployment ID can survive a restart. Until the facts agree, keep the
+source unavailable and the wait unresolved unless the owner reports failure.
+Publish the agreed state through the existing change mechanism whichever
+fact arrives last. A later notification alone cannot prevent an incorrect
+first read. Check withdrawal, failed starts and delayed messages from the
+previous process. Keep unchanged runners available.
+
+Use the same evidence in [Console](https://github.com/VeoveoAI/veoveo-mcp-console/blob/main/crates/veoveo-mcp-console/DESIGN.md#the-factory-app),
+Repo activity and CLI status. Remove unconditional serving labels and
+inferences from applied or linked revisions. Preserve exact standalone waits.
+For a linked rollout, check both program and content on the intended runner.
+Retain acknowledged push receipts across a failed wait. Never republish just
+to check the outcome.
+
+Verify R1–R4 across the owner, App and CLI. Exercise both restart orders
+in R6 before relying on a source binding for domain qualification.
+
+#### 3. Prove publication and remove the Ontology bypass
+
+After the [publication contract correction](#publication-contracts), demonstrate
+the entire path with real publishers using the Ontology and Sim contracts.
+In [K10](QUALIFICATION_CHECKLIST.md#k-skills-and-groups), exercise
+multiple roots per extension, including skills and knowledge collections on
+one provider. Directory names carry no activation authority. Run the following
+sequence on a candidate deployment before marking the reference App qualified.
+
+| State | Expected observation |
+|---|---|
+| Files readable, no declaration | Repo can inspect the files. No contribution appears in the domain directory, suggestions or current search. |
+| Declaration pushed, build pending or failed | The push alone cannot make a new contribution appear. Show only a still-serving prior binding, if one exists. |
+| Selected MCP serving, Repo browsing unavailable | With native access intact, both a person starting at Home and an agent using MCP find the named source. Neither needs a repository list or a saved URL. |
+| Published root contains only drafts | Review opens the applied revision. Current search excludes all drafts. Also test a separate stable term to prove search works. |
+| Branch changes or declaration is withdrawn, files still readable | Discovery follows the new selection. Remove stale choices. An exact historical citation remains subject to fresh native checks. |
+| Native grant revoked and restored | Recheck open views, bookmarked records, derived evidence and exports. Restore only what becomes readable again. |
+
+Verify the repository, selected branch, serving revision and declared root.
+Check the publisher's OKF declaration in the Hub resource list,
+then `ontology://domains`, then the App. Trace the scenario declaration to Sim's
+`list_projects` in the same way. Keep the existing `ai.veoveo/knowledge`
+search and retrieval contract. A copy or a historical pin cannot qualify
+the original serving identity.
+
+Keep each offering's provider, deployment, repository, branch, revision
+and root through selection and revalidation. Respect existing stable domain
+addresses. When an address is ambiguous, withhold that choice and surface
+incomplete discovery. Let unrelated publishers remain usable. Where the
+operation requires an exact choice, carry the selected offering through
+the UI and MCP request. Never resolve a tie by list order. Require complete
+coverage for a claim that depends on the entire collection.
+
+In [Ontology](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/DESIGN.md#finding-a-domain),
+carry coverage through the domain directory and every page. Render available
+publishers as they arrive and allow navigation while another loads. Remove
+the repository picker, the `browse_review` tool and its declarations, folder
+hints and guidance that teaches agents to enumerate repositories. Remove only
+the dependencies and delegated permissions made redundant by this change.
+Replace tests that require the bypass with the sequence above.
+Preserve exact review, search within a revision, the graph, claims, evidence,
+worlds, keyboard navigation, deep links and browser history. Keep the Catalog
+class map distinct from authored domain discovery.
+
+Require R5, R6, K10 and L27 for both callers. Separately verify that
+Sim's existing project discovery lists only declared scenario roots. Keep
+explicit scenario execution and retained run inspection independent of browsing.
+
+#### 4. Align Repo and USD with the source the caller chose
+
+[Repo](https://github.com/VeoveoAI/veoveo-mcp-repo/blob/main/crates/veoveo-mcp-repo/DESIGN.md#the-gallery)
+can fix branch selection after step 1. Resolve the file browser's branch or
+immutable revision once. Use it in the selector, gallery, history links,
+previews, pagination and MCP requests. Make a missing choice explicit. Remove
+silent `main` defaults in browser and server. Discard results for an earlier
+selection and leave exact historical links pinned. Browsing a branch cannot
+change which deployment a caller uses.
+
+After the gallery decision, change [USD Scenes](https://github.com/VeoveoAI/veoveo-mcp-usd/blob/main/crates/veoveo-mcp-usd/DESIGN.md#the-scene-browser)
+and Repo together. The proposed published gallery needs three changes.
+
+- Define the scene collection in USD's typed contract using existing MCP
+  resources and serving provenance. Exercise two published roots and an
+  unpublished file in the same repository. Check native access to contributors
+  before delivering a preview.
+- Replace both gallery modes' repository sweep. Review all `list_scenes`
+  callers and retire the global `all` shortcut together with their guidance.
+  Offer explicit inspection of a selected file through Repo and USD. If the
+  decision favors a source browser, require an explicit source there and
+  label the result as files from that source.
+- Remove Repo's independent rules for singleton and folder-named stages.
+  If Repo needs scene grouping, request it from USD for the selected revision
+  in a bounded batch. Otherwise display ordinary files. Avoid a service loop
+  or one remote interpretation call per file.
+
+Verify R7 and R8. Retest M26–M28 and M31 for navigation, layers,
+access and performance. Measure first cards independently of preview rendering.
+Keep the M26 target of usable cards within two seconds on nine of ten warm loads.
+
+#### 5. Check linked workflows and presentation data
+
+- [n8n](https://github.com/VeoveoAI/veoveo-mcp-n8n/blob/main/crates/veoveo-mcp-n8n/DESIGN.md#the-overview-app)
+  carries step 2's coverage through the overview, Computer and tool picker.
+  Check link statuses independently with bounded concurrency. Keep healthy
+  workflows usable during a failure. Carry the selected link, repository
+  and tracked branch to the editor. Revalidate the selection and the local
+  checkout before applying drafts or writing back. A changed selection
+  requires a fresh choice. Protect existing work on a mismatch.
+- [Sim](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md)
+  checks whether the selected model authorizes a newer presentation manifest.
+  Trace the exact model, provider, root, revision and asset identity. If
+  `presentation_head` can select a different source by repository alone,
+  require the owner's binding or omit that preview. Preserve pinned execution
+  inputs, retained results and separate execution controls.
+
+Use R9 and R10 to rule out a wrong checkout, an unintended write or a
+change to execution. A verified constraint that already prevents a failure
+satisfies that case. A test that could not run stays open.
+
+#### 6. Make the checks durable and qualify the release
+
+Start the review and test work with step 1. Exercise the SDK fixtures in
+parallel with step 2, then qualify it against the common discovery and serving
+contracts. The Repo selector and the two investigations can proceed independently.
+Apply the following release sequence to each affected group of components.
+
+1. Put each failure case in the owner's normal test suite and exercise
+   its client through the public contract. Run the checks
+   in existing CI. Verify the review is discoverable from standalone checkouts,
+   the SDK and generated MCP and installation templates. Check the diff for
+   clients, caches, retries and recovery paths that can bypass the owner.
+   Exercise Task completion in R12. Remove obsolete examples and agent advice.
+   Update the architecture diagram when an approved boundary changes.
+2. Run formatting, lint, contract-only builds,
+   component tests and direct and linked integration tests. Run the full Hub
+   suite on Linux with PostgreSQL 19. Check both the positive and negative
+   paths without a model. Publish reviewed SDK and owner contracts first,
+   then update dependent pins and rebuild affected callers, CLI and providers.
+   Check the actual dependency graph before each release, including downstream
+   users of Repo, USD and Sim. Test the resulting set together.
+3. Use the Veoveo CLI to preflight and inspect the installation plan,
+   including locks, grants and unrelated changes.
+   Apply only the reviewed scope. Exercise an isolated Factory selection
+   first. Verify exact serving revisions, declarations and readiness before
+   switching a reference profile. Remove obsolete routes and grants in the
+   same cutover. Never retain repository enumeration as an outage fallback.
+4. Use separate authenticated Chrome profiles and reuse a single
+   debugging connection. Compare actual navigation with
+   direct and delegated MCP requests and CLI output. Include a reader with
+   fewer grants. Run R11 with a view open, then restore the test grants and
+   selections. Measure time to first usable content and complete discovery.
+   Exercise navigation during a held response, withdrawal and recovery.
+5. Halt promotion if the serving binding differs from the approved one,
+   an unavailable owner appears to have answered, protected content
+   survives a fresh access check or a write targets the wrong source. Withdraw
+   the affected selection or restore a verified compliant revision via the
+   same installation and Factory process. Reconcile acknowledged operations
+   before retrying. Verify the resulting state with both readers. Keep a
+   feature unavailable if the only previous version reintroduces the bypass.
+
+Keep synthetic results, component tests, integration runs and deployed checks
+separate in the report. Record the command, selected and served identities,
+authorized scope, coverage, timings, expected and observed effects and recovery.
+Keep private installation evidence outside the public documents.
+
+Close the wider rollout when R1–R12, K10, L19, L27 and affected domain regressions pass.
+A pending publisher or unresolved gallery decision keeps its part open.
+The wider ontology goal also requires the [paired experiment](#paired-experiment).
+After all deployed prerequisites pass, verify registered connection names
+and original resource URIs deterministically. Only then run G11 in OpenCode
+with `deepinfra/XiaomiMiMo/MiMo-V2.6-Pro` and record model results separately.
 
 ## Pending qualification
 
@@ -189,12 +547,8 @@ disk, infrastructure and recovery checks.
 
 ### Repository browsing and active content
 
-Review the branch defaults in [Repo](https://github.com/VeoveoAI/veoveo-mcp-repo/blob/main/crates/veoveo-mcp-repo/src/mcp/mod.rs)
-and [USD](https://github.com/VeoveoAI/veoveo-mcp-usd/blob/main/crates/veoveo-mcp-usd/src/mcp/mod.rs).
-Both can browse `main` when a caller omits a branch. The USD scene browser
-can do that across every readable repository. Decide how to distinguish a
-repository browser from a gallery of active contributions. Preserve explicit,
-authorized inspection of files outside the selected composition.
+Resolve the [scope of USD Scenes](#decisions-to-settle-before-the-affected-change)
+before changing those responsibilities.
 
 ### Security and identity
 
@@ -333,7 +687,7 @@ for Browser and Background choices.
 
 Extend [§29](#29-simulation-with-bevy-and-nexus) to composed scenes and team matches. Author mission
 types, rules, measurements and actions in the composed worlds of
-[§32](#32-ontology-and-evidence-driven-learning), starting with delivery and station inspection.
+[§32](#32-ontology-and-evidence-driven-learning), using distinct authored rules with a shared runtime.
 
 - Qualify the shared reviewer with signed participants, scene, mission-event selection and playback,
   followed by model-driven acceptance.

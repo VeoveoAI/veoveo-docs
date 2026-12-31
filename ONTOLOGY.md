@@ -16,14 +16,14 @@ services continue to own their own data, operations and decisions.
 
 ## Start with a question
 
-**How many deliveries did the fork complete?** Suppose a rover delivered before the fork. The child
-inherits that receipt and a second rover delivers after the fork. The child's history contains two
-deliveries. The child completed one new delivery. A rerun from tick zero has its own history, even
-when it reproduces both deliveries at exactly the same ticks.
+**Which run produced this event?** A fork can inherit a receipt from its parent
+and produce another event of the same type. Its history contains both events. Only
+one originated in the fork. A rerun can reproduce the observations at the same ticks
+and still have an independent history.
 
-An agent should be able to explain both answers, name the definition it used and show the receipts.
-It should then be able to ask whether a different route would improve the second delivery, try it
-from the same physical boundary and leave a finding another agent can check.
+An agent should be able to explain both counts, identify the definition it used and
+show the receipts. It should then be able to change one input at a verified boundary,
+test a prediction and leave a finding another agent can check.
 
 The [knowledge extension](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#knowledge)
 already finds records by meaning and words. An ontology gives different agents a shared way to
@@ -52,8 +52,9 @@ and [ontology](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veove
 contracts as examples of how to declare a capability once and exercise it through ordinary MCP
 requests. The [qualification checklist](QUALIFICATION_CHECKLIST.md#l-knowledge) tracks adoption.
 
-- Define the wire types in SDK contract features and generate the corresponding input, output,
-  resource and metadata schemas. Use typed route registration and derive
+- Put common protocol types in the SDK contract feature and a domain's
+  declarations in its own contract feature. Generate the corresponding input,
+  output, resource and metadata schemas. Use typed route registration and derive
   `capabilities.extensions` from the provider's registered capabilities. Refuse inconsistent
   declarations during setup, including dangling context or validator references and mismatched
   host profiles. Specify supported feature and revision handling explicitly.
@@ -132,10 +133,11 @@ earlier participant may be offline now. A newly listed provider may have no reco
 When an authorized definition provider offers a review App, follow its listed link in
 the catalog. The [Ontology App](https://github.com/VeoveoAI/veoveo-mcp-ontology/blob/main/crates/veoveo-mcp-ontology/DESIGN.md#ontology-app)
 opens at **Sources**. Choose a published source to see its current definitions.
-Choose **Review this revision** to see readable drafts there. To find work
-outside current discovery, select a readable repository, a specific push and
-a bundle. An OKF index can supply the bundle's title. Browse folders when
-there is no index. Only an exact read establishes what the bundle contains.
+Choose **Review this revision** to see readable drafts there. A provider
+can declare a root even when every definition in it is a draft. A reader
+with an exact authorized citation can inspect that revision independently.
+The [discovery check](QUALIFICATION_CHECKLIST.md#l-knowledge) for L27
+requires the publisher path, including when repository browsing works.
 Browse the hierarchy or follow a neighbor
 on the relationship map. A definition can both mention another definition and cite
 it as a source. The map groups the neighbor once in that direction and keeps each
@@ -152,7 +154,9 @@ scope require a choice. Opening this view neither publishes the class nor
 establishes a physical effect.
 
 A domain enters current discovery through the [platform's selected MCP composition](ARCHITECTURE.md#mcp-composition).
-An active provider can declare several OKF roots through typed SDK routes.
+An active provider can declare several OKF roots as MCP resources.
+Ontology owns the OKF directory declaration. Its path and format rules
+are independent of the shared ontology roles for native records.
 Each resource in the reader's MCP catalog identifies one scope. Hub supplies the
 native repository and applied revision. Open the exact owner URI returned for
 that scope. No fixed root or separate publisher deployment is required.
@@ -161,12 +165,10 @@ inspect a retained definition by its exact authorized revision. Reviewing that s
 cannot make it current. Withdrawal removes the domain from current discovery and search.
 A citation confers no access.
 
-For example, two domains can both define **Delivery**. A warehouse counts an accepted
-vehicle event. An editorial desk counts a complete submission once it has acknowledged
-the packet. A label search can offer both. Choose the domain and scope before using a
-definition. Keep the term when correcting the counting rule, and cite the exact revision
-used in an earlier finding. A reviewer who starts from an obsolete revision must reopen
-the current one before preparing a change to it.
+Two domains can use the same term with different meanings. A label search can offer both.
+Choose the domain and scope before using a definition. Keep the term when correcting its
+rule and cite the exact revision used in an earlier finding. A reviewer working from an
+obsolete revision must reopen the current definition before proposing a change.
 
 Use a recording and its originating run to exercise this chain. [Artifact](https://github.com/VeoveoAI/veoveo-mcp-artifact/blob/main/crates/veoveo-mcp-artifact/DESIGN.md#ontology)
 describes a recording independently. [Sim](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#run-descriptions)
@@ -179,9 +181,9 @@ to the run and its description must fail, even if the recording remains independ
 
 | Kind | Example | What establishes it |
 |---|---|---|
-| Modeled | A new delivery belongs to the run that produced the accepted delivery event. | The published definition for this domain, its scope and revision, and the computation it specifies. |
-| Observed | The child inherited one delivery and produced one. | The selected history, accepted measurements and native receipts checked by Sim. |
-| Learned | With this payload, the detour may reduce the risk of missing the deadline. | A hypothesis linked to the trials, conditions, author, supporting and contrary observations, and limits of the inference. |
+| Modeled | An event has one origin and may appear in several histories. | The published definition for this domain, its scope and revision, and the computation it specifies. |
+| Observed | The child inherited one event and produced one. | The selected history, accepted measurements and native receipts checked by Sim. |
+| Learned | A change to one parameter may reduce the observed failure rate under these conditions. | A hypothesis linked to the trials, conditions, author, supporting and contrary observations, and limits of the inference. |
 
 A definition settles how to count. The record of a particular run settles what happened. A finding
 can motivate a new experiment or a revision to a rule. Keep all three distinguishable in search,
@@ -208,42 +210,14 @@ Start with the upstream formats in Lore. Use **Open Knowledge Format for the exp
 that clients need from those sources and the domain records. Qualify each supported part independently
 so work on a query engine or an export format cannot hold up the first useful definitions.
 
-Open the [delivery bundle](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/index.md)
-to follow a definition from its sources to the model. The
-[worked example](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/README.md#conceptual-example)
-shows why a grandchild fork can contain three deliveries while contributing just one. Its rows
-are illustrative. To compute those counts for a real run, follow the [native field mapping](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/README.md#reading-a-history)
-and require complete evidence for the selected point.
-
 ### Write the definition in OKF
 
 Use [OKF 0.3](https://github.com/open-knowledge-format/open-knowledge-format/blob/dfef2d1572aba0f9a1b7d305f6cf02836b62cce1/SPEC.md)
-for a Lore bundle with one Markdown file per concept. Begin with delivery, fork, rerun and the
-two delivery metrics. Use the bundle index for discovery. Include ordinary links between concepts,
-source references for claims, review state, verification events, freshness and replacements.
-Open the [new deliveries definition](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/metrics/new-deliveries.md)
-alongside [total deliveries](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/metrics/total-deliveries.md).
-The first definition cites the delivery concept, the fork concept and the semantic model.
-Its Computation section links to a [separate executable definition](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/computations/new-deliveries.md).
-This excerpt shows how the measure cites a source inside the bundle. The leading slash
-selects the bundle root. The computation link is relative to the metric file.
-
-```markdown
----
-type: Metric
-title: New deliveries
-description: Distinct accepted deliveries originating in the selected run.
-status: draft
-sources:
-  - id: measure
-    resource: /semantic-model.yaml
-    title: Delivery history measures
----
-
-# Computation
-
-[New deliveries computation](../computations/new-deliveries.md)
-```
+for an authored bundle with one Markdown file per concept. The publisher declares its root.
+Use the index to navigate within it. Include ordinary links between concepts, source references
+for claims, review state, verification events, freshness and replacements. A leading slash
+resolves against the bundle root. Other links resolve relative to the document. Link the
+Metric to its semantic model and to a separate executable definition in its Computation section.
 
 Reviewing a definition and checking a measurement are independent steps. A draft metric can
 yield a reproducible value while its suitability for the question remains open for review.
@@ -260,13 +234,13 @@ checker independently bind the inputs and verify the displayed result against th
 The agent supplies parameter values. The domain selects the trusted implementation. Reading a
 bundle grants no permission to execute code it references.
 
-Review of a definition, an Axionomy receipt for a delivery and verification of a computed count
+Review of a definition, a native receipt for an event and verification of a computed count
 answer three different questions. A receipt for one event cannot attest to the completeness of
 an aggregate. A result with missing evidence must say what could be verified.
 
-For the first two counts, link each Metric to its own Attested Computation concept. Give the
+For a count, link the Metric to its own Attested Computation concept. Give the
 computation a reference to the Ossie model and measure, typed report and optional point inputs,
-and a unit of deliveries. Keep the counting expression in one place. Resolve the concept, model,
+and the domain's unit of measure. Keep the counting expression in one place. Resolve the concept, model,
 ontology and mapping together at one immutable Lore revision as the caller. A linked file also
 needs its contributing repository, revision, path and content digest. Reject a missing dependency,
 unknown runtime, unsupported expression or changed mapping before returning a count.
@@ -282,56 +256,23 @@ invocation also needs a retained record of that invocation.
 
 Use the [Apache Ossie ontology draft](https://github.com/apache/ossie/blob/3b324c072294e011abe5c6550325c5036ccb19d6/ontology/ontology.md)
 and its [JSON Schema](https://github.com/apache/ossie/blob/3b324c072294e011abe5c6550325c5036ccb19d6/ontology/ontology.json)
-from the same revision. The [delivery ontology](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/knowledge/ontology.yaml)
-uses `concepts`, roles and verbalizations. This excerpt distinguishes the origin of an event
-from the histories that contain it. Descriptions are omitted here.
-
-```yaml
-version: 0.3.0.dev0
-name: DeliveryHistory
-prefixes:
-  vv: https://veoveo.ai/vocab/
-concepts:
-  - name: SimulationRun
-    type: EntityType
-    iri: vv:SimulationRun
-    identify_by: [runId]
-    relationships:
-      - name: runId
-        roles: [{concept: String}]
-        multiplicity: OneToOne
-        verbalizes: ["{SimulationRun} has run identifier {String}"]
-  - name: Delivery
-    type: EntityType
-    iri: vv:Delivery
-    identify_by: [eventId]
-    relationships:
-      - name: eventId
-        roles: [{concept: String}]
-        multiplicity: OneToOne
-        verbalizes: ["{Delivery} has event identifier {String}"]
-      - name: originatedIn
-        iri: vv:originatedIn
-        roles: [{concept: SimulationRun}]
-        multiplicity: ManyToOne
-        verbalizes: ["{Delivery} originated in {SimulationRun}"]
-      - name: appearsIn
-        iri: vv:appearsIn
-        roles: [{concept: SimulationRun}]
-        verbalizes: ["{Delivery} appears in the history of {SimulationRun}"]
-```
+from the same revision. Model the types, roles and verbalizations in the domain.
+Separate event identity, the run that originated the event and membership in a history.
+Declare identifiers with their actual uniqueness constraints. A many-to-one relationship
+from events to runs constrains the number of origins. It cannot establish that an
+event was observed.
 
 Use fully scoped native identifiers for runs and events. The `originatedIn` relationship permits
-at most one origin per delivery. The native check must establish that an origin exists. One
-delivery may appear in several histories. Verify this distinction with a parent, a child, a
+at most one origin per event. The native check must establish that an origin exists. One
+event may appear in several histories. Verify this distinction with a parent, a child, a
 second-generation fork and an independent rerun.
 
 Keep an [Ossie semantic model](https://github.com/apache/ossie/blob/3b324c072294e011abe5c6550325c5036ccb19d6/core-spec/spec.md)
-for the tabular view of permitted deliveries. Describe what each row represents, identifiers, fields,
+for the tabular view of authorized events. Describe what each row represents, identifiers, fields,
 units, joins and measures. Use a [separate mapping document](https://github.com/apache/ossie/blob/3b324c072294e011abe5c6550325c5036ccb19d6/ontology/mapping.json)
 to bind those fields to the ontology, following the [upstream example](https://github.com/apache/ossie/blob/3b324c072294e011abe5c6550325c5036ccb19d6/examples/flights.mapping.yaml).
 In the [link mapping](https://github.com/apache/ossie/blob/3b324c072294e011abe5c6550325c5036ccb19d6/ontology/ontology.md#link-mappings),
-identify the delivery by `eventId` at the root. Put `originatedIn` and `appearsIn` one level down,
+identify the event by `eventId` at the root. Put `originatedIn` and `appearsIn` one level down,
 each identifying a run by `runId`. Both relationships have two participants, so they belong at
 depth two. A flat mapping can pass the JSON Schema while giving the wrong meaning. Check the
 number of participants against the depth of every named relationship.
@@ -344,7 +285,7 @@ Use existing MCP tool and resource schemas for live operations and native histor
 Ossie mappings can describe their outputs faithfully. Keep exact simulation behavior with Sim,
 including any operation the portable model cannot express. Record each unsupported construct and
 the direction in which information would be lost. A schema check alone cannot catch a reference
-to the wrong field or a join that doubles a delivery.
+to the wrong field or a join that counts an event twice.
 
 ### Decide by use
 
@@ -385,7 +326,7 @@ flowchart LR
     S -->|selects| V[Vehicle model revision]
     C[Child run] -->|used| S
     C -->|forked at a verified point| P[Parent run]
-    D[Delivery] -->|originated in| P
+    D[Event] -->|originated in| P
     D -->|appears in| C
     D -->|performed by| R[Vehicle in the run]
     D -->|verified by| E[Native receipt]
@@ -412,7 +353,7 @@ for each run and bind historical evidence to it.
 | Platform | Common identity, units, provenance and host capability contracts. |
 | Domain | Robotics entities, measured pose and speed, economic accounts and exchanges. |
 | Project | Fleet model revisions, site geometry and vocabulary the project maintains. |
-| World | Warehouse delivery law and route policy, or station inspection criteria and effects. |
+| World | Observation criteria, allowed actions, native laws and effects for one world. |
 | Experiment | A pinned world, initial point, parameters, strategy arms, seeds and measures. |
 | Run | The admitted dependency closure, selected entities, execution facts and native history. |
 
@@ -424,12 +365,11 @@ Distinguish a type's vocabulary IRI from an entity's identity, a model's revisio
 instance in a run. Two worlds can use the same local name for different types or entities.
 Do not merge their facts based on a label.
 
-For example, a warehouse experiment may compare standard cargo with a locally defined heavier
-cargo class while keeping the vehicle, route, starting point and delivery criterion fixed. One
-run may declare a more specific concept `GoldenCargo` for its own cargo class before admission.
-Each physical cargo instance has its own identity and measured state. The class carries the
-shared local definition. Its local name disappears from ordinary discovery when the scope ends,
-yet an authorized reader of the retained run can resolve that exact definition within its scope.
+An experiment may introduce a local type before admission. Each instance has
+its own identity and observations. The local name leaves ordinary discovery when
+the scope ends. Authorized readers of a retained run can still resolve the exact
+type in its original scope.
+
 Freeze definitions and bindings at admission. Changes after execution starts require a new admitted
 revision and execution, keeping replay straightforward.
 
@@ -470,48 +410,31 @@ with citations. The recorded execution facts establish what ran and what effects
 
 ### One physical host, two worlds
 
-A rover comes to rest near its destination. Whether that observation counts as a delivery
-or an inspection depends on the admitted world. Compare the two authored examples.
-
-| Question | [Warehouse](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/delivery-with-moves.rhai) | [Station](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-station-inspection/inspection.rhai) |
-|---|---|---|
-| What does the authored predicate require? | At most 0.7 m from the destination, speed at most 0.18 m/s and at least 12 settled ticks. | At most 0.5 m away, speed at most 0.15 m/s and at least 12 settled ticks. |
-| Which event can the measurement support? | [Delivery](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/warehouse-world.jsonld) | [Station inspection](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-station-inspection/station-world.jsonld) |
-| Which exchange must Axionomy accept? | The [delivery law](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/warehouse-economy/laws/delivery.rhai) consumes one unit of cargo and produces one delivered unit in the rover’s account. | The [inspection law](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-station-inspection/station-economy/laws/inspection.rhai) consumes one pending inspection and records one completed inspection for the inspector. |
-| What happens when a vehicle changes course? | The [dispatch policy](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/examples/nexus-delivery/warehouse-world.rhai) binds the detour to a permit and an approved destination. | The world allows direct reroutes by the caller and script. |
+Use the same physical observation under two authored worlds. Vary the predicate,
+event type, law and allowed actions. Keep the hardware model, capabilities and
+host executable fixed. Each world supplies its own definitions and parameters.
 
 [Core](https://github.com/VeoveoAI/veoveo-core/blob/main/platform/ontology/DESIGN.md#resolution)
 resolves the scoped definitions. [Sim](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#world-admission)
 checks that it can supply the required measurements and operations. At each qualifying point,
-compare the measured distance, speed and settling time with the authored predicate, then verify the
-native exchange and its receipt. Preserve the original event identity when a fork inherits it.
-A delivery metric must refuse a station history, including a selection before its first event.
+check the predicate against the recorded measurements and units, then verify the
+native exchange and receipt. Preserve the original event identity when a fork
+inherits it. A metric must refuse a history with an incompatible binding, even
+before its first event.
 
-A reader can inspect the same point in two histories without changing either one.
-To start an experiment from that point, open [Simulation controls](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#rerun-fork-and-act)
-or ask an agent to call the corresponding Sim tool.
-A Task owner who can reuse the inputs and run continuations can fork either mission at its
-opening. The warehouse declares native candidate sets. With the additional control grant,
-the owner can ask which exchanges are on offer at the selected point. The station declares
-none. Keep its unchanged fork available and omit **Choose a move**. The native assessment
-determines the offers at that point. Sim rechecks the exchange when the owner applies it.
+Reading a retained point and continuing from it require separate permissions.
+Use [Simulation controls](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#rerun-fork-and-act)
+or an authorized Sim tool to start a continuation. If the world declares candidate
+sets, let the native assessment determine the offers at the selected point.
+Recheck each exchange when applied. If no candidates exist, omit the choice
+and keep an otherwise eligible unchanged continuation available.
 
-Use the same executable, vehicle implementation and physical capabilities for both missions.
-Check that the world supplies the event type, accounts, rate, law and display label. Keep
-sensor implementation, tick order and command admission in the physical host. A new term
-cannot introduce a sensor or effect the host lacks. A question specific to delivery still
-belongs to the [delivery metric](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#delivery-metrics).
-
-Exercise caller, script and native detours against the same route policy. When a permit is
-required, verify the debit and the effective tick for each accepted origin. A refused,
-superseded or repeated command must cause no extra debit. Follow the receipt to the measured
-result before claiming that the detour changed the journey.
-
-Consider the decision to take a detour before scanning a label. With one route permit,
-scanning immediately should leave the permit available. Taking the detour first should
-spend it. A second request should be refused without another debit. Check those predictions
-against Axionomy's native trials. To test whether the detour delays arrival, fork the physical
-run and compare measured arrivals with all other inputs held fixed.
+Keep sensor implementation, tick order and command admission in the physical
+host. A new term cannot introduce a sensor or effect the host lacks. Exercise
+caller, script and native action origins under the same policy. Where an action
+incurs a cost, check its receipt and effective tick. A refused, superseded or
+repeated command must cause no extra debit. Verify a physical effect separately
+against the measured outcome.
 
 Use native Axionomy experiment definitions for comparisons of strategies and starting points over
 seeded trials. Bind each arm to its world closure and native point, and where physics runs, its
@@ -665,13 +588,13 @@ cost before introducing combined ranking. Passage extraction, OCR and transcript
 ### Make questions executable
 
 Start by filtering `sim__list_runs` to an exact model revision. Read the selected reports with
-`sim__inspect_run`, check the permitted assets with `sim__inspect_assets` and verify delivery points
+`sim__inspect_run`, check the permitted assets with `sim__inspect_assets` and verify event points
 and receipts with `sim__inspect_timeline`. Compare the branch and parent with
 `sim__compare_nexus_fork` when the caller can read both recordings. Use `sim__run` with the selected
 parent and point for an eligible fork. Replay reads existing evidence. A fork starts a new Task.
 
-For delivery counts, request [event origins](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#native-history-and-outputs)
-with the Timeline. Evaluate each point independently. A recording can show both deliveries
+For event counts, request [event origins](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#native-history-and-outputs)
+with the Timeline. Evaluate each point independently. A recording can show later events
 even when the selected point is the opening. At that point `eventOrigins.events` is empty.
 Match recording cues to the selected point's native ancestors before comparing them with
 the events. An inherited receipt belongs to the selected history and keeps its original
@@ -679,18 +602,11 @@ event identity. A rerun can repeat a measurement at the same tick and still comm
 different event.
 
 For a client that understands the [metric role](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk/DESIGN.md#metric-role),
-follow the listed definition and evidence tools for the same provider. Use the domain's
-[delivery runtime](https://github.com/VeoveoAI/veoveo-mcp-sim/blob/main/crates/veoveo-mcp-sim/DESIGN.md#delivery-metrics)
-to test the first two measures. Check the pinned sources and recompute the value from fresh
-evidence before presenting it as verified.
-
-| Proposed measure | Definition to bind to a domain computation |
-|---|---|
-| `totalDeliveries` | Count distinct verified delivery events in the selected history up to the chosen point, including inherited events. |
-| `newDeliveries` | Restrict that set to events originating in this run. Keep native identities across inherited prefixes. |
-| `deliverySuccessRate` | Divide distinct required deliveries completed under the mission's deadline rule by required deliveries. An empty requirement set leaves the rate undefined. |
-| `deliveryLatency` | Measure simulated time between a recorded dispatch and qualifying arrival for the same delivery. Require the time basis and both endpoints. |
-| `economicCost` | Sum the selected expenditure effects from verified receipts for a specified account, unit and history interval. Declare how inherited effects and reversals are treated. |
+follow the listed definition and evidence tools for the same provider. Check
+the pinned sources and recompute the value from fresh evidence. A count over
+a history includes inherited events only when its definition says so. A rate
+requires a defined denominator. A duration needs both endpoints and a time
+basis. For account changes, specify the unit, interval and treatment of reversals.
 
 Return the definition revision, parameters, scope, units and evidence with the value. Ask for the
 intended scope or give both explicitly labeled counts when a question is ambiguous. Missing input,
@@ -754,12 +670,12 @@ Selecting a concept should reveal its meaning and its connections before the raw
 
 ## The first experiment
 
-1. Choose a pinned mission and vehicle revision. State the prediction, measured outcome, comparison
+1. Choose a pinned scenario and model revision. State the prediction, measured outcome, comparison
    point, deadline and what would count against the prediction before running the comparison.
-2. Run the parent and fork at a verified delivery point. Keep inputs, executor and initial history
-   fixed. Change one route decision. Check that the prefix matches and record when the change
+2. Run the parent and fork at a verified event point. Keep inputs, executor and initial history
+   fixed. Change one decision. Check that the prefix matches and record when the change
    actually takes effect. Include an unchanged continuation as a control.
-3. Compare delivery times, new and inherited deliveries and account effects. Keep aborted runs,
+3. Compare event times, new and inherited events and account effects. Keep aborted runs,
    missing evidence, counterexamples and any mismatches visible. A single pair supports a claim
    about that pair. Repeat across specified conditions before generalizing.
 4. Contribute the finding with its sources, scope and uncertainty. Have another authorized agent

@@ -1,7 +1,43 @@
-# Architecture documentation
+# Veoveo engineering
+
+## Feature review
+
+Apply this review to every new or changed Veoveo feature across repositories,
+including read-only views, automation, infrastructure and recovery paths.
+
+1. **Before proposing a solution**, read the [platform rule](ARCHITECTURE.md#one-owner-for-each-decision),
+   the relevant [ownership map](ARCHITECTURE.md#where-each-topic-is-designed)
+   and the owning designs. Trace one real request from the caller to the
+   component that decides the result. Identify the evidence for that decision.
+   Inspect shared types, route builders, metadata keys, capability inference,
+   client selection and test fixtures as well as dependency manifests. For
+   domain additions, explain whether an unrelated provider could do the same
+   thing with Core, Hub and SDK held fixed. Account for every required change
+   to a shared layer.
+2. **Before editing a design**, state which existing contract the change uses,
+   what happens when the owner refuses or becomes unavailable, and which
+   plausible shortcut would bypass it. Include this in the normal plan or
+   review. A short statement suffices for a local change.
+3. **Resolve gaps at the owner.** If the contract lacks a capability, report
+   the gap and extend it there within scope. If ownership is unclear or the
+   proposal changes a platform boundary, explain the conflict and obtain an
+   explicit architectural decision from the owner before proceeding with that
+   part. A request for an outcome, a component design edit or a passing demo
+   cannot authorize an exception. Continue independent work.
+4. **Before implementation**, update the owning design and specify the
+   [positive and negative checks](QUALIFICATION_CHECKLIST.md#checks-for-every-feature).
+   Add executable regression coverage where the decision is enforced. Review
+   the actual diff for alternate paths, including retries, cached reads and
+   clients. Report observed results and any unverified boundaries separately.
+
+The following documentation instructions apply to `veoveo-docs`.
 
 ## Documents
 
+- Keep platform documents about contracts, ownership and observed guarantees.
+  Put named scenarios, example datasets, paths, thresholds and walkthroughs in
+  the owning example or qualification report. Describe the invariant in the
+  core checklist so a different dataset can exercise the same behavior.
 - Design lives in `DESIGN.md` files: how each part works now, in present tense, with no
   dates, evidence, status or history. Each decision has one owner; other documents link
   to it and never restate it. [ARCHITECTURE.md](ARCHITECTURE.md) holds only what no
