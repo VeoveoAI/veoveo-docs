@@ -140,6 +140,15 @@ to every feature. Use the [feature review](AGENTS.md#feature-review) and
 Track the proposed changes in [R1–R12](QUALIFICATION_CHECKLIST.md#r-decision-ownership).
 Keep L27 failed until the real publishing path passes.
 
+The reference installation now runs the updated Factory, Home, Console,
+Repo and Ontology paths. During recovery an authenticated reader could
+open a healthy App while other providers were unavailable. The CLI reported
+the missing surfaces and later listed the recovered providers. Factory
+reported both linked program and content revisions for two runners and
+withheld a serving revision from a ready sandbox still compiling its server.
+These observations cover part of R1–R4. The failure cases, propagation
+measurements and independent-reader checks remain open.
+
 #### How repositories participate
 
 Use the existing [MCP composition](ARCHITECTURE.md#mcp-composition).
@@ -149,7 +158,7 @@ it actually declares. Treat file browsing and historical references separately.
 
 | Input | What the platform can do today | Cost or constraint |
 |---|---|---|
-| An MCP and authored files in one repository | Select the server branch. The provider can declare multiple roots beside its normal tools. Hub binds the serving repository and revision. | The current directory helpers enumerate domain types in the SDK. Replace them before adopting them in production. No additional deployment. |
+| An MCP and authored files in one repository | Select the server branch. The provider can declare multiple roots beside its normal tools. Hub binds the serving repository and revision. | Use the consuming domain’s typed declaration. Qualify a third kind with shared revisions fixed. |
 | Authored files in a separate repository | Commit a [top-level Lore link](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#linked-repositories) on a compatible program branch. Watch both repositories. The parent declares the roots. The runner serves the linked content under its grants. | Factory runs one sandbox and data environment per link. A linked branch replaces its standalone instance with runners. Adding a link to a live standalone branch changes its topology. |
 | Files with no suitable program | Browse under native grants or open an exact authorized citation. | There is no automatic publisher. Publication requires a willing domain owner and provider code. If that needs a new deployment, make the cost explicit before proceeding. |
 
@@ -173,19 +182,20 @@ select a deployment, authorize a preview or identify a working checkout.
 
 | Change | Existing mechanism | Limit to address |
 |---|---|---|
-| Registration, resume or routing change | The [registration watcher](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/registration/watch.rs) reloads a named registration or reconciles the set. It compares the routed output before publishing a new catalog generation. | Registration can precede the write of the applied revision. Publish a coherent serving decision in either order. A stop alone can leave cached descriptors until expiry. |
+| Registration, resume or routing change | The [registration watcher](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/registration/watch.rs) reloads a named registration or reconciles the set. It compares the routed output before publishing a new catalog generation. | Factory pairs admission and apply in either order. Check native process replacement during a build and measure withdrawal through the existing registration notification. |
 | A caller changes branches | [Hub subscriptions](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/mcp/subscriptions.rs) notify that caller and end the listen. | Reopen the listen and refresh on the same connection. An explicit refresh on a client without a listener must also reach current tool descriptors. |
 | A running provider changes its catalog | The [discovery watch](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/mcp/discovery_watch.rs) listens for advertised tool, resource and prompt list changes. Resource changes also invalidate templates. | A provider must actually advertise and signal changes. The watch has no separate skill-list event. |
-| Linked files change | A fresh [resource listing](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/mcp/resources.rs) projects the serving identity and repository grant onto cached declarations. | A change to the applied revision alone sends no corrective signal. Refresh the affected bindings even when the program, declarations and paths are unchanged. |
+| Linked files change | A fresh [resource listing](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/mcp/resources.rs) projects the serving identity and repository grant onto cached declarations. | Confirm a fresh binding after a linked restart even when the program, declarations and paths are unchanged. Check the same connection after a missed signal. |
 | Skills change | Registration or resume invalidates discovery. [Scoped skills](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#skills) require fresh caller checks. | Runners share a skill namespace. The first reachable runner handles the service's skills. Independent folders from arbitrary links are never automatically combined. |
 
 Use the existing [live Catalog](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#live-catalog)
 as a reference for progressive results. The checked-out OpenCode client
 [refreshes skills on resource changes](https://github.com/VeoveoAI/opencode/blob/main/packages/core/src/mcp/connection.ts).
 The [CLI model client](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/src/agent.rs)
-captures tools before its turn loop. Home renders a snapshot. These two
-consumers need changes to follow an open session. Keep refresh behavior
-in the shared client or Apps host wherever possible.
+refreshes the tools it offers and checks the selected declaration again
+before dispatch. Home retries partial discovery and rechecks on return.
+Verify recovery and withdrawal in an open session, including a failed
+refresh and a previously complete Home view.
 
 Compare the signal, the next authorized request and the visible result on the
 same connection. Exercise skill-only changes, switches with identical tool

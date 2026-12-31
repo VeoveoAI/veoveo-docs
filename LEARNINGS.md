@@ -71,6 +71,9 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## OpenShell, sandboxes and the factory
 
+- A native restart can preserve a sandbox ID and an applied revision while a new process is still compiling. Compare process start with authenticated registration and check an actual request through the service route.
+- Shared storage contention can interrupt supervisor sessions while pods still report running. Track gateway ownership, database latency and route responses during builds, including packaging steps that rewrite file permissions.
+
 - Test mounted commands by name in a real login shell as well as a child process. The shell can replace the image PATH.
 - Sandboxes reserve nothing: a portable size became request as well as limit, and idle sandboxes left later ones Pending. Set requests to zero in the driver, and report the unmet conditions of a sandbox OpenShell cannot place, since it removes it silently.
 - `openshell sandbox exec` needs a Ready sandbox, ignores `ENV PATH` and waits for background children; builds and the server belong in the main program. `Ready` means the supervisor, not the application.
