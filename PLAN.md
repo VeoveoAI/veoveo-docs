@@ -160,6 +160,20 @@ against the exact program and content revisions. The two workflow links
 returned their own resources. Retargeting, a failed sibling and independent
 revocation still need deployed checks.
 
+On the reference installation USD Scenes and the agent listing now use
+the same classification of published collections. They agreed across pages
+in both gallery modes. A readable, undeclared file stayed out after inspection.
+Following a gallery link opened the pinned directory in Repo. Changing the
+serving revision invalidated a previous USD continuation. The signed-in
+browser missed the warm-load target. Verify withdrawal and independent access
+as well as rendering performance before closing R8.
+
+The shared client reuses connections and requests fresh catalog pages.
+The installed CLI surfaced a pending provider and later reported full
+coverage. The maintained OpenCode source withdraws superseded declarations
+when refresh fails. Check the running Computer separately, including partial
+coverage on later pages and dispatch after withdrawal.
+
 #### How repositories participate
 
 Use the existing [MCP composition](ARCHITECTURE.md#mcp-composition).
@@ -229,8 +243,10 @@ unless the cost warrants a change that preserves isolation and revocation.
   need an explicit decision on identity, dispatch, conflicts and revocation.
   Leave that extension out of the proposed fix.
 - **USD Scenes.** Only collection resources from active MCP providers can
-  populate the gallery. USD owns the type and resolves each declared root
-  at its serving revision. Explicit file inspection is separate.
+  populate the gallery. Providers can scan repositories or curate earlier
+  revisions. Hub identifies the serving publisher. USD resolves the exact
+  content revision chosen by that publisher and checks the reader's access.
+  Explicit file inspection is separate.
 - **API shape.** Preserve partial discovery through supported metadata or
   an additive operation if a strict response cannot carry coverage.
 
