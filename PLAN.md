@@ -174,6 +174,21 @@ with a cursor. The browser and CLI agreed on the selected branch. Verify
 a repository without a default choice and a delayed reply across selection
 changes before closing R7.
 
+The component checks exercise two linked runners for one repository.
+Simulation kept equal revisions on different branches distinct and refused
+a cursor from another runner. Ontology withheld the disputed address in
+both orders, reported partial results and kept an independent publisher and
+a second root visible. A single remaining binding restored the address.
+Verify these cases with deployed links and independent readers for K10.
+
+A publisher declaring only scenario files listed both a directory and an
+entry without advertising a Rhai host. The Sim host test required the
+registered script link. On the reference installation the CLI found Earth
+and Sim through their tool metadata. Their validator schemas matched. Both
+context reads returned the advertised URI. Each validator accepted a valid
+script and diagnosed an invalid one. Independent direct and linked checks
+remain open for L19.
+
 On the reference installation USD Scenes and the agent listing now use
 the same classification of published collections. They agreed across pages
 in both gallery modes. A readable, undeclared file stayed out after inspection.
