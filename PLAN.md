@@ -173,7 +173,10 @@ The CLI lost and regained that program's tools, resources, templates,
 skills and published ontology. Other providers' descriptors were unchanged.
 Linux fixtures also held the second page through a selection change.
 Home, direct entry and the bridge discarded the obsolete answer for the
-affected reader and kept it for another reader's change.
+affected reader and kept it for another reader's change. A separate
+held App read discarded the old HTML on a switch and preserved a completed
+tool result. On the installation the App read and sandbox startup now
+overlap. The scene gallery still missed the warm-load target.
 
 The Linux Hub suite passed on PostgreSQL 19 with three integration
 checks skipped. Registration and arrival now commit together. The suite
