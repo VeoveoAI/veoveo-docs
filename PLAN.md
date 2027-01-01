@@ -182,8 +182,10 @@ checks skipped. Registration and arrival now commit together. The suite
 covered removal during registration, restart and failed replacement. A
 separate refusal test verified rollback. On the reference installation
 Console, Repo and the CLI distinguished a serving branch from a stopped
-branch that retained an applied revision. Console confirmed the two linked
-runners independently. Check mixed availability and delayed registration
+branch that retained an applied revision. A failed build left the branch
+pending with a degraded instance and no serving revision. After a successful
+replacement the applied and serving revisions agreed. Console confirmed
+the two linked runners independently. Check mixed availability and delayed registration
 on the deployment before closing R3.
 
 Repo refused file requests without an explicit branch or revision, even
@@ -238,7 +240,10 @@ A generated provider published two ontology roots, two scenario entries,
 two scene collections and two skills through the deployed Hub. All six
 resource declarations carried the serving branch and revision. Selecting
 the nondefault branch admitted those contributions. The running,
-unselected branch contributed none. An unrelated provider stayed visible.
+unselected branch contributed none. A replacement removed one publication
+of each kind while retaining every source file. The omitted contributions
+disappeared and the surviving ones carried the new revision. An unrelated
+provider stayed visible.
 
 The deployed CLI followed a working Task to failure. In the running
 Computer, one submission failed and a control succeeded. The Tasks App
