@@ -191,10 +191,11 @@ on the deployment before closing R3.
 Repo refused file requests without an explicit branch or revision, even
 with a cursor. The browser and CLI agreed on the selected branch. Component
 checks covered the arrival of a second branch, delayed pages and previews,
-reopening another pin in the same repository and conflicting replies. The
-deployed Files view made no file request when branch discovery failed.
-Verify recovery and delayed selection changes in the deployed App before
-closing R7.
+reopening another pin in the same repository and conflicting replies.
+In authenticated Chrome, a controlled failure and retry restored the branch
+choices without selecting one or requesting files. A delayed reply left the
+new branch's files intact. The deployed repository already had both branches.
+The single nondefault branch remains a component check for R7.
 
 The component checks exercise two linked runners for one repository.
 Simulation kept equal revisions on different branches distinct and refused
