@@ -192,10 +192,14 @@ The standalone template and a renamed server both published and read two
 roots in the SDK test Hub with unchanged dependencies. The test constructs
 the serving binding itself. Verify it through the real Hub separately.
 
-The installed OpenCode client listed resources and templates under the
-configured connection. A client fixture read a listed resource and refused
-an unknown connection. Verify the same reads through the deployed agent
-before the paired experiment.
+The running OpenCode client listed resources and templates under the
+configured connection. One request returned an unqualified empty catalog
+and the next recovered. The cause of that empty response is unknown.
+With a test provider, the previous package treated a failed list as empty.
+Its replacement preserved healthy entries and indicated missing coverage.
+A client fixture read a listed resource and refused an unknown connection.
+Verify the new package and both reads in a running Computer before the
+paired experiment.
 
 #### How repositories participate
 
