@@ -319,6 +319,18 @@ registration restored them and the sibling stayed callable throughout.
 The same starting phase without an exit result preserved the registration
 and left the serving revision unknown.
 
+In the Factory integration tests, direct status and inventory both
+reported a withdrawn revision when a simulated gateway delayed a ready
+reply across replacement. Both now report the new applied revisions,
+unknown phase and no serving revisions for the changed process. A fresh
+observation confirms its registration. A delayed absence or exit cannot
+settle a wait, and an unchanged sibling stays available.
+On the reference installation, direct checks matched inventory for all
+fifteen instances, including five linked runners. The two linked workflow
+runners kept their distinct content revisions and answered MCP reads.
+This exercise covered steady state and a Hub rollout. The interval
+between registration and the first successful provider read remains open.
+
 Repo refused file requests without an explicit branch or revision, even
 with a cursor. On the reference installation the only populated branch
 was a nondefault one. Publishing different files on the empty default
