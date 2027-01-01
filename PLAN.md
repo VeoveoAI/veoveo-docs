@@ -176,10 +176,15 @@ The original pinned preview stayed available and opened in the viewer.
 For the same model and Artifact, an incorrect declared digest withheld
 the preview. The matching digest and the original ID-only control both
 opened it. Returning to a hidden tab rechecked the pinned inspection
-and removed the alternate preview after withdrawal. The Projects list
-preserved a nonfirst choice when another provider appeared and cleared
-a withdrawn choice without selecting a replacement. The retained runs
-checked separately had no model preview to withdraw.
+and removed the alternate preview after withdrawal. A visible inspection
+previously kept the withdrawn link for more than four minutes. On the
+deployed revision, one automatic inspection removed the link and the
+replacement name while retaining the exact model source. No vehicle setup
+or execution call followed. The Projects list preserved a nonfirst choice
+when another provider appeared and cleared a withdrawn choice without
+selecting a replacement. The run, timeline and asset responses for three
+retained runs matched the earlier results. Those runs had no model
+preview to withdraw.
 
 An open Home received the withdrawal and rechecked its cards. Catalog
 added a newly registered provider without a reload. Factory withheld a
