@@ -159,6 +159,15 @@ a current search hit visible only until its original minute elapsed.
 The query remained available for an explicit repeat. No automatic
 search ran.
 
+Refresh previously left the publisher list beside an exact review
+unchanged. In authenticated Chrome, selecting a second MCP and then
+clearing the selection changed that list from one entry to three and
+back to one on two explicit refreshes. Both finished before the first
+scheduled check. Each refresh made one discovery request. The same
+exact address reopened its definition, relationships and evidence.
+On withdrawal the two publisher choices disappeared while the
+relationship read was still pending.
+
 The same reader opened each advertised scenario in Simulation. Deployed
 background runs completed with retained timelines and pose recordings.
 The reports matched the serving revision and the digests of the scripts,
