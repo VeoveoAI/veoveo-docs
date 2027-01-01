@@ -263,17 +263,21 @@ installation exercised the opposite order, with application confirmed
 before registration. The held reply remains an integration check for R3.
 
 Repo refused file requests without an explicit branch or revision, even
-with a cursor. The browser and CLI agreed on the selected branch. Component
-checks covered the arrival of a second branch, delayed pages and previews,
-reopening another pin in the same repository and conflicting replies.
-In authenticated Chrome, a controlled failure and retry restored the branch
-choices without selecting one or requesting files. A delayed reply left the
-new branch's files intact. A deployed repository offered one readable
-nondefault branch and a default branch with no revision. Publishing
-different content on the default branch left the open file and copied
-link pinned. Reusing the first branch's cursor on the second requested
-a restart. A branch list with only one nondefault name remains a
-component check for R7.
+with a cursor. On the reference installation the only populated branch
+was a nondefault one. Publishing different files on the empty default
+branch left the open preview and its copied link pinned. Each cursor
+worked on its original revision and requested a restart on the other.
+
+In authenticated Chrome, a delayed folder reply left the newly selected
+branch's files and previews intact. A conflicting folder and file in a
+copied address triggered neither read. An initial Activity reply could
+previously replace the error. The refusal now stays visible until the
+reader navigates. A valid nested preview opened in its containing folder.
+
+With only one nondefault name in a controlled browser response, Files
+waited for a choice and kept it when the full list returned. The component
+also exercised that case. The installation creates the default branch
+with the repository, so the native single-name case remains open for R7.
 
 The component checks exercise two linked runners for one repository.
 Simulation kept equal revisions on different branches distinct and refused
