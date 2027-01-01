@@ -354,6 +354,14 @@ While the publisher was stopped and after withdrawal, the client lost the
 listing. Both skill and resource reads failed. The CLI showed the same
 changes in the skill list.
 
+Hub component tests reproduced two stale discovery replies. One list
+included a withdrawn tool while a slower provider was answering. Another
+used the previous branch after the caller switched during the audit
+commit. Both checks now pass. On the deployed Hub, a subscribed MCP
+client, a fresh CLI and an open Catalog agreed when the same tool
+changed its required input and then disappeared. The running Computer
+still uses an earlier OpenCode build.
+
 A running provider also changed a tool description twice and restored
 it without a new registration. The open Catalog, a subscribed client,
 a reused client without a listener and a new CLI agreed on each version.
