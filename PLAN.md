@@ -188,6 +188,15 @@ Ontology view cleared a withdrawn source on selection. It took a manual
 refresh to show the returning publisher. Verify idle views separately
 from the next authorized read. Keep change signals within the App's scope.
 
+The standalone template and a renamed server both published and read two
+roots in the SDK test Hub with unchanged dependencies. The test constructs
+the serving binding itself. Verify it through the real Hub separately.
+
+The installed OpenCode client listed resources and templates under the
+configured connection. A client fixture read a listed resource and refused
+an unknown connection. Verify the same reads through the deployed agent
+before the paired experiment.
+
 #### How repositories participate
 
 Use the existing [MCP composition](ARCHITECTURE.md#mcp-composition).
