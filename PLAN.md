@@ -169,10 +169,17 @@ browser missed the warm-load target. Verify withdrawal and independent access
 as well as rendering performance before closing R8.
 
 The shared client reuses connections and requests fresh catalog pages.
+A reused client and a fresh CLI observed the same withdrawal and recovery.
 The installed CLI surfaced a pending provider and later reported full
-coverage. The maintained OpenCode source withdraws superseded declarations
-when refresh fails. Check the running Computer separately, including partial
-coverage on later pages and dispatch after withdrawal.
+coverage. The maintained OpenCode source preserves partial coverage across
+pages and withdraws superseded declarations when refresh fails. Verify the
+running Computer separately, including same-name schema changes and dispatch
+after withdrawal.
+
+Repo and USD keep their filtered projections on MCP tools. Both deployed
+Apps and the CLI followed opaque continuations. A retained simulation
+review resolved its assets from the recorded evidence after the serving
+program changed. Verify competing sources and access loss separately.
 
 #### How repositories participate
 
