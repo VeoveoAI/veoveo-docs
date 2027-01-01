@@ -213,8 +213,25 @@ Console identified both states. Repo tied the failure to the parent and
 confirmed service of the sibling's content. The CLI refused the failed
 link, waited for the requested pair and recovered the other runner after
 its watch began. An unavailable inventory left service unconfirmed.
-Resuming each wait used the original receipt. Check a stopped sibling
-and delayed registration before closing R3.
+Resuming each wait used the original receipt.
+
+A deployed content push left the program and its other runner unchanged.
+The branch became pending. The changed runner stopped, then became ready
+with its new content applied and neither revision serving. Only its sibling
+published resources during that interval. After registration, the branch
+returned to served. Console, Repo and the CLI agreed on the new revision.
+The open Ontology App dropped the old definition. A fresh lookup found the
+new label, and an authorized exact citation still opened the old definition.
+Sim refused the old project selection. USD returned no scenes for the old
+revision and two for the new one.
+
+With the Hub binary and PostgreSQL, a simulated gateway held the start
+reply through registration and again through a saved client's resume.
+Both direct and linked tests checked status, inventory, tool listings and
+read calls on a reused MCP client. The held deployment could neither
+advertise nor answer. Its sibling remained callable. The reference
+installation exercised the opposite order, with application confirmed
+before registration. The held reply remains an integration check for R3.
 
 Repo refused file requests without an explicit branch or revision, even
 with a cursor. The browser and CLI agreed on the selected branch. Component
