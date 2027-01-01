@@ -164,7 +164,14 @@ with identical geometry removed that preview. Restoring the declaration
 restored the preview. In authenticated Chrome, refreshing an open definition
 after withdrawal removed the alternate name, revision and viewer link.
 The original pinned preview stayed available and opened in the viewer.
-The retained runs checked separately had no model preview to withdraw.
+
+For the same model and Artifact, an incorrect declared digest withheld
+the preview. The matching digest and the original ID-only control both
+opened it. Returning to a hidden tab rechecked the pinned inspection
+and removed the alternate preview after withdrawal. The Projects list
+preserved a nonfirst choice when another provider appeared and cleared
+a withdrawn choice without selecting a replacement. The retained runs
+checked separately had no model preview to withdraw.
 
 An open Home received the withdrawal and rechecked its cards. Catalog
 added a newly registered provider without a reload. Factory withheld a
@@ -266,8 +273,10 @@ entry without advertising a Rhai host. The Sim host test required the
 registered script link. On the reference installation the CLI found Earth
 and Sim through their tool metadata. Their validator schemas matched. Both
 context reads returned the advertised URI. Each validator accepted a valid
-script and diagnosed an invalid one. Independent direct and linked checks
-remain open for L19.
+script and diagnosed an invalid one. A separate MCP client followed both
+links through the Hub profile and confirmed the same schema and script
+results. With Sim unavailable, Earth still answered. Direct provider
+and linked runner checks with an independent client remain open for L19.
 
 On the reference installation USD Scenes and the agent listing now use
 the same classification of published collections. They agreed across pages
