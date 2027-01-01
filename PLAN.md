@@ -234,6 +234,16 @@ link, waited for the requested pair and recovered the other runner after
 its watch began. An unavailable inventory left service unconfirmed.
 Resuming each wait used the original receipt.
 
+A long CLI polling interval could miss a change near the deadline.
+The revised CLI leaves time for another check. In a Computer image
+fixture it ignored two stale replies and accepted the matching third
+reply. On the reference installation the same executable accepted
+the direct and linked revisions and timed out on an older program
+and a sibling's content. The Computer template now mounts this release.
+The existing Computer has yet to start with it. These checks establish
+revision matching. The first authorized read after registration remains
+open for R3 and R4.
+
 A deployed content push left the program and its other runner unchanged.
 The branch became pending. The changed runner stopped, then became ready
 with its new content applied and neither revision serving. Only its sibling
