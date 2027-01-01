@@ -189,9 +189,12 @@ the two linked runners independently. Check mixed availability and delayed regis
 on the deployment before closing R3.
 
 Repo refused file requests without an explicit branch or revision, even
-with a cursor. The browser and CLI agreed on the selected branch. Verify
-a repository without a default choice and a delayed reply across selection
-changes before closing R7.
+with a cursor. The browser and CLI agreed on the selected branch. Component
+checks covered the arrival of a second branch, delayed pages and previews,
+reopening another pin in the same repository and conflicting replies. The
+deployed Files view made no file request when branch discovery failed.
+Verify recovery and delayed selection changes in the deployed App before
+closing R7.
 
 The component checks exercise two linked runners for one repository.
 Simulation kept equal revisions on different branches distinct and refused
