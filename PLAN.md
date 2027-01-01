@@ -315,9 +315,13 @@ continuation issued for the previous serving revision. Retained reviews
 still resolved the recorded assets. Verify competing sources and access
 loss separately.
 
-A reused client lost both listing and read access to a skill during
-withdrawal and recovered its new contents after registration. Visible
-Ontology and USD views rechecked their own MCPs and removed withdrawn
+On the reference installation, a change to one skill reached a subscribed
+client after registration. Its sibling and the tool schema stayed unchanged.
+While the publisher was stopped and after withdrawal, the client lost the
+listing. Both skill and resource reads failed. The CLI showed the same
+changes in the skill list.
+
+Visible Ontology and USD views rechecked their own MCPs and removed withdrawn
 choices without input. These periodic reads are separate from live
 Hub notifications. Verify independent revocation in open views.
 
@@ -349,6 +353,8 @@ from two connections and expanded a template without changing its encoding.
 Guessing the connection from the URI scheme sent no read. After a list
 change the client sent no call for a withdrawn tool or for its old inputs
 after it returned. A second connection remained usable throughout.
+When several changes arrived together, the revised client shared queued
+list reads. A change during a read still triggered a fresh request.
 Verify recovery, dispatch and resource reads in a running Computer before
 the paired experiment.
 
