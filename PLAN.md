@@ -275,8 +275,14 @@ and Sim through their tool metadata. Their validator schemas matched. Both
 context reads returned the advertised URI. Each validator accepted a valid
 script and diagnosed an invalid one. A separate MCP client followed both
 links through the Hub profile and confirmed the same schema and script
-results. With Sim unavailable, Earth still answered. Direct provider
-and linked runner checks with an independent client remain open for L19.
+results. With Sim unavailable, Earth still answered. The same client
+read two deployed workflow links and confirmed that Earth rejected an
+unsupported import. Direct tests with the real handlers and synthetic
+grants withheld the script link and refused both targets without read
+access. In a separate Hub fixture, the client followed both runners'
+links. A caller with limited access kept the open context and lost the
+restricted context and validator. These checks cover L19. Independent
+revocation on the reference installation remains open for L20.
 
 On the reference installation USD Scenes and the agent listing now use
 the same classification of published collections. They agreed across pages
