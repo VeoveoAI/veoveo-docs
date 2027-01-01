@@ -160,6 +160,15 @@ against the exact program and content revisions. The two workflow links
 returned their own resources. Retargeting, a failed sibling and independent
 revocation still need deployed checks.
 
+A caller switched to an unavailable branch while the original program
+kept serving. Home removed the App and restored it after the caller
+cleared the selection. Catalog changed its selection at both transitions.
+The CLI lost and regained that program's tools, resources, templates,
+skills and published ontology. Other providers' descriptors were unchanged.
+Linux fixtures also held the second page through a selection change.
+Home, direct entry and the bridge discarded the obsolete answer for the
+affected reader and kept it for another reader's change.
+
 The Linux Hub suite passed on PostgreSQL 19 with three integration
 checks skipped. Registration and arrival now commit together. The suite
 covered removal during registration, restart and failed replacement. A
@@ -264,7 +273,7 @@ select a deployment, authorize a preview or identify a working checkout.
 | Change | Existing mechanism | Limit to address |
 |---|---|---|
 | Registration, resume or routing change | The [registration watcher](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/registration/watch.rs) reloads a named registration or reconciles the set. It compares the routed output before publishing a new catalog generation. | Factory pairs admission and apply in either order. Check native process replacement during a build and measure withdrawal through the existing registration notification. |
-| A caller changes branches | [Hub subscriptions](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/mcp/subscriptions.rs) notify that caller and end the listen. | Reopen the listen and refresh on the same connection. An explicit refresh on a client without a listener must also reach current tool descriptors. |
+| A caller changes branches | [Hub subscriptions](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/mcp/subscriptions.rs) notify that caller and end the listen. Home and Catalog recheck admission on the same selection signal. | Reopen the listen and refresh on the same connection. An explicit refresh on a client without a listener must also reach current tool descriptors. |
 | A running provider changes its catalog | The [discovery watch](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/mcp/discovery_watch.rs) listens for advertised tool, resource and prompt list changes. Resource changes also invalidate templates. | A provider must actually advertise and signal changes. The watch has no separate skill-list event. |
 | Linked files change | A fresh [resource listing](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/src/mcp/resources.rs) projects the serving identity and repository grant onto cached declarations. | Confirm a fresh binding after a linked restart even when the program, declarations and paths are unchanged. Check the same connection after a missed signal. |
 | Skills change | Registration or resume invalidates discovery. [Scoped skills](https://github.com/VeoveoAI/veoveo-hub/blob/main/crates/veoveo-hub/DESIGN.md#skills) require fresh caller checks. | Runners share a skill namespace. The first reachable runner handles the service's skills. Independent folders from arbitrary links are never automatically combined. |
