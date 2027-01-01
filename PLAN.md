@@ -315,24 +315,29 @@ the same classification of published collections. They agreed across pages
 in both gallery modes. A readable, undeclared file stayed out after inspection.
 Following a gallery link opened the pinned directory in Repo. Changing the
 serving revision invalidated a previous USD continuation. The signed-in
-browser met the warm-load target in one of eight series. Every page in
-the latest series showed all the cards. Two of ten warm loads confirmed
-usable cards within two seconds. Successful previews were reused. Six
-renderer starts produced no visible geometry. The component now checks
-the contributing files before reusing that result, just as it does for
-a picture. A saved link reopened the selected scene at its exact revision.
+browser met the warm-load target in one of nine series. In the latest
+series, five of ten warm loads showed usable cards within two seconds.
+Two still had no cards after twelve seconds. All eventually showed the
+full first page and reused successful previews. A renderer can also
+find no visible geometry. The component checks the contributing files
+before reusing that result, just as it does for a picture. A saved link
+reopened the selected scene at its exact revision.
 Slow audit commits coincided with several delayed responses. Preserve
 admission and audit guarantees when addressing latency. Repeat the timing
 and independent contributor access checks before closing R8.
 
-Artifact and USD assemble their galleries in memory. Both use the shared
-gallery to recheck saved previews through their own MCP interfaces. In
-authenticated Chrome, Forward previously reopened an Artifact preview
-from a visible card without a fresh read. It now reads the exact resource.
-A simulated failure kept the preview closed and the listing usable.
-A separate failed list recheck cleared both. Retry restored the gallery,
-and a link from the second page reopened after reload. These controlled
-failures leave independent grant revocation open.
+Artifact and USD assemble their galleries in memory and recheck saved
+previews through their own MCP interfaces. In authenticated Chrome, Forward
+read the exact Artifact resource even when its card was visible. A failed
+preview read kept the preview closed and the listing usable. A link from
+the second page reopened after reload.
+
+A service interruption left an open USD gallery empty after service returned.
+With the fix deployed, we simulated a failed first listing and a failed
+refresh in each App. Both cleared unverified cards and automatically
+retried the first page after a minute. The Artifact resource and USD tool
+each returned current results without a click. Independent grant revocation
+remains open.
 
 The shared client reuses connections and requests fresh catalog pages.
 On the reference installation a reused SDK client without a listener
