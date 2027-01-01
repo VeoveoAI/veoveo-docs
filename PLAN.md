@@ -271,6 +271,15 @@ advertise nor answer. Its sibling remained callable. The reference
 installation exercised the opposite order, with application confirmed
 before registration. The held reply remains an integration check for R3.
 
+A malformed last page from a simulated OpenShell gateway previously
+cleared a valid serving timestamp. The Hub now rejects that listing,
+duplicate names, repeated continuations and mismatched sandbox identities.
+The same test recovered across two valid pages and retired the timestamp
+after confirmed removal. On the reference installation, all fifteen
+instances retained their previous state across the Hub rollout. The direct
+status and both linked workflow statuses agreed with inventory. These checks
+leave the interval between registration and the first successful read open.
+
 Repo refused file requests without an explicit branch or revision, even
 with a cursor. On the reference installation the only populated branch
 was a nondefault one. Publishing different files on the empty default
