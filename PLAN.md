@@ -150,6 +150,15 @@ read, neither a delayed publisher list nor a delayed domain read restored
 the withdrawn source. Verify revocation in a second reader's open App
 before closing L27.
 
+In the deployed Ontology App, a controlled partial directory response
+kept its warning through filtering and navigation. A complete response
+cleared the warning. During a real outage, the App hid the publisher
+and restored the choice on the next successful check. The same directory
+can describe different readable revisions. A directory refresh left
+a current search hit visible only until its original minute elapsed.
+The query remained available for an explicit repeat. No automatic
+search ran.
+
 The same reader opened each advertised scenario in Simulation. Deployed
 background runs completed with retained timelines and pose recordings.
 The reports matched the serving revision and the digests of the scripts,
