@@ -140,14 +140,19 @@ to every feature. Use the [feature review](AGENTS.md#feature-review) and
 Track the proposed changes in [R1–R12](QUALIFICATION_CHECKLIST.md#r-decision-ownership).
 Keep L27 failed until the real publishing path passes.
 
-The reference installation now runs the updated Factory, Home, Console,
-Repo and Ontology paths. During recovery an authenticated reader could
-open a healthy App while other providers were unavailable. The CLI reported
-the missing surfaces and later listed the recovered providers. Factory
-reported both linked program and content revisions for two runners and
-withheld a serving revision from a ready sandbox still compiling its server.
-These observations cover part of R1–R4. The failure cases, propagation
-measurements and independent-reader checks remain open.
+On the reference installation one selected MCP now publishes an OKF
+source and multiple scenario entries. An authenticated reader discovered
+the drafts through Ontology and followed a relationship. When that MCP
+withdrew, the directory became empty while an exact authorized read still
+worked. Current search excluded the drafts. Check a stable source, branch
+changes, Repo independence and a second reader before closing L27.
+
+An open Home received the withdrawal and rechecked its cards. Catalog
+added a newly registered provider without a reload. Factory withheld a
+serving revision during startup, and the CLI verified both linked runners
+against the exact program and content revisions. The two workflow links
+returned their own resources. Retargeting, a failed sibling and independent
+revocation still need deployed checks.
 
 #### How repositories participate
 
@@ -193,7 +198,9 @@ as a reference for progressive results. The checked-out OpenCode client
 [refreshes skills on resource changes](https://github.com/VeoveoAI/opencode/blob/main/packages/core/src/mcp/connection.ts).
 The [CLI model client](https://github.com/VeoveoAI/veoveo-hub-sdk/blob/main/crates/veoveo-hub-sdk-cli/src/agent.rs)
 refreshes the tools it offers and checks the selected declaration again
-before dispatch. Home retries partial discovery and rechecks on return.
+before dispatch. Home listens for resource invalidations and selection
+changes through Catalog admission, retries partial discovery and rechecks
+on return.
 Verify recovery and withdrawal in an open session, including a failed
 refresh and a previously complete Home view.
 

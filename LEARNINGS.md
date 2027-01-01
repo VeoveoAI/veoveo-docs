@@ -159,6 +159,9 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Browsers, Apps and content
 
+- Keep a complete App list open through withdrawal and recovery. Retrying only incomplete responses leaves a previously complete view stale indefinitely.
+- Follow a published entry through its final action. A browser path check can reintroduce a directory convention even when the publisher and the server accept arbitrary declared roots.
+
 - Check the bridge methods in the compiled App document against the version the server pins. In the signed browser, wait for the first data read and a rendered result before treating an App as ready.
 - Check the Hub bookmark and the destination origin separately. Exercise each native screen’s data requests, since a successful document load can hide a failed query.
 - Wire MCP App actions to buttons and Enter through the Hub App bridge because the standard sandboxed iframe blocks native form submission.
