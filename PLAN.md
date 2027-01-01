@@ -372,21 +372,40 @@ the same classification of published collections. They agreed across pages
 in both gallery modes. A readable, undeclared file stayed out after inspection.
 Following a gallery link opened the pinned directory in Repo. Changing the
 serving revision invalidated a previous USD continuation. The signed-in
-browser met the warm-load target in one of eleven series. In the last
-two series, four and five of ten warm visits met the deadline. All
-returned the first page and eight cached previews without starting the
-renderer. On four of the five most recent misses, a Hub audit wait
-exceeded 400 milliseconds. PostgreSQL was also waiting for writes or
-syncs to its write-ahead log during those intervals. Preserve admission
-and audit guarantees when addressing latency.
+browser met the warm-load target in one of twelve series. A preliminary
+visit triggered six draws that found no visible geometry. In the latest
+timed series, the first page returned sixty cards and eight ready pictures
+on all eleven loads. There were no new draws during that series. Five of
+ten warm loads met the deadline. The median time to confirm usable cards
+was 2.01 seconds. Four of the five slower visits overlapped a Hub audit
+wait above 400 milliseconds. Earlier samples also found PostgreSQL waiting
+for writes or syncs to its write-ahead log. Preserve admission and audit
+guarantees when addressing latency.
 
-In four further visits, the last of seven cached pictures decoded within
-1.26 seconds of scrolling to an unseen row. No draw started. A renderer
-can also find no visible geometry. The component checks the contributing
-files before reusing that result, just as it does for a picture. A saved
-link reopened the selected scene at its exact revision. Repeat the
-before-and-after comparison and independent contributor access checks
-before closing R8.
+For seven previously rendered scenes, the median time from scrolling to
+the last decoded picture was 1.24 seconds in five visits before the gallery
+change. With the same files, browser and viewport after deployment, three
+visits took 1.44, 1.24 and 6.96 seconds. Two more missed the initial card
+check. No renderer started during this new series. A readiness request
+took 5.87 seconds on the slowest completed visit. After recovery, all
+five visits completed with a median of 1.22 seconds and no new draws.
+This does not establish a speedup. Check access loss for a separate
+contributor before closing R8.
+
+The renderer can also find no visible geometry. The component checks the
+contributing files before reusing that result, just as it does for a
+picture. A saved link reopened the selected scene at its exact revision.
+
+A visible card could keep an earlier picture after a successful listing
+even though the picture had other contributors. Opening the same item
+again reused the large image. In signed-in Chrome, a controlled picture
+failure on the deployed USD App left the same sixty records and navigation
+available. The open picture disappeared on refusal. The scheduled check
+removed the card images as well. Retry and a later automatic check restored
+pictures through the provider. A delayed success from the first request
+could not replace a more recent refusal. In Artifact and Repo the same
+controlled failure on reopening cleared the dialog picture until Retry
+succeeded. Verify this separately with a real grant change.
 
 Artifact and USD assemble their galleries in memory and recheck saved
 previews through their own MCP interfaces. In authenticated Chrome, Forward
