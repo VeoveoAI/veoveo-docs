@@ -172,6 +172,15 @@ exact address reopened its definition, relationships and evidence.
 On withdrawal the two publisher choices disappeared while the
 relationship read was still pending.
 
+An exact read previously let a withdrawn definition reopen as current
+before the next directory check. In authenticated Chrome the same click
+and a retry now withheld the definition. Its citation still opened as
+an exact review. With a relationship response held in the browser for
+eleven seconds, the definition opened after its own checks. Releasing
+that response after withdrawal cleared the view. On reselection, retry
+restored the publisher list while the definition read was still held.
+Independent grant changes remain unverified.
+
 In a historical Simulation review, the App could reuse a model preview
 or Timeline from a host result after its owner would have refused it.
 In controller tests, a refused asset read now leaves the report and trial
