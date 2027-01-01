@@ -144,8 +144,11 @@ On the reference installation one selected MCP now publishes an OKF
 source and multiple scenario entries. An authenticated reader discovered
 the drafts through Ontology and followed a relationship. When that MCP
 withdrew, the directory became empty while an exact authorized read still
-worked. Current search excluded the drafts. Check a stable source, branch
-changes, Repo independence and a second reader before closing L27.
+worked. Current search excluded the drafts. With Repo unavailable to this
+reader, a file request failed but the reader could still open Ontology
+from Home, find the published drafts and follow a relationship. The same
+file request succeeded when Repo returned. Check a stable source, branch
+changes and independent access and revocation before closing L27.
 
 The same reader opened each advertised scenario in Simulation. Deployed
 background runs completed with retained timelines and pose recordings.
