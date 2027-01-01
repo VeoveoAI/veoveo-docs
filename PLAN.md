@@ -160,7 +160,10 @@ during a read and independent access still need separate checks.
 An open Home received the withdrawal and rechecked its cards. Catalog
 added a newly registered provider without a reload. Factory withheld a
 serving revision during startup, and the CLI verified both linked runners
-against the exact program and content revisions. The two workflow links
+against the exact program and content revisions. When a direct push
+succeeded and its wait timed out, the CLI retained the receipt. Resuming
+the wait confirmed the exact serving revision. Repo recorded one push.
+The two workflow links
 returned their own resources. In the n8n editor fixture two links to
 different branches of one repository kept separate drafts. Retargeting
 blocked only the displaced save. Restoring the link released that edit to
