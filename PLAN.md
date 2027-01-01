@@ -140,15 +140,14 @@ to every feature. Use the [feature review](AGENTS.md#feature-review) and
 Track the proposed changes in [R1–R12](QUALIFICATION_CHECKLIST.md#r-decision-ownership).
 Keep L27 failed until the real publishing path passes.
 
-On the reference installation one selected MCP now publishes an OKF
-source and multiple scenario entries. An authenticated reader discovered
-the drafts through Ontology and followed a relationship. When that MCP
-withdrew, the directory became empty while an exact authorized read still
-worked. Current search excluded the drafts. With Repo unavailable to this
-reader, a file request failed but the reader could still open Ontology
-from Home, find the published drafts and follow a relationship. The same
-file request succeeded when Repo returned. Check a stable source, branch
-changes and independent access and revocation before closing L27.
+On the reference installation an authenticated reader discovered a
+draft-only source through Ontology and followed a relationship. With
+Repo unavailable, the reader could still start at Home, open the source
+and find a stable definition from a separate publisher. Only the stable
+definition resolved as current. Withdrawing that publisher removed it
+from discovery and current search. The exact citation still worked under
+the reader's native grant. Verify a switch during a read and independent
+revocation before closing L27.
 
 The same reader opened each advertised scenario in Simulation. Deployed
 background runs completed with retained timelines and pose recordings.
@@ -230,14 +229,16 @@ still resolved the recorded assets. Verify competing sources and access
 loss separately.
 
 A reused client lost both listing and read access to a skill during
-withdrawal and recovered its new contents after registration. An open
-Ontology view cleared a withdrawn source on selection. It took a manual
-refresh to show the returning publisher. Verify idle views separately
-from the next authorized read. Keep change signals within the App's scope.
+withdrawal and recovered its new contents after registration. Visible
+Ontology and USD views rechecked their own MCPs and removed withdrawn
+choices without input. These periodic reads are separate from live
+Hub notifications. Verify independent revocation in open views.
 
-The standalone template and a renamed server both published and read two
-roots in the SDK test Hub with unchanged dependencies. The test constructs
-the serving binding itself. Verify it through the real Hub separately.
+A generated provider published two ontology roots, two scenario entries,
+two scene collections and two skills through the deployed Hub. All six
+resource declarations carried the serving branch and revision. Selecting
+the nondefault branch admitted those contributions. The running,
+unselected branch contributed none. An unrelated provider stayed visible.
 
 The deployed CLI followed a working Task to failure. In the running
 Computer, one submission failed and a control succeeded. The Tasks App
