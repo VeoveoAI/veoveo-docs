@@ -157,6 +157,15 @@ The reports matched the serving revision and the digests of the scripts,
 vehicle modules and world packages in that revision. Control, withdrawal
 during a read and independent access still need separate checks.
 
+In a separate read-only model inspection, removing the pinned manifest
+left the verified inputs readable. Selecting the MCP that advertised the
+model directory supplied a preview. Advertising only a sibling directory
+with identical geometry removed that preview. Restoring the declaration
+restored the preview. In authenticated Chrome, refreshing an open definition
+after withdrawal removed the alternate name, revision and viewer link.
+The original pinned preview stayed available and opened in the viewer.
+The retained runs checked separately had no model preview to withdraw.
+
 An open Home received the withdrawal and rechecked its cards. Catalog
 added a newly registered provider without a reload. Factory withheld a
 serving revision during startup, and the CLI verified both linked runners
@@ -199,8 +208,12 @@ checks covered the arrival of a second branch, delayed pages and previews,
 reopening another pin in the same repository and conflicting replies.
 In authenticated Chrome, a controlled failure and retry restored the branch
 choices without selecting one or requesting files. A delayed reply left the
-new branch's files intact. The deployed repository already had both branches.
-The single nondefault branch remains a component check for R7.
+new branch's files intact. A deployed repository offered one readable
+nondefault branch and a default branch with no revision. Publishing
+different content on the default branch left the open file and copied
+link pinned. Reusing the first branch's cursor on the second requested
+a restart. A branch list with only one nondefault name remains a
+component check for R7.
 
 The component checks exercise two linked runners for one repository.
 Simulation kept equal revisions on different branches distinct and refused
