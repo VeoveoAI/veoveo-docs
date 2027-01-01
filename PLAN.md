@@ -285,6 +285,15 @@ instances retained their previous state across the Hub rollout. The direct
 status and both linked workflow statuses agreed with inventory. These checks
 leave the interval between registration and the first successful read open.
 
+An automatic restart can begin between two Hub observations. In the
+direct and linked integration checks, a simulated gateway reported a
+replacement starting with the previous process's exit result. Hub
+withdrew the previous registration even while the old endpoint could
+answer. A ready sandbox alone did not restore the tools. Resuming the
+registration restored them and the sibling stayed callable throughout.
+The same starting phase without an exit result preserved the registration
+and left the serving revision unknown.
+
 Repo refused file requests without an explicit branch or revision, even
 with a cursor. On the reference installation the only populated branch
 was a nondefault one. Publishing different files on the empty default
