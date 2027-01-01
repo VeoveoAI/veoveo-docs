@@ -180,8 +180,10 @@ its original checkout. Native Lore accepted two disjoint folders at one
 pin and refused different pins. Its [one-pin rule](https://github.com/VeoveoAI/lore/blob/0dd05f515dca206f8b034dd3c02a8f5c1347243a/docs/developing/decisions/00043-one-pin-per-linked-repository.md)
 prevents publishing the fixture's two branches in one parent revision.
 Factory currently checks out the whole tracked repository for each runner.
-A mounted folder does not scope that checkout. Keep R9 open and verify
-independent revocation and failure of a sibling separately.
+A mounted folder does not scope that checkout. In the deployed n8n App,
+a browser test failed one status request. The App showed incomplete
+coverage and kept the other link usable. Refresh restored both links.
+Independent revocation and deployed checkout changes remain open for R9.
 
 A caller switched to an unavailable branch while the original program
 kept serving. Home removed the App and restored it after the caller
@@ -203,9 +205,11 @@ separate refusal test verified rollback. On the reference installation
 Console, Repo and the CLI distinguished a serving branch from a stopped
 branch that retained an applied revision. A failed build left the branch
 pending with a degraded instance and no serving revision. After a successful
-replacement the applied and serving revisions agreed. Console confirmed
-the two linked runners independently. Check mixed availability and delayed registration
-on the deployment before closing R3.
+replacement the applied and serving revisions agreed. During another
+restart the offline runner retained the old applied revision. Selecting
+the replacement before it was ready exposed neither version of its tool.
+Console confirmed the two linked runners independently. Check mixed
+availability and delayed registration on the deployment before closing R3.
 
 Repo refused file requests without an explicit branch or revision, even
 with a cursor. The browser and CLI agreed on the selected branch. Component
@@ -240,12 +244,17 @@ the same classification of published collections. They agreed across pages
 in both gallery modes. A readable, undeclared file stayed out after inspection.
 Following a gallery link opened the pinned directory in Repo. Changing the
 serving revision invalidated a previous USD continuation. The signed-in
-browser met the warm-load target once and missed it on a repeat during
-slow database commits. Both series reused ready pictures without starting
-the renderer. Repeat the timing and contributor access checks before closing R8.
+browser met the warm-load target once and missed it on both repeats
+during storage delays. All three series reused ready pictures without
+starting the renderer. Repeat the timing and contributor access checks
+before closing R8.
 
 The shared client reuses connections and requests fresh catalog pages.
-A reused client and a fresh CLI observed the same withdrawal and recovery.
+On the reference installation a reused SDK client without a listener
+and a fresh CLI returned identical input schemas across branch switches.
+Catalog cleared the old input and displayed the new one without a reload.
+With the selection cleared, Hub rejected calls matching each schema.
+Both branches retained their original data.
 The installed CLI surfaced a pending provider and later reported full
 coverage. The maintained OpenCode source preserves partial coverage across
 pages and withdraws superseded declarations when refresh fails. Verify the
