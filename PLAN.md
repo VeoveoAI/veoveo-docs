@@ -208,8 +208,13 @@ pending with a degraded instance and no serving revision. After a successful
 replacement the applied and serving revisions agreed. During another
 restart the offline runner retained the old applied revision. Selecting
 the replacement before it was ready exposed neither version of its tool.
-Console confirmed the two linked runners independently. Check mixed
-availability and delayed registration on the deployment before closing R3.
+One link had no watcher while its sibling built and began serving.
+Console identified both states. Repo tied the failure to the parent and
+confirmed service of the sibling's content. The CLI refused the failed
+link, waited for the requested pair and recovered the other runner after
+its watch began. An unavailable inventory left service unconfirmed.
+Resuming each wait used the original receipt. Check a stopped sibling
+and delayed registration before closing R3.
 
 Repo refused file requests without an explicit branch or revision, even
 with a cursor. The browser and CLI agreed on the selected branch. Component
@@ -229,7 +234,15 @@ Simulation kept equal revisions on different branches distinct and refused
 a cursor from another runner. Ontology withheld the disputed address in
 both orders, reported partial results and kept an independent publisher and
 a second root visible. A single remaining binding restored the address.
-Verify these cases with deployed links and independent readers for K10.
+
+On the reference installation, two linked repositories each supplied two
+roots per kind. The program's skills appeared once. A second selected
+provider claimed one of the same ontology roots at the same revision.
+Discovery marked its coverage incomplete and withheld only that root.
+The open App cleared the disputed definition. A scoped label in another
+repository still resolved, and an authorized exact citation remained
+readable. Withdrawing the second provider restored complete discovery and
+both labels. Independent revocation remains open for K10.
 
 A publisher declaring only scenario files listed both a directory and an
 entry without advertising a Rhai host. The Sim host test required the

@@ -106,6 +106,8 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Hub and MCP
 
+- Check an individual runner against its own link and program revision. A branch can report a failed link while its sibling starts and serves successfully.
+- Check a known conflict and an unknown provider separately. A conflict has an address that can fall outside a request's scope. An unreadable listing cannot establish what it might have contributed.
 - Exercise both arrival orders of Factory's applied revision and a server's registration or resume. A deployment can survive a restart, so matching the deployment alone can attach an old revision to a new process.
 - Compare an open listener, a reused client without a listener and a fresh request after changing the schema under an unchanged tool name. A correct notification and a successful invocation can coexist with an outdated tool list.
 - Exercise a grant change twice on the same open MCP connection. A client can reuse a resource page until its TTL expires, even when the server would immediately reject a fresh request. Recheck serving provenance on each list and cache upstream declarations separately. Exercise restoration and a linked revision change through that same connection.
