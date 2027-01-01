@@ -447,8 +447,15 @@ change the client sent no call for a withdrawn tool or for its old inputs
 after it returned. A second connection remained usable throughout.
 When several changes arrived together, the revised client shared queued
 list reads. A change during a read still triggered a fresh request.
-Verify recovery, dispatch and resource reads in a running Computer before
-the paired experiment.
+
+A separate reconnect test exposed a gap before the first notification.
+The replacement connection listed no tools, yet the client sent a call
+for one from the previous list. With the fix, OpenCode refused that call.
+A new call succeeded after the provider offered the tool again.
+The Computer template includes the fix. Its packaged client passed
+isolated discovery and routing checks. The existing Computer still runs
+an earlier version. Verify
+recovery, dispatch and resource reads there before the paired experiment.
 
 For a deployed parent and two continuations, all twelve metric values
 at the fork and final points matched independent counts from native
