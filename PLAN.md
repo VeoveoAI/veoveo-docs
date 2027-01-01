@@ -160,6 +160,20 @@ against the exact program and content revisions. The two workflow links
 returned their own resources. Retargeting, a failed sibling and independent
 revocation still need deployed checks.
 
+The Linux Hub suite passed on PostgreSQL 19 with three integration
+checks skipped. Registration and arrival now commit together. The suite
+covered removal during registration, restart and failed replacement. A
+separate refusal test verified rollback. On the reference installation
+Console, Repo and the CLI distinguished a serving branch from a stopped
+branch that retained an applied revision. Console confirmed the two linked
+runners independently. Check mixed availability and delayed registration
+on the deployment before closing R3.
+
+Repo refused file requests without an explicit branch or revision, even
+with a cursor. The browser and CLI agreed on the selected branch. Verify
+a repository without a default choice and a delayed reply across selection
+changes before closing R7.
+
 On the reference installation USD Scenes and the agent listing now use
 the same classification of published collections. They agreed across pages
 in both gallery modes. A readable, undeclared file stayed out after inspection.
