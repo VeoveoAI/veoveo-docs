@@ -384,6 +384,12 @@ list reads. A change during a read still triggered a fresh request.
 Verify recovery, dispatch and resource reads in a running Computer before
 the paired experiment.
 
+For a deployed parent and two continuations, all twelve metric values
+at the fork and final points matched independent counts from native
+receipts. The verifier reopened each definition and history. In a scripted
+check, the packaged client preserved the native point in an event URI
+and rejected a guessed connection. Model acceptance remains open.
+
 #### How repositories participate
 
 Use the existing [MCP composition](ARCHITECTURE.md#mcp-composition).
