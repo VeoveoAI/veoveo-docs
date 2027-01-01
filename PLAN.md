@@ -147,6 +147,12 @@ withdrew, the directory became empty while an exact authorized read still
 worked. Current search excluded the drafts. Check a stable source, branch
 changes, Repo independence and a second reader before closing L27.
 
+The same reader opened each advertised scenario in Simulation. Deployed
+background runs completed with retained timelines and pose recordings.
+The reports matched the serving revision and the digests of the scripts,
+vehicle modules and world packages in that revision. Control, withdrawal
+during a read and independent access still need separate checks.
+
 An open Home received the withdrawal and rechecked its cards. Catalog
 added a newly registered provider without a reload. Factory withheld a
 serving revision during startup, and the CLI verified both linked runners

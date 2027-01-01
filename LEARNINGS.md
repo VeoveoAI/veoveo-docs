@@ -7,6 +7,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Architecture and boundaries
 
+- Verify published scripts from a fresh checkout of the serving revision. A fixture that builds its own inputs can pass while the published script lacks a required file. Compare each input digest in a completed run with the corresponding published bytes.
 - Test a reusable publication API with an unrelated domain and frozen shared dependencies. An enum or metadata branch can embed a domain decision without importing a single domain crate.
 - A repository can have several authorized runners. Preserve the selected runner through discovery, refresh and local checkout, and handle an ambiguous choice without losing independent results.
 - Leave a plausible substitute available while withdrawing the authority a feature needs. A test that removes both cannot tell which one the implementation used.
