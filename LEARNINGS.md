@@ -16,7 +16,8 @@ is a lesson, not history: change or remove it when it stops being true.
 - Test a reusable publication API with an unrelated domain and frozen shared dependencies. An enum or metadata branch can embed a domain decision without importing a single domain crate.
 - A repository can have several authorized runners. Preserve the selected runner through discovery, refresh and local checkout, and handle an ambiguous choice without losing independent results.
 - Leave a plausible substitute available while withdrawing the authority a feature needs. A test that removes both cannot tell which one the implementation used.
-- Test a Task through the Hub profile that started it. The same person can read a report in another profile while its native Task and event origins remain scoped to the first one. Use the App’s own MCP controls to verify that a run opens in Catalog from Chrome.
+- Check Task evidence through the Hub profile that started the run. The same person can read the retained report and Timeline in another profile while lacking access to the Task and its event origins.
+- Use the App’s own MCP controls to verify that a run opens in Catalog from Chrome.
 
 - Use what Lore, OpenShell and Kubernetes already do before building: native configuration first, then a supported extension, then a narrow upstreamable patch. No separate console, supervisor, approval queue or credential broker.
 - A multi-worker runtime inside one sandbox was built and replaced by one factory sandbox per instance that fetches, builds and `exec`s its server; a short restart per push buys a much simpler model.
@@ -305,7 +306,6 @@ is a lesson, not history: change or remove it when it stops being true.
 - Measure before blaming: an early probe blamed a second camera for stuttering because another tab was drawing on the same GPU at the same time; an A/B with everything else equal showed it cost little.
 - Never infer a cause from silence. Record what was measured, inferred and not traced, and withdraw a claim explicitly when evidence disproves it.
 - Before concluding an outage, confirm which profile and endpoint the probe targeted.
-- When checking simulation provenance, reopen the same report through the profile that ran the Task. Another profile can read the retained Artifacts while lacking access to the Task and its event origins.
 - A fresh event in a fork can have the same tick and exchange receipt as the parent's event. Use the original Task, native event reference and receipt point to distinguish independent occurrences.
 - Check a Timeline reader at the opening, an intermediate point and the tip. Recording cues can cover the whole run while event membership stops at the selected point.
 - An Axionomy package rebuild can allocate a different native opening point while producing the same trial outcomes. Use one immutable package for a physical comparison and check semantic reproducibility separately with the native experiment.

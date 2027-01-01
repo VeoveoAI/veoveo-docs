@@ -107,6 +107,10 @@ verify that each client can see its registered MCP connection and permitted tool
 when it needs them. Preserve the advertised connection and URI together on each read.
 Prove the route works without a model and that the other connection stays refused.
 
+For each arm, start the parent and its continuation in the MCP profile that
+will inspect their Task evidence. Verify both sets of event origins in that
+profile before using the model. Keep the same native permissions in both arms.
+
 Run a fresh matched pair only after the client path is qualified. Keep the
 [independently checked metric results](QUALIFICATION_CHECKLIST.md#l-knowledge)
 outside both sessions. Compare correctness, evidence citations, tool calls, cost, tokens
@@ -167,6 +171,18 @@ scheduled check. Each refresh made one discovery request. The same
 exact address reopened its definition, relationships and evidence.
 On withdrawal the two publisher choices disappeared while the
 relationship read was still pending.
+
+In a historical Simulation review, the App could reuse a model preview
+or Timeline from a host result after its owner would have refused it.
+In controller tests, a refused asset read now leaves the report and trial
+usable without the old image, model or recording link. A refused Timeline
+shows no frames. Retrying reopens the selected point. The deployed Nexus
+runs exercise a separate path. They have no historical robot presentation.
+
+Home and Catalog dropped Simulation during deployment. The open Catalog
+showed a partial list before all entries returned. On the next deployment,
+refreshing an open Simulation App cleared the unavailable report. Retry
+reopened its selected point after service resumed.
 
 The same reader opened each advertised scenario in Simulation. Deployed
 background runs completed with retained timelines and pose recordings.
@@ -480,6 +496,11 @@ at the fork and final points matched independent counts from native
 receipts. The verifier reopened each definition and history. In a scripted
 check, the packaged client preserved the native point in an event URI
 and rejected a guessed connection. Model acceptance remains open.
+
+On the reference installation the same person opened a report and Timeline
+from two MCP profiles. Only the profile that started the Task could verify
+the event origins. Reversing which profile started the Task reversed the
+result. This leaves independent reader access and revocation untested.
 
 #### How repositories participate
 
