@@ -290,11 +290,15 @@ mounted CLI read both records by ID and agreed with both outcomes.
 The running OpenCode client listed resources and templates under the
 configured connection. One request returned an unqualified empty catalog
 and the next recovered. The cause of that empty response is unknown.
-With a test provider, the previous package treated a failed list as empty.
-Its replacement preserved healthy entries and indicated missing coverage.
+A packaged client distinguished a failed list from an empty one, but a
+test provider could refuse the connection credential and still appear
+connected. With the revised client, the same refusal removed both lists
+and a successful reconnect restored them. An ordinary list failure kept
+the other list usable with an incomplete result. Component tests also
+withdrew tools, instructions and cached skills after credential refusal.
 A client fixture read a listed resource and refused an unknown connection.
-Verify the new package and both reads in a running Computer before the
-paired experiment.
+Verify recovery, dispatch and resource reads in a running Computer before
+the paired experiment.
 
 #### How repositories participate
 

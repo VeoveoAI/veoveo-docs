@@ -238,6 +238,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## n8n and OpenCode
 
+- Test a refused credential with the same authentication mode the Computer uses. A client can classify a header-based refusal differently from an OAuth refusal, leaving tools and verified skill content visible after contact with the server.
 - Supply the client’s registered MCP server name alongside each selected resource URI. A correct URI with a guessed server name can be rejected locally before its owner sees the request.
 - Check the permissions OpenCode actually loads, including restrictions added by plugins. A tool can remain visible even when every target is denied, so verify discovery and authorization separately.
 - A Lore link names a route, and its target repository controls who can use it. Keep the reference installation’s choices of names and groupings out of shared interfaces and diagrams.
