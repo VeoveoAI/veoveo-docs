@@ -311,13 +311,24 @@ the same classification of published collections. They agreed across pages
 in both gallery modes. A readable, undeclared file stayed out after inspection.
 Following a gallery link opened the pinned directory in Repo. Changing the
 serving revision invalidated a previous USD continuation. The signed-in
-browser met the warm-load target in one of five series. All warm loads
-reused successful previews without starting the renderer. In the latest
-series every page showed the full set of cards. Seven of ten warm loads
-confirmed usable cards within two seconds. Two responses arrived after
-the deadline while waiting for required audit commits. Preserve admission
-and audit guarantees when addressing latency. Repeat the timing and
-contributor access checks before closing R8.
+browser met the warm-load target in one of eight series. Every page in
+the latest series showed all the cards. Two of ten warm loads confirmed
+usable cards within two seconds. Successful previews were reused. Six
+renderer starts produced no visible geometry. The component now checks
+the contributing files before reusing that result, just as it does for
+a picture. A saved link reopened the selected scene at its exact revision.
+Slow audit commits coincided with several delayed responses. Preserve
+admission and audit guarantees when addressing latency. Repeat the timing
+and independent contributor access checks before closing R8.
+
+Artifact and USD assemble their galleries in memory. Both use the shared
+gallery to recheck saved previews through their own MCP interfaces. In
+authenticated Chrome, Forward previously reopened an Artifact preview
+from a visible card without a fresh read. It now reads the exact resource.
+A simulated failure kept the preview closed and the listing usable.
+A separate failed list recheck cleared both. Retry restored the gallery,
+and a link from the second page reopened after reload. These controlled
+failures leave independent grant revocation open.
 
 The shared client reuses connections and requests fresh catalog pages.
 On the reference installation a reused SDK client without a listener
