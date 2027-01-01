@@ -97,9 +97,8 @@ challenge it.
   to compare competing predictions and inspect a finding and its feedback. Have separate
   reviewers direct agents to publish a scoped correction and attempt a stale edit. Verify the earlier revision
   through Lore and resolve the shared label across domains before and after withdrawal.
-- From a readable n8n execution, follow the link to the exact workflow and its native authority.
-  Distinguish equally named workflows on separate runners. Do not infer that a workflow never
-  ran from an empty list of executions visible to one caller.
+- Keep the connection and runner when following a workflow reference. An empty
+  list of visible executions says nothing about another runner's history.
 
 #### Paired experiment
 
@@ -191,6 +190,19 @@ A mounted folder does not scope that checkout. In the deployed n8n App,
 a browser test failed one status request. The App showed incomplete
 coverage and kept the other link usable. Refresh restored both links.
 Independent revocation and deployed checkout changes remain open for R9.
+
+On the deployed n8n runners, an independent reader followed the execution
+description to the correct workflow among two with the same name. Each
+applied digest matched the file at its own serving revision. Ordinary
+results now carry the keys used with that link's MCP templates. Hub
+refused unqualified addresses. This closes the execution check for L18.
+
+The same rollout exposed a gap in R3 and R4. Both linked waits matched
+the intended program and content while the runners were still applying
+their workflows. Resource reads failed after registration. Home showed
+partial coverage and recovered without a reload once the providers answered.
+Repeat the waits through a delayed listener and check the first authorized
+read separately from registration.
 
 A caller switched to an unavailable branch while the original program
 kept serving. Home removed the App and restored it after the caller

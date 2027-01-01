@@ -8,6 +8,8 @@ is a lesson, not history: change or remove it when it stops being true.
 ## Architecture and boundaries
 
 - Check discovery and tool results separately. MCP pagination covers a list method. A tool that returns a changing collection needs its own continuation and must recheck access before returning another page.
+- A linked runner knows its record keys. Use those keys with the same link's advertised MCP templates. A local address embedded in an ordinary JSON result can lose the selected link.
+- A provider may need its registration to obtain database credentials before opening its listener. Check the first successful read alongside the registration time.
 - Exercise a reused client after a missed signal. A complete walk of cached pages can still describe an obsolete selection.
 
 - Verify published scripts from a fresh checkout of the serving revision. A fixture that builds its own inputs can pass while the published script lacks a required file. Compare each input digest in a completed run with the corresponding published bytes.
