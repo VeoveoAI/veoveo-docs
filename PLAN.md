@@ -326,7 +326,11 @@ connected. With the revised client, the same refusal removed both lists
 and a successful reconnect restored them. An ordinary list failure kept
 the other list usable with an incomplete result. Component tests also
 withdrew tools, instructions and cached skills after credential refusal.
-A client fixture read a listed resource and refused an unknown connection.
+In an isolated Computer image, scripted Code Mode calls read the same URI
+from two connections and expanded a template without changing its encoding.
+Guessing the connection from the URI scheme sent no read. After a list
+change the client sent no call for a withdrawn tool or for its old inputs
+after it returned. A second connection remained usable throughout.
 Verify recovery, dispatch and resource reads in a running Computer before
 the paired experiment.
 
