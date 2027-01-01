@@ -333,6 +333,20 @@ While the publisher was stopped and after withdrawal, the client lost the
 listing. Both skill and resource reads failed. The CLI showed the same
 changes in the skill list.
 
+A running provider also changed a tool description twice and restored
+it without a new registration. The open Catalog, a subscribed client,
+a reused client without a listener and a new CLI agreed on each version.
+Repeating the same description sent no change notification. Clearing
+selection removed the tool and its open detail.
+
+In the deployed Catalog, an open tool detail stayed visible through
+two scheduled watch renewals. Switching the selected branch replaced
+the required field in the same tab. Clearing selection removed the entry
+and the open detail. The CLI agreed at each step. The same withdrawal
+removed the publisher's domains, search result, scenarios and scenes
+while an independent project stayed visible. Repeat with separate
+readers and grant changes.
+
 Visible Ontology and USD views rechecked their own MCPs and removed withdrawn
 choices without input. These periodic reads are separate from live
 Hub notifications. Verify independent revocation in open views.
