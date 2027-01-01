@@ -176,10 +176,17 @@ pages and withdraws superseded declarations when refresh fails. Verify the
 running Computer separately, including same-name schema changes and dispatch
 after withdrawal.
 
-Repo and USD keep their filtered projections on MCP tools. Both deployed
-Apps and the CLI followed opaque continuations. A retained simulation
-review resolved its assets from the recorded evidence after the serving
-program changed. Verify competing sources and access loss separately.
+Repo, USD and Simulation use MCP tools for filtered collections. Their
+deployed clients followed opaque continuations. Simulation refused a
+continuation issued for the previous serving revision. Retained reviews
+still resolved the recorded assets. Verify competing sources and access
+loss separately.
+
+A reused client lost both listing and read access to a skill during
+withdrawal and recovered its new contents after registration. An open
+Ontology view cleared a withdrawn source on selection. It took a manual
+refresh to show the returning publisher. Verify idle views separately
+from the next authorized read. Keep change signals within the App's scope.
 
 #### How repositories participate
 
