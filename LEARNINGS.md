@@ -54,6 +54,7 @@ is a lesson, not history: change or remove it when it stops being true.
 
 ## Lore
 
+- Prove the link layout with the pinned native client before using it in a runner fixture. Several mounts of a repository can expose disjoint folders, but all share one branch and revision within a parent revision.
 - Test content selection with three different revisions for the repository default, the selected branch tip and the running Factory instance. A tag edit or an unserved push must leave the active content unchanged.
 - A Lore status scan can persist unstaged edits under `revisionStaged`. Check each file’s dirty, staged, merge and conflict flags against the expected paths and bytes before deciding whether a change is staged.
 - A clone can match every file and still lack metadata for the next edit. Verify staging and committing from a populated clone with the server offline.

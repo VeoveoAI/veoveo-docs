@@ -176,8 +176,12 @@ The two workflow links
 returned their own resources. In the n8n editor fixture two links to
 different branches of one repository kept separate drafts. Retargeting
 blocked only the displaced save. Restoring the link released that edit to
-its original checkout. Repeat this with a failed sibling and independent
-revocation on the installation.
+its original checkout. Native Lore accepted two disjoint folders at one
+pin and refused different pins. Its [one-pin rule](https://github.com/VeoveoAI/lore/blob/0dd05f515dca206f8b034dd3c02a8f5c1347243a/docs/developing/decisions/00043-one-pin-per-linked-repository.md)
+prevents publishing the fixture's two branches in one parent revision.
+Factory currently checks out the whole tracked repository for each runner.
+A mounted folder does not scope that checkout. Keep R9 open and verify
+independent revocation and failure of a sibling separately.
 
 A caller switched to an unavailable branch while the original program
 kept serving. Home removed the App and restored it after the caller
@@ -189,7 +193,8 @@ Home, direct entry and the bridge discarded the obsolete answer for the
 affected reader and kept it for another reader's change. A separate
 held App read discarded the old HTML on a switch and preserved a completed
 tool result. On the installation the App read and sandbox startup now
-overlap. The scene gallery still missed the warm-load target.
+overlap. The browser can reuse the empty sandbox under the same issuer
+and security policy. Fresh App admission and resource reads still apply.
 
 The Linux Hub suite passed on PostgreSQL 19 with three integration
 checks skipped. Registration and arrival now commit together. The suite
@@ -235,8 +240,9 @@ the same classification of published collections. They agreed across pages
 in both gallery modes. A readable, undeclared file stayed out after inspection.
 Following a gallery link opened the pinned directory in Repo. Changing the
 serving revision invalidated a previous USD continuation. The signed-in
-browser missed the warm-load target. Verify withdrawal and independent access
-as well as rendering performance before closing R8.
+browser met the warm-load target once and missed it on a repeat during
+slow database commits. Both series reused ready pictures without starting
+the renderer. Repeat the timing and contributor access checks before closing R8.
 
 The shared client reuses connections and requests fresh catalog pages.
 A reused client and a fresh CLI observed the same withdrawal and recovery.
