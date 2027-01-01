@@ -289,12 +289,13 @@ the same classification of published collections. They agreed across pages
 in both gallery modes. A readable, undeclared file stayed out after inspection.
 Following a gallery link opened the pinned directory in Repo. Changing the
 serving revision invalidated a previous USD continuation. The signed-in
-browser met the warm-load target in one of four series. All warm loads
+browser met the warm-load target in one of five series. All warm loads
 reused successful previews without starting the renderer. In the latest
-series every page showed the full set of cards. Discovery and the wait
-for a required audit commit both delayed results. Preserve admission and
-audit guarantees when addressing latency. Repeat the timing and contributor
-access checks before closing R8.
+series every page showed the full set of cards. Seven of ten warm loads
+confirmed usable cards within two seconds. Two responses arrived after
+the deadline while waiting for required audit commits. Preserve admission
+and audit guarantees when addressing latency. Repeat the timing and
+contributor access checks before closing R8.
 
 The shared client reuses connections and requests fresh catalog pages.
 On the reference installation a reused SDK client without a listener
