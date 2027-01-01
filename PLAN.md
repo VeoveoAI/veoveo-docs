@@ -228,9 +228,9 @@ unless the cost warrants a change that preserves isolation and revocation.
   contract for private packages. Independent per-link skill catalogs would
   need an explicit decision on identity, dispatch, conflicts and revocation.
   Leave that extension out of the proposed fix.
-- **USD Scenes.** Choose a published gallery or explicit browsing of an
-  authorized source. A published gallery requires a USD collection contract.
-  Explicit file inspection already has native owners.
+- **USD Scenes.** Only collection resources from active MCP providers can
+  populate the gallery. USD owns the type and resolves each declared root
+  at its serving revision. Explicit file inspection is separate.
 - **API shape.** Preserve partial discovery through supported metadata or
   an additive operation if a strict response cannot carry coverage.
 
@@ -418,8 +418,8 @@ silent `main` defaults in browser and server. Discard results for an earlier
 selection and leave exact historical links pinned. Browsing a branch cannot
 change which deployment a caller uses.
 
-After the gallery decision, change [USD Scenes](https://github.com/VeoveoAI/veoveo-mcp-usd/blob/main/crates/veoveo-mcp-usd/DESIGN.md#the-scene-browser)
-and Repo together. The proposed published gallery needs three changes.
+Change [USD Scenes](https://github.com/VeoveoAI/veoveo-mcp-usd/blob/main/crates/veoveo-mcp-usd/DESIGN.md#the-scene-browser)
+and Repo together. Apply the publication rule in both gallery modes.
 
 - Define the scene collection in USD's typed contract using existing MCP
   resources and serving provenance. Exercise two published roots and an
@@ -427,13 +427,12 @@ and Repo together. The proposed published gallery needs three changes.
   before delivering a preview.
 - Replace both gallery modes' repository sweep. Review all `list_scenes`
   callers and retire the global `all` shortcut together with their guidance.
-  Offer explicit inspection of a selected file through Repo and USD. If the
-  decision favors a source browser, require an explicit source there and
-  label the result as files from that source.
+  A file selected in Repo can open in the viewer without adding it to
+  discovery. An empty publication list leaves the gallery empty. Mark
+  incomplete discovery and never substitute a branch tip.
 - Remove Repo's independent rules for singleton and folder-named stages.
-  If Repo needs scene grouping, request it from USD for the selected revision
-  in a bounded batch. Otherwise display ordinary files. Avoid a service loop
-  or one remote interpretation call per file.
+  Repo displays ordinary files and directories. USD alone interprets
+  scene composition and supporting layers.
 
 Verify R7 and R8. Retest M26–M28 and M31 for navigation, layers,
 access and performance. Measure first cards independently of preview rendering.
@@ -550,7 +549,7 @@ authorized scope, coverage, timings, expected and observed effects and recovery.
 Keep private installation evidence outside the public documents.
 
 Close the wider rollout when R1–R12, K10, L19, L27 and affected domain regressions pass.
-A pending publisher or unresolved gallery decision keeps its part open.
+A pending publisher keeps its part open.
 The wider ontology goal also requires the [paired experiment](#paired-experiment).
 After all deployed prerequisites pass, verify registered connection names
 and original resource URIs deterministically. Only then run G11 in OpenCode
@@ -611,11 +610,6 @@ disk, infrastructure and recovery checks.
 - Exercise scoped recovery and verify the resulting state on an isolated installation (Q11).
 
 ## Decisions and proposals
-
-### Repository browsing and active content
-
-Resolve the [scope of USD Scenes](#decisions-to-settle-before-the-affected-change)
-before changing those responsibilities.
 
 ### Security and identity
 
