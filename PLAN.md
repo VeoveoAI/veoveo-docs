@@ -146,8 +146,10 @@ Repo unavailable, the reader could still start at Home, open the source
 and find a stable definition from a separate publisher. Only the stable
 definition resolved as current. Withdrawing that publisher removed it
 from discovery and current search. The exact citation still worked under
-the reader's native grant. Verify a switch during a read and independent
-revocation before closing L27.
+the reader's native grant. After a branch switch and a fresh directory
+read, neither a delayed publisher list nor a delayed domain read restored
+the withdrawn source. Verify revocation in a second reader's open App
+before closing L27.
 
 The same reader opened each advertised scenario in Simulation. Deployed
 background runs completed with retained timelines and pose recordings.
