@@ -338,16 +338,21 @@ the same classification of published collections. They agreed across pages
 in both gallery modes. A readable, undeclared file stayed out after inspection.
 Following a gallery link opened the pinned directory in Repo. Changing the
 serving revision invalidated a previous USD continuation. The signed-in
-browser met the warm-load target in one of nine series. In the latest
-series, five of ten warm loads showed usable cards within two seconds.
-Two still had no cards after twelve seconds. All eventually showed the
-full first page and reused successful previews. A renderer can also
-find no visible geometry. The component checks the contributing files
-before reusing that result, just as it does for a picture. A saved link
-reopened the selected scene at its exact revision.
-Slow audit commits coincided with several delayed responses. Preserve
-admission and audit guarantees when addressing latency. Repeat the timing
-and independent contributor access checks before closing R8.
+browser met the warm-load target in one of eleven series. In the last
+two series, four and five of ten warm visits met the deadline. All
+returned the first page and eight cached previews without starting the
+renderer. On four of the five most recent misses, a Hub audit wait
+exceeded 400 milliseconds. PostgreSQL was also waiting for writes or
+syncs to its write-ahead log during those intervals. Preserve admission
+and audit guarantees when addressing latency.
+
+In four further visits, the last of seven cached pictures decoded within
+1.26 seconds of scrolling to an unseen row. No draw started. A renderer
+can also find no visible geometry. The component checks the contributing
+files before reusing that result, just as it does for a picture. A saved
+link reopened the selected scene at its exact revision. Repeat the
+before-and-after comparison and independent contributor access checks
+before closing R8.
 
 Artifact and USD assemble their galleries in memory and recheck saved
 previews through their own MCP interfaces. In authenticated Chrome, Forward
