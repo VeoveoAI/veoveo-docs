@@ -160,8 +160,11 @@ An open Home received the withdrawal and rechecked its cards. Catalog
 added a newly registered provider without a reload. Factory withheld a
 serving revision during startup, and the CLI verified both linked runners
 against the exact program and content revisions. The two workflow links
-returned their own resources. Retargeting, a failed sibling and independent
-revocation still need deployed checks.
+returned their own resources. In the n8n editor fixture two links to
+different branches of one repository kept separate drafts. Retargeting
+blocked only the displaced save. Restoring the link released that edit to
+its original checkout. Repeat this with a failed sibling and independent
+revocation on the installation.
 
 A caller switched to an unavailable branch while the original program
 kept serving. Home removed the App and restored it after the caller
@@ -232,6 +235,11 @@ from the next authorized read. Keep change signals within the App's scope.
 The standalone template and a renamed server both published and read two
 roots in the SDK test Hub with unchanged dependencies. The test constructs
 the serving binding itself. Verify it through the real Hub separately.
+
+The deployed CLI followed a working Task to failure. In the running
+Computer, one submission failed and a control succeeded. The Tasks App
+showed one record per submission before and after repeated reads. The
+mounted CLI read both records by ID and agreed with both outcomes.
 
 The running OpenCode client listed resources and templates under the
 configured connection. One request returned an unqualified empty catalog
